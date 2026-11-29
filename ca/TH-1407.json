@@ -1,0 +1,803 @@
+{
+ "ma_ca": "TH-1407",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "TH_viem_tuy_cap",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Viêm tụy cấp",
+  "chan_doan_phai_loai_tru": [
+   "Thủng tạng rỗng",
+   "Nhồi máu cơ tim"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Xuất hiện triệu chứng mới",
+  "nhieu_benh_nhan": "Phủ nhận triệu chứng nặng",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Nhân viên ngân hàng",
+  "yeu_to_khoi_phat": "Sau dùng thực phẩm chức năng",
+  "thuoc_dang_dung": "Kháng sinh đã dùng 3 ngày",
+  "ly_do_that_su_den_kham": "Đọc thông tin trên mạng, lo lắng"
+ },
+ "benh_nhan": {
+  "ten": "Phạm Quốc Bảo",
+  "tuoi": 48,
+  "gioi": "Nam",
+  "nghe": "Nhân viên ngân hàng (chuyên viên tín dụng)",
+  "can_nang": 78,
+  "chieu_cao": 168,
+  "xung_ho": "Bác sĩ gọi anh. Anh tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'. Vợ xưng 'em' khi nói về chồng.",
+  "tinh_cach": "Chỉn chu, điềm tĩnh, quen nói 'không sao' và chịu đựng, trả lời ngắn. Hay tra mạng rồi tự lo một mình, không muốn làm phiền ai. Cuối quý đang bận chốt sổ nên rất ngại nghỉ làm.",
+  "kieu_nhieu": "Phủ nhận triệu chứng nặng: hỏi 'đau mấy điểm, có nặng không' thì đáp '4/10, chịu được, chắc không sao'. Chỉ lộ mức thật khi bác sĩ hỏi chức năng: nằm được không, ngủ được không, ăn được không, đứng thẳng được không, có bỏ việc gì không. Vợ biết rõ hơn anh nói.",
+  "nguoi_nha": "Vợ, chị Ngô Thị Ngọc, 46 tuổi, giáo viên tiểu học, chở anh đến. Lo lắng nhưng nói thẳng. Khi bác sĩ hỏi anh ăn ngủ sinh hoạt ra sao thì chị bổ sung điều anh giảm nhẹ (anh nằm co người từ chiều, vã mồ hôi, bỏ bữa tối, nôn). Chị KHÔNG biết anh đã tự mua kháng sinh và đã tra mạng thấy bài về viêm tụy (nguoi_noi = nguoi_nha khi hỏi về sinh hoạt; = benh_nhan khi hỏi thuốc, nỗi lo).",
+  "ten_nguoi_nha": "Chị Ngọc (vợ)",
+  "ngoai_hinh": {
+   "da": "#d9a984",
+   "toc": "#2a211c",
+   "kieuToc": "ngan",
+   "ao": "#4a6b8a",
+   "aoKieu": "so_mi",
+   "kinh": true,
+   "nep": 1,
+   "bieuCam": "dau",
+   "nguoiNha": {
+    "da": "#e2b58f",
+    "toc": "#1f1712",
+    "kieuToc": "dai",
+    "ao": "#b9788a",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Đau tức bụng trên từ chiều, muốn hỏi có phải do thực phẩm chức năng không",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám chỉ mở buổi tối và cuối tuần, ngoài giờ không có kỹ thuật viên xét nghiệm, siêu âm. Chỉ có điện tim, đường huyết mao mạch, que thử nước tiểu tại giường. Mẫu máu gửi lên bệnh viện huyện có kết quả sau nhiều giờ (sáng hôm sau). Siêu âm, CT và điều trị nội trú ở bệnh viện huyện cách 12 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · tối thứ Bảy",
+   "tiep_don": "Anh Phạm Quốc Bảo, 48 tuổi, nhân viên ngân hàng, vợ chở đến lúc 20 giờ 30 tối thứ Bảy. Đau tức vùng trên rốn từ chiều, anh nói 'chắc không sao', chỉ muốn hỏi có phải do thực phẩm chức năng đang uống không. Sinh hiệu: HA 132/84 mmHg, mạch 112 l/p, nhiệt 37,6 °C, nhịp thở 22 l/p, SpO₂ 97%. Cân nặng 78 kg.",
+   "ket_luan": "nhap_vien",
+   "neu_sai": {
+    "ve_hen": "Anh Bảo về nhà với thuốc giảm đau, hẹn sáng mai lấy kết quả. Anh đang nôn, mạch 112, tụt huyết áp khi đứng nên đêm đó không uống được và không được bù dịch đúng 24 giờ đầu, là lúc bù dịch quan trọng nhất (ACG 2024, Key concept 11); anh lại có hai tiêu chí SIRS nên cần theo dõi sát 48 giờ đầu (ACG 2024, Key concept 8, Bảng 4). Anh quen nói 'không sao' nên nếu đau tăng sẽ chịu thêm ở nhà, đến khi đã lả mới quay lại.",
+    "theo_doi": "Giữ anh Bảo tại phòng khám đến sáng chờ máu: ban đêm phòng khám không có kỹ thuật viên, không giường theo dõi, không đo nước tiểu từng giờ (mục tiêu nước tiểu 0,5 mL/kg/giờ, IAP 2025 khuyến cáo 12), và kết quả chỉ có sau nhiều giờ. Nếu thật ra là thủng tạng rỗng hay hội chứng vành cấp thì bị chậm thêm nhiều giờ, vì khám bụng có thể kín đáo (WSES 2020, mục Diagnosis) và chưa có troponin (ESC 2023, mục 3.3.1)."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi tức bụng trên từ chiều, chắc không có gì nặng đâu. Tôi chỉ muốn hỏi có phải viên thực phẩm chức năng thanh lọc gan tôi đang uống làm hại gan không.",
+   "sinh_hieu": {
+    "mach": 112,
+    "ha": "132/84",
+    "nhiet": "37,6",
+    "nhip_tho": 22,
+    "spo2": 97,
+    "canh_bao": [
+     "Mạch nhanh, thở nhanh"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Tức, đau vùng trên rốn từ khoảng 15 giờ 30 chiều nay. Muốn hỏi viên thực phẩm chức năng thanh lọc gan có hại không.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "muc_dau",
+     "noi_dung": "Đau liên tục, xuyên ra sau lưng, không có lúc hết hẳn. Nằm ngửa không chịu được, ngồi chồm người ra trước thì đỡ hơn; tối nay không ngủ được, bỏ bữa tối, vợ phải bỏ dở bữa cơm để chở đi. Nếu tự chấm thì chỉ nói 4/10.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'đau mấy điểm', 'đau nhiều không' thì anh đáp '4/10, chịu được'. Chỉ kể thật khi bác sĩ hỏi chức năng: nằm được không, ngủ được không, ăn được không, đứng thẳng được không, đau lan đâu; hoặc khi hỏi vợ.",
+     "k": 1,
+     "y": "Đặc điểm đau (điển hình viêm tụy) và mức đau thật (nhiễu: phủ nhận)"
+    },
+    {
+     "id": "non",
+     "noi_dung": "Từ 18 giờ nôn 3 lần, lúc đầu thức ăn, sau là dịch vàng, nôn xong không đỡ đau. Trung tiện ít, chưa đi tiêu từ sáng, đi tiểu ít và sẫm màu từ chiều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nôn, thiếu dịch"
+    },
+    {
+     "id": "bua_an",
+     "noi_dung": "Trưa liên hoan cuối tuần ở cơ quan: lẩu, thịt nướng, đồ béo, uống 2 lon bia. Đau bắt đầu sau bữa ăn khoảng 3 giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bữa ăn mỡ trước khởi phát"
+    },
+    {
+     "id": "con_dau_mat",
+     "noi_dung": "Ba tháng nay thỉnh thoảng đau tức vùng hạ sườn phải sau bữa nhiều mỡ, 30–60 phút tự hết, đã hai lần, không đi khám, không sốt, không vàng da.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'trước đây có đau bụng không' thì đáp 'không'. Chỉ kể khi bác sĩ hỏi cụ thể có đau hạ sườn phải, đau sau ăn mỡ, bệnh gan mật, sỏi mật chưa.",
+     "k": 1,
+     "y": "Tiền sử cơn đau quặn mật (nghi sỏi mật)"
+    },
+    {
+     "id": "tpcn",
+     "noi_dung": "Hai tuần nay uống viên 'thanh lọc gan, tan mỡ' mua trên mạng, nhãn tiếng nước ngoài, không rõ thành phần, 2 viên mỗi ngày. Hôm nay lúc 14 giờ uống 4 viên cùng lúc 'cho mau có tác dụng'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'đang dùng thuốc gì' thì anh nói 'không'. Chỉ kể khi hỏi cụ thể thuốc bổ, thực phẩm chức năng, thuốc mua mạng.",
+     "k": 1,
+     "y": "Thực phẩm chức năng (yếu tố khởi phát; dễ bị quy nhầm là nguyên nhân)"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Ba ngày trước đau âm ỉ bụng trên, đi tiêu lỏng một lần; ra hiệu thuốc mua cefixim 200 mg ngày 2 lần, đã uống 3 ngày (sáng nay là liều cuối).",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi hỏi cụ thể có uống thuốc tây, kháng sinh, thuốc ở hiệu thuốc.",
+     "k": 1,
+     "y": "Kháng sinh tự mua 3 ngày (không có chỉ định, che dấu hiệu)"
+    },
+    {
+     "id": "ruou",
+     "noi_dung": "Cuối tuần uống 1–2 lon bia, không rượu mạnh, không hút thuốc lá; hôm nay uống 2 lon.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rượu bia (loại trừ nguyên nhân do rượu)"
+    },
+    {
+     "id": "tim_mach",
+     "noi_dung": "Không đau ngực, không khó thở, không đau tay hay hàm. Đau không tăng khi đi lại, gắng sức. Chưa từng bị bệnh tim; cha mất vì nhồi máu cơ tim năm 64 tuổi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ nhồi máu cơ tim"
+    },
+    {
+     "id": "dau_hieu_thung",
+     "noi_dung": "Đau không đột ngột như dao đâm; không đau toàn bụng; không đau vai; không có tiền sử đau dạ dày, loét; không dùng thuốc giảm đau chống viêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ thủng tạng rỗng"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Chiều nay tra mạng 'đau bụng trên lan ra lưng' thấy bài viêm tụy hoại tử tử vong cao và bài 'thực phẩm chức năng gây hoại tử gan'. Anh hoảng, chỉ mong bác sĩ nói 'không sao', và không muốn nằm viện vì thứ Hai còn chốt sổ cuối quý.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi anh đang lo điều gì nhất, đã đọc gì trên mạng, hoặc vì sao anh nghĩ do thực phẩm chức năng.",
+     "k": 1,
+     "y": "Động cơ thật: lo viêm tụy hoại tử, sợ nằm viện"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, nằm nghiêng co gối, nhăn mặt khi đổi tư thế. Da hơi ẩm, môi khô, niêm mạc hồng nhạt khô. Không vàng da, không vàng mắt, không bầm quanh rốn hay hai mạng sườn (không có dấu Cullen, Grey Turner). BMI 27,6.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng hơi chướng vùng trên rốn, gõ vang, nghe âm ruột giảm. Ấn đau rõ thượng vị và quanh rốn, đau điểm sườn–lưng bên trái. Không phản ứng thành bụng, không co cứng, vùng đục của gan còn, Murphy âm tính, không sờ thấy khối.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 132/84 mmHg, mạch 112 l/p. Đứng 1 phút 116/74 mmHg, mạch 128 l/p, hơi choáng váng.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim nhanh, đều 112 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim nhanh, đều, tần số 112 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Nhịp nhanh, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran. Thở nông, nhịp thở 22 l/p.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, thở nông, nhịp thở 22 l/p, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang nhanh 112 l/p, không ST chênh, không sóng Q, không biến đổi ST–T ở DII, DIII, aVF.",
+     "n": "Bắt buộc: đau thượng vị là triệu chứng tương đương đau ngực (ESC 2023, mục 3.1.1); ECG đọc trong 10 phút (ESC 2023, mục 3.2). Điện tim làm được ngoài giờ."
+    },
+    "trop": {
+     "v": "e",
+     "r": "hs-TnT 7 ng/L (ngưỡng < 14), mẫu gửi bệnh viện, có kết quả sáng mai.",
+     "thay_the": "ecg",
+     "n": "Không có tại cơ sở ngoài giờ. Có ECG bình thường, đau không liên quan gắng sức: ghi vào giấy chuyển để bệnh viện đo (ESC 2023, mục 3.3.1)."
+    },
+    "lipase": {
+     "v": "e",
+     "r": "Lipase 1.380 U/L (giới hạn trên của phòng xét nghiệm 60 U/L, gấp khoảng 23 lần); mẫu gửi bệnh viện, có kết quả sáng mai.",
+     "ab": 1,
+     "n": "Không có tại cơ sở ngoài giờ: phải quyết định trước khi có kết quả. Chẩn đoán xác lập khi đủ 2 trong 3: đau điển hình, lipase hoặc amylase > 3 lần giới hạn trên, hình ảnh (IAP 2025, khuyến cáo 1; ACG 2024, mục Diagnosis; QĐ 1493/2015, mục 4.1); ưu tiên lipase hơn amylase (ACG 2024, mục Diagnosis). Khi đã nghi cao, không chờ enzyme để bù dịch và nhập viện."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "WBC 14,8 G/L (neu 82%) · Hb 158 g/L · Hct 0,47 · TC 238 G/L",
+     "bang": {
+      "wbc": 14.8,
+      "neu_pct": 82.0,
+      "neu": 12.14,
+      "lym_pct": 12.0,
+      "lym": 1.78,
+      "mono_pct": 5.0,
+      "mono": 0.74,
+      "eos_pct": 0.7,
+      "eos": 0.1,
+      "baso_pct": 0.3,
+      "baso": 0.04,
+      "rbc": 5.3,
+      "hgb": 158,
+      "hct": 0.47,
+      "mcv": 88.7,
+      "mch": 29.8,
+      "mchc": 336,
+      "rdw": 13.2,
+      "plt": 238
+     },
+     "n": "Hct ≥ 44% cho thấy cô đặc máu, yếu tố nguy cơ thể nặng (ACG 2024, Bảng 4; IAP 2025, khuyến cáo 12)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 8,4 mmol/L · Creatinin 108 µmol/L · eGFR 72 mL/ph/1,73m²",
+     "bang": {
+      "ure": 8.4,
+      "creat": 108,
+      "egfr": 72
+     },
+     "n": "Ure 8,4 mmol/L tương đương BUN khoảng 23 mg/dL (≥ 20 mg/dL: yếu tố nguy cơ thể nặng, ACG 2024, Bảng 4); mục tiêu bù dịch BUN < 20 mg/dL (ure < 40 mg/dL), Hct < 44% (IAP 2025, khuyến cáo 12)."
+    },
+    "crp": {
+     "v": "u",
+     "r": "CRP 38 mg/L",
+     "bang": {
+      "crp": 38
+     },
+     "n": "CRP chỉ có giá trị tiên lượng sau 48–72 giờ (ACG 2024, mục Initial assessment)."
+    },
+    "liver": {
+     "v": "u",
+     "r": "AST 112 · ALT 168 U/L",
+     "n": "ALT > 150 U/L trong 48 giờ đầu có giá trị dự báo dương > 85% viêm tụy do sỏi mật (IAP 2025, Q 2, ghi chú)."
+    },
+    "chuc_nang_gan": {
+     "v": "u",
+     "r": "Bilirubin TP 21 µmol/L · ALP 168 U/L · GGT 112 U/L · albumin 41 g/L · INR 1,0",
+     "n": "Gan, canxi, triglycerid, siêu âm đường mật làm khi nằm viện (IAP 2025, khuyến cáo 2)."
+    },
+    "lipid": {
+     "v": "u",
+     "r": "Triglycerid 2,9 mmol/L (khoảng 257 mg/dL) · Cholesterol TP 5,9 mmol/L",
+     "n": "Triglycerid chỉ coi là nguyên nhân khi > 1.000 mg/dL (ACG 2024, Key concept 2): ở đây không đủ."
+    },
+    "abdus": {
+     "v": "e",
+     "r": "Túi mật có nhiều sỏi nhỏ 3–5 mm, thành không dày, không dịch quanh túi mật; ống mật chủ 5 mm, không giãn đường mật trong gan; tụy khó thấy do hơi ruột.",
+     "n": "Siêu âm bụng tìm sỏi túi mật cho mọi người viêm tụy cấp (ACG 2024, khuyến cáo 1; IAP 2025, khuyến cáo 2)."
+    },
+    "que_nt": {
+     "v": "u",
+     "r": "Tỷ trọng 1,030 · ceton (+) · bạch cầu (–) · hồng cầu (–) · bilirubin (–)",
+     "n": "Cô đặc nước tiểu, phù hợp thiếu dịch."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "8,9 mmol/L"
+    },
+    "ct_bung": {
+     "n": "Không làm thường quy: CT khi chẩn đoán chưa rõ hoặc không đáp ứng; đánh giá độ nặng sau 72–96 giờ (IAP 2025, khuyến cáo 7; ACG 2024, Key concept 1)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm tụy cấp nghi do sỏi mật (đau thượng vị xuyên lưng, nôn, thiếu dịch, mạch nhanh và thở nhanh); chưa có enzyme, cần nhập viện ngay",
+     "ok": 1,
+     "n": "Đau liên tục xuyên lưng, ngồi chồm đỡ hơn, nôn, đau điểm sườn–lưng, bữa mỡ trước khởi phát, 2 cơn đau hạ sườn phải trước đó (BYT QĐ 1493/2015, mục 3.1, 4.1; ACG 2024, mục Diagnosis)."
+    },
+    {
+     "t": "Thủng tạng rỗng (loét dạ dày–tá tràng thủng)",
+     "n": "Bụng mềm, không co cứng, đục gan còn, âm ruột còn, đau không đột ngột như dao đâm; nhưng viêm phúc mạc có thể kín đáo (WSES 2020, mục Diagnosis; QĐ 1493/2015, mục 4.2) và amylase tăng cả ở thủng; không X-quang hay CT ngoài giờ nên bệnh viện phải loại trừ khi chẩn đoán chưa chắc (IAP 2025, Q 7, ghi chú)."
+    },
+    {
+     "t": "Nhồi máu cơ tim thành dưới",
+     "n": "ECG không biến đổi ST–T, đau không liên quan gắng sức, ngồi chồm đỡ hơn. Đau thượng vị vẫn là triệu chứng tương đương đau ngực (ESC 2023, mục 3.1.1) nên bệnh viện đo troponin (cha mất vì nhồi máu cơ tim)."
+    },
+    {
+     "t": "Viêm túi mật cấp, cơn đau quặn mật",
+     "n": "Murphy âm tính, không sốt cao, đau liên tục hơn là cơn quặn; sỏi mật có thể là nguyên nhân của viêm tụy (ACG 2024, mục Etiology)."
+    },
+    {
+     "t": "Tổn thương gan do thực phẩm chức năng 'thanh lọc gan'",
+     "n": "Không vàng da, đau thượng vị xuyên lưng mới là chủ đạo. Thuốc và tác nhân khác là nguyên nhân hiếm, thường bị quy nhầm (ACG 2024, mục Etiology)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nhập viện ngay (bệnh viện huyện, khoa nội hoặc tiêu hóa), đi xe có vợ đi kèm, không chờ kết quả xét nghiệm sáng mai; viết giấy chuyển ghi sinh hiệu, mạch tư thế, ECG, kháng sinh và thực phẩm chức năng đã dùng, hai cơn đau hạ sườn phải; gọi báo trước",
+     "v": "c",
+     "n": "Nhập viện vì: 2 tiêu chí SIRS (mạch > 90, nhịp thở > 20), Hct ≥ 44%, thiếu dịch (ACG 2024, Bảng 4; Key concept 5, 6, 9); 48 giờ đầu phải cảnh giác thể nặng (Key concept 8); chưa đạt tiêu chí ra viện: ăn được, giảm đau không cần opioid (IAP 2025, khuyến cáo 82). Bệnh viện làm siêu âm, men gan, canxi, triglycerid (IAP 2025, khuyến cáo 2)."
+    },
+    {
+     "t": "Đặt đường truyền, bắt đầu bù dịch ngay tại phòng khám: Ringer lactat bolus 10 mL/kg (khoảng 780 mL) vì có dấu thiếu dịch, rồi 1,5 mL/kg/giờ (khoảng 117 mL/giờ) HOẶC theo QĐ 1493/2015: 1–2 đường truyền 14–16 G, dịch muối đẳng trương 3–4 lít, khoảng 250–300 mL/giờ trong 24 giờ (thể nặng)",
+     "v": "c",
+     "n": "Hai nguồn khác nhau (sổ mâu thuẫn, ca TH-1398): ACG 2024 (khuyến cáo 3, 4; mục Initial management: bolus 10 mL/kg khi thiếu dịch, không quá 1,5 mL/kg/giờ nếu không thiếu dịch) và IAP 2025 (khuyến cáo 10–11) chọn Ringer lactat truyền vừa phải; QĐ 1493/2015 (mục 5.2, 5.3a) viết cho thể nặng, năm 2015. Mức 1,5 mL/kg/giờ thận trọng hơn."
+    },
+    {
+     "t": "Giảm đau: paracetamol 1 g truyền tĩnh mạch trong 15 phút (QĐ 1493/2015, mục 5.2) HOẶC opioid/NSAID theo IAP 2025 khuyến cáo 14",
+     "v": "c",
+     "n": "QĐ 1493/2015 mục 5.3a tránh morphin vì co thắt cơ Oddi; IAP 2025 khuyến cáo 14 cho phép opioid hoặc NSAID, opioid giảm đau tốt hơn khi đau nặng. Hai cách đều đúng. Liều NSAID, opioid không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ngưng kháng sinh tự mua, không kê thêm kháng sinh; ghi tên thuốc và thời gian dùng vào giấy chuyển",
+     "v": "c",
+     "n": "Không dùng kháng sinh dự phòng trong viêm tụy cấp (IAP 2025, khuyến cáo 19; ACG 2024, khuyến cáo 8; QĐ 1493/2015, mục 5.3a). Kháng sinh chỉ khi có nhiễm khuẩn ngoài tụy đã chứng minh hoặc nghi mạnh hoại tử nhiễm trùng (IAP 2025, khuyến cáo 17)."
+    },
+    {
+     "t": "Ngưng viên thực phẩm chức năng, mang cả lọ theo; giải thích chưa thể quy nguyên nhân cho viên này: sỏi mật là nguyên nhân thường gặp nhất và có tiền sử đau hạ sườn phải",
+     "v": "c",
+     "n": "Sỏi mật 40–70%, rượu 25–35%; ngoài hai nguyên nhân này thuốc và tác nhân khác hiếm, thường bị quy nhầm (ACG 2024, mục Etiology). QĐ 1493/2015 mục 2: rượu phổ biến nhất ở Việt Nam, sỏi mật thứ hai; anh không uống rượu nhiều nên nghĩ sỏi mật."
+    },
+    {
+     "t": "Trong lúc chờ đi: chưa ăn uống nếu còn nôn; ở bệnh viện sẽ được ăn lại sớm khi hết nôn, đỡ đau, bữa ít mỡ",
+     "v": "c",
+     "n": "Thể nhẹ ăn đường miệng sớm trong 24–48 giờ, thức ăn đặc ít mỡ (ACG 2024, khuyến cáo 10, 11; IAP 2025, khuyến cáo 22); QĐ 1493/2015 mục 5.3a (thể nặng): nuôi tĩnh mạch 24–48 giờ đầu rồi ăn sớm."
+    },
+    {
+     "t": "Hỏi thẳng nỗi lo, giải thích: viêm tụy hầu hết là thể nhẹ nhưng 48 giờ đầu có thể nặng lên dù 'chịu được', nên phải ở viện; ghi giấy xác nhận nằm viện cho cơ quan; dặn vợ gọi cấp cứu nếu lơ mơ, khó thở, tiểu rất ít",
+     "v": "c",
+     "n": "Gần một phần ba viêm tụy cấp thành thể vừa hoặc nặng (ACG 2024, mục Initial assessment); thể nặng tử vong 20–50% (QĐ 1493/2015, mục 1). Thủ tục giấy nghỉ không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kê kháng sinh phổ rộng đường uống để phòng nhiễm trùng tụy",
+     "v": "w",
+     "n": "Không khuyến cáo dự phòng (IAP 2025, khuyến cáo 19, mức mạnh, bằng chứng cao; ACG 2024, khuyến cáo 8)."
+    },
+    {
+     "t": "Cho thuốc giảm đau, thuốc dạ dày rồi về, sáng mai lấy kết quả lipase",
+     "v": "w",
+     "n": "Anh không đạt tiêu chí ra viện: còn nôn, đau nhiều (IAP 2025, khuyến cáo 82); bù dịch quan trọng nhất trong 24 giờ đầu (ACG 2024, Key concept 11)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm tụy cấp (chẩn đoán lâm sàng, dự đoán nhẹ đến vừa, có 2 tiêu chí SIRS và cô đặc máu), nghi do sỏi mật",
+     "Thiếu dịch: mạch nhanh, tụt huyết áp tư thế, ure 8,4 mmol/L, Hct 0,47, tiểu ít",
+     "Đã loại trừ ở mức lâm sàng: nhồi máu cơ tim (ECG bình thường, cần troponin), thủng tạng rỗng (bụng mềm, cần hình ảnh nếu nghi)",
+     "Kháng sinh tự mua 3 ngày không có chỉ định; thực phẩm chức năng không phải nguyên nhân đã chứng minh"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi (đau bằng câu chức năng, nôn, bữa mỡ, cơn đau hạ sườn phải, rượu, thuốc, thực phẩm chức năng, kháng sinh, nỗi lo) → khám (sinh hiệu, mạch tư thế, bụng, dấu thủng, Cullen, Grey Turner) → cận lâm sàng làm được ngoài giờ (ECG, đường huyết mao mạch, que thử nước tiểu; mẫu máu gửi đi, không chờ) → chẩn đoán lâm sàng → xử trí.",
+     "Vì sao nghĩ viêm tụy cấp: đau thượng vị liên tục xuyên lưng kèm nôn, đỡ khi ngồi chồm, đau điểm sườn–lưng (QĐ 1493/2015, mục 3.1, 4.1; ACG 2024, mục Diagnosis). Xác lập cần 2/3 tiêu chuẩn (IAP 2025, khuyến cáo 1); ở đây mới có tiêu chuẩn lâm sàng, lipase có sáng mai nhưng không chờ.",
+     "Mức đau thật: anh nói '4/10' nhưng không nằm ngửa, không ngủ, nôn 3 lần; cường độ đau không tương quan độ nặng (ACG 2024, mục Diagnosis), nên hỏi chức năng đáng tin hơn điểm số.",
+     "Độ nặng: mạch > 90 và nhịp thở > 20 (2 tiêu chí SIRS), Hct 0,47 ≥ 44%, BUN khoảng 23 mg/dL ≥ 20 (ACG 2024, Bảng 4). Lúc này chỉ dự đoán, theo dõi 48 giờ đầu (ACG 2024, Key concept 7, 8; IAP 2025, khuyến cáo 4–5). QĐ 1493/2015 mục 4.3 gọi SIRS giai đoạn sớm là thể nặng; ACG 2024 và IAP 2025 coi là yếu tố nguy cơ; cả hai cùng dẫn đến theo dõi tăng cường.",
+     "Loại trừ thủng tạng rỗng: bụng mềm, đục gan còn, nhưng khám bụng có thể kín đáo và X-quang âm tính không loại trừ (WSES 2020, mục Diagnosis); amylase cũng tăng khi thủng (ACG 2024, mục Diagnosis). Ngoài giờ không có hình ảnh, thêm lý do nhập viện; CT sớm khi chẩn đoán chưa chắc (IAP 2025, Q 7, ghi chú).",
+     "Loại trừ nhồi máu: ECG bình thường, đau không gắng sức; troponin gửi theo bệnh nhân (ESC 2023, mục 3.1.1, 3.2).",
+     "Nguyên nhân: sỏi mật 40–70%, rượu 25–35% (ACG 2024, mục Etiology); ALT 168 > 150 U/L trong 48 giờ, giá trị dự báo dương > 85% sỏi mật (IAP 2025, Q 2, ghi chú); 2 lon bia không đủ quy cho rượu (ACG 2024, mục Etiology); triglycerid 2,9 mmol/L dưới 1.000 mg/dL (Key concept 2). Thực phẩm chức năng chỉ trùng thời điểm, không có bằng chứng trong tài liệu đã tải."
+    ],
+    "phan_tich_xu_tri": [
+     "Nhập viện: không đạt tiêu chí ra viện (IAP 2025, khuyến cáo 82); có 2 tiêu chí SIRS nên ưu tiên giường theo dõi (ACG 2024, Key concept 5, 6). Tài liệu đã tải không có hướng dẫn điều trị ngoại trú.",
+     "Dịch: bù ngay, quan trọng nhất trong 24 giờ đầu, đánh giá lại sau 6 giờ rồi 24–48 giờ (ACG 2024, Key concept 11, 12). Ghi cả hai cách (Ringer lactat theo ACG 2024, IAP 2025; muối đẳng trương theo QĐ 1493/2015); 1,5 mL/kg/giờ thận trọng hơn.",
+     "Giảm đau: paracetamol 1 g truyền tĩnh mạch (QĐ 1493/2015, tránh morphin) hoặc opioid/NSAID (IAP 2025, khuyến cáo 14); cả hai đúng.",
+     "Không kháng sinh (IAP 2025, khuyến cáo 17, 19); không ERCP sớm khi chưa có viêm đường mật (IAP 2025, khuyến cáo 28); CT chưa cần (IAP 2025, khuyến cáo 7).",
+     "Nuôi ăn: thể nhẹ ăn sớm, ít mỡ (ACG 2024, khuyến cáo 10, 11; IAP 2025, khuyến cáo 22); thể nặng nuôi tĩnh mạch 24–48 giờ đầu (QĐ 1493/2015, mục 5.3a). Anh còn nôn nên chưa ăn lúc chờ.",
+     "Nỗi lo thật: hỏi ra, nói rõ nguy cơ 48 giờ đầu, giấy xác nhận nằm viện. Thuốc chống nôn: không có trong tài liệu đã tải."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Ringer lactat",
+      "ham_luong": "Chai 500 mL",
+      "lieu": "Bolus 10 mL/kg (khoảng 780 mL với 78 kg) vì thiếu dịch, sau đó 1,5 mL/kg/giờ (khoảng 117 mL/giờ)",
+      "duong": "Truyền tĩnh mạch",
+      "thoi_diem": "Ngay tại phòng khám, tiếp tục trên đường chuyển và ở bệnh viện",
+      "so_ngay": "24–48 giờ đầu; đánh giá lại BUN, Hct sau 6 giờ rồi chỉnh tốc độ",
+      "ghi_chu": "ACG 2024, khuyến cáo 3, 4 và Key concept 10–12; IAP 2025, khuyến cáo 10–12 (mục tiêu nước tiểu 0,5 mL/kg/giờ, BUN < 20 mg/dL, Hct < 44%). HOẶC dịch muối đẳng trương 250–300 mL/giờ, 3–4 lít (QĐ 1493/2015, mục 5.2, 5.3a, thể nặng). Tốc độ truyền bolus không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "1 g",
+      "lieu": "1 g mỗi lần",
+      "duong": "Truyền tĩnh mạch trong 15 phút",
+      "thoi_diem": "Khi đau nhiều, trước khi chuyển",
+      "so_ngay": "Theo bệnh viện",
+      "ghi_chu": "QĐ 1493/2015, mục 5.2. HOẶC NSAID/opioid theo IAP 2025, khuyến cáo 14 (liều không có trong tài liệu đã tải)."
+     },
+     {
+      "thuoc": "Cefixim và viên thực phẩm chức năng (anh tự mua)",
+      "ham_luong": "200 mg; không rõ thành phần",
+      "lieu": "Ngưng",
+      "duong": "Uống",
+      "thoi_diem": "Không uống thêm",
+      "so_ngay": "Không",
+      "ghi_chu": "Không kháng sinh dự phòng (IAP 2025, khuyến cáo 19; ACG 2024, khuyến cáo 8). Thực phẩm chức năng: không có bằng chứng là nguyên nhân (ACG 2024, mục Etiology)."
+     }
+    ],
+    "dan_do": [
+     "Anh cần nằm viện vài ngày để truyền dịch, giảm đau, theo dõi 48 giờ đầu; đau 'chịu được' không có nghĩa là nhẹ (ACG 2024, Key concept 8, 11). Vợ đi cùng, mang giấy chuyển, lọ thực phẩm chức năng, vỏ vỉ kháng sinh.",
+     "Chưa ăn uống nếu còn nôn; ở viện sẽ ăn lại sớm, bữa ít mỡ (ACG 2024, khuyến cáo 10, 11; IAP 2025, khuyến cáo 22). Lơ mơ, khó thở, tiểu rất ít trên đường đi thì gọi cấp cứu.",
+     "Nếu bệnh viện thấy sỏi mật, anh sẽ được hẹn cắt túi mật để phòng tái phát: thể nhẹ cắt trong cùng đợt nằm viện (ACG 2024, Key concept 21; IAP 2025, khuyến cáo 84), thể nặng hoãn (IAP 2025, khuyến cáo 85; QĐ 1493/2015, mục 5.3e)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · tái khám sau ra viện",
+   "tiep_don": "Tái khám tối thứ Bảy, 14 ngày sau lượt 1, vợ chở đến. Anh Bảo đã nằm viện huyện 5 ngày và xuất viện cách đây 9 ngày, nay quay lại vì đau trên rốn trở lại. Mang theo giấy ra viện. Sinh hiệu: HA 126/78 mmHg, mạch 92 l/p, nhiệt 38,1 °C, nhịp thở 20 l/p, SpO₂ 98%. Cân nặng 75 kg.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Anh Bảo về nhà với paracetamol, hẹn thứ Hai khám lại. Sốt mới, nôn sau ăn và đau lại sau ra viện là diễn tiến xấu hoặc không đáp ứng, cần hình ảnh để tìm biến chứng tại chỗ (IAP 2025, khuyến cáo 7, 8; ACG 2024, mục Initial assessment). Hai đêm tới anh ăn uống kém, mất nước trở lại, nếu ổ dịch to ra hoặc nhiễm khuẩn thì đến thứ Hai bệnh viện phải xử trí khi anh đã yếu hơn, trong lúc anh nhất định đi làm chốt sổ.",
+    "cap_cuu": "Gọi xe cấp cứu 115 chở anh Bảo đi ngay là quá mức: anh tỉnh, huyết động ổn (mạch 92, HA 126/78, SpO₂ 98%), chưa có dấu suy tạng; chỉ định chuyển hồi sức là suy tạng từ 2 điểm Marshall sửa đổi trở lên (IAP 2025, khuyến cáo 15). Anh tốn chi phí xe cấp cứu, bị xếp vào luồng cấp cứu chờ lâu, trong khi vợ chở bằng xe nhà có người đi cùng về bệnh viện cũ (có hồ sơ, có CT) là đủ."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi sốt nhẹ mấy hôm nay, chắc cảm thôi. Còn bụng thì hơi đầy, ăn vài miếng là no, tôi sợ bị viêm tụy lại nên ghé hỏi.",
+   "sinh_hieu": {
+    "mach": 92,
+    "ha": "126/78",
+    "nhiet": "38,1",
+    "nhip_tho": 20,
+    "spo2": 98,
+    "canh_bao": [
+     "Sốt"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do2",
+     "noi_dung": "Hai hôm nay đau âm ỉ trên rốn trở lại, ăn vài thìa đã đầy, nôn sau ăn hai lần hôm nay; sốt về chiều.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, triệu chứng mới"
+    },
+    {
+     "id": "giay_ra_vien",
+     "noi_dung": "Giấy ra viện: viêm tụy cấp nhẹ do sỏi túi mật. Lipase 1.380 U/L, siêu âm có nhiều sỏi nhỏ ở túi mật, ống mật chủ 5 mm, canxi và triglycerid không đủ gây bệnh. Truyền Ringer lactat 2 ngày, ăn lại từ ngày thứ 2 (cháo rồi cơm ít mỡ), ra viện ngày thứ 5. Hẹn tái khám sau 2 tuần (chưa tới hẹn) và cắt túi mật nội soi 'sau 1–2 tháng' ở bệnh viện tỉnh. Chưa đặt lịch mổ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tóm tắt đợt nằm viện"
+    },
+    {
+     "id": "sot_that",
+     "noi_dung": "Sốt về chiều 38 °C từ 2 hôm trước, ớn lạnh nhẹ, tự uống paracetamol 500 mg thì hết rồi lại sốt. Gọi là 'cảm'. Hôm qua nghỉ làm nửa buổi vì mệt, mới đi làm lại từ thứ Hai đầu tuần.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'có sốt nặng không' thì đáp 'sốt nhẹ thôi'. Chỉ nói đầy đủ khi hỏi thân nhiệt, có ớn lạnh không, đã dùng thuốc hạ sốt gì, có phải nghỉ làm vì sốt không, hoặc khi hỏi vợ.",
+     "k": 1,
+     "y": "Sốt mới và mức mệt thật (nhiễu: phủ nhận)"
+    },
+    {
+     "id": "no_som",
+     "noi_dung": "Ăn vài thìa đã đầy tức, nôn ra thức ăn chưa tiêu hai lần hôm nay, sụt 3 kg so với lúc ra viện (78 → 75 kg). Đại tiện vàng, nước tiểu vàng bình thường, không vàng da.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "No sớm, nôn sau ăn, sụt cân; không vàng da"
+    },
+    {
+     "id": "bua_tiec",
+     "noi_dung": "Thứ Ba vừa rồi đi đám cưới, ăn thịt quay, chân giò và uống 1 lon bia; hôm đó không đau, hai ngày sau mới đau lại.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "khong_nguy_hiem",
+     "noi_dung": "Không đau ngực, không khó thở, không nôn máu, không đi ngoài phân đen, không tiểu ít, không lú lẫn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ dấu hiệu nặng khác"
+    },
+    {
+     "id": "mo_tui_mat",
+     "noi_dung": "Chưa đặt lịch cắt túi mật; sợ mổ, nghĩ 'kiêng mỡ là khỏi'. Bận chốt quý nên định để sau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kế hoạch cắt túi mật"
+    },
+    {
+     "id": "dong_co2",
+     "noi_dung": "Tối qua tra mạng 'sau viêm tụy bị sốt, đầy bụng' thấy 'nang giả tụy', 'ung thư tụy', 'nhiễm trùng hoại tử'; lo nhưng sợ bị giữ lại viện lần nữa vì thứ Hai còn công việc dở.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi anh lo điều gì nhất, đã đọc gì trên mạng, hoặc vì sao đến khám tối nay.",
+     "k": 1,
+     "y": "Động cơ thật: lo biến chứng, sợ nằm viện lại"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, vẻ mệt, môi khô nhẹ, sụt 3 kg (75 kg). Niêm mạc hồng, không vàng da, không vàng mắt.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng hơi chướng trên rốn. Vùng thượng vị – hạ sườn trái đầy chắc, ấn đau, ranh giới không rõ, không di động, không phản ứng thành bụng. Âm ruột còn, Murphy âm tính, không vết bầm.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 126/78 mmHg, mạch 92 l/p; đứng 1 phút 122/76 mmHg, mạch 98 l/p, không choáng.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 92 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 92 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, nhịp thở 20 l/p, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ct_bung": {
+     "v": "e",
+     "r": "CT bụng cản quang: ổ tụ dịch quanh tụy 7 × 5 cm ở hậu cung mạc nối, thành mỏng, không bóng khí, không khí tự do trong ổ bụng, đè nhẹ vào mặt sau dạ dày; nhu mô tụy bắt thuốc đều, không hoại tử; nhiều sỏi nhỏ ở túi mật.",
+     "ab": 1,
+     "n": "Không có ngoài giờ: chuyển đi làm. CT khi diễn tiến xấu hoặc không đáp ứng (IAP 2025, khuyến cáo 7, 8; ACG 2024, Key concept 1); ổ tụ dịch quanh tụy là biến chứng tại chỗ, nâng thể bệnh lên mức vừa (ACG 2024, mục Initial assessment)."
+    },
+    "abdus": {
+     "v": "e",
+     "r": "Ổ trống âm sau dạ dày khoảng 7 cm, nhiều sỏi nhỏ ở túi mật, ống mật chủ 5 mm.",
+     "n": "Siêu âm có thể thấy ổ dịch nhưng không phân biệt được hoại tử; không có ngoài giờ (xem CT)."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "WBC 15,9 G/L (neu 80%) · Hb 148 g/L · TC 412 G/L",
+     "bang": {
+      "wbc": 15.9,
+      "neu_pct": 80.0,
+      "neu": 12.72,
+      "lym_pct": 13.0,
+      "lym": 2.07,
+      "mono_pct": 5.0,
+      "mono": 0.8,
+      "eos_pct": 1.5,
+      "eos": 0.24,
+      "baso_pct": 0.5,
+      "baso": 0.08,
+      "rbc": 5.0,
+      "hgb": 148,
+      "hct": 0.44,
+      "mcv": 88.0,
+      "mch": 29.6,
+      "mchc": 336,
+      "rdw": 13.4,
+      "plt": 412
+     },
+     "n": "Bạch cầu tăng không đủ để bắt đầu kháng sinh (IAP 2025, khuyến cáo 18)."
+    },
+    "crp": {
+     "v": "e",
+     "r": "CRP 112 mg/L",
+     "bang": {
+      "crp": 112
+     },
+     "n": "CRP, bạch cầu hay procalcitonin riêng lẻ không dùng làm căn cứ khởi đầu kháng sinh (IAP 2025, khuyến cáo 18iii)."
+    },
+    "lipase": {
+     "v": "u",
+     "r": "Lipase 92 U/L (giới hạn trên của phòng xét nghiệm 60 U/L)",
+     "n": "Chỉ cao nhẹ: không phải đợt viêm tụy cấp mới (cần 2/3 tiêu chuẩn: IAP 2025, khuyến cáo 1); sốt, nôn, đau do biến chứng tại chỗ, không do tái phát."
+    },
+    "chuc_nang_gan": {
+     "v": "u",
+     "r": "Bilirubin TP 14 µmol/L · ALP 120 · GGT 70 · ALT 38 U/L",
+     "n": "Không ứ mật, không gợi ý viêm đường mật hay sỏi ống mật chủ (ACG 2024, Key concept 13, 14)."
+    },
+    "mrcp": {
+     "n": "Chưa cần: MRI để phân biệt nang giả tụy với hoại tử khi ổ dịch sau ít nhất 3–4 tuần (IAP 2025, Q 8, ghi chú); CT đủ để quyết định hôm nay."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm tụy cấp do sỏi mật, diễn tiến chậm: nghi tụ dịch cấp quanh tụy (biến chứng tại chỗ, thể vừa), có thể chèn dạ dày; chưa loại trừ nhiễm trùng ổ dịch; cần hình ảnh",
+     "ok": 1,
+     "n": "Sau ra viện 9 ngày đau lại, no sớm, nôn sau ăn, sốt 38,1 °C, vùng thượng vị đầy chắc, lipase không tăng ≥ 3 lần (ACG 2024, mục Initial assessment: biến chứng tại chỗ; IAP 2025, khuyến cáo 7, 8)."
+    },
+    {
+     "t": "Tái phát viêm tụy cấp sau bữa tiệc mỡ",
+     "n": "Tái phát cần 2/3 tiêu chuẩn: lipase chỉ 92 U/L (IAP 2025, khuyến cáo 1); đau lại 2 ngày sau bữa tiệc, kèm sốt và no sớm gợi biến chứng hơn là tái phát."
+    },
+    {
+     "t": "Nhiễm trùng ổ tụ dịch, hoại tử nhiễm trùng",
+     "n": "Sốt 38,1 °C, bạch cầu 15,9 và CRP 112 mg/L không đủ chẩn đoán; cần hình ảnh (bóng khí) hoặc cấy dương tính (IAP 2025, khuyến cáo 18i–ii; ACG 2024, Key concept 15, 16)."
+    },
+    {
+     "t": "Viêm đường mật cấp, sỏi ống mật chủ",
+     "n": "Không vàng da, không rét run, bilirubin, ALP, ALT bình thường; ống mật chủ 5 mm (ACG 2024, Key concept 13, 14)."
+    },
+    {
+     "t": "Thủng tạng rỗng, loét dạ dày–tá tràng",
+     "n": "Bụng không co cứng, không phản ứng thành bụng, âm ruột còn; CT không có khí tự do (WSES 2020, mục Diagnosis)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển lại bệnh viện huyện (nơi có hồ sơ, CT, siêu âm) ngay tối nay để chụp CT bụng cản quang và xét nghiệm máu, đánh giá ổ tụ dịch; giấy chuyển kèm giấy ra viện, nêu sốt mới, no sớm, nôn, sụt 3 kg; gọi báo trước, vợ đi cùng",
+     "v": "c",
+     "n": "Sốt, đau lại và không hồi phục sau ra viện là diễn tiến xấu: CT khi không đáp ứng điều trị hoặc xấu đi (IAP 2025, khuyến cáo 7, 8; ACG 2024, Key concept 1). Biến chứng tại chỗ nâng thể vừa (ACG 2024, mục Initial assessment). Ngoài giờ không có CT, siêu âm, xét nghiệm tại phòng khám (khoa_cls)."
+    },
+    {
+     "t": "Chưa kê kháng sinh vì chỉ có sốt, bạch cầu, CRP (IAP 2025, khuyến cáo 18iii) HOẶC cho kháng sinh trong lúc xác định nguồn nhiễm trùng rồi ngưng nếu cấy âm (ACG 2024, mục The role of antibiotics); tên thuốc và liều không có trong tài liệu đã tải; để tuyến trên quyết định sau CT và cấy máu",
+     "v": "c",
+     "n": "Hai nguồn khác nhau (đề xuất mục mới, TH-1407): IAP 2025 khuyến cáo 17–19 không dùng kháng sinh khi chỉ có chỉ điểm viêm; ACG 2024 (mục Infectious complications) cho kháng sinh khi nghi nhiễm khuẩn, trong lúc tìm nguồn. Hai cách đều đúng với bệnh nhân ổn định và chuyển ngay; không nguồn nào nói cách kia gây hại."
+    },
+    {
+     "t": "Giảm đau, hạ sốt: paracetamol 1 g truyền tĩnh mạch trong 15 phút (QĐ 1493/2015, mục 5.2) HOẶC opioid/NSAID theo IAP 2025 khuyến cáo 14",
+     "v": "c",
+     "n": "Như lượt 1 (QĐ 1493/2015, mục 5.2; IAP 2025, khuyến cáo 14). Paracetamol hạ sốt có thể che dấu hiệu theo dõi nên ghi giờ dùng vào giấy chuyển (nhận xét của ca)."
+    },
+    {
+     "t": "Bù dịch tĩnh mạch Ringer lactat 1,5 mL/kg/giờ (khoảng 112 mL/giờ với 75 kg), không bolus, nếu nôn nhiều hoặc không uống được trên đường chuyển",
+     "v": "a",
+     "n": "Anh không thiếu dịch rõ (không mạch tư thế), nên truyền duy trì là chấp nhận được chứ không bắt buộc (ACG 2024, khuyến cáo 3, 4; IAP 2025, khuyến cáo 10–11; QĐ 1493/2015 mục 5.3a: muối đẳng trương)."
+    },
+    {
+     "t": "Khi còn nôn sau ăn: chưa ép ăn, uống nước từng ngụm, ăn lại thức ăn đặc ít mỡ khi hết nôn; không rượu bia",
+     "v": "c",
+     "n": "Ăn đường miệng khi thèm ăn và không nôn (IAP 2025, khuyến cáo 22; ACG 2024, khuyến cáo 10, 11); loại bỏ nguyên nhân điều trị được (IAP 2025, khuyến cáo 91). Mốc 'từng ngụm' là của ca, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Nói rõ kế hoạch cắt túi mật: vẫn cần để phòng tái phát nhưng hoãn đến khi ổ dịch gần hết; bệnh viện sẽ chụp lại theo dõi; hỏi và gỡ nỗi lo bị giữ lại viện, sợ mổ, chốt sổ",
+     "v": "c",
+     "n": "Thể vừa có ổ tụ dịch thì hoãn cắt túi mật đến khi ổ dịch gần hết (IAP 2025, khuyến cáo 85); QĐ 1493/2015 mục 5.3e: cắt sau ít nhất 3 tuần khi đã bình phục; thể nhẹ cắt trong cùng đợt (ACG 2024, Key concept 21; IAP 2025, khuyến cáo 84). Anh đã ra viện không mổ nên cần lịch rõ."
+    },
+    {
+     "t": "Dặn bằng giấy cho anh và vợ: vàng da, rét run, sốt cao, đau tăng nhiều, nôn liên tục, lơ mơ, khó thở, tiểu rất ít thì gọi cấp cứu ngay, kể cả trên đường đi",
+     "v": "c",
+     "n": "Suy tạng kéo dài trên 48 giờ là thể nặng (ACG 2024, mục Definition of severe AP); viêm đường mật cần ERCP sớm trong 24 giờ (ACG 2024, Key concept 13; IAP 2025, khuyến cáo 28iii)."
+    },
+    {
+     "t": "Chuyển đi ERCP ngay hoặc đề nghị chọc hút, dẫn lưu ổ dịch ngay",
+     "v": "w",
+     "n": "ERCP chỉ khi viêm đường mật hoặc sỏi ống mật chủ thấy trên hình ảnh (IAP 2025, khuyến cáo 28, 29). Can thiệp ổ dịch chỉ khi nhiễm trùng hoặc ổ dịch hoại tử có triệu chứng kéo dài, ưu tiên trì hoãn đến khi có vách khoảng 3–4 tuần (IAP 2025, khuyến cáo 36, 37)."
+    },
+    {
+     "t": "Cho về với paracetamol, hẹn tái khám thứ Hai hoặc sau vài ngày",
+     "v": "w",
+     "n": "Sốt, nôn sau ăn, đau lại sau ra viện cần hình ảnh sớm (IAP 2025, khuyến cáo 7, 8); phòng khám ngoài giờ không theo dõi được."
+    },
+    {
+     "t": "Gọi cấp cứu 115, chuyển hồi sức",
+     "v": "w",
+     "n": "Chưa suy tạng (IAP 2025, khuyến cáo 15); xe cấp cứu và khoa cấp cứu dành cho người không đi được bằng xe nhà; anh ổn định, vợ chở có người đi kèm là đủ."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm tụy cấp do sỏi mật, 14 ngày sau lượt đầu, diễn tiến chậm hơn dự kiến",
+     "Triệu chứng mới: sốt 38,1 °C, no sớm, nôn sau ăn, sụt 3 kg; vùng thượng vị đầy chắc",
+     "Nghi tụ dịch cấp quanh tụy (biến chứng tại chỗ, thể vừa); chưa loại trừ nhiễm trùng; cần CT",
+     "Không phải tái phát (lipase 92 U/L), chưa có viêm đường mật, chưa suy tạng",
+     "Sỏi túi mật chưa cắt: nguy cơ tái phát, cần lịch mổ"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi (giấy ra viện, sốt thật, ăn uống từ lúc ra viện, thuốc, vàng da, nỗi lo) → khám (sinh hiệu, bụng, vàng da) → cận lâm sàng: ngoài giờ không có, cần CT, CTM, CRP, men gan, lipase ở bệnh viện → chẩn đoán lâm sàng → chuyển tuyến.",
+     "Triệu chứng mới sau ra viện: sốt, no sớm, nôn sau ăn, đầy chắc thượng vị. Biến chứng tại chỗ (ổ tụ dịch quanh tụy, nang giả tụy, hoại tử) làm thể bệnh lên mức vừa (ACG 2024, mục Initial assessment). 'Sốt nhẹ chắc là cảm' là cách anh giảm nhẹ; hỏi chức năng (nghỉ làm, ăn vài thìa đã no, sụt 3 kg) cho thấy không bình thường.",
+     "Không phải tái phát: tái phát cần lại đủ 2/3 tiêu chuẩn, lipase chỉ 92 U/L (IAP 2025, khuyến cáo 1).",
+     "Sốt có thể do viêm vô trùng hoặc nhiễm trùng ổ dịch; CRP, bạch cầu riêng lẻ không quyết định kháng sinh; bóng khí trên CT hoặc cấy dương tính là chỉ định rõ (IAP 2025, khuyến cáo 18; ACG 2024, Key concept 15, 16).",
+     "Không viêm đường mật: không vàng da, không rét run, bilirubin 14 µmol/L, ALT 38 U/L; ống mật chủ 5 mm (ACG 2024, Key concept 13, 14). Không thủng tạng rỗng: bụng không co cứng (WSES 2020, mục Diagnosis).",
+     "Nguyên nhân đã rõ (sỏi mật) nên chưa nghĩ ung thư tụy (ACG 2024, Key concept 3)."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển tuyến tối nay: cần CT, siêu âm, xét nghiệm mà phòng khám ngoài giờ không có (IAP 2025, khuyến cáo 7, 8). Không cấp cứu 115: huyết động ổn, chưa suy tạng (IAP 2025, khuyến cáo 15).",
+     "Kháng sinh: hai cách đều đúng, ghi trong ca. IAP 2025 khuyến cáo 17–19 chỉ dùng khi nhiễm khuẩn ngoài tụy đã chứng minh hoặc nghi mạnh hoại tử nhiễm trùng, không dùng vì CRP, bạch cầu; ACG 2024 (mục Infectious complications) cho kháng sinh khi nghi nhiễm khuẩn trong lúc tìm nguồn, ngưng nếu cấy âm. ACG nhấn mạnh SIRS khó phân biệt sepsis; IAP nhấn mạnh tránh lạm dụng.",
+     "Giảm đau, hạ sốt: paracetamol 1 g truyền tĩnh mạch (QĐ 1493/2015) hoặc opioid/NSAID (IAP 2025, khuyến cáo 14); bù dịch duy trì nếu nôn (ACG 2024, khuyến cáo 3, 4).",
+     "Cắt túi mật: thể nhẹ cắt trong cùng đợt (ACG 2024, Key concept 21; IAP 2025, khuyến cáo 84); anh đã ra viện và nay có ổ tụ dịch nên hoãn đến khi gần hết (IAP 2025, khuyến cáo 85; QĐ 1493/2015, mục 5.3e).",
+     "Nội dung theo dõi sau ra viện: sàng lọc đái tháo đường bằng glucose và HbA1c sau 3–6 tháng rồi mỗi 12 tháng (IAP 2025, khuyến cáo 88); tái khám định kỳ (khuyến cáo 87)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "1 g",
+      "lieu": "1 g mỗi lần",
+      "duong": "Truyền tĩnh mạch trong 15 phút",
+      "thoi_diem": "Khi đau hoặc sốt, trước khi chuyển; ghi giờ vào giấy chuyển",
+      "so_ngay": "Theo bệnh viện",
+      "ghi_chu": "QĐ 1493/2015, mục 5.2. HOẶC NSAID/opioid theo IAP 2025, khuyến cáo 14 (liều không có trong tài liệu đã tải)."
+     },
+     {
+      "thuoc": "Ringer lactat",
+      "ham_luong": "Chai 500 mL",
+      "lieu": "1,5 mL/kg/giờ (khoảng 112 mL/giờ với 75 kg), không bolus",
+      "duong": "Truyền tĩnh mạch",
+      "thoi_diem": "Khi nôn nhiều hoặc không uống được, trên đường chuyển",
+      "so_ngay": "Theo bệnh viện",
+      "ghi_chu": "ACG 2024, khuyến cáo 3, 4; IAP 2025, khuyến cáo 10–11. HOẶC muối đẳng trương theo QĐ 1493/2015, mục 5.3a (thể nặng). Không bolus vì không thiếu dịch rõ."
+     },
+     {
+      "thuoc": "Kháng sinh",
+      "ham_luong": "Không có trong tài liệu đã tải",
+      "lieu": "Tuyến trên quyết định sau CT và cấy máu",
+      "duong": "Không kê tại phòng khám",
+      "thoi_diem": "Sau khi xác định nguồn nhiễm trùng (IAP 2025, khuyến cáo 18) HOẶC khi nghi nhiễm khuẩn trong lúc tìm nguồn (ACG 2024)",
+      "so_ngay": "Ngưng nếu cấy âm (ACG 2024)",
+      "ghi_chu": "IAP 2025, khuyến cáo 17–19; ACG 2024, mục Infectious complications. Tên thuốc, liều: không có trong tài liệu đã tải; QĐ 1493/2015 mục 5.3a chỉ nêu nhóm khi hoại tử nhiễm khuẩn."
+     },
+     {
+      "thuoc": "Omeprazol (đang dùng theo toa ra viện)",
+      "ham_luong": "20 mg",
+      "lieu": "Giữ nguyên, bệnh viện quyết định",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Theo bệnh viện",
+      "ghi_chu": "Không phải điều trị viêm tụy; QĐ 1493/2015 mục 5.3a chỉ nói kháng tiết acid 'có thể dùng' ở thể nặng. Giữ nguyên, không đổi."
+     }
+    ],
+    "dan_do": [
+     "Anh nên đi ngay tối nay: sốt, đau lại, no sớm sau ra viện cần CT, không phải 'cảm' (IAP 2025, khuyến cáo 7, 8). Mang giấy ra viện, ghi giờ uống paracetamol, vợ đi cùng; vàng da, rét run, đau tăng, lơ mơ, khó thở trên đường đi thì gọi cấp cứu (ACG 2024, Key concept 13).",
+     "Chưa ép ăn khi còn nôn; khi hết nôn ăn bữa nhỏ ít mỡ, tránh rượu bia và đồ chiên, nướng (IAP 2025, khuyến cáo 22, 91).",
+     "Cắt túi mật vẫn cần để phòng tái phát nhưng hoãn đến khi ổ dịch gần hết, lịch do bệnh viện tỉnh hẹn (IAP 2025, khuyến cáo 84, 85); QĐ 1493/2015 mục 5.3e: sau ít nhất 3 tuần.",
+     "Sau hồi phục 3–6 tháng kiểm tra đường huyết và HbA1c, rồi mỗi 12 tháng (IAP 2025, khuyến cáo 88); không tự dùng kháng sinh, thực phẩm chức năng lạ khi chưa hỏi bác sĩ."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Tại bệnh viện huyện, CT cho thấy ổ tụ dịch quanh tụy 7 × 5 cm, không bóng khí, không hoại tử; cấy máu âm tính. Anh nằm lại 6 ngày, điều trị bảo tồn không kháng sinh, hết sốt sau 3 ngày. Ổ dịch nhỏ dần qua các lần siêu âm; sau khoảng 10 tuần mới đủ điều kiện cắt túi mật nội soi, anh về làm việc lại từ tuần thứ 4 nhưng còn đầy bụng thoáng qua nhiều tuần. Hồi phục chậm hơn dự kiến của thể nhẹ nhưng nằm trong quỹ đạo của thể vừa; quyết định chuyển tuyến tối đó đúng.",
+ "nhieu": [
+  "Thực phẩm chức năng 'thanh lọc gan': trùng thời điểm khởi phát nhưng không có bằng chứng là nguyên nhân; thuốc và tác nhân khác là nguyên nhân hiếm, hay bị quy nhầm, nguyên nhân ở đây là sỏi mật (ACG 2024, mục Etiology).",
+  "Hai lon bia ở bữa trưa: không đủ để quy cho rượu, vì viêm tụy do rượu cần uống nhiều kéo dài trên 5 năm (ACG 2024, mục Etiology).",
+  "Kháng sinh cefixim tự mua 3 ngày: không bảo vệ tụy, không điều trị được gì, có thể che dấu hiệu theo dõi; ghi tên vào giấy chuyển (IAP 2025, khuyến cáo 19).",
+  "Bữa tiệc cưới trước khi đau lại ở lượt 2: gợi ý 'tái phát' nhưng lipase gần bình thường, kèm sốt và no sớm."
+ ],
+ "bai_hoc_bien": [
+  "Phủ nhận triệu chứng nặng: người bệnh nói '4/10, chịu được' trong khi không nằm ngửa, không ngủ, nôn 3 lần. Hỏi câu chức năng (ngủ, nằm, ăn, đứng thẳng, nghỉ làm) và hỏi người nhà cho câu trả lời thật hơn điểm đau; cường độ đau không tương quan độ nặng (ACG 2024, mục Diagnosis).",
+  "Ngoài giờ, không có kỹ thuật viên: lipase, siêu âm, troponin có sau nhiều giờ nên phải quyết định trước khi có kết quả. Lâm sàng điển hình, 2 tiêu chí SIRS, thiếu dịch thì nhập viện và bù dịch ngay, không chờ enzyme (ACG 2024, Key concept 8, 11).",
+  "Đừng vội gán nguyên nhân cho thực phẩm chức năng: tìm sỏi mật, rượu, triglycerid, canxi trước (ACG 2024, mục Etiology; IAP 2025, khuyến cáo 2).",
+  "Triệu chứng mới sau ra viện (sốt, no sớm, nôn, đầy chắc thượng vị) là dữ kiện đắt nhất: nghĩ biến chứng tại chỗ, không gọi là cảm, và không dùng CRP hay bạch cầu riêng lẻ để quyết định kháng sinh (IAP 2025, khuyến cáo 18iii).",
+  "Khỏi chậm hơn dự kiến: quỹ đạo bình thường là ăn lại được, hết sốt, đủ tiêu chí ra viện (IAP 2025, khuyến cáo 82); đau lại, sốt, nôn sau ra viện là bất thường, cần hình ảnh (IAP 2025, khuyến cáo 7, 8).",
+  "Động cơ thật là sợ bệnh nặng và sợ nằm viện (chốt sổ cuối quý): hỏi thẳng nỗi lo, nói rõ nguy cơ thì anh mới chịu đi."
+ ],
+ "diem_nho": [
+  "Chẩn đoán viêm tụy cấp khi đủ 2/3: đau điển hình; lipase hoặc amylase > 3 lần giới hạn trên (ưu tiên lipase); hình ảnh (IAP 2025, khuyến cáo 1; QĐ 1493/2015, mục 4.1).",
+  "Bù dịch tinh thể sớm trong 24 giờ đầu, ưu tiên Ringer lactat, 1,5 mL/kg/giờ, bolus 10 mL/kg khi thiếu dịch; đánh giá lại sau 6 giờ (ACG 2024, khuyến cáo 3, 4, Key concept 10–12; IAP 2025, khuyến cáo 10–12). QĐ 1493/2015 (thể nặng): muối đẳng trương 250–300 mL/giờ (mục 5.3a).",
+  "Không kháng sinh dự phòng; chỉ khi nhiễm khuẩn đã chứng minh hoặc nghi mạnh hoại tử nhiễm trùng (IAP 2025, khuyến cáo 17–19). Thể nhẹ ăn sớm, ít mỡ (ACG 2024, khuyến cáo 10, 11).",
+  "Mọi người viêm tụy cấp cần siêu âm bụng tìm sỏi mật (ACG 2024, khuyến cáo 1); triglycerid chỉ coi là nguyên nhân khi > 1.000 mg/dL (Key concept 2); thể nhẹ do sỏi cắt túi mật trong cùng đợt, thể vừa có ổ dịch thì hoãn (IAP 2025, khuyến cáo 84, 85).",
+  "Sau viêm tụy cấp: tái khám định kỳ, sàng lọc đái tháo đường sau 3–6 tháng rồi mỗi 12 tháng (IAP 2025, khuyến cáo 87, 88)."
+ ],
+ "nguon": [
+  "ACG 2024, Management of Acute Pancreatitis (Am J Gastroenterol 2024;119:419–437) – TL-0060 – Bảng 2 khuyến cáo 1, 3, 4, 5, 8, 10, 11; Bảng 3 Key concept 1–3, 5–14, 15–16, 21; Bảng 4 (yếu tố nguy cơ thể nặng); mục Diagnosis, Etiology of AP, Initial assessment and risk stratification, Initial management, The role of antibiotics in AP, Nutrition in AP, The role of surgery in AP.",
+  "IAP/APA/EPC/IPC/JPS 2025, Revised guidelines on acute pancreatitis (Pancreatology 2025;25:770–814) – TL-0199 – Bảng 1 khuyến cáo 1, 2, 4, 5, 7, 8, 10–12, 14, 15, 17–19, 22, 28, 29, 36, 37, 82, 84, 85, 87, 88, 91; Q 2 và Q 7, Q 8 (ghi chú).",
+  "BYT – QĐ 1493/QĐ-BYT 2015, Hướng dẫn chẩn đoán và xử trí hồi sức tích cực – TL-0034 – Viêm tụy cấp nặng: mục 1, 2, 3.1, 3.2, 4.1–4.3, 5.1, 5.2, 5.3a (hồi sức tuần hoàn, chống đau, kháng sinh, nuôi dưỡng), 5.3e.",
+  "WSES 2020, Perforated and bleeding peptic ulcer (World J Emerg Surg 2020;15:3) – TL-0088 – mục Diagnosis (biểu hiện lâm sàng, X-quang, CT).",
+  "ESC 2023, Guidelines for the management of acute coronary syndromes – TL-0069 – mục 3.1.1 (triệu chứng tương đương đau ngực), 3.2 (ECG trong 10 phút), 3.3.1 (troponin siêu nhạy).",
+  "Chỗ không có trong tài liệu đã tải: liều NSAID/opioid trong viêm tụy cấp, tên và liều kháng sinh, thuốc chống nôn, khoảng tham chiếu lipase chung, thủ tục giấy nghỉ ốm, tốc độ truyền bolus."
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (2026-11-29): viết theo TL-0060 (ACG 2024), TL-0199 (IAP 2025), TL-0034 (QĐ 1493/2015, Viêm tụy cấp nặng), TL-0088 (WSES 2020), TL-0069 (ESC 2023); đối chiếu từng liều, ngưỡng với bản chữ bằng rg. TL-0032, 0033, 0050, 0110 không dùng (ca chỉ cần ECG, troponin theo ESC 2023).",
+  "Sổ mâu thuẫn: áp dụng mục 'Từ ca TH-1398' (dịch truyền, giảm đau, nuôi ăn, cắt túi mật, nguyên nhân) và 'Đề xuất từ TH-1390' (SIRS). Đề xuất mục mới: kháng sinh khi nghi nhiễm khuẩn (IAP 2025 khuyến cáo 17–19 so với ACG 2024), xem TH-1407_mau_thuan.md.",
+  "Thiết kế: lượt 1 ngoài giờ, nhập viện dựa lâm sàng; lượt 2 sau 14 ngày, triệu chứng mới sốt, no sớm, nôn (nghi tụ dịch quanh tụy), chuyển tuyến chụp CT. Mốc thời gian ở kết cục (hết sốt, khoảng 10 tuần cắt túi mật) là minh họa của ca, không có trong tài liệu đã tải (hướng theo IAP 2025 khuyến cáo 85)."
+ ]
+}
