@@ -1,0 +1,787 @@
+{
+ "ma_ca": "TH-1315",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết mới, soát nguồn với kho tài liệu (2026-11-29)",
+ "benh": "TH_san_la_gan_lon",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Sán lá gan",
+  "chan_doan_phai_loai_tru": [
+   "Áp xe gan",
+   "Ung thư gan"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Tiểu thương chợ (bán rau, củ ở sạp chợ)",
+  "yeu_to_khoi_phat": "Sau chuyến đi xa ngồi lâu (ngồi xe khách 6 giờ về quê dự giỗ)",
+  "thuoc_dang_dung": "Thuốc nhỏ mũi co mạch dùng kéo dài (tự mua)",
+  "ly_do_that_su_den_kham": "Tái khám theo hẹn"
+ },
+ "benh_nhan": {
+  "ten": "Nguyễn Thị Lụa",
+  "tuoi": 78,
+  "gioi": "Nữ",
+  "nghe": "Tiểu thương chợ (bán rau, củ)",
+  "can_nang": 50,
+  "chieu_cao": 152,
+  "xung_ho": "Bác sĩ gọi bà 'bà'. Bà xưng 'tôi', gọi bác sĩ là 'bác sĩ'; với con gái xưng 'má'.",
+  "tinh_cach": "Nhỏ người, nói nhanh gọn kiểu người bán hàng, tính từng đồng. Hay bảo 'già rồi ăn ít, mệt là thường' và xem nhẹ triệu chứng. Bán rau từ nhỏ, quen ăn rau sống, tin rau mình bán là sạch. Sợ nhất là phải nằm viện bỏ sạp.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: bà chỉ mang 500.000 đồng (tiền vốn lấy hàng sáng mai), mở lời bằng câu hỏi giá, hỏi 'cái nào bắt buộc thì làm, cái nào bỏ được thì bỏ'. Bác sĩ chỉ định tràn lan thì bà từ chối hoặc bỏ về; nói rõ xét nghiệm nào đổi được cách chữa, xét nghiệm nào để lần sau thì bà đồng ý và chịu quay lại.",
+  "nguoi_nha": "Con gái, chị Lài, 52 tuổi, bán tạp hóa gần chợ, chở má đến. Lo má gầy và ăn ít, hay nói chen. Chị biết: má ăn kém, mệt, gầy đi hai tháng, đã khám ở trạm y tế phường. Chị KHÔNG biết má từng trượt chân ngã ở sạp, má hay ăn rau sống ngay tại sạp, và má sợ tốn tiền nên giấu chuyện tức bên sườn phải. Khi bác sĩ hỏi về ăn uống, sinh hoạt, tiền bạc thì chị thường trả lời.",
+  "ten_nguoi_nha": "Chị Lài (con gái)",
+  "ngoai_hinh": {
+   "da": "#c99f78",
+   "toc": "#d9d6d0",
+   "kieuToc": "bui",
+   "ao": "#8a6f5a",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 4,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d6a982",
+    "toc": "#2a2522",
+    "kieuToc": "buoc",
+    "ao": "#6f8f7a",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Tái khám theo hẹn: ăn kém, mệt, gầy đi",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám không có máy siêu âm; vì vậy cũng không làm CT, nội soi. Có xét nghiệm máu, sinh hóa, AFP; mẫu ELISA ký sinh trùng gửi tuyến trên, trả kết quả sau khoảng một tuần. Siêu âm làm ở bệnh viện huyện, cách 10 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bà Nguyễn Thị Lụa, 78 tuổi, bán rau ở chợ. Đến tái khám theo giấy hẹn của trạm y tế phường (ba tuần trước khám vì ăn kém, đã uống vitamin và men tiêu hóa), con gái chở đến. Hôm nay vẫn ăn kém, mệt, gầy đi. Sinh hiệu: HA 126/74 mmHg, mạch 78 l/p, nhiệt độ 36,8 °C, SpO₂ 97%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "theo_doi": "Cho bà Lụa về với vitamin, coi ăn kém và sụt 4 kg là 'do tuổi già', hẹn khi nào nặng hơn thì quay lại: lặp lại đúng cách trạm y tế đã làm. Bà đã có gan to, thiếu máu nhẹ và bạch cầu ái toan 24%, những thứ tuổi già không giải thích được. Sán lá gan lớn không được phát hiện sẽ chuyển vào đường mật sau 2–3 tháng, ký sinh nhiều năm và gây tắc mật, viêm đường mật (QĐ 1203/2022 mục 2.1.2). Bà sợ tốn tiền nên khó tự quay lại; mỗi tuần chậm là thêm một tuần sán trong gan.",
+    "nhap_vien": "Nhập viện ngay hôm nay vì nghi áp xe hoặc ung thư gan là quá tay: bà Lụa không sốt, không rét run, không vàng da, sinh hiệu ổn, ăn uống được, nên chưa có dấu thể nặng như tắc mật, viêm đường mật, viêm tụy, xuất huyết tiêu hóa (QĐ 1203/2022 mục 2.3). Các xét nghiệm đầu tay làm ngoại trú được. Bà bỏ sạp nhiều ngày, viện phí vượt xa 500.000 đồng bà mang theo, con gái nghỉ bán để chăm; bà dễ bỏ viện giữa chừng và bỏ luôn điều trị.",
+    "chuyen_tuyen": "Gửi thẳng bà Lụa lên bệnh viện tỉnh làm CT bụng, MRI hoặc sinh thiết gan khi chưa làm ELISA và AFP là không cần: tổn thương gan do sán lá gan lớn trên CT dễ nhầm với ung thư gan và áp xe, còn phân biệt dựa vào AFP và huyết thanh (QĐ 1203/2022 mục 3.2, 4.3). CT bụng có cản quang 1.800.000 đồng (giá trong app), gấp hơn ba lần số tiền bà mang. Bà tốn kém, bị đưa vào quy trình nặng nề, có thể bỏ giữa chừng mà vẫn chưa có chẩn đoán."
+   },
+   "loi_mo": "Chào bác sĩ. Con gái nó bắt tôi đi khám, chứ tôi thấy cũng không sao đâu, chỉ ăn không vô, người mệt thôi. Mà khám xét nghiệm hết bao nhiêu tiền vậy bác sĩ, tôi chỉ mang có năm trăm nghìn.",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "126/74",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Ăn kém, mệt, gầy đi khoảng hai tháng. Đến theo giấy hẹn của trạm y tế phường; con gái chở đến. Bà cho rằng 'già rồi ăn ít là thường'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "tien_trinh",
+     "noi_dung": "Khoảng hai tháng nay ăn không ngon, mau no, đầy bụng nhẹ sau bữa; người mệt, khiêng thúng rau không nổi như trước. Cân nặng từ 54 xuống 50 kg (con gái cân ở tiệm thuốc). Ngủ được, không sốt, không ho.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn kém, sụt cân, mệt: diễn tiến trước chuyến đi"
+    },
+    {
+     "id": "tuc_hsp",
+     "noi_dung": "Từ lúc ngồi xe khách về quê dự giỗ ba tuần trước, thỉnh thoảng thấy tức, nặng nặng dưới sườn bên phải, xe xóc thì rõ hơn; không đau dữ dội, không lan vai. Bà cho là 'ngồi xe lâu sinh ra'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có đau bụng không' thì bà đáp 'không đau'. Chỉ nói khi bác sĩ hỏi có tức, nặng, khó chịu ở bụng bên phải hoặc dưới sườn phải, hoặc hỏi từ khi đi xe về có gì khác.",
+     "k": 1,
+     "y": "Tức hạ sườn phải nhẹ (biểu hiện không điển hình)"
+    },
+    {
+     "id": "chuyen_di",
+     "noi_dung": "Ba tuần trước bà về quê ở huyện khác dự giỗ, ngồi xe khách 6 tiếng cả đi lẫn về. Ăn kém và mệt đã có từ trước chuyến đi hơn một tháng; sau chuyến đi chỉ thấy tức bên phải.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "nhieu": 1,
+     "y": "Thời gian: triệu chứng có trước, chuyến đi chỉ làm bà để ý"
+    },
+    {
+     "id": "rau_song",
+     "noi_dung": "Bán rau muống, rau ngổ, rau cần, rau rút, ngó sen lấy từ vựa rau đầm ở xã ngoại thành. Ngày nào bà cũng ăn rau sống: chẻ rau muống ăn kèm bún, rau ngổ trong canh chua vớt ra nhai sống, ngó sen ngâm giấm. Rau nhà bán ngâm rửa bằng nước giếng khoan. Không ăn gỏi cá, cá sống.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'ăn uống thế nào' thì bà kể cơm, cá kho, canh. Chỉ kể ăn rau sống khi bác sĩ hỏi cụ thể có ăn rau sống không, ăn rau gì, rau bán ở sạp có nếm hay ăn không. Hỏi có ăn gỏi cá, cá sống thì bà đáp không.",
+     "k": 1,
+     "y": "Phơi nhiễm: ăn sống rau thủy sinh (dịch tễ sán lá gan lớn)"
+    },
+    {
+     "id": "san_ngua",
+     "noi_dung": "Khoảng một tháng nay nổi nốt sẩn nhỏ ngứa ở mông và đùi, lên xuống từng đợt, gãi trợt. Bà cho là dị ứng rau hoặc muỗi ở chợ, không nói với ai.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sẩn ngứa ngoài da"
+    },
+    {
+     "id": "khong_sot",
+     "noi_dung": "Không sốt, không rét run, không vàng da vàng mắt, nước tiểu vàng bình thường, phân vàng không đen, không nôn. Không đau bụng dữ dội.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc áp xe, tắc mật, biến chứng"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Chưa từng bệnh gan, thận, tim, đái tháo đường. Huyết áp đo ở trạm y tế bình thường, không uống thuốc huyết áp. Không uống rượu, không hút thuốc, không dị ứng thuốc. Chưa từng xét nghiệm viêm gan, chưa vàng da bao giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử bệnh gan thận tim, dị ứng thuốc"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Nhỏ mũi 3–4 lần mỗi ngày chai thuốc nhỏ mũi tự mua ở tiệm thuốc suốt khoảng 6 năm vì ngạt mũi; ngưng vài giờ là ngạt lại. Ba tuần trước trạm y tế cho vitamin tổng hợp và men tiêu hóa 10 ngày, đã uống hết, không đỡ. Không dùng thuốc nam, thuốc bổ gan.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng (thuốc nhỏ mũi kéo dài)"
+    },
+    {
+     "id": "lan_truoc",
+     "noi_dung": "Ở trạm y tế phường: đo huyết áp, nghe tim phổi, sờ bụng, bảo 'người già ăn kém', cho vitamin và men tiêu hóa, dặn 'chưa đỡ thì lên phòng khám làm xét nghiệm' và hẹn khám lại. Chưa làm xét nghiệm nào vì ngại tiền; ba tuần sau mới đi vì bận chuyến về quê.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tien_bac",
+     "noi_dung": "Bà mang 500.000 đồng, là tiền vốn lấy hàng sáng mai; bán rau lời ít, con gái cũng buôn bán nhỏ. Hỏi giá từng xét nghiệm; không muốn nằm viện vì bỏ sạp là mất khách quen.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "nhieu": 1,
+     "y": "Ràng buộc tiền: xếp ưu tiên xét nghiệm"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Bà đến vì tờ giấy hẹn của trạm y tế và con gái nằng nặc, chứ không thấy mình bệnh. Nỗi lo thật: bị bắt xét nghiệm nhiều, tốn tiền, rồi bị giữ nằm viện bỏ sạp.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi bà lo điều gì, vì sao hôm nay mới đến, hoặc bà nghĩ mình bị bệnh gì.",
+     "k": 1,
+     "y": "Động cơ thật: đến theo hẹn, sợ tốn tiền và nằm viện"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, trả lời đúng. Người nhỏ, gầy, cân nặng 50 kg (BMI 21,6), quần áo rộng ra. Da niêm hơi nhợt, không vàng da, không vàng mắt, không phù. Không hạch cổ, nách, bẹn sờ thấy.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không sẹo mổ. Gan sờ thấy dưới bờ sườn phải khoảng 3 cm, bờ tù, mặt nhẵn, mật độ mềm, ấn đau nhẹ. Murphy âm tính, không điểm đau khác, không cổ trướng, lách không sờ thấy, không khối.",
+     "k": 1
+    },
+    "da": {
+     "a": "Rải rác vài sẩn nhỏ đỏ, có vết gãi trợt ở mông và mặt ngoài hai đùi; không mụn nước, không mày đay tại thời điểm khám. Mặt, thân, bàn tay, bàn chân bình thường.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc mũi đỏ, phù nhẹ, cuốn mũi quá phát, ít dịch trong; họng không đỏ, amiđan không to.",
+     "k": 0
+    },
+    "sang_loc_sang": {
+     "a": "4AT 0 điểm: tỉnh táo, AMT4 đúng 4/4, đếm ngược tháng đúng, không dao động; không gợi ý sảng.",
+     "k": 0
+    },
+    "dang_di_thang_bang": {
+     "a": "Đứng dậy khỏi ghế không cần chống tay, đi thẳng, quay người vững, hơi chậm. Không yếu liệt.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 78 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 78 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 18 l/p. Rì rào phế nang êm dịu hai bên, không ran. Không dấu hiệu tràn dịch màng phổi.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong hai bên. Nhịp thở 18 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "Hb 108 g/L · BC 11,6 G/L, ái toan 24% (2,78 G/L) · TC 385 G/L",
+     "bang": {
+      "wbc": 11.6,
+      "neu_pct": 51.6,
+      "neu": 5.99,
+      "lym_pct": 18.0,
+      "lym": 2.09,
+      "mono_pct": 6.0,
+      "mono": 0.7,
+      "eos_pct": 24.0,
+      "eos": 2.78,
+      "baso_pct": 0.4,
+      "baso": 0.05,
+      "rbc": 3.9,
+      "hgb": 108,
+      "hct": 0.33,
+      "mcv": 84.6,
+      "mch": 27.7,
+      "mchc": 327,
+      "rdw": 14.8,
+      "plt": 385
+     },
+     "n": "Rẻ nhất (50.000 đồng) và đổi hướng nghĩ nhiều nhất: bạch cầu ái toan thường tăng (QĐ 1203/2022 mục 3.1), thiếu máu gặp khi nhiễm kéo dài (mục 2.3). Ái toan cao không chỉ do viêm mũi: tìm ký sinh trùng (mục 2.2)."
+    },
+    "elisa_san_la_gan": {
+     "v": "e",
+     "r": "Đã lấy máu gửi tuyến trên; kết quả chưa có hôm nay, hẹn nhận phiếu khi tái khám (khoảng một tuần).",
+     "n": "Xét nghiệm đặc hiệu 'rất có giá trị' (QĐ 1203/2022 mục 3.1); là một trong các xét nghiệm xác định (mục 4.2). Trứng trong phân ít khi tìm thấy (mục 3.1), nên ưu tiên ELISA hơn soi phân. 300.000 đồng."
+    },
+    "afp": {
+     "v": "e",
+     "r": "AFP 4,1 ng/mL (bình thường dưới 10)",
+     "n": "Gan to, sụt cân ở người 78 tuổi: ung thư gan phải được xem xét; phân biệt với áp xe do sán dựa vào AFP (QĐ 1203/2022 mục 4.3; ngưỡng bình thường thường 20 ng/mL, QĐ 3129/2020 mục 4.3.1). AFP bình thường không loại trừ hẳn ung thư gan sớm (EASL 2025, mục AFP and combined strategies): cần hình ảnh theo dõi sau điều trị. 120.000 đồng."
+    },
+    "liver": {
+     "v": "a",
+     "r": "AST 52 · ALT 61 U/L",
+     "n": "Men gan có thể tăng (QĐ 1203/2022 mục 3.1). Hữu ích làm nền nhưng chưa đổi quyết định hôm nay; vượt ngân sách 500.000 đồng, hoãn sang lượt sau trước khi cho thuốc."
+    },
+    "crp": {
+     "v": "a",
+     "r": "CRP 6 mg/L (tham chiếu dưới 5)",
+     "n": "Không sốt, không rét run: áp xe vi khuẩn kém khả năng (QĐ 708/2015 Áp xe gan do vi khuẩn mục 3). Chấp nhận nhưng không ưu tiên khi hết tiền."
+    },
+    "soi_phan": {
+     "v": "a",
+     "r": "Không thấy trứng ký sinh trùng.",
+     "n": "Tìm trứng là chẩn đoán 'vàng' nhưng ở Việt Nam ít khi thấy (QĐ 1203/2022 mục 3.1): chấp nhận, không ưu tiên."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Ure 5,4 mmol/L · Creatinin 72 µmol/L · eGFR 72 mL/ph/1,73m²",
+     "bang": {
+      "ure": 5.4,
+      "creat": 72,
+      "egfr": 72
+     },
+     "n": "Cần trước khi cho thuốc đặc hiệu vì thuốc chống chỉ định khi bệnh thận mạn đang ở giai đoạn cấp (QĐ 1203/2022 mục 5.2): làm ở lượt cho thuốc."
+    },
+    "abdus": {
+     "v": "e",
+     "r": "(Phòng khám không có máy siêu âm.)",
+     "thay_the": "elisa_san_la_gan",
+     "n": "Siêu âm, CT thấy ổ giảm âm không đồng nhất ở gan phải (QĐ 1203/2022 mục 3.2) nhưng dễ nhầm ung thư gan, áp xe. Ở đây thay bằng lâm sàng, ái toan, ELISA, AFP; siêu âm làm ở bệnh viện huyện khi theo dõi sau điều trị."
+    },
+    "ct_bung": {
+     "n": "Không làm được ở cơ sở này; CT dễ nhầm sán với ung thư gan, áp xe (QĐ 1203/2022 mục 3.2) và 1.800.000 đồng vượt xa ngân sách."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nghi bệnh sán lá gan lớn (Fasciola), giai đoạn xâm nhập nhu mô gan, thể nhẹ không điển hình ở người rất cao tuổi (ăn kém, sụt cân, mệt, gan to, ái toan tăng, thiếu máu nhẹ, sẩn ngứa); chờ ELISA để xác định",
+     "ok": 1,
+     "n": "Ăn sống rau thủy sinh hằng ngày (QĐ 1203/2022 mục 4.1); gan to mềm (mục 2.2, 2.3); ái toan 24%, thiếu máu (mục 3.1, 2.3); sẩn ngứa 20–30% (mục 2.3). Không sốt, đau nhẹ nên dễ bị gán cho tuổi già."
+    },
+    {
+     "t": "Áp xe gan do vi khuẩn hoặc do amip",
+     "n": "Không sốt cao, không rét run, gan chỉ ấn đau nhẹ, CRP gần bình thường (QĐ 708/2015 Áp xe gan do vi khuẩn mục 3). Phải phân biệt vì hình ảnh có thể giống (QĐ 1203/2022 mục 4.3). Không điều trị kháng sinh khi chưa có biểu hiện viêm nhiễm (mục 5.3)."
+    },
+    {
+     "t": "Ung thư gan (nguyên phát hoặc di căn)",
+     "n": "Tuổi cao, sụt 4 kg, gan to nên phải nghĩ tới; AFP 4,1 ng/mL không tăng, không biết có HBV/HCV hay xơ gan (QĐ 3129/2020 mục 3.1, 4.3.1). Chưa loại trừ hẳn khi không có hình ảnh (EASL 2025): siêu âm theo dõi sau điều trị. Ái toan cao không phải đặc điểm thường gặp của ung thư gan: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Sán lá gan nhỏ (Clonorchis, Opisthorchis)",
+     "n": "Bà không ăn gỏi cá, cá sống (QĐ 1172/2022 mục 4.1); nguồn nhiễm là rau thủy sinh. Thuốc khác hẳn (praziquantel)."
+    },
+    {
+     "t": "Tăng ái toan do dị ứng (viêm mũi) hoặc ký sinh trùng khác",
+     "n": "Viêm mũi mạn có thể góp phần nhưng không giải thích gan to, sụt cân, thiếu máu (QĐ 1203/2022 mục 2.2 nêu cần loại trừ ký sinh trùng khác gây tăng ái toan). Mức ái toan do viêm mũi: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Suy kiệt do tuổi già, ăn kém đơn thuần",
+     "n": "Chẩn đoán loại trừ, chỉ chấp nhận sau khi đã tìm nguyên nhân thực thể; ở đây có gan to, thiếu máu, ái toan tăng."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích rõ: ăn kém, sụt cân, mệt không chỉ do tuổi già mà nghi do ký sinh trùng ở gan nên cần thử máu; nói cụ thể xét nghiệm nào làm hôm nay, xét nghiệm nào để lần sau, tổng bao nhiêu tiền",
+     "v": "c",
+     "n": "Triệu chứng không đặc hiệu, có thể chỉ phát hiện khi khám (QĐ 1203/2022 mục 2.2, 2.3). Xếp ưu tiên theo ngân sách 500.000 đồng là lựa chọn của ca, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Làm công thức máu, ELISA sán lá gan lớn và AFP (tổng 470.000 đồng); để men gan, creatinin sang lượt sau trước khi cho thuốc",
+     "v": "c",
+     "n": "Công thức máu và ELISA (QĐ 1203/2022 mục 3.1, 4.2); AFP để phân biệt ung thư gan (mục 4.3). Men gan, creatinin cần trước thuốc đặc hiệu (mục 5.2, 5.4), chưa cần để quyết định hôm nay."
+    },
+    {
+     "t": "Chưa cho thuốc sán hôm nay: hẹn lấy kết quả ELISA sau khoảng một tuần rồi cho thuốc nếu dương tính",
+     "v": "c",
+     "n": "QĐ 1203/2022 mục 4.2 xếp ELISA, trứng, hình ảnh, ái toan là các xét nghiệm xác định nhưng không nói cần bao nhiêu tiêu chí; mục 5.2 không nêu điều trị khi chưa xác định: không có trong tài liệu đã tải. Ca chọn chờ vì chưa biết chức năng thận (chống chỉ định giai đoạn cấp bệnh thận, mục 5.2) và bà ở gần, quay lại được. Mốc một tuần là lựa chọn của ca."
+    },
+    {
+     "t": "Cho triclabendazol ngay hôm nay dựa vào lâm sàng và ái toan 24%",
+     "v": "a",
+     "n": "Nghi ngờ cao, nhưng chưa biết creatinin, men gan, và BYT chưa nêu cho thuốc khi chưa xác định (QĐ 1203/2022 mục 4.2, 5.2). Không có nguồn nói cách này gây hại: chấp nhận."
+    },
+    {
+     "t": "Ngưng ăn sống rau thủy sinh, không uống nước lã; nấu chín rau muống, rau ngổ, ngó sen kể cả khi nếm ở sạp",
+     "v": "c",
+     "n": "Nhiễm do ăn sống rau thủy sinh (rau ngổ, rau muống, rau rút, rau cần, ngó sen, QĐ 1203/2022 mục 1); phòng bệnh: không ăn sống rau mọc dưới nước, không uống nước lã (mục 7)."
+    },
+    {
+     "t": "Dặn dấu hiệu quay lại ngay: sốt cao rét run, vàng da, đau bụng dữ dội, nôn ra máu hoặc đi cầu phân đen; ghi số điện thoại phòng khám",
+     "v": "c",
+     "n": "Thể nặng có tắc mật, viêm đường mật, viêm tụy cấp, xuất huyết tiêu hóa (QĐ 1203/2022 mục 2.3)."
+    },
+    {
+     "t": "Cho kháng sinh phổ rộng điều trị áp xe gan",
+     "v": "w",
+     "n": "Không sốt, không rét run, CRP gần bình thường; kháng sinh chỉ khi có biểu hiện viêm nhiễm (QĐ 1203/2022 mục 5.3), và kháng sinh không diệt sán."
+    },
+    {
+     "t": "Cho praziquantel (thuốc sán lá gan nhỏ)",
+     "v": "w",
+     "n": "Bà không ăn cá sống (QĐ 1172/2022 mục 4.1); sán lá gan lớn dùng triclabendazol (QĐ 1203/2022 mục 5.2). Sai thuốc, bệnh vẫn còn."
+    },
+    {
+     "t": "Chỉ cho vitamin, thuốc bổ gan, kích thích ăn rồi hẹn lại vài tuần, ghi 'suy nhược do tuổi'",
+     "v": "w",
+     "n": "Bỏ qua gan to, thiếu máu, ái toan tăng, ăn sống rau thủy sinh (QĐ 1203/2022 mục 2.2, 3.1, 4.1); sán ký sinh nhiều năm nếu không điều trị (mục 2.1.2)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nghi bệnh sán lá gan lớn (Fasciola), giai đoạn xâm nhập nhu mô gan, thể nhẹ không điển hình ở người 78 tuổi: trường hợp bệnh nghi ngờ, chờ ELISA để xác định",
+     "Thiếu máu nhẹ (Hb 108 g/L), bạch cầu ái toan tăng 24%, gan to mềm, sẩn ngứa; sụt 4 kg trong hai tháng",
+     "Chưa có dấu thể nặng: không sốt, không vàng da, không đau bụng dữ dội",
+     "Chưa loại hẳn áp xe gan và ung thư gan: không sốt, CRP thấp, AFP bình thường; hình ảnh sẽ làm sau điều trị",
+     "Bệnh kèm: viêm mũi dùng thuốc nhỏ mũi co mạch kéo dài; ràng buộc tiền và không có siêu âm"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: câu then chốt là hỏi cụ thể có ăn rau sống không và rau gì; bà chỉ kể khi được hỏi. Ăn sống rau muống, rau ngổ, ngó sen mỗi ngày là yếu tố dịch tễ của sán lá gan lớn (QĐ 1203/2022 mục 1, 4.1). Phải hỏi cụ thể vùng bụng bên phải mới biết tức hạ sườn phải; hỏi 'đau bụng không' thì bà đáp không (mục 2.2).",
+     "Vì sao suýt bỏ qua: bà 78 tuổi, không sốt, không đau rõ, chỉ ăn kém, mệt, sụt cân. Người rất cao tuổi hay biểu hiện không điển hình; hướng dẫn BYT cũng nói triệu chứng không đặc hiệu, có người chỉ phát hiện khi khám (mục 2.2, 2.3). Chuyến đi xe lâu là chi tiết gây nhiễu: triệu chứng có trước hơn một tháng.",
+     "Khám: gan to dưới sườn phải 3 cm, mềm, ấn đau nhẹ (mục 2.2, 2.3); da niêm nhợt; sẩn ngứa mông, đùi (20–30% người bệnh, mục 2.3). Không vàng da, không cổ trướng, phổi sạch.",
+     "Cận lâm sàng: công thức máu ái toan 24% (2,78 G/L) vượt tham chiếu 7% và 0,5 G/L của app (QĐ 1203/2022 mục 3.1), Hb 108 g/L; ELISA sán lá gan lớn gửi tuyến trên; AFP 4,1 ng/mL. Không có siêu âm nên không thấy ổ tổn thương gan; hình ảnh vốn dễ nhầm ung thư, áp xe (mục 3.2, 4.3), nên không phải điều kiện để quyết định hôm nay.",
+     "Chẩn đoán phân biệt: áp xe gan vi khuẩn thường sốt cao 39–40 độ, rét run, bạch cầu và CRP tăng (QĐ 708/2015 mục 3), không khớp. Ung thư gan: thuộc nhóm HBV, HCV, xơ gan (QĐ 3129/2020 mục 3.1), AFP không tăng; bình thường chưa đủ loại trừ (EASL 2025: độ nhạy AFP đơn độc với HCC sớm thấp), vì thế vẫn hẹn siêu âm theo dõi. Sán lá gan nhỏ: không ăn cá sống (QĐ 1172/2022 mục 4.1).",
+     "Applicability note: hướng dẫn BYT không nêu số liệu hay điều chỉnh riêng cho người ≥ 75 tuổi; các thử nghiệm thường loại nhóm này. Quyết định cho thuốc ở bà dựa trên cân nặng và kiểm tra chống chỉ định, không có trong tài liệu đã tải: liều theo tuổi."
+    ],
+    "phan_tich_xu_tri": [
+     "Xếp ưu tiên xét nghiệm với 500.000 đồng: công thức máu (50.000) + ELISA (300.000) + AFP (120.000) = 470.000 đồng. Đây là ba xét nghiệm đổi được quyết định: ái toan và ELISA để chẩn đoán, AFP để phân biệt ung thư (QĐ 1203/2022 mục 3.1, 4.2, 4.3). Bỏ hoặc để lần sau: men gan, creatinin (làm trước thuốc), CRP, soi phân, ELISA giun lươn, HBV/HCV, X-quang ngực, CT.",
+     "Chưa cho thuốc hôm nay vì chưa có ELISA, chưa biết creatinin và men gan; thuốc chống chỉ định khi đang ở giai đoạn cấp của bệnh mạn tính gan, thận, tim mạch (QĐ 1203/2022 mục 5.2). Cho thuốc ngay chấm chấp nhận vì tài liệu không nêu rõ việc cho thuốc khi chưa xác định.",
+     "Dặn phòng bệnh ngay: không ăn sống rau thủy sinh, không uống nước lã (QĐ 1203/2022 mục 7); vì bà bán rau nên cần nói cụ thể bỏ thói quen nếm rau sống ở sạp.",
+     "Những việc sai: kháng sinh khi không sốt (mục 5.3); praziquantel (sai thuốc, QĐ 1172/2022 mục 5.2); chỉ cho vitamin rồi hẹn lại; nhập viện hoặc chuyển CT khi chưa có dấu nặng."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Chưa kê thuốc đặc hiệu (triclabendazol) hôm nay",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Chờ ELISA và creatinin, men gan rồi quyết định ở lượt sau",
+      "duong": "Không áp dụng",
+      "thoi_diem": "Hẹn quay lại sau khoảng 1 tuần",
+      "so_ngay": "Không áp dụng",
+      "ghi_chu": "QĐ 1203/2022 mục 4.2, 5.2. Thời điểm cho thuốc khi chỉ nghi ngờ: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Thuốc nhỏ mũi co mạch bà đang dùng",
+      "ham_luong": "Theo chai bà đang dùng",
+      "lieu": "Giảm số lần, không nhỏ liên tục",
+      "duong": "Nhỏ mũi",
+      "thoi_diem": "Khi ngạt nhiều",
+      "so_ngay": "Không quá 10 ngày liên tục theo EPOS 2020; cách cai sau nhiều năm không có trong tài liệu đã tải",
+      "ghi_chu": "EPOS 2020 (co mạch mũi dưới 10 ngày; CRS nhìn chung không dùng). Không tương tác với triclabendazol: không có trong tài liệu đã tải. Cách ghi chỉ là nguyên tắc, bàn chi tiết ở lượt sau."
+     }
+    ],
+    "dan_do": [
+     "Hôm nay làm công thức máu, ELISA sán lá gan lớn và AFP; men gan, creatinin làm trước khi uống thuốc sán, ở lượt sau.",
+     "Hẹn tái khám sau khoảng 1 tuần để nhận kết quả ELISA (mốc hẹn là lựa chọn của ca, không có trong tài liệu đã tải); mang theo phiếu và giấy hẹn.",
+     "Ngưng ăn sống rau muống, rau ngổ, rau cần, rau rút, ngó sen kể cả khi nếm tại sạp; nấu chín; không uống nước lã (QĐ 1203/2022 mục 7).",
+     "Ăn đủ bữa, uống đủ nước; không tự mua kháng sinh, thuốc bổ gan.",
+     "Đi ngay nếu sốt cao rét run, vàng da vàng mắt, đau bụng dữ dội, nôn ra máu hoặc đi cầu phân đen; gọi số điện thoại phòng khám đã ghi.",
+     "Con gái và người trong nhà cùng ăn rau sống: nếu có tức bụng, ngứa, ăn kém thì đi khám (QĐ 1203/2022 mục 7)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 1 tuần",
+   "tiep_don": "Bà Lụa tái khám đúng hẹn sau 1 tuần, con gái chở đến, mang phiếu ELISA vừa nhận. Bà nói vẫn ăn kém, mệt, chưa đỡ. Sinh hiệu: HA 124/72 mmHg, mạch 80 l/p, nhiệt độ 36,9 °C, SpO₂ 97%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện truyền kháng sinh và theo dõi 7 ngày cho bà Lụa khi đã có ELISA dương tính và ái toan 24% là quá tay: bà không sốt, không vàng da, eGFR 70, không dấu thể nặng, và thuốc đặc hiệu uống ngoại trú được (QĐ 1203/2022 mục 2.3, 5.2; theo dõi 7 ngày không nói rõ nội trú). Bà mất nhiều ngày bán hàng, viện phí vượt xa 250.000 đồng bà mang, và kháng sinh không diệt sán (mục 5.3).",
+    "chuyen_tuyen": "Chuyển bà Lụa lên bệnh viện tỉnh làm CT, MRI hoặc sinh thiết gan khi ELISA dương tính, ái toan cao và AFP 4,1 ng/mL là không cần: tổn thương do sán trên CT lại dễ nhầm ung thư (QĐ 1203/2022 mục 3.2). Xem lại chẩn đoán chỉ đặt ra khi sau điều trị tổn thương không giảm (mục 5.4.2). Bà tốn tiền, nghỉ bán, thuốc đặc hiệu bị chậm thêm một tuần nữa.",
+    "theo_doi": "Chỉ cho thuốc kích thích ăn, thuốc ngứa và hẹn thêm 2 tuần khi đã có chẩn đoán là bỏ lỡ điều trị: bà đã không đỡ sau một tuần, sụt thêm cân, thiếu máu. Sán còn trong gan sẽ vào đường mật sau 2–3 tháng và ký sinh nhiều năm, gây tắc mật, viêm đường mật (QĐ 1203/2022 mục 2.1.2). Bà thêm một lần đi khám 'không ra bệnh', dễ bỏ hẳn vì ngại tốn tiền."
+   },
+   "loi_mo": "Bác sĩ ơi, tôi mang tờ giấy xét nghiệm theo đây. Một tuần rồi mà vẫn ăn không vô, ngứa nhiều hơn. Hôm nay tôi chỉ mang hai trăm rưỡi thôi.",
+   "sinh_hieu": {
+    "mach": 80,
+    "ha": "124/72",
+    "nhiet": "36,9",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "khong_do",
+     "noi_dung": "Một tuần qua vẫn ăn kém, mệt, sụt thêm khoảng 1 kg (49 kg); tức dưới sườn phải thoáng qua; nốt ngứa ở mông, đùi nhiều hơn. Không sốt, không vàng da.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đỡ sau một tuần chờ kết quả"
+    },
+    {
+     "id": "phieu_elisa",
+     "noi_dung": "Mang theo phiếu ELISA nhận hôm nay: kháng thể kháng sán lá gan lớn (Fasciola) dương tính. Còn giữ phiếu công thức máu (ái toan 24%) và AFP 4,1 ng/mL của lượt trước.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Kết quả ELISA dương tính"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Bà làm theo lời dặn khám lại đúng hẹn; không tự mua kháng sinh hay thuốc bổ gan. Tuần qua không uống thêm thuốc gì ngoài thuốc nhỏ mũi, vẫn nhỏ 3 lần mỗi ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không đỡ: loại trừ tự ý dùng thuốc, không tuân thủ"
+    },
+    {
+     "id": "rau_van_an",
+     "noi_dung": "Bà vẫn ăn rau sống ở sạp mỗi ngày như thường: 'bán rau mà không ăn rau thì ăn gì'. Bà nghe dặn nhưng quên và không nghĩ rau của mình có hại.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi tuần qua bà còn ăn rau sống không, hoặc hỏi tại sao vẫn không đỡ; ngập ngừng rồi thừa nhận.",
+     "k": 1,
+     "y": "Còn phơi nhiễm: nguy cơ tái nhiễm"
+    },
+    {
+     "id": "bien_chung_am",
+     "noi_dung": "Không sốt, không rét run, không vàng da, nước tiểu và phân bình thường, không nôn ra máu, không đi cầu phân đen, không đau bụng dữ dội, không ho, không khó thở.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc biến chứng và bệnh cấp tính khác (chống chỉ định thuốc)"
+    },
+    {
+     "id": "tien_su_gan_than",
+     "noi_dung": "Không có bệnh gan, thận, tim mạch đã biết; không đái tháo đường; không dị ứng thuốc; không có thai (78 tuổi, mãn kinh đã lâu).",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kiểm tra chống chỉ định trước triclabendazol"
+    },
+    {
+     "id": "xe_co",
+     "noi_dung": "Sáng nào bà cũng tự đạp xe đạp chở rau từ nhà ra chợ khoảng 3 km. Nghỉ bán một ngày là mất thu nhập và khách quen.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "nhieu": 1,
+     "y": "Đi xe, vận hành tàu xe trong ngày uống thuốc"
+    },
+    {
+     "id": "tien_luot2",
+     "noi_dung": "Hôm nay bà mang 250.000 đồng, để dành mua thuốc. Giá thuốc triclabendazol không có trong tài liệu đã tải. Bà chịu làm xét nghiệm cần trước thuốc nếu bác sĩ nói rõ vì sao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "nhieu": 1,
+     "y": "Ràng buộc tiền lượt 2"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, nói chuyện bình thường. Cân nặng 49 kg. Da niêm nhợt rõ hơn lần trước, không vàng da, không phù, không hạch.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm. Gan dưới bờ sườn phải khoảng 3 cm, mềm, ấn đau nhẹ, giống lần trước. Murphy âm tính, không cổ trướng, không phản ứng thành bụng, không khối.",
+     "k": 1
+    },
+    "da": {
+     "a": "Nhiều sẩn đỏ nhỏ ở mông, mặt ngoài hai đùi, vài vết gãi trợt; không mụn mủ, không vết nhiễm trùng, không mày đay lan rộng.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 80 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 80 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "elisa_san_la_gan": {
+     "v": "n",
+     "r": "Kháng thể kháng sán lá gan lớn (Fasciola): dương tính (phiếu bà mang theo).",
+     "n": "Đã làm ở lượt trước, kết quả bà mang theo: không làm lại, thừa 300.000 đồng."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Hb 108 g/L · BC 11,6 G/L, ái toan 24% · TC 385 G/L (phiếu lượt trước).",
+     "n": "Đã làm lượt trước; chưa cần lặp lại trước thuốc, sẽ làm lại khi tái khám sau điều trị (QĐ 1203/2022 mục 5.4.1)."
+    },
+    "afp": {
+     "v": "n",
+     "r": "AFP 4,1 ng/mL (phiếu lượt trước).",
+     "n": "Đã có kết quả lượt trước; không làm lại."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 5,6 mmol/L · Creatinin 74 µmol/L · eGFR 70 mL/ph/1,73m²",
+     "bang": {
+      "ure": 5.6,
+      "creat": 74,
+      "egfr": 70
+     },
+     "n": "Kiểm tra chống chỉ định: thuốc không dùng khi bệnh mạn tính ở thận đang giai đoạn cấp (QĐ 1203/2022 mục 5.2); cũng là mốc theo dõi sau điều trị (mục 5.4). eGFR 70 hợp với tuổi 78, không suy thận cấp. 50.000 đồng."
+    },
+    "liver": {
+     "v": "e",
+     "r": "AST 52 · ALT 61 U/L",
+     "n": "Kiểm tra chống chỉ định ở gan và làm mốc (QĐ 1203/2022 mục 3.1, 5.2, 5.4). Tăng nhẹ: ảnh hưởng đến cách dùng paracetamol (xem xử trí). 50.000 đồng."
+    },
+    "abdus": {
+     "v": "e",
+     "r": "(Phòng khám không có máy siêu âm.)",
+     "thay_the": "elisa_san_la_gan",
+     "n": "Ở đây dùng ELISA dương tính, ái toan, AFP bình thường thay cho hình ảnh (QĐ 1203/2022 mục 4.2). Siêu âm gan làm ở bệnh viện huyện khi đánh giá sau điều trị (mục 5.4.1, 6)."
+    },
+    "ct_bung": {
+     "n": "Không làm được ở cơ sở này và không cần: tổn thương do sán trên CT dễ nhầm ung thư, áp xe (QĐ 1203/2022 mục 3.2)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Bệnh sán lá gan lớn (Fasciola) giai đoạn xâm nhập nhu mô gan, thể nhẹ không điển hình ở người rất cao tuổi, có thiếu máu nhẹ và sẩn ngứa; xác định bằng ELISA dương tính, ái toan tăng, dịch tễ ăn sống rau thủy sinh",
+     "ok": 1,
+     "n": "ELISA dương tính + ái toan tăng cao (QĐ 1203/2022 mục 4.2); không có hình ảnh vì không có siêu âm (mục 3.2). Không đỡ vì chưa uống thuốc đặc hiệu, không phải do thất bại điều trị hay không tuân thủ."
+    },
+    {
+     "t": "Áp xe gan do vi khuẩn hoặc amip",
+     "n": "Hai lượt đều không sốt, không rét run; CRP gần bình thường (QĐ 708/2015 Áp xe gan do vi khuẩn mục 3). ELISA sán dương tính giải thích bệnh cảnh."
+    },
+    {
+     "t": "Ung thư gan",
+     "n": "AFP 4,1 ng/mL, không HBV/HCV hay xơ gan đã biết (QĐ 3129/2020 mục 3.1, 4.3.1, 4.5: chẩn đoán xác định cần hình ảnh điển hình trên CT/MRI + AFP); ELISA dương tính, ái toan cao. AFP bình thường chưa đủ loại trừ (EASL 2025), nên tổn thương gan phải thu nhỏ sau điều trị mới yên tâm (QĐ 1203/2022 mục 5.4.2, 6)."
+    },
+    {
+     "t": "Thất bại điều trị, tuân thủ kém hoặc biến chứng (tắc mật, viêm đường mật, viêm tụy)",
+     "n": "Chưa uống thuốc đặc hiệu nên không phải thất bại thuốc; không sốt, vàng da, đau bụng dữ dội (QĐ 1203/2022 mục 2.3)."
+    },
+    {
+     "t": "Sán lá gan nhỏ",
+     "n": "Không ăn cá sống (QĐ 1172/2022 mục 4.1); ELISA kháng sán lá gan lớn dương tính. Phản ứng chéo giữa hai loại ELISA: không có trong tài liệu đã tải."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích: bệnh do sán lá gan lớn từ rau thủy sinh sống, không đỡ vì chưa uống thuốc đặc hiệu; nói rõ thuốc chữa là loại nào, uống một ngày, hẹn khám lại một tháng",
+     "v": "c",
+     "n": "QĐ 1203/2022 mục 5.1, 5.2."
+    },
+    {
+     "t": "Làm creatinin và men gan trước khi uống thuốc (100.000 đồng); không làm lại ELISA, AFP, công thức máu đã có",
+     "v": "c",
+     "n": "Chống chỉ định khi bệnh gan, thận mạn đang giai đoạn cấp hoặc bệnh cấp tính khác (QĐ 1203/2022 mục 5.2); xét nghiệm gan thận làm mốc (mục 5.4)."
+    },
+    {
+     "t": "Triclabendazol 250 mg, 20 mg/kg/ngày chia 2 lần cách nhau 6–8 giờ, uống sau ăn no: 49–50 kg thì 1.000 mg/ngày, mỗi lần 2 viên (500 mg) × 2 lần, một đợt trong một ngày",
+     "v": "c",
+     "n": "QĐ 1203/2022 mục 5.2 (liều, cách uống). Câu 'liều duy nhất 20 mg/kg/ngày, chia 2 lần' hiểu là một đợt trong một ngày (xem sổ mâu thuẫn). Điều chỉnh liều theo tuổi, chức năng thận ở người ≥ 75: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn ngày uống thuốc: nghỉ bán, ở nhà có con gái cùng; không tự đạp xe, không vận hành máy móc, tàu xe; uống sau bữa trưa và bữa tối no",
+     "v": "c",
+     "n": "Chống chỉ định cho người đang vận hành máy móc, tàu xe (QĐ 1203/2022 mục 5.2). Việc có người ở cùng là lựa chọn của ca (tuổi cao, thuốc có thể gây đau bụng, sốt, buồn nôn)."
+    },
+    {
+     "t": "Dặn trước tác dụng không mong muốn (đau hạ sườn phải, sốt nhẹ, đau đầu, buồn nôn, nôn, nổi mẩn, ngứa) và cách xử trí; gọi ngay phòng khám nếu nặng",
+     "v": "c",
+     "n": "QĐ 1203/2022 mục 5.2 (tác dụng không mong muốn và xử trí: thuốc giảm đau, hạ sốt, chống dị ứng, nghỉ ngơi tại giường)."
+    },
+    {
+     "t": "Theo dõi triệu chứng 7 ngày kể từ ngày uống thuốc: hẹn gọi điện hoặc tái khám sớm khi nặng",
+     "v": "c",
+     "n": "QĐ 1203/2022 mục 5.4: theo dõi 7 ngày tại cơ sở khám chữa bệnh, không nói rõ nội trú hay ngoại trú; ca chọn ngoại trú có người ở cùng và hẹn gọi (xem sổ mâu thuẫn)."
+    },
+    {
+     "t": "Kháng histamin thế hệ 2 (loratadin 10 mg) khi ngứa",
+     "v": "c",
+     "n": "Ngứa dùng kháng histamin (QĐ 1203/2022 mục 5.3); thế hệ 2 là bậc 1 trong mày đay (Hướng dẫn quốc tế mày đay 2026, TL-0405); liều TT 51/2017 Phụ lục IV mục II.2. Liều riêng cho người ≥ 75 tuổi: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giảm đau, hạ sốt: paracetamol liều thấp, ngắn ngày (tối đa 3 viên 500 mg/ngày) hoặc không dùng",
+     "v": "c",
+     "n": "Men gan tăng nhẹ (AST 52, ALT 61), cao tuổi, gầy yếu: Phụ lục thuốc giảm đau mục 3.1 chống chỉ định khi đang tăng men gan; Phụ lục NSAID mục 3.3 dưới 3 g/ngày ở người có bệnh gan, cao tuổi (QĐ 361/2014). Ghi cả hai, đơn chọn mức thận trọng; đau nhẹ không dùng cũng được."
+    },
+    {
+     "t": "Hẹn tái khám sau 1 tháng: lâm sàng, công thức máu (ái toan), men gan, creatinin, bilirubin; siêu âm gan ở bệnh viện huyện; soi phân tùy; các mốc 3, 6, 12 tháng tùy diễn tiến",
+     "v": "c",
+     "n": "QĐ 1203/2022 mục 5.4.1, 5.4.2, 6. Vì hạn chế tiền: ưu tiên lâm sàng, công thức máu, men gan trước (mục 5.4.1); siêu âm làm khi bà có điều kiện, không muộn quá mốc 3 tháng. Thứ tự ưu tiên là lựa chọn của ca."
+    },
+    {
+     "t": "Dặn phòng tái nhiễm: không ăn sống rau thủy sinh, không uống nước lã; người trong nhà ăn chung rau cần được chú ý, có triệu chứng thì đi khám",
+     "v": "c",
+     "n": "QĐ 1203/2022 mục 7. Lịch khám cho người cùng phơi nhiễm không có triệu chứng: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn dấu hiệu quay lại ngay: sốt cao rét run, vàng da, đau bụng dữ dội, nôn ra máu hoặc phân đen, đau vùng gan tăng nhanh kèm choáng",
+     "v": "c",
+     "n": "Thể nặng gồm tắc mật, viêm đường mật, viêm tụy cấp, xuất huyết tiêu hóa, vỡ gan hiếm (QĐ 1203/2022 mục 2.3)."
+    },
+    {
+     "t": "Kháng sinh tĩnh mạch phổ rộng 2–4 tuần theo hướng áp xe gan vi khuẩn",
+     "v": "w",
+     "n": "Không sốt, không rét run, ELISA dương tính; kháng sinh chỉ khi có biểu hiện viêm nhiễm (QĐ 1203/2022 mục 5.3); phác đồ 2–4 tuần dành cho áp xe vi khuẩn (QĐ 708/2015)."
+    },
+    {
+     "t": "Chọc hút hoặc sinh thiết gan, hoặc chuyển tuyến CT/MRI trước khi cho thuốc",
+     "v": "w",
+     "n": "Không có ổ áp xe lớn trên 6 cm để chọc hút (QĐ 1203/2022 mục 5.3), chẩn đoán đã đủ; xem lại chẩn đoán chỉ đặt ra khi sau điều trị tổn thương không giảm (mục 5.4.2)."
+    },
+    {
+     "t": "Chỉ cho thuốc bổ gan, vitamin, hẹn lại sau vài tuần, không dùng thuốc đặc hiệu",
+     "v": "w",
+     "n": "Bệnh xác định và có thuốc đặc hiệu (QĐ 1203/2022 mục 5.1, 5.2); chậm điều trị để sán chuyển đường mật (mục 2.1.2)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Bệnh sán lá gan lớn (Fasciola) giai đoạn xâm nhập nhu mô gan, thể nhẹ không điển hình ở người rất cao tuổi: xác định bằng ELISA dương tính, ái toan 24%",
+     "Thiếu máu nhẹ (Hb 108 g/L), sẩn ngứa, gan to mềm; men gan tăng nhẹ",
+     "Chưa có dấu thể nặng; chưa có hình ảnh gan vì không có siêu âm",
+     "Đã loại trừ áp xe gan (không sốt), ung thư gan kém khả năng (AFP 4,1, ELISA dương tính); sẽ chứng minh bằng siêu âm theo dõi",
+     "Không đỡ vì chưa điều trị đặc hiệu; còn phơi nhiễm do ăn sống rau thủy sinh"
+    ],
+    "phan_tich_chan_doan": [
+     "Không đỡ sau một tuần: đi qua câu hỏi thất bại điều trị theo thứ tự. Sai chẩn đoán? ELISA dương tính, ái toan tăng, dịch tễ rõ nên đúng hướng. Sai thuốc? Chưa uống thuốc sán. Không tuân thủ? Bà làm đúng dặn nhưng vẫn ăn rau sống (hỏi cụ thể mới nói). Biến chứng? Không sốt, vàng da, đau bụng dữ dội (QĐ 1203/2022 mục 2.3). Kháng thuốc: chưa đặt ra vì chưa dùng thuốc.",
+     "Chẩn đoán xác định: trường hợp nghi ngờ (sống vùng ăn sống rau thủy sinh, lâm sàng phù hợp, mục 4.1) cộng ELISA dương tính và ái toan tăng cao (mục 4.2). Tiêu chí hình ảnh không có vì không có siêu âm; không làm CT vì dễ nhầm ung thư, áp xe (mục 3.2).",
+     "Ung thư gan: AFP bình thường, chưa biết HBV/HCV; chẩn đoán xác định ung thư gan cần hình ảnh điển hình trên CT hoặc MRI cộng AFP (QĐ 3129/2020 mục 4.5); AFP đơn độc không đủ loại trừ HCC sớm (EASL 2025). Ca giải quyết bằng theo dõi: tổn thương phải giảm sau điều trị (QĐ 1203/2022 mục 5.4.2, 6); không giảm thì xem lại chẩn đoán.",
+     "Chống chỉ định thuốc: không bệnh cấp tính, creatinin 74 µmol/L, men gan tăng nhẹ nên không phải giai đoạn cấp của bệnh gan mạn (QĐ 1203/2022 mục 5.2; ngưỡng cụ thể không có trong tài liệu đã tải). Không dùng máy móc, tàu xe trong ngày uống thuốc: bà đạp xe nên phải nghỉ.",
+     "Applicability note: BYT không có dữ liệu riêng cho người ≥ 75 tuổi; liều tính theo cân nặng 20 mg/kg/ngày; điều chỉnh liều theo tuổi hay độ lọc cầu thận: không có trong tài liệu đã tải. Vì vậy có người ở cùng ngày uống thuốc và theo dõi sát 7 ngày."
+    ],
+    "phan_tich_xu_tri": [
+     "Thuốc đặc hiệu: triclabendazol 250 mg, 20 mg/kg/ngày chia 2 lần cách nhau 6–8 giờ, uống sau ăn no (QĐ 1203/2022 mục 5.2). Tính liều: 50 kg × 20 = 1.000 mg/ngày = 500 mg × 2 lần, mỗi lần 2 viên; ca làm tròn từ 49 kg. QĐ ghi 'liều duy nhất ... chia 2 lần': hiểu là một đợt trong một ngày; nhắc lại nếu còn trứng sán hoặc tổn thương không giảm (mục 5.4.1, 5.4.2).",
+     "Theo dõi 7 ngày: QĐ 1203/2022 mục 5.4 viết theo dõi tại cơ sở khám chữa bệnh, không nói rõ nội trú hay ngoại trú; ca chọn ngoại trú, hẹn gọi điện và tái khám sớm khi có triệu chứng nặng. Nhập viện 7 ngày cho thể nhẹ không biến chứng ghi là quá tay chứ không sai.",
+     "Triệu chứng sau thuốc xử trí bằng thuốc giảm đau, hạ sốt, chống dị ứng (mục 5.2). Paracetamol: Phụ lục thuốc giảm đau mục 3.1 chống chỉ định khi đang có tăng men gan (QĐ 361/2014); Phụ lục NSAID mục 3.3 dưới 3 g/ngày ở người có bệnh gan, cao tuổi; ca chọn tối đa 3 viên 500 mg/ngày, ngắn ngày hoặc không dùng.",
+     "Tái khám 1 tháng: lâm sàng, công thức máu (ái toan), men gan, creatinin, bilirubin, siêu âm, soi phân (QĐ 1203/2022 mục 5.4.1). Vì thiếu tiền: ưu tiên lâm sàng và công thức máu trước, siêu âm gan ở bệnh viện huyện khi có điều kiện; mốc 3, 6, 12 tháng tùy diễn tiến (mục 5.4.2). Tiêu chuẩn khỏi: mục 6.",
+     "Phòng tái nhiễm (mục 7): chỗ khó nhất với người bán rau; nói thẳng rằng ăn rau sống tiếp thì có thể nhiễm lại.",
+     "Những việc sai: kháng sinh phổ rộng, chọc hút hoặc sinh thiết, chuyển CT, praziquantel (QĐ 1172/2022 mục 5.2), chỉ cho thuốc bổ gan rồi hẹn lại."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Triclabendazol",
+      "ham_luong": "250 mg",
+      "lieu": "20 mg/kg/ngày chia 2 lần: 50 kg × 20 = 1.000 mg/ngày, mỗi lần 500 mg (2 viên) × 2 lần",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn no; lần 1 sau bữa trưa, lần 2 sau bữa tối (cách nhau 6–8 giờ)",
+      "so_ngay": "1 đợt trong 1 ngày; nhắc lại nếu còn trứng sán hoặc tổn thương gan không giảm khi tái khám",
+      "ghi_chu": "QĐ 1203/2022 mục 5.2, 5.4.1, 5.4.2. Làm tròn viên là cách tính của ca. Không lái xe, không vận hành máy móc, tàu xe hôm uống (mục 5.2). Nơi cấp thuốc, giá: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Loratadin",
+      "ham_luong": "10 mg",
+      "lieu": "10 mg × 1 lần/ngày khi ngứa",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối",
+      "so_ngay": "Đến khi hết ngứa; thời gian cụ thể không có trong tài liệu đã tải",
+      "ghi_chu": "Kháng H1 thế hệ 2 (QĐ 1203/2022 mục 5.3; Hướng dẫn quốc tế mày đay 2026). Liều: TT 51/2017/TT-BYT Phụ lục IV mục II.2. Liều riêng cho người ≥ 75 tuổi: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên mỗi lần khi đau hoặc sốt, cách 6–8 giờ, tối đa 3 viên (1,5 g)/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi cần, sau ăn",
+      "so_ngay": "Ngắn ngày, quanh ngày uống thuốc sán; bỏ khi hết đau",
+      "ghi_chu": "Men gan tăng nhẹ, cao tuổi: QĐ 361/2014 Phụ lục NSAID mục 3.3 (dưới 3 g/ngày) hoặc Phụ lục thuốc giảm đau mục 3.1 (chống chỉ định khi đang tăng men gan). Ghi cả hai, đơn chọn mức thận trọng; đau nhẹ không dùng cũng được."
+     },
+     {
+      "thuoc": "Thuốc lợi mật và nhuận tràng (tên, liều theo bác sĩ)",
+      "ham_luong": "Không có trong tài liệu đã tải",
+      "lieu": "Không có trong tài liệu đã tải",
+      "duong": "Uống",
+      "thoi_diem": "Trước và sau ngày uống thuốc đặc hiệu",
+      "so_ngay": "Không có trong tài liệu đã tải; không bắt buộc",
+      "ghi_chu": "QĐ 1203/2022 mục 5.1 nêu nguyên tắc dùng thuốc lợi mật, nhuận tràng trước và sau thuốc đặc hiệu; tên và liều không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Ngày uống thuốc: nghỉ bán, ở nhà có con gái; ăn no bữa trưa, uống 2 viên triclabendazol sau bữa trưa, 2 viên sau bữa tối (cách 6–8 giờ); không tự đạp xe, không đi xe hay vận hành máy (QĐ 1203/2022 mục 5.2).",
+     "Có thể đau tức hạ sườn phải, sốt nhẹ, đau đầu, buồn nôn, nổi mẩn, ngứa; nằm nghỉ, uống thuốc theo đơn; gọi phòng khám nếu nặng.",
+     "Trong 7 ngày sau uống thuốc (QĐ 1203/2022 mục 5.4): phòng khám gọi điện hỏi; đến ngay nếu sốt cao rét run, vàng da, đau bụng dữ dội, nôn ra máu hoặc phân đen (mục 2.3, 5.4).",
+     "Từ nay không ăn sống rau muống, rau ngổ, rau cần, rau rút, ngó sen, kể cả khi nếm ở sạp; không uống nước lã (mục 7). Ăn rau sống tiếp thì có thể nhiễm lại.",
+     "Người trong nhà cùng ăn rau sống: có tức bụng, ngứa, ăn kém thì đi khám.",
+     "Tái khám sau 1 tháng (QĐ 1203/2022 mục 5.4.1): công thức máu, men gan, creatinin, hỏi bệnh; siêu âm gan ở bệnh viện huyện khi có điều kiện; sau đó các mốc 3, 6, 12 tháng tùy diễn tiến (mục 5.4.1, 5.4.2).",
+     "Thuốc nhỏ mũi: giảm dần, không dùng liên tục nhiều năm; sẽ bàn khi tái khám."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bà Lụa nghỉ bán một ngày, con gái ở nhà cùng, uống triclabendazol đúng cách. Chiều hôm đó bà đau âm ỉ dưới sườn phải và buồn nôn, nằm nghỉ rồi hết sau hai ngày; điện thoại phòng khám hỏi thăm ngày thứ 3 và thứ 7 không có dấu nặng. Sau một tuần ngứa giảm, ăn được nhiều hơn. Một tháng sau tái khám: lên 51 kg, Hb 116 g/L, ái toan 6%, men gan về bình thường. Ba tháng sau siêu âm ở bệnh viện huyện: gan không còn ổ tổn thương, bờ gan thu về dưới sườn; hết triệu chứng, đủ tiêu chuẩn khỏi bệnh (QĐ 1203/2022 mục 6). Bà bỏ thói quen ăn rau sống ở sạp, dặn khách quen nấu chín rau muống, ngó sen; cả nhà con gái không ai có triệu chứng.",
+ "nhieu": [
+  "Không đủ tiền xét nghiệm: bà chỉ mang 500.000 đồng. Lượt 1 chọn công thức máu, ELISA, AFP (470.000 đồng); lượt 2 chỉ làm creatinin và men gan (100.000 đồng) vì đã có phiếu. Không làm CT, X-quang ngực, ELISA giun lươn, HBV/HCV khi chưa đổi quyết định.",
+  "Không có siêu âm: không thấy ổ tổn thương gan, nên chẩn đoán dựa vào dịch tễ, ái toan, ELISA; hình ảnh dành cho đánh giá sau điều trị ở bệnh viện huyện.",
+  "Không đỡ ở lượt 2 không phải thất bại thuốc: chưa có thuốc đặc hiệu, còn ăn sống rau; kiểm tra tuân thủ, biến chứng trước khi đổi hướng.",
+  "Thuốc nhỏ mũi kéo dài và viêm mũi: có thể làm nghĩ ái toan do dị ứng; ái toan 24% cùng gan to, thiếu máu, sụt cân không giải thích được bằng viêm mũi.",
+  "Chuyến xe khách 6 giờ là mốc để bà 'để ý', không phải khởi phát bệnh: triệu chứng có trước hơn một tháng."
+ ],
+ "bai_hoc_bien": [
+  "Người rất cao tuổi biểu hiện không điển hình: ăn kém, mệt, sụt cân, không sốt, đau nhẹ. Không gán cho 'già'; tìm nguyên nhân khi có gan to, thiếu máu, ái toan tăng.",
+  "Hỏi cụ thể rau sống và rau thủy sinh; người bán rau có nguy cơ nghề nghiệp, thường không nghĩ rau của mình có hại.",
+  "Không có siêu âm và không đủ tiền: chọn xét nghiệm đổi được quyết định (ái toan, ELISA, AFP); để men gan, creatinin ngay trước thuốc; ghi rõ lý do hẹn và mốc.",
+  "Không đỡ sau chờ kết quả: kiểm tra theo trình tự (chẩn đoán, thuốc, tuân thủ, phơi nhiễm, biến chứng) trước khi nghĩ thất bại điều trị.",
+  "Trước thuốc sán: hỏi bệnh cấp tính khác, hỏi có lái xe/đạp xe không, kiểm tra chức năng thận, men gan, dặn có người ở cùng ngày uống thuốc.",
+  "Kết cục tốt cần cả thuốc và bỏ thói quen ăn sống rau thủy sinh; hình ảnh sau điều trị là tiêu chuẩn khỏi bệnh."
+ ],
+ "diem_nho": [
+  "Sán lá gan lớn: người ăn sống rau thủy sinh (rau ngổ, rau muống, rau rút, rau cần, cải xoong, ngó sen), gan to, ái toan tăng, ổ giảm âm gan; dễ nhầm áp xe, ung thư gan (QĐ 1203/2022 mục 1, 3, 4.3).",
+  "Xác định: ELISA, trứng trong phân hoặc dịch mật, hình ảnh, ái toan tăng; trứng ít khi thấy ở Việt Nam (mục 3.1, 4.2).",
+  "Triclabendazol 250 mg, 20 mg/kg/ngày chia 2 lần cách 6–8 giờ sau ăn no; chống chỉ định: thai, cho con bú, mẫn cảm, vận hành máy móc, tàu xe, bệnh cấp tính khác, giai đoạn cấp của bệnh gan thận tim mạch (mục 5.2).",
+  "Theo dõi 7 ngày sau thuốc; tái khám 1 tháng, rồi 3, 6, 12 tháng; khỏi bệnh khi hết triệu chứng và tổn thương gan trên hình ảnh trở về bình thường (mục 5.4, 6).",
+  "Phòng bệnh: không ăn sống rau mọc dưới nước, không uống nước lã (mục 7).",
+  "Ung thư gan: AFP bình thường chưa loại trừ (EASL 2025); chẩn đoán xác định cần hình ảnh điển hình trên CT/MRI + AFP (QĐ 3129/2020 mục 4.5)."
+ ],
+ "nguon": [
+  "BYT QĐ 1203/QĐ-BYT 2022 – Hướng dẫn chẩn đoán, điều trị và phòng bệnh sán lá gan lớn – TL-0166 – mục 1, 2.1–2.3, 3.1–3.2, 4.1–4.3, 5.1–5.4.2, 6, 7",
+  "BYT QĐ 1172/QĐ-BYT 2022 – Sán lá gan nhỏ – TL-0167 – mục 4.1, 5.2 (phân biệt, praziquantel)",
+  "BYT QĐ 3129/QĐ-BYT 2020 – Ung thư biểu mô tế bào gan – TL-0169 – mục 3.1, 4.3.1, 4.5",
+  "EASL Clinical Practice Guidelines HCC 2025 – TL-0198 – mục AFP and combined strategies (độ nhạy AFP đơn độc với HCC sớm 49,1%)",
+  "BYT QĐ 708/QĐ-BYT 2015 – Hướng dẫn sử dụng kháng sinh – TL-0015 – Áp xe gan do vi khuẩn (mục 1, 3, 4)",
+  "BYT QĐ 361/QĐ-BYT 2014 – Bệnh cơ xương khớp – TL-0286 – Phụ lục thuốc giảm đau mục 3.1; Phụ lục NSAID mục 3.3",
+  "EPOS 2020 – TL-0087 – thuốc co mạch mũi: sơ đồ tự chăm sóc/nhà thuốc (dưới 10 ngày); bảng điều trị viêm mũi xoang mạn, dòng Decongestant",
+  "Hướng dẫn quốc tế mày đay 2026 – TL-0405 – kháng H1 thế hệ 2 bậc 1; BYT TT 51/2017/TT-BYT – TL-0014 – Phụ lục IV mục II.2 (loratadin 10 mg/ngày)",
+  "Không có trong tài liệu đã tải: cho triclabendazol khi chỉ nghi ngờ chưa có ELISA; điều chỉnh liều theo tuổi, độ lọc cầu thận ở người ≥ 75 tuổi; ngưỡng chống chỉ định gan, thận cụ thể; tên, liều thuốc lợi mật, nhuận tràng; thời gian trả ELISA, giá thuốc; phản ứng chéo ELISA Fasciola với sán lá gan nhỏ; mức ái toan do viêm mũi; cách cai thuốc nhỏ mũi co mạch; thời hạn nhắc lại siêu âm khi chưa có siêu âm ban đầu; khẩu phần nâng thể trạng; lịch khám người cùng phơi nhiễm không triệu chứng."
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-11-29: viết mới. Đã đọc TL-0166 toàn văn; TL-0167 mục 4.1, 5.2; TL-0169 mục 3, 4.3, 4.5; TL-0198 đoạn AFP and combined strategies; TL-0015 Áp xe gan do vi khuẩn; TL-0286 Phụ lục thuốc giảm đau, NSAID; TL-0087 đoạn thuốc co mạch mũi; TL-0405 đoạn kháng H1; TL-0014 Phụ lục IV.",
+  "Sổ cái: ≥ 75 tuổi (applicability note ở phan_tich_chan_doan lượt 2); không điển hình; không đỡ ở lượt 2 (chạy trình tự chẩn đoán, thuốc, tuân thủ, phơi nhiễm, biến chứng); không đủ tiền (500.000 đồng lượt 1 → công thức máu, ELISA, AFP; 250.000 đồng lượt 2 → creatinin, men gan); không có siêu âm (khoa_cls sieu_am, CLS e có thay_the); thuốc nhỏ mũi kéo dài; lý do thật tái khám theo hẹn; chuyến xe 6 giờ chỉ là nhiễu.",
+  "Chọn sán lá gan lớn (Fasciola) vì nguồn nhiễm là rau thủy sinh ở người bán rau; sán lá gan nhỏ nằm trong chẩn đoán phân biệt (không ăn cá sống).",
+  "Kết quả ELISA trả sau khoảng một tuần (độ trễ là lựa chọn của ca, giống TH-1329); lượt 2 đưa kết quả qua su_that phieu_elisa và cls v n.",
+  "Mâu thuẫn: không có mâu thuẫn mới. Áp dụng các mục cũ: paracetamol với men gan/cao tuổi (TH-0295, TH-1329); liều triclabendazol 'liều duy nhất ... chia 2 lần' hiểu là một đợt trong một ngày (TH-1329); theo dõi 7 ngày ngoại trú (TH-1330).",
+  "Thiếu tài liệu: không có trong tài liệu đã tải mọi mục liệt kê ở cuối nguon. Không dùng ảnh da: kham.da k:0; sẩn ngứa nằm ở su_that san_ngua."
+ ]
+}
