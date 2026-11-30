@@ -1,0 +1,795 @@
+{
+ "ma_ca": "TH-1313",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết mới 2026-11-30",
+ "benh": "TH_nhiem_giun_moc_thieu_mau_thieu_sat",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Nhiễm giun sán đường ruột",
+  "chan_doan_phai_loai_tru": [
+   "IBS",
+   "Thiếu máu thiếu sắt"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Nặng hơn",
+  "nhieu_benh_nhan": "Từng khám 3 nơi không khỏi",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Lao công (công nhân vệ sinh môi trường: quét đường, nạo vét cống rãnh)",
+  "yeu_to_khoi_phat": "Sau buổi lao động ngoài trời nắng",
+  "thuoc_dang_dung": "Thuốc dạ dày tự mua",
+  "ly_do_that_su_den_kham": "Đọc thông tin trên mạng, lo lắng"
+ },
+ "benh_nhan": {
+  "ten": "Trần Thị Hạnh",
+  "tuoi": 31,
+  "gioi": "Nữ",
+  "nghe": "Lao công (công nhân vệ sinh môi trường, quét đường và nạo vét cống rãnh)",
+  "can_nang": 48,
+  "chieu_cao": 156,
+  "xung_ho": "Bác sĩ gọi chị là 'chị'. Chị tự xưng 'em', gọi bác sĩ là 'bác sĩ'; gọi chồng là 'nhà em'.",
+  "tinh_cach": "Nói nhanh, hơi gắt khi mệt, hay lấy điện thoại ra đọc bài trên mạng. Mất niềm tin sau ba nơi khám: câu đầu tiên thường là 'đi mấy chỗ rồi cũng thuốc dạ dày thôi'. Trả lời cụt khi bị hỏi lại điều đã bị hỏi nhiều lần, mềm lại khi bác sĩ nghe kể hết và hỏi điều chưa ai hỏi.",
+  "kieu_nhieu": "Từng khám 3 nơi không khỏi (trạm y tế phường, phòng khám tư, bệnh viện huyện), chưa nơi nào hỏi chị đi chân gì khi làm hay thử phân. Chị mệt mỏi, nghi ngờ, kể gộp 'ai cũng bảo dạ dày'; chỉ kể chi tiết từng nơi khi bác sĩ hỏi 'ở đó người ta đã làm gì'. Bị hỏi lại điều cũ mà không ai nhắc tới kết quả đã có, chị đáp cộc lốc.",
+  "nguoi_nha": "Chồng, anh Tuấn, 34 tuổi, thợ hồ. Không đi cùng lượt 1. Lượt 2 anh nghỉ làm đưa chị đến vì chị suýt ngã khi quét đường; anh lo, nói thẳng. Anh biết chị uống trà xanh sau bữa cơm và hay quên thuốc.",
+  "ten_nguoi_nha": "Anh Tuấn (chồng)",
+  "ngoai_hinh": {
+   "da": "#c99a74",
+   "toc": "#2b2420",
+   "kieuToc": "buoc",
+   "ao": "#e07b1a",
+   "aoKieu": "dong_phuc",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#bf8f68",
+    "toc": "#1c1512",
+    "kieuToc": "ngan",
+    "ao": "#5b6b7a",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Mệt, hoa mắt, đau bụng trên 10 tuần, khám ba nơi chưa khỏi, đọc mạng thấy lo",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám không có máy siêu âm (nên cũng không có CT và nội soi tiêu hóa tại chỗ). Xét nghiệm máu, soi phân, X-quang làm được tại phòng khám; siêu âm và nội soi làm ở bệnh viện huyện cách 18 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Trần Thị Hạnh, 31 tuổi, lao công, đến vì mệt, hoa mắt và đau âm ỉ vùng bụng trên khoảng 10 tuần, đã khám ba nơi chưa khỏi. Sinh hiệu: HA 104/66 mmHg, mạch 88 l/p, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện cho chị Hạnh vì Hb 92 g/L là quá tay: chị tỉnh, mạch 88, HA 104/66, không chảy máu cấp, thiếu máu mức vừa (WHO 2024 Bảng 3) và sắt uống là điều trị đầu tay (BSG IDA 2021 KC 18); truyền máu hiếm khi cần, chỉ dành cho thiếu máu nặng có triệu chứng hoặc rối loạn tuần hoàn (BSG IDA 2021, mục Treatment). Chị mất ngày công và lương, nỗi sợ ung thư càng nặng khi bị giữ lại viện, và vẫn chưa ai hỏi tới đôi chân, công việc của chị.",
+    "chuyen_tuyen": "Chuyển chị Hạnh lên bệnh viện huyện nội soi dạ dày – đại tràng trước, chờ kết quả mới điều trị là quá tay: đã có nguyên nhân giải thích được trong tầm tay phòng khám, BSG khuyến cáo không hoãn điều trị sắt khi chờ thăm dò (KC 17) và ở phụ nữ trẻ chỉ thăm dò thêm khi có dấu hiệu lo ngại (KC 25). Chị phải xin nghỉ nhiều buổi, chuẩn bị ruột, tốn tiền, trong khi thiếu máu nặng thêm mỗi ngày và bệnh vẫn chưa được điều trị."
+   },
+   "loi_mo": "Chào bác sĩ. Em mệt, hay hoa mắt, bụng trên đau âm ỉ mười tuần nay. Em đi ba chỗ rồi, chỗ nào cũng cho thuốc dạ dày, uống mãi không hết.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "104/66",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mệt, hoa mắt, đau âm ỉ bụng trên khoảng 10 tuần. Đã khám ba nơi, uống thuốc mà không hết. Em sợ mình bị bệnh gì nặng.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Đầu tiên là một buổi quét đường dưới nắng trưa, em choáng, buồn nôn, tưởng cảm nắng. Nghỉ vài hôm vẫn không lại sức: mệt rũ, hoa mắt khi đứng dậy, hồi hộp khi leo cầu thang, ăn kém ngon.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát và diễn biến"
+    },
+    {
+     "id": "dau_bung",
+     "noi_dung": "Đau âm ỉ vùng thượng vị và quanh rốn, không lan, không rõ liên quan bữa ăn; có lúc cồn cào, buồn nôn buổi sáng. Không đau dữ dội, không nôn nhiều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm đau bụng"
+    },
+    {
+     "id": "phan",
+     "noi_dung": "Đi cầu mỗi ngày 1–2 lần, lúc nhão lúc bình thường, mấy lần gần đây phân nâu sẫm. Không máu tươi, không đen bóng như bã cà phê. Chưa từng thấy giun trong phân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tính chất phân"
+    },
+    {
+     "id": "ba_noi",
+     "noi_dung": "Trạm y tế phường: viêm dạ dày, cho thuốc dạ dày. Phòng khám tư: thiếu máu, thiếu chất, cho vitamin và viên sắt, em uống một tuần thì buồn nôn nên bỏ. Bệnh viện huyện: lấy máu (huyết sắc tố 98 g/L, 'thiếu máu nhẹ, ăn thêm thịt'), điện tim bình thường, kết luận ruột kích thích do stress, cho thuốc giảm co thắt. Không chỗ nào thử phân, không ai hỏi em làm nghề gì, đi chân gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ba nơi đã khám: kết quả cũ, tránh lặp lại; thiếu soi phân"
+    },
+    {
+     "id": "kinh_thai",
+     "noi_dung": "Kinh đều 28–30 ngày, ra 4–5 ngày, mỗi ngày thay 3–4 băng, không cục máu lớn; kỳ cuối cách đây 12 ngày. Một con 4 tuổi, đã cai sữa. Dùng bao cao su, chưa bao giờ trễ kinh gần đây.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kinh nguyệt, thai (nguyên nhân thiếu máu; chống chỉ định thuốc giun)"
+    },
+    {
+     "id": "dat_chan",
+     "noi_dung": "Em làm lao công: sáng quét đường, chiều hay nạo vét cống rãnh. Mùa mưa phải lội nước cống, em đi dép cao su hở, có hôm đứt dép em đi chân không cho xong.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi cụ thể công việc hằng ngày, đi giày dép gì, có lội nước cống hay giẫm đất không, có đi chân trần không.",
+     "k": 1,
+     "y": "Phơi nhiễm đất, nước cống, đi chân trần"
+    },
+    {
+     "id": "ngua_chan",
+     "noi_dung": "Khoảng 4 tháng trước, sau đợt mưa nạo cống, hai kẽ ngón chân em ngứa dữ, nổi mụn nước đỏ, ba bốn tuần mới hết. Em tưởng nước cống ăn chân.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi về da chân, kẽ chân, ngứa, mụn nước, hoặc việc từng bị gì sau khi lội nước cống.",
+     "k": 1,
+     "y": "Ngứa kẽ chân (ấu trùng xuyên da)"
+    },
+    {
+     "id": "thuoc_da_day",
+     "noi_dung": "Ngoài thuốc bác sĩ cho, em tự mua ở hiệu thuốc gói thuốc dạ dày dạng gel (loại kháng acid) uống 2–3 gói mỗi ngày khi cồn cào, kèm viên omeprazol 20 mg mua lẻ vài tuần nay. Đỡ chốc lát rồi lại đau.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'đang uống thuốc gì' thì chỉ kể thuốc bệnh viện kê. Chỉ kể khi bác sĩ hỏi có tự mua thuốc ở hiệu không, thuốc dạ dày nào, uống lúc nào.",
+     "k": 1,
+     "y": "Thuốc dạ dày tự mua (kháng acid, PPI)"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Cơm với rau, canh, trứng; thịt cá ít. Uống trà xanh ngay sau bữa cơm, mỗi bữa một ly lớn. Không ăn rau sống nhiều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chế độ ăn sắt, trà"
+    },
+    {
+     "id": "bao_dong_am",
+     "noi_dung": "Không nôn máu, không đi cầu ra máu tươi, không sốt, không nuốt nghẹn, không khó thở khi nghỉ. Sụt khoảng 1 kg trong 10 tuần. Không bệnh nền, không hen, không dị ứng thuốc; chưa từng tẩy giun.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc dấu báo động"
+    },
+    {
+     "id": "lo_lang",
+     "noi_dung": "Em đọc trên mạng thấy 'đau bụng, xanh xao, đi cầu thất thường là ung thư đại tràng'. Một chị cùng công ty vừa mất vì ung thư đại tràng, ban đầu cũng bị 'dạ dày'. Em mất ngủ mấy đêm, chưa dám nói với chồng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chị lo nhất điều gì, đã đọc gì trên mạng, hoặc vì sao chị nghĩ bệnh nặng.",
+     "k": 1,
+     "y": "Động cơ thật: sợ ung thư sau khi đọc mạng"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, hơi mệt, da xanh. Niêm mạc mắt và môi nhợt, lòng bàn tay nhạt, móng tay khô, dễ gãy. Không vàng da, không phù chân, không hạch cổ. Cân nặng 48 kg, cao 156 cm (BMI 19,7).",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn đau nhẹ vùng thượng vị và quanh rốn, không phản ứng thành bụng, không sờ thấy khối. Gan, lách không to.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 106/66 mmHg, mạch 84 l/p; đứng 1 phút 100/64 mmHg, mạch 98 l/p, choáng thoáng qua rồi hết.",
+     "k": 0
+    },
+    "da": {
+     "a": "Da khô nhợt. Kẽ ngón chân hai bàn có vài chấm thâm cũ, không mụn nước, không ban, không đường ngoằn ngoèo dưới da.",
+     "k": 0,
+     "hien": "Da khô nhợt; vài chấm thâm nhỏ ở kẽ ngón chân hai bàn."
+    },
+    "truc_trang": {
+     "a": "Cơ thắt bình thường, không trĩ, không khối. Phân nâu sẫm dính găng, không máu tươi, không hắc ín.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 88 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 88 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "ab": 1,
+     "r": "Hb 92 g/L · MCV 70 fL · MCH 22 pg · BC 8,4 G/L (bạch cầu ái toan 11% = 0,92 G/L) · TC 412 G/L",
+     "n": "Nữ 15–65 tuổi không thai: Hb < 120 g/L là thiếu máu, 80–109 là mức vừa (WHO 2024 Bảng 2, 3). Hồng cầu nhỏ nhược sắc gợi ý thiếu sắt (QĐ 1832/2022, Thiếu máu thiếu sắt mục 3.2). Ái toan tăng và Hb giảm gặp trong nhiễm giun móc (QĐ 3312/2015, Nhiễm ký sinh trùng đường ruột mục 3.1c).",
+     "bang": {
+      "wbc": 8.4,
+      "neu_pct": 56.0,
+      "neu": 4.7,
+      "lym_pct": 27.0,
+      "lym": 2.27,
+      "mono_pct": 5.5,
+      "mono": 0.46,
+      "eos_pct": 11.0,
+      "eos": 0.92,
+      "baso_pct": 0.5,
+      "baso": 0.04,
+      "rbc": 4.14,
+      "hgb": 92,
+      "hct": 0.29,
+      "mcv": 70.0,
+      "mch": 22.2,
+      "mchc": 317,
+      "rdw": 17.4,
+      "plt": 412
+     }
+    },
+    "soi_phan": {
+     "v": "e",
+     "ab": 1,
+     "r": "Soi tươi, tập trung: thấy trứng giun móc/mỏ, có hồng cầu. Không thấy ấu trùng giun, không trứng giun đũa hay giun tóc, không kén Giardia hay amip.",
+     "n": "Chẩn đoán dựa vào dịch tễ, lâm sàng và soi phân thấy trứng giun móc, có thể thấy hồng cầu (QĐ 3312/2015 mục 3.1c); tìm trứng giun móc trong phân là xét nghiệm tìm nguyên nhân thiếu máu thiếu sắt (QĐ 1832/2022, Thiếu máu thiếu sắt mục 3.2). Không có ấu trùng: không hướng tới giun lươn (QĐ 1384/2022 mục 4.2, 4.3). Số trứng, cường độ nhiễm, phân biệt loài: không có trong tài liệu đã tải."
+    },
+    "ferritin_sat": {
+     "v": "u",
+     "r": "Ferritin 6 µg/L · sắt huyết thanh 4 µmol/L · độ bão hòa transferrin 6%",
+     "n": "Ferritin là chỉ dấu hữu ích nhất của thiếu sắt (BSG IDA 2021 KC 4); dưới 15 µg/L đặc hiệu cao, điểm cắt 45 µg/L (mục Definitions); QĐ 1832/2022 (Thiếu máu thiếu sắt mục 4.1) dùng ferritin < 30 ng/mL và/hoặc bão hòa transferrin < 30%. Ferritin 6 thấp hơn mọi ngưỡng nên không phụ thuộc nguồn."
+    },
+    "test_thai": {
+     "v": "e",
+     "r": "Que thử thai nước tiểu: âm tính.",
+     "n": "Phụ nữ tuổi sinh đẻ trước khi cho thuốc giun: albendazol, mebendazol chống chỉ định ở phụ nữ có thai 3 tháng đầu (QĐ 6437/2018 mục II.1b). Kỳ kinh cuối 12 ngày trước nên âm tính là hợp lý."
+    },
+    "celiac": {
+     "v": "u",
+     "r": "Anti-tTG IgA âm tính",
+     "n": "Bệnh celiac gặp 3–5% người thiếu máu thiếu sắt, nên tầm soát huyết thanh thường quy; ở phụ nữ trẻ chỉ thăm dò thêm khi còn dấu hiệu lo ngại sau tầm soát celiac (BSG IDA 2021 KC 7, 8, 25)."
+    },
+    "dien_di_hb": {
+     "n": "Không cần: ferritin 6 µg/L cho thấy thiếu sắt thật; thalassemia thường ferritin tăng (QĐ 1832/2022, Thiếu máu thiếu sắt mục 4.3a)."
+    },
+    "fit": {
+     "n": "Không cần: chưa đủ cơ sở dùng FIT để phân tầng nguy cơ ở người thiếu máu thiếu sắt (BSG IDA 2021 KC 10)."
+    },
+    "ecg": {
+     "n": "Điện tim bình thường làm ở bệnh viện huyện cách đây vài tuần; không có triệu chứng tim mới nên không cần làm lại."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nhiễm giun móc/mỏ đường ruột gây mất máu mạn: thiếu máu thiếu sắt hồng cầu nhỏ nhược sắc mức vừa (Hb 92 g/L, ferritin 6 µg/L), kèm ái toan tăng; người lao công tiếp xúc đất, nước cống, đi chân trần; ăn ít sắt, uống trà và thuốc dạ dày làm giảm hấp thu sắt",
+     "ok": 1,
+     "n": "Dịch tễ, ngứa kẽ chân trước đó, đau thượng vị, mệt, xanh xao; soi phân thấy trứng giun móc; Hb thấp, ái toan tăng (QĐ 3312/2015 mục 3.1c; QĐ 6437/2018 mục I)."
+    },
+    {
+     "t": "Hội chứng ruột kích thích (IBS)",
+     "n": "Triệu chứng mới 10 tuần, chưa đủ 3 tháng đau mỗi tuần và khởi phát ≥ 6 tháng (BSG IBS 2021 Bảng 1, Rome IV). BSG chỉ chẩn đoán IBS khi không có dấu báo động và xét nghiệm đơn giản bình thường: ở đây Hb 92 g/L, ái toan tăng, phân có trứng giun."
+    },
+    {
+     "t": "Thiếu máu thiếu sắt đơn thuần do kinh nguyệt hoặc ăn thiếu sắt",
+     "n": "Thiếu sắt có thật; kinh nguyệt, ăn uống góp phần ở phụ nữ trẻ (BSG IDA 2021 KC 24) nhưng kinh của chị bình thường. Giun móc là nguyên nhân mất máu tiêu hóa (BSG IDA 2021 Bảng 1); phải điều trị nguyên nhân triệt để (QĐ 1832/2022, Thiếu máu thiếu sắt mục 5.3)."
+    },
+    {
+     "t": "Viêm dạ dày – bệnh dạ dày",
+     "n": "Hai tháng thuốc dạ dày không đỡ, có thiếu máu hồng cầu nhỏ; đau bụng, khó tiêu là biểu hiện thường gặp của nhiễm giun (QĐ 6437/2018 mục I)."
+    },
+    {
+     "t": "Giun lươn (Strongyloides stercoralis)",
+     "n": "Giống về đau thượng vị, ngứa nơi xâm nhập (QĐ 1384/2022 mục 2.1) nhưng cần ấu trùng trong phân hoặc ELISA (mục 4.2); ở đây chỉ có trứng giun móc, không dùng corticoid (mục 2.2)."
+    },
+    {
+     "t": "Cảm nắng, say nóng kéo dài",
+     "n": "Kéo dài 10 tuần, không sốt, thiếu máu hồng cầu nhỏ thật: không giải thích bằng cảm nắng (lập luận; tài liệu đã tải không bàn cảm nắng)."
+    },
+    {
+     "t": "Thalassemia, celiac, bệnh lý ruột thực thể hoặc ung thư tiêu hóa",
+     "n": "Ferritin 6 µg/L không hợp thalassemia (QĐ 1832/2022, Thiếu máu thiếu sắt mục 4.3a); anti-tTG âm tính; không chảy máu trực tràng. Ở phụ nữ trẻ bệnh lý tiêu hóa thực thể ít gặp, chỉ thăm dò thêm khi có dấu hiệu lo ngại (BSG IDA 2021 KC 25)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Albendazol 400 mg uống một liều duy nhất, sau ăn, nhai thuốc với nước",
+     "v": "c",
+     "n": "Người từ 24 tháng trở lên: albendazol 400 mg liều duy nhất, uống sau ăn, nên nhai (QĐ 6437/2018 mục III.1, III.2); QĐ 3312/2015 mục 3.1c cho giun móc albendazol 200 mg × 2 viên một lần. Liều đơn giảm trứng giun móc khoảng 89,8% (WHO 2017, mục Efficacy of deworming medicines). Hướng dẫn riêng của BYT cho người lớn khám cá thể: không có trong tài liệu đã tải (QĐ 6437 là hướng dẫn cộng đồng)."
+    },
+    {
+     "t": "Hỏi chống chỉ định trước khi cho thuốc giun: que thử thai, đang cho con bú, sốt, bệnh cấp tính, bệnh mạn (suy gan, thận, tim, hen), dị ứng thuốc",
+     "v": "c",
+     "n": "Chống chỉ định: sốt > 38,5 °C hoặc bệnh cấp tính; suy thận, suy tim, suy gan, hen phế quản; dị ứng thuốc; phụ nữ có thai 3 tháng đầu, đang cho con bú (QĐ 6437/2018 mục II.1b). Chị Hạnh không có điều nào, que thử thai âm tính."
+    },
+    {
+     "t": "Bắt đầu sắt uống ngay hôm nay: sắt (II) sulfat 200 mg (65 mg sắt) 1 viên/ngày hoặc liều 100–200 mg sắt/ngày (2–4 viên 50 mg) hoặc 2 mg sắt/kg/ngày",
+     "v": "c",
+     "n": "Không hoãn sắt khi chờ thăm dò (BSG IDA 2021 KC 17); điều trị đầu tay 1 viên/ngày sắt sulfat, fumarat hoặc gluconat, không dung nạp thì cách ngày (KC 18; Bảng 3). QĐ 1832/2022: 100–200 mg sắt/ngày (Thiếu máu mục 4.2.1a) hoặc 2 mg sắt/kg/ngày (Thiếu máu thiếu sắt mục 5.2a). Liều hai nguồn khác nhau; 1 viên/ngày của BSG ít tác dụng phụ tiêu hóa hơn, hợp chị Hạnh (từng bỏ thuốc vì buồn nôn)."
+    },
+    {
+     "t": "Ngưng thuốc dạ dày tự mua (kháng acid dạng gel, omeprazol); uống sắt cách xa trà, cà phê, sữa; không uống trà ngay sau bữa ăn",
+     "v": "c",
+     "n": "Thuốc kháng acid, ức chế bơm proton, trà, cà phê, canxi làm giảm hấp thu sắt (BSG IDA 2021 Bảng 1: nhóm giảm toan và nhóm chelat sắt). Không nên uống trà, cà phê ngay sau ăn (QĐ 1832/2022, Thiếu máu thiếu sắt mục 7). Đau thượng vị do giun sẽ đỡ khi tẩy giun."
+    },
+    {
+     "t": "Giải thích kết quả và trả lời nỗi lo ung thư: có nguyên nhân rõ (giun móc hút máu), chữa được; nêu rõ vì sao ba nơi trước chưa tìm ra (chưa ai thử phân)",
+     "v": "c",
+     "n": "Động cơ thật là sợ ung thư sau khi đọc mạng. Giun móc hút máu (WHO 2017, mục Hookworm); ở phụ nữ trẻ bệnh lý tiêu hóa thực thể ít gặp (BSG IDA 2021 KC 25). Không đổ lỗi cho nơi khám trước."
+    },
+    {
+     "t": "Dặn phòng tái nhiễm: đi giày hoặc ủng kín khi làm đất, nước cống; rửa tay xà phòng sau tiếp xúc đất; không đi chân trần, không ngồi lê đất",
+     "v": "c",
+     "n": "Luôn đi giày dép, rửa tay xà phòng sau tiếp xúc đất, nhà tiêu hợp vệ sinh (QĐ 6437/2018 mục VI.1, VI.2). Ấu trùng giun móc xâm nhập qua da (QĐ 6437/2018 mục I)."
+    },
+    {
+     "t": "Hẹn tái khám 2 tuần: công thức máu xem Hb có tăng; dặn dấu hiệu quay lại sớm (choáng, ngất, tim đập nhanh, khó thở, phân đen hắc ín, nôn máu); theo dõi 48 giờ sau uống thuốc giun",
+     "v": "c",
+     "n": "Hb tăng ≥ 10 g/L trong 2 tuần là đáp ứng tốt (BSG IDA 2021 KC 5); QĐ 1832/2022 (Thiếu máu mục 4.2.1a) kiểm tra công thức máu 1–2 tuần/lần tới khi Hb đạt 100 g/L. Theo dõi tác dụng phụ 48 giờ (QĐ 6437/2018 mục IV.2.3). Mốc soi phân sau tẩy giun: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Mebendazol 500 mg liều duy nhất thay albendazol; hoặc phác đồ 3 ngày (mebendazol 100 mg × 2 lần/ngày, pyrantel pamoat 11 mg/kg/ngày)",
+     "v": "a",
+     "n": "Mebendazol cùng nguồn (QĐ 6437/2018 mục III.1; QĐ 3312/2015 mục 3.1c) nhưng liều đơn giảm trứng giun móc chỉ 68,2% so với 89,8% của albendazol (WHO 2017, mục Efficacy of deworming medicines). Phác đồ 3 ngày chỉ có cho trẻ em (QĐ 3312/2015 mục 3.1c); liều người lớn không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Thêm vitamin C hoặc nước cam khi uống sắt",
+     "v": "a",
+     "n": "QĐ 1832/2022 (Thiếu máu thiếu sắt mục 5.2a) nên bổ sung; BSG IDA 2021 (mục Oral IRT) không khuyến cáo vì không tăng đáp ứng. Hai nguồn khác nhau: làm hay không đều chấp nhận."
+    },
+    {
+     "t": "Cho thuốc điều trị IBS (giảm co thắt) và tiếp tục thuốc dạ dày, hẹn lại một tháng",
+     "v": "w",
+     "n": "Chưa đủ tiêu chuẩn IBS, có thiếu máu và trứng giun (BSG IBS 2021 Bảng 1); bỏ sót nguyên nhân và để mất máu tiếp (QĐ 1832/2022, Thiếu máu thiếu sắt mục 5.3)."
+    },
+    {
+     "t": "Chỉ cho vitamin, thuốc bổ máu rồi dặn ăn thêm thịt, không tẩy giun",
+     "v": "w",
+     "n": "Sắt không chữa nguyên nhân: giun móc còn hút máu; phải điều trị nguyên nhân thiếu sắt (QĐ 1832/2022, Thiếu máu thiếu sắt mục 5.3; Thiếu máu mục 4.2.1a: tìm và điều trị giun móc)."
+    },
+    {
+     "t": "Truyền khối hồng cầu hoặc sắt tĩnh mạch ngay hôm nay",
+     "v": "w",
+     "n": "Hb 92 g/L mức vừa, huyết động ổn. Sắt tĩnh mạch cho thiếu máu thiếu sắt nặng, rất nặng, không hấp thu sắt uống (QĐ 1832/2022, Thiếu máu thiếu sắt mục 5.1); truyền máu chỉ cho thiếu máu nặng có triệu chứng hoặc rối loạn tuần hoàn (BSG IDA 2021 KC 19)."
+    },
+    {
+     "t": "Chuyển tuyến nội soi dạ dày – đại tràng trước, đợi kết quả mới điều trị",
+     "v": "w",
+     "n": "Không hoãn sắt khi chờ thăm dò (BSG IDA 2021 KC 17); phụ nữ trẻ chỉ thăm dò thêm khi có dấu hiệu lo ngại (KC 25); đã có nguyên nhân soi phân. Nội soi vẫn đặt ra nếu thiếu máu kéo dài sau điều trị đúng."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nhiễm giun móc/mỏ đường ruột (soi phân thấy trứng, có hồng cầu), ở người lao công tiếp xúc đất, nước cống",
+     "Thiếu máu thiếu sắt hồng cầu nhỏ nhược sắc mức vừa (Hb 92 g/L, ferritin 6 µg/L) do mất máu mạn đường tiêu hóa, cộng thêm ăn ít sắt, uống trà và thuốc dạ dày làm giảm hấp thu sắt",
+     "Chưa đủ tiêu chuẩn IBS; chưa có dấu hiệu bệnh lý tiêu hóa thực thể khác",
+     "Nỗi lo ung thư sau khi đọc mạng và mất niềm tin sau ba nơi khám"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi bệnh: khởi phát; ba nơi đã làm gì; thuốc tự mua; kinh nguyệt, thai; phân, dấu báo động; nghề, giày dép, nước cống; ngứa kẽ chân; ăn uống, trà; chị lo nhất điều gì. Khám: da niêm, bụng, huyết áp tư thế. Cận lâm sàng: công thức máu, soi phân, thử thai, ferritin; siêu âm không có và không cần.",
+     "Vì sao giun móc: ấu trùng xuyên da (QĐ 6437/2018 mục I), ở người làm đất, đi chân đất; ngứa, mụn nước nơi xâm nhập; mệt, xanh xao, đau bụng. Soi phân thấy trứng, có hồng cầu; Hb giảm, ái toan tăng (QĐ 3312/2015 mục 3.1c). Giun móc hút máu, nằm trong năm nguyên nhân thiếu máu hàng đầu (WHO 2017, mục Hookworm; BSG IDA 2021 Bảng 1).",
+     "Thiếu máu mức vừa: nữ không thai < 120 g/L, 80–109 là mức vừa (WHO 2024 Bảng 2, 3). Ferritin 6 µg/L thấp hơn ngưỡng 15 µg/L (BSG IDA 2021 mục Definitions) và 30 ng/mL (QĐ 1832/2022, Thiếu máu thiếu sắt mục 4.1).",
+     "Không dừng ở 'thiếu máu do kinh nguyệt, ăn thiếu': kinh bình thường (BSG IDA 2021 KC 24); trà, kháng acid chỉ giảm hấp thu (Bảng 1); phải điều trị nguyên nhân triệt để (QĐ 1832/2022, Thiếu máu thiếu sắt mục 5.3).",
+     "Loại IBS: Rome IV cần khởi phát ≥ 6 tháng (BSG IBS 2021 Bảng 1), chị mới 10 tuần và có thiếu máu, trứng giun. Giun lươn cần ấu trùng hoặc ELISA (QĐ 1384/2022 mục 4.2). Bệnh lý tiêu hóa thực thể ít gặp ở phụ nữ trẻ, anti-tTG âm tính (BSG IDA 2021 KC 7, 8, 25).",
+     "Động cơ thật: sợ ung thư đại tràng vì bài trên mạng và một đồng nghiệp vừa mất. Nói được 'có nguyên nhân rõ, chữa được' bằng kết quả là chìa khóa lấy lại niềm tin."
+    ],
+    "phan_tich_xu_tri": [
+     "Albendazol 400 mg liều duy nhất, sau ăn, nhai (QĐ 6437/2018 mục III.1, III.2); liều đơn giảm trứng giun móc 89,8% (albendazol), 68,2% (mebendazol) nên phải kiểm tra lại (WHO 2017, mục Efficacy of deworming medicines). Hướng dẫn riêng cho người lớn khám cá thể: không có trong tài liệu đã tải.",
+     "Hỏi chống chỉ định, nhất là thai 3 tháng đầu, cho con bú (QĐ 6437/2018 mục II.1b): thử thai âm tính.",
+     "Sắt uống không hoãn (BSG IDA 2021 KC 17): 1 viên sắt sulfat 200 mg (65 mg sắt)/ngày (KC 18, Bảng 3) hoặc 100–200 mg sắt/ngày (QĐ 1832/2022 Thiếu máu mục 4.2.1a) hoặc 2 mg/kg/ngày (Thiếu máu thiếu sắt mục 5.2a, khoảng 96 mg). Chọn 1 viên/ngày vì chị từng bỏ thuốc do buồn nôn. Tiếp tục khoảng 3 tháng sau khi Hb bình thường (BSG KC 20; QĐ 1832/2022 mục 5.1); QĐ 1832 còn nêu 3–6 tháng (mục 4.2.1a), 6–12 tháng (mục 5.2a).",
+     "Ngưng thuốc dạ dày tự mua, trà sau ăn vì giảm hấp thu sắt (BSG IDA 2021 Bảng 1; QĐ 1832/2022 Thiếu máu thiếu sắt mục 7).",
+     "Theo dõi: Hb tăng ≥ 10 g/L sau 2 tuần là đáp ứng, không tăng thì cân nhắc sắt tĩnh mạch (BSG IDA 2021 KC 5, 21); tác dụng phụ 48 giờ (QĐ 6437/2018 mục IV.2.3). Phòng tái nhiễm: ủng kín, rửa tay (mục VI.1, VI.2).",
+     "Sai: điều trị như IBS; chỉ cho thuốc bổ; truyền máu, sắt tĩnh mạch khi chưa có chỉ định (QĐ 1832/2022 mục 5.1); chuyển nội soi trước rồi mới điều trị."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Albendazol",
+      "ham_luong": "400 mg",
+      "lieu": "1 viên (400 mg)",
+      "duong": "Uống",
+      "thoi_diem": "Tối nay, sau bữa ăn; nhai thuốc rồi uống với nước",
+      "so_ngay": "Liều duy nhất",
+      "ghi_chu": "QĐ 6437/2018 mục III.1, III.2; QĐ 3312/2015 mục 3.1c. Chống chỉ định đã loại (mục II.1b); thử thai âm tính. Mebendazol 500 mg (cùng nguồn) hiệu quả trên giun móc thấp hơn (WHO 2017)."
+     },
+     {
+      "thuoc": "Sắt (II) sulfat",
+      "ham_luong": "200 mg (65 mg sắt nguyên tố)",
+      "lieu": "1 viên mỗi ngày (hoặc 100–200 mg sắt/ngày theo QĐ 1832)",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng lúc đói; nếu buồn nôn thì uống trong bữa ăn. Cách xa trà, cà phê, sữa, thuốc dạ dày",
+      "so_ngay": "Đến khi Hb về bình thường rồi thêm khoảng 3 tháng; đánh giá lại Hb sau 2 tuần",
+      "ghi_chu": "BSG IDA 2021 KC 17, 18, 20, Bảng 3; QĐ 1832/2022 Thiếu máu mục 4.2.1a, Thiếu máu thiếu sắt mục 5.1, 5.2a, 7. Không dung nạp: 1 viên cách ngày (BSG KC 18)."
+     },
+     {
+      "thuoc": "Thuốc dạ dày tự mua (gói kháng acid, omeprazol 20 mg)",
+      "ham_luong": "Không rõ",
+      "lieu": "Ngưng",
+      "duong": "Uống",
+      "thoi_diem": "Không dùng nữa",
+      "so_ngay": "Không dùng",
+      "ghi_chu": "Không có chỉ định; làm giảm hấp thu sắt (BSG IDA 2021 Bảng 1). Đau thượng vị do giun sẽ đỡ khi tẩy giun."
+     }
+    ],
+    "dan_do": [
+     "Tối nay uống 1 viên albendazol sau ăn, nhai rồi uống nước, chỉ một lần (QĐ 6437/2018 mục III). Hôm sau có thể đau bụng nhẹ, buồn nôn: nằm nghỉ, uống nước đường (mục V).",
+     "Uống sắt mỗi sáng 1 viên, cách xa trà, cà phê, sữa và thuốc dạ dày; phân sẽ sẫm màu, không phải chảy máu (QĐ 1832/2022, Thiếu máu thiếu sắt mục 5.2a, 7). Ngưng gói thuốc dạ dày và omeprazol.",
+     "Khi làm việc: đi giày hoặc ủng kín, không đi chân trần, không lội nước cống bằng dép hở; rửa tay xà phòng sau khi làm (QĐ 6437/2018 mục VI.1). Xin tổ trưởng ủng.",
+     "Kết quả cho thấy giun móc làm mất máu, chữa được; nếu sau điều trị vẫn thiếu máu thì mới thăm dò thêm (BSG IDA 2021 KC 25).",
+     "Tái khám sau 2 tuần thử lại công thức máu (BSG IDA 2021 KC 5). Đến ngay nếu choáng, ngất, tim đập nhanh, khó thở, phân đen hắc ín, nôn máu; gọi số phòng khám đã ghi. Hỏi trạm y tế về tẩy giun cho chồng, con (QĐ 6437/2018 mục II.1)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 3 tuần",
+   "tiep_don": "Chị Hạnh tái khám sau 3 tuần, chồng đưa đến vì hôm qua chị choáng, suýt ngã khi đang quét đường. Chị nói mệt hơn lần trước. Sinh hiệu: HA 98/60 mmHg, mạch 112 l/p, SpO₂ 98%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Cho chị Hạnh về, tăng sắt uống và hẹn lại 2–4 tuần là bỏ sót thiếu máu nặng có triệu chứng: Hb 78 g/L (< 80, mức nặng theo WHO 2024 Bảng 3), mạch 112, tụt huyết áp khi đứng. Chị đã uống sắt 3 tuần mà Hb không tăng ≥ 10 g/L; BSG cho biết điều này dự báo sắt uống thất bại và sắt tĩnh mạch hiệu quả hơn (BSG IDA 2021 mục Treatment; KC 21). Chị lại đi quét đường dưới nắng, có thể ngất giữa đường, anh Tuấn mất thêm một ngày công và chị mất hẳn lòng tin sau lần khám thứ tư.",
+    "cap_cuu": "Gọi xe cấp cứu 115, đặt đường truyền, truyền dịch rồi chuyển chị Hạnh như chảy máu cấp là quá mức: chị tỉnh, SpO₂ 98%, không nôn máu, không đi cầu phân hắc ín, thiếu máu giảm dần trong 3 tuần. Truyền máu dành cho thiếu máu nặng có triệu chứng hoặc rối loạn tuần hoàn, còn sắt tĩnh mạch cho đáp ứng đáng kể trong khoảng một tuần (BSG IDA 2021, mục Treatment); cần chuyển có kế hoạch trong ngày kèm giấy chuyển rõ (QĐ 1832/2022, Thiếu máu thiếu sắt mục 5.1). Chi phí xe cấp cứu và hàng chờ ở khoa cấp cứu làm gia đình thêm lo, trong khi anh Tuấn có thể đưa chị đi ngay hôm nay."
+   },
+   "loi_mo": "Bác sĩ ơi, em uống thuốc đủ mà càng mệt, hôm qua đang quét đường em tối sầm mặt mũi. Nhà em bắt em đi khám lại, em cũng chán lắm rồi.",
+   "sinh_hieu": {
+    "mach": 112,
+    "ha": "98/60",
+    "nhiet": "36,9",
+    "nhip_tho": 20,
+    "spo2": 98,
+    "canh_bao": [
+     "Mạch nhanh",
+     "Huyết áp thấp"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "khong_do",
+     "noi_dung": "Mệt hơn lần trước, hồi hộp, hoa mắt, leo hai bậc thang đã hụt hơi. Hôm qua đang quét đường em tối sầm, bám được cán chổi, ngồi bệt xuống vệ đường một lúc mới đứng dậy. Ăn kém hơn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Nặng hơn sau 3 tuần điều trị"
+    },
+    {
+     "id": "thuoc_giun",
+     "noi_dung": "Tối hôm khám em uống 1 viên albendazol sau bữa cơm, nhai như dặn. Hôm sau hơi đau bụng, buồn nôn, ngủ dậy hết, vẫn đi làm. Hai ngày sau trong phân có vài con giun nhỏ mảnh màu trắng ngà.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã uống thuốc giun đúng liều"
+    },
+    {
+     "id": "uong_sat",
+     "noi_dung": "Em uống sắt mỗi sáng 1 viên. Nhưng hễ cồn cào là em uống luôn gói thuốc dạ dày ngay sau viên sắt, và sau bữa cơm vẫn uống ly trà xanh vì quen. Cả tuần thứ hai em quên mất 4–5 hôm. Đã bỏ omeprazol theo lời dặn.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có uống thuốc đều không' thì chị trả lời 'đều'. Chỉ kể khi bác sĩ hỏi cụ thể: uống sắt giờ nào, uống với gì, có uống kèm thuốc dạ dày, trà, sữa không, có hôm nào quên không.",
+     "k": 1,
+     "y": "Sắt uống kém hiệu quả: uống kèm kháng acid, trà, quên liều"
+    },
+    {
+     "id": "lam_viec",
+     "noi_dung": "Em đi làm lại ngay hôm sau. Tuần trước nạo cống sau mưa, ủng của công ty chật và nóng nên em đi dép hở, lội nước tới mắt cá. Em chưa dám xin tổ trưởng đổi ủng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi công việc ba tuần qua, đi giày dép gì, có lội nước cống, đất ướt không.",
+     "k": 1,
+     "y": "Nguy cơ tái nhiễm: đi dép hở lội nước cống"
+    },
+    {
+     "id": "phan2",
+     "noi_dung": "Phân vẫn nhão, nâu sẫm, một lần nâu đen hơn. Không máu tươi, không đen hắc ín, không nôn máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc chảy máu tiêu hóa cấp"
+    },
+    {
+     "id": "kinh2",
+     "noi_dung": "Kinh mới hết cách đây 3 ngày, ra 5 ngày, vẫn 3–4 băng mỗi ngày như mọi tháng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kinh nguyệt không nhiều hơn"
+    },
+    {
+     "id": "bao_dong2",
+     "noi_dung": "Không đau ngực, không khó thở khi nghỉ, không sốt, không phù chân, không nôn máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nặng khác"
+    },
+    {
+     "id": "di_chuyen",
+     "noi_dung": "Anh Tuấn nghỉ làm cả ngày hôm nay. Bệnh viện huyện cách 18 km, thuê được taxi; chị không dám ngồi sau xe máy vì hoa mắt. Nghỉ làm thì mất lương nhưng nếu phải đi thì đi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khả năng đi lên tuyến trên hôm nay"
+    },
+    {
+     "id": "chong_hoi",
+     "noi_dung": "Anh Tuấn hỏi thẳng: 'Vợ tôi xanh thế này, có phải truyền máu không bác sĩ?'. Anh nói đi ba nơi mà chưa ai giải thích.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "lo_lang2",
+     "noi_dung": "Từ lần trước em đỡ sợ ung thư vì có giun, nhưng uống thuốc mà càng mệt nên lại lo có bệnh khác.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, mệt, rất xanh. Niêm mạc mắt và môi rất nhợt, lòng bàn tay nhợt, móng tay dẹt, khô, dễ gãy. Không vàng da, không phù. Cân nặng 47 kg.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 100/62 mmHg, mạch 104 l/p; đứng 1 phút 88/56 mmHg, mạch 126 l/p, choáng váng, phải vịn tường.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều nhanh 112 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 112 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Nhịp tim nhanh, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn đau nhẹ vùng thượng vị, không phản ứng thành bụng, không sờ thấy khối, gan lách không to.",
+     "k": 0
+    },
+    "truc_trang": {
+     "a": "Phân nâu sẫm dính găng, không máu tươi, không hắc ín.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, phổi không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "ab": 1,
+     "r": "Hb 78 g/L (lần trước 92) · MCV 68 fL · MCH 21 pg · BC 8,0 G/L (bạch cầu ái toan 10% = 0,80 G/L) · TC 436 G/L",
+     "n": "Hb giảm 14 g/L trong 3 tuần, xuống dưới 80 g/L: mức nặng ở nữ không thai (WHO 2024 Bảng 3). Không tăng ≥ 10 g/L sau 2 tuần sắt uống dự báo sắt uống thất bại (BSG IDA 2021 mục Treatment; KC 5). Hb giảm chứ không tăng nên không phải máu cô đặc do mất nước (lập luận lâm sàng).",
+     "bang": {
+      "wbc": 8.0,
+      "neu_pct": 58.0,
+      "neu": 4.64,
+      "lym_pct": 25.0,
+      "lym": 2.0,
+      "mono_pct": 6.5,
+      "mono": 0.52,
+      "eos_pct": 10.0,
+      "eos": 0.8,
+      "baso_pct": 0.5,
+      "baso": 0.04,
+      "rbc": 3.68,
+      "hgb": 78,
+      "hct": 0.25,
+      "mcv": 68.0,
+      "mch": 21.2,
+      "mchc": 312,
+      "rdw": 18.6,
+      "plt": 436
+     }
+    },
+    "soi_phan": {
+     "v": "e",
+     "ab": 1,
+     "r": "Soi tươi, tập trung: còn trứng giun móc/mỏ, có hồng cầu. Không thấy ấu trùng giun.",
+     "n": "Còn trứng sau 3 tuần: điều trị chưa sạch hoặc tái nhiễm; liều đơn albendazol giảm trứng giun móc khoảng 89,8% chứ không phải 100% (WHO 2017, mục Efficacy of deworming medicines). Mốc soi phân kiểm tra sau điều trị và cách phân biệt thất bại với tái nhiễm: không có trong tài liệu đã tải."
+    },
+    "nhom_mau": {
+     "v": "a",
+     "r": "Nhóm máu O, Rh dương.",
+     "n": "Nhóm máu nằm trong xét nghiệm khi cần truyền máu và chế phẩm (QĐ 1832/2022, Thiếu máu thiếu sắt mục 3.2); làm sẵn giúp tuyến trên, không bắt buộc ở phòng khám."
+    },
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang 112 l/p, không ST–T bất thường, không rối loạn nhịp.",
+     "n": "Hồi hộp, suýt ngất trên nền thiếu máu: điện tim loại rối loạn nhịp. Không có trong tài liệu đã tải một khuyến cáo riêng; đây là lập luận lâm sàng, không bắt buộc."
+    },
+    "ferritin_sat": {
+     "n": "Đã làm lượt 1 (ferritin 6 µg/L); không cần làm lại lúc này."
+    },
+    "celiac": {
+     "n": "Đã làm lượt 1, âm tính."
+    },
+    "test_thai": {
+     "n": "Đã âm tính lượt 1, vừa hành kinh xong 3 ngày; không cần làm lại."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Thiếu máu thiếu sắt nặng hơn, mức nặng (Hb 78 g/L), có triệu chứng (mệt, hồi hộp, suýt ngất, hạ huyết áp tư thế, mạch 112) do nhiễm giun móc/mỏ chưa sạch hoặc tái nhiễm (còn trứng trong phân, đi dép hở lội nước cống), sắt uống không đáp ứng vì uống kèm thuốc dạ dày, trà và quên liều",
+     "ok": 1,
+     "n": "Hb 92 xuống 78 g/L sau 3 tuần; soi phân còn trứng giun móc có hồng cầu; Hb không tăng sau sắt uống (BSG IDA 2021 mục Treatment). Mệt, choáng, ngất ở mức thiếu máu nặng (QĐ 1832/2022, Thiếu máu thiếu sắt mục 3.1)."
+    },
+    {
+     "t": "Chảy máu tiêu hóa cấp (loét, xuất huyết khác)",
+     "n": "Không nôn máu, không phân hắc ín, Hb giảm dần từ từ trong 3 tuần, phân còn sẫm nâu; không phải dấu hiệu chảy máu cấp."
+    },
+    {
+     "t": "Rong kinh làm thiếu máu nặng thêm",
+     "n": "Kinh vẫn 3–4 băng/ngày, 5 ngày như mọi tháng; kinh nguyệt là yếu tố góp phần ở phụ nữ trẻ (BSG IDA 2021 KC 24) nhưng không đủ giải thích Hb giảm 14 g/L."
+    },
+    {
+     "t": "Mất nước, say nắng do lao động ngoài trời",
+     "n": "Hạ huyết áp tư thế và choáng có thể phụ thuộc mất nước, nhưng mất nước làm máu cô đặc, Hb tăng chứ không giảm; hồng cầu nhỏ nhược sắc là thiếu máu thật. Đây là lập luận lâm sàng; tài liệu đã tải không bàn riêng."
+    },
+    {
+     "t": "Bệnh lý tiêu hóa thực thể khác (loét, ung thư, celiac) hoặc thất bại điều trị do bệnh khác",
+     "n": "Phụ nữ trẻ hiếm; celiac âm tính; có nguyên nhân rõ (BSG IDA 2021 KC 25). Nếu thiếu máu dai dẳng hoặc không tương xứng nguyên nhân sau điều trị đúng thì thăm dò thêm (KC 25, KC 13): để tuyến trên quyết."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển bệnh viện huyện (18 km) trong ngày hôm nay để truyền sắt tĩnh mạch và đánh giá có cần truyền khối hồng cầu không: đi taxi, anh Tuấn đi cùng, nằm nghỉ trước khi đi, không tự lái hay ngồi sau xe máy",
+     "v": "c",
+     "n": "Sắt tĩnh mạch khi sắt uống không hiệu quả (BSG IDA 2021 KC 21), chỉ định khi thiếu máu thiếu sắt nặng (QĐ 1832/2022, Thiếu máu thiếu sắt mục 5.1). Truyền máu cho thiếu máu nặng có triệu chứng hoặc rối loạn tuần hoàn, mục tiêu Hb 70–90 g/L (BSG mục Treatment; KC 19); QĐ 1832/2022 (Thiếu máu mục 4.1) duy trì Hb tối thiểu 80 g/L, truyền theo Hb và lâm sàng: ghi cả hai, tuyến trên quyết. Tiêu chuẩn chuyển tuyến riêng cho thiếu máu thiếu sắt ngoại trú: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Viết giấy chuyển rõ: Hb 92 rồi 78 g/L, ferritin 6 µg/L, MCV; ái toan; soi phân còn trứng giun móc; đã uống albendazol 400 mg một liều cách 3 tuần và sắt uống không đáp ứng; nghi tái nhiễm; nhóm máu O Rh dương; đề nghị sắt tĩnh mạch, cân nhắc truyền máu theo lâm sàng, quyết định tẩy giun lại",
+     "v": "c",
+     "n": "Chuẩn bị chuyển viện đầy đủ thông tin (QĐ 1832/2022, Thiếu máu thiếu sắt mục 5.1, 5.3). Liều sắt tĩnh mạch tính theo công thức QĐ 1832/2022 mục 5.2b, Hb đích không nêu trong tài liệu đã tải: do tuyến trên."
+    },
+    {
+     "t": "Giải thích cho chị Hạnh và anh Tuấn vì sao sắt uống chưa đáp ứng (giun còn, uống kèm thuốc dạ dày và trà, quên liều), không đổ lỗi; dặn cách uống sắt đúng cho giai đoạn sau; nghỉ làm ngoài nắng cho tới khi tuyến trên cho phép",
+     "v": "c",
+     "n": "Không đáp ứng sắt uống có nhiều nguyên nhân gồm không tuân thủ, kém hấp thu, còn chảy máu (BSG IDA 2021 mục Treatment); kháng acid, trà làm giảm hấp thu (Bảng 1; QĐ 1832/2022, Thiếu máu thiếu sắt mục 7). Thời gian nghỉ việc: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn phòng tái nhiễm: xin ủng vừa chân, không lội nước cống bằng dép hở, rửa tay xà phòng",
+     "v": "c",
+     "n": "Luôn đi giày dép, rửa tay xà phòng sau tiếp xúc đất (QĐ 6437/2018 mục VI.1); ấu trùng giun móc xuyên da (mục I)."
+    },
+    {
+     "t": "Tẩy giun lại ngay tại phòng khám bằng albendazol 400 mg lần hai",
+     "v": "a",
+     "n": "QĐ 6437/2018 mục III chỉ nêu liều duy nhất; chỉ định và khoảng cách lặp lại ở người lớn: không có trong tài liệu đã tải. Phác đồ 3 ngày chỉ có cho trẻ em (QĐ 3312/2015 mục 3.1c). Làm tại phòng khám hay để tuyến trên quyết đều chấp nhận."
+    },
+    {
+     "t": "Hẹn nội soi dạ dày – đại tràng ở tuyến trên nếu sau sắt tĩnh mạch và tẩy giun mà thiếu máu vẫn dai dẳng",
+     "v": "a",
+     "n": "Thiếu máu dai dẳng hoặc không tương xứng nguyên nhân là chỉ định thăm dò ở phụ nữ trẻ (BSG IDA 2021 KC 25, KC 13); chưa cần ngay khi đã có nguyên nhân và chưa điều trị đủ. Phòng khám không có nội soi."
+    },
+    {
+     "t": "Tăng liều sắt uống, thêm vitamin C và hẹn lại sau 4 tuần",
+     "v": "w",
+     "n": "Không tăng Hb ≥ 10 g/L sau 2 tuần dự báo thất bại; khi đó sắt tĩnh mạch hiệu quả hơn tiếp tục sắt uống (BSG IDA 2021 mục Treatment; KC 21). Hb 78 g/L dưới ngưỡng 95 g/L mà BSG dùng cho lựa chọn thay thế sắt uống cách ngày."
+    },
+    {
+     "t": "Cho về, tiếp tục sắt uống, hẹn lại 1–2 tuần, cho đi làm lại bình thường",
+     "v": "w",
+     "n": "Thiếu máu nặng có triệu chứng, hạ huyết áp tư thế, nguy cơ ngất khi quét đường dưới nắng (WHO 2024 Bảng 3; QĐ 1832/2022 Thiếu máu thiếu sắt mục 3.1)."
+    },
+    {
+     "t": "Truyền khối hồng cầu ngay tại phòng khám",
+     "v": "w",
+     "n": "Truyền máu cần nhóm máu, xét nghiệm trước truyền và theo dõi (QĐ 1832/2022, Thiếu máu thiếu sắt mục 3.2); chỉ dành cho thiếu máu nặng có triệu chứng hoặc rối loạn tuần hoàn (BSG IDA 2021 mục Treatment). Phòng khám không có điều kiện: lập luận lâm sàng, tuyến trên quyết định."
+    },
+    {
+     "t": "Gọi xe cấp cứu 115 và truyền dịch như chảy máu cấp",
+     "v": "w",
+     "n": "Không có chảy máu cấp, huyết động còn bù: chuyển tuyến có kế hoạch trong ngày, không phải cấp cứu."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Thiếu máu thiếu sắt nặng hơn, mức nặng (Hb 78 g/L < 80), có triệu chứng: mệt, hồi hộp, suýt ngất, hạ huyết áp tư thế, mạch 112",
+     "Nguyên nhân: nhiễm giun móc/mỏ chưa sạch hoặc tái nhiễm (còn trứng trong phân, đi dép hở lội nước cống), mất máu mạn đường tiêu hóa",
+     "Sắt uống không đáp ứng (Hb không tăng) vì uống kèm thuốc dạ dày, trà và quên liều",
+     "Không có chảy máu tiêu hóa cấp; kinh nguyệt không nhiều; không phải mất nước đơn thuần",
+     "Cần nâng mức chăm sóc: sắt tĩnh mạch, đánh giá truyền máu và quyết định tẩy giun lại ở tuyến trên"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi bệnh: nặng lên ra sao; đã uống thuốc giun, sắt thế nào (giờ, uống với gì, quên không); phân, kinh nguyệt; công việc, giày dép ba tuần qua; khả năng lên tuyến trên hôm nay. Khám: da niêm, huyết áp tư thế, tim. Cận lâm sàng: công thức máu, soi phân; nhóm máu, điện tim hỗ trợ.",
+     "Vì sao nặng hơn: Hb 92 xuống 78 g/L; không tăng ≥ 10 g/L sau 2 tuần sắt uống dự báo thất bại (độ nhạy 90,1%, độ đặc hiệu 79,3%; BSG IDA 2021 mục Treatment). Hb 78 < 80 g/L là mức nặng (WHO 2024 Bảng 3); hạ huyết áp tư thế, mạch nhanh, suýt ngất là biểu hiện thiếu máu nặng (QĐ 1832/2022, Thiếu máu thiếu sắt mục 3.1).",
+     "Ba lớp nguyên nhân: giun còn hoặc tái nhiễm (liều đơn albendazol giảm trứng 89,8%, không phải 100%: WHO 2017; chị lội nước cống bằng dép hở: QĐ 6437/2018 mục I, VI.1); hấp thu sắt kém vì kháng acid và trà (BSG IDA 2021 Bảng 1; QĐ 1832/2022, Thiếu máu thiếu sắt mục 7); quên liều. Không đáp ứng sắt uống có nhiều nguyên nhân gồm không tuân thủ, kém hấp thu, còn chảy máu (BSG mục Treatment).",
+     "Loại trừ: chảy máu tiêu hóa cấp (không nôn máu, không phân hắc ín); rong kinh; mất nước (Hb giảm chứ không tăng); bệnh lý tiêu hóa thực thể khác hiếm ở phụ nữ trẻ (BSG IDA 2021 KC 25) nhưng được xét nếu thiếu máu dai dẳng sau điều trị đúng (KC 13, 25).",
+     "Chị chỉ kể chuyện uống sắt cùng thuốc dạ dày, trà khi được hỏi cụ thể: hỏi từng bước, không phán xét."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển tuyến trong ngày, không phải cấp cứu: sắt tĩnh mạch được cân nhắc khi sắt uống không hiệu quả hoặc cần chỉnh thiếu máu gấp (BSG IDA 2021 KC 21), là chỉ định khi thiếu máu thiếu sắt nặng (QĐ 1832/2022, Thiếu máu thiếu sắt mục 5.1), đáp ứng đáng kể trong khoảng một tuần (BSG mục Treatment). Truyền máu chỉ cho thiếu máu nặng có triệu chứng hoặc rối loạn tuần hoàn, mục tiêu Hb 70–90 g/L (BSG KC 19); QĐ 1832/2022 (Thiếu máu mục 4.1) duy trì Hb tối thiểu 80 g/L. Hb 78 chạm ngưỡng QĐ 1832, chị còn bù huyết động: tuyến trên quyết theo lâm sàng. Tiêu chuẩn chuyển tuyến riêng: không có trong tài liệu đã tải.",
+     "Sắt tĩnh mạch: tổng liều (mg) = P (kg) × (Hb đích − Hb thực) (g/L) × 0,24 + 500 mg (QĐ 1832/2022, Thiếu máu thiếu sắt mục 5.2b); sắt sucrose truyền 2–3 lần/tuần rồi chuyển sắt uống (Thiếu máu mục 4.2.1a). Hb đích không nêu trong tài liệu đã tải: tuyến trên quyết. Phòng khám không truyền.",
+     "Tẩy giun lại: QĐ 6437/2018 mục III chỉ nêu liều duy nhất; liều lặp lại cho người lớn không có trong tài liệu đã tải; phác đồ 3 ngày chỉ cho trẻ em (QĐ 3312/2015 mục 3.1c). Chấm a.",
+     "Sau sắt tĩnh mạch và hết giun: sắt uống tiếp khoảng 3 tháng sau khi Hb bình thường (BSG KC 20; QĐ 1832/2022 mục 5.1); dạy lại cách uống sắt đúng.",
+     "Phòng tái nhiễm là điều kiện để khỏi: ủng vừa chân, không lội nước cống bằng dép hở, rửa tay (QĐ 6437/2018 mục VI.1). Nội soi chỉ đặt ra nếu thiếu máu dai dẳng (BSG IDA 2021 KC 25, 13); phòng khám không có nội soi.",
+     "Sai: cho về tăng sắt uống; truyền máu tại phòng khám; gọi cấp cứu như chảy máu cấp; cho tự đi xe máy; bỏ qua tái nhiễm tại nơi làm."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Sắt tĩnh mạch (sắt sucrose hoặc chế phẩm tương đương), do tuyến trên chỉ định và truyền",
+      "ham_luong": "Sắt sucrose 20 mg/mL (QĐ 1832/2022)",
+      "lieu": "Tổng liều (mg) = P × (Hb đích − Hb thực) × 0,24 + 500 mg; P = 47 kg, Hb thực 78 g/L; Hb đích không nêu trong tài liệu đã tải",
+      "duong": "Truyền tĩnh mạch (1 mL thuốc pha với 20 mL NaCl 0,9%)",
+      "thoi_diem": "Tại bệnh viện huyện, trong ngày hôm nay",
+      "so_ngay": "2–3 lần/tuần, sau đó chuyển sắt uống",
+      "ghi_chu": "QĐ 1832/2022, Thiếu máu thiếu sắt mục 5.1, 5.2b; Thiếu máu mục 4.2.1a. BSG IDA 2021 KC 21."
+     },
+     {
+      "thuoc": "Albendazol (tẩy giun lại)",
+      "ham_luong": "400 mg",
+      "lieu": "Do tuyến trên quyết định",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn",
+      "so_ngay": "Không có trong tài liệu đã tải cho liều lặp lại",
+      "ghi_chu": "QĐ 6437/2018 mục III chỉ nêu liều duy nhất; còn trứng sau 3 tuần (WHO 2017, mục Efficacy of deworming medicines)."
+     },
+     {
+      "thuoc": "Sắt (II) sulfat uống (sau sắt tĩnh mạch)",
+      "ham_luong": "200 mg (65 mg sắt)",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng lúc đói, cách xa thuốc dạ dày, trà, cà phê",
+      "so_ngay": "Đến khi Hb về bình thường rồi thêm khoảng 3 tháng",
+      "ghi_chu": "BSG IDA 2021 KC 18, 20, Bảng 1, Bảng 3; QĐ 1832/2022 Thiếu máu thiếu sắt mục 7. Tuyến trên chỉ định thời điểm bắt đầu."
+     }
+    ],
+    "dan_do": [
+     "Hôm nay đi bệnh viện huyện bằng taxi, anh Tuấn đi cùng, mang giấy chuyển và kết quả xét nghiệm. Nằm nghỉ ít phút trước khi đi, đứng dậy chậm, không tự lái, không ngồi sau xe máy. Ở viện chị sẽ được truyền sắt qua tĩnh mạch; bác sĩ ở đó quyết định có cần truyền máu hay tẩy giun lại (QĐ 1832/2022 Thiếu máu thiếu sắt mục 5.1; BSG IDA 2021 mục Treatment).",
+     "Khi chờ: ngồi hoặc nằm khi choáng; gọi 115 nếu ngất, đau ngực, khó thở, nôn máu hoặc đi cầu phân đen hắc ín.",
+     "Sau này uống sắt buổi sáng, cách xa thuốc dạ dày và trà, không quên liều (BSG IDA 2021 Bảng 1; QĐ 1832/2022 Thiếu máu thiếu sắt mục 7); gói kháng acid cũng nên ngưng.",
+     "Nghỉ làm ngoài nắng cho tới khi tuyến trên cho phép; xin công ty ủng vừa chân, không lội nước cống bằng dép hở, rửa tay xà phòng (QĐ 6437/2018 mục VI.1). Theo dõi công thức máu 1–2 tuần/lần tới Hb 100 g/L rồi hằng tháng (QĐ 1832/2022 Thiếu máu mục 4.2.1a). Hỏi trạm y tế về tẩy giun cho chồng, con (QĐ 6437/2018 mục II.1)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chiều hôm đó anh Tuấn đưa chị Hạnh bằng taxi lên bệnh viện huyện. Chị được truyền sắt tĩnh mạch, không phải truyền máu, và tẩy giun lại. Hb tăng chậm: soi phân còn trứng thêm một lần nên phải tẩy giun thêm, chị làm nhẹ ở khâu quét đường rồi mới nạo cống lại với ủng vừa chân. Sau khoảng ba tháng Hb mới về bình thường, chậm hơn mọi người trông đợi; chị uống sắt thêm ba tháng và bỏ thuốc dạ dày. Chị nói với đồng nghiệp ca của chị là giun hút máu, không phải ung thư, và rủ hai chị cùng tổ đi soi phân.",
+ "nhieu": [
+  "Từng khám 3 nơi không khỏi: ba nơi cho thuốc dạ dày, vitamin, thuốc giảm co thắt nhưng chưa ai soi phân hay hỏi nghề, đi chân gì; phải nghe kể hết và tôn trọng kết quả cũ (điện tim, công thức máu) thay vì làm lại.",
+  "Khởi phát sau lao động ngoài nắng: dễ gán cho cảm nắng; tài liệu đã tải không bàn cảm nắng, lập luận dựa vào thời gian 10 tuần và thiếu máu hồng cầu nhỏ.",
+  "Thuốc dạ dày tự mua (kháng acid, omeprazol): che cơn đau thượng vị và làm giảm hấp thu sắt (BSG IDA 2021 Bảng 1); phải hỏi 'có tự mua thuốc ở hiệu không'.",
+  "Ngứa, mụn nước kẽ chân 4 tháng trước tưởng 'nước cống ăn chân': dấu vết ấu trùng giun móc xuyên da (QĐ 3312/2015 mục 3.1c), chỉ lộ khi hỏi da chân.",
+  "Chẩn đoán cũ 'ruột kích thích, stress': IBS cần ≥ 6 tháng, không dấu báo động, xét nghiệm đơn giản bình thường (BSG IBS 2021 Bảng 1). Lý do thật đến khám: sợ ung thư sau khi đọc mạng, chỉ lộ khi hỏi chị lo nhất điều gì."
+ ],
+ "bai_hoc_bien": [
+  "Thiếu máu thiếu sắt ở phụ nữ trẻ không dừng ở 'kinh nguyệt, ăn thiếu': hỏi nghề, đi chân gì, ngứa chân và soi phân tìm trứng giun móc (QĐ 1832/2022 Thiếu máu thiếu sắt mục 3.2; Thiếu máu mục 4.2.1a).",
+  "Không hoãn sắt khi chờ thăm dò, nhưng sắt không chữa nguyên nhân: phải tẩy giun và phòng tái nhiễm (BSG IDA 2021 KC 17; QĐ 1832/2022 mục 5.3).",
+  "Sắt uống phải đáp ứng (Hb tăng ≥ 10 g/L sau 2 tuần); không đáp ứng thì tìm nguyên nhân (còn mất máu, uống kèm kháng acid hoặc trà, quên) và nghĩ tới sắt tĩnh mạch (BSG IDA 2021 KC 5, 21).",
+  "Liều đơn albendazol không sạch 100% giun móc (89,8%): hẹn kiểm tra (WHO 2017). Lấy lại niềm tin: kể rõ vì sao ba nơi chưa tìm ra, trả lời nỗi lo ung thư bằng dữ kiện."
+ ],
+ "diem_nho": [
+  "Albendazol 400 mg hoặc mebendazol 500 mg liều duy nhất, sau ăn, nhai thuốc; chống chỉ định: sốt > 38,5 °C, bệnh cấp tính, suy gan thận tim, hen, dị ứng, thai 3 tháng đầu, cho con bú (QĐ 6437/2018 mục II.1b, III).",
+  "Nữ không thai: Hb < 120 g/L là thiếu máu; 80–109 mức vừa, < 80 mức nặng (WHO 2024 Bảng 2, 3).",
+  "Sắt uống 1 viên sắt sulfat 200 mg (65 mg sắt)/ngày (BSG KC 18) hoặc 100–200 mg sắt/ngày (QĐ 1832/2022); tiếp tục khoảng 3 tháng sau khi Hb bình thường.",
+  "Sắt tĩnh mạch khi thiếu máu thiếu sắt nặng hoặc không hấp thu sắt uống (QĐ 1832/2022 mục 5.1); truyền máu chỉ khi nặng có triệu chứng/rối loạn tuần hoàn, mục tiêu 70–90 g/L (BSG); QĐ 1832 duy trì ≥ 80 g/L."
+ ],
+ "nguon": [
+  "BYT – QĐ 6437/QĐ-BYT 2018, Hướng dẫn tẩy giun đường ruột tại cộng đồng – TL-0173 – mục I, II.1b, III.1–III.2, IV.2.3, V, VI.1–VI.2",
+  "BYT – QĐ 3312/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị một số bệnh thường gặp ở trẻ em – TL-0037 – Nhiễm ký sinh trùng đường ruột ở trẻ em mục 3.1c (giun móc); chỉ lấy đặc điểm chẩn đoán, phác đồ 3 ngày là của trẻ em",
+  "BYT – QĐ 1832/QĐ-BYT 2022, Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học – kho tltk-10000-ca (00 Dùng chung/BYT) – Thiếu máu thiếu sắt mục 3.1, 3.2, 4.1, 4.3, 5.1, 5.2a–b, 5.3, 7; Thiếu máu mục 3.3, 4.1, 4.2.1a",
+  "BYT – QĐ 1384/QĐ-BYT 2022, Hướng dẫn chẩn đoán, điều trị và phòng bệnh giun lươn – TL-0165 – mục 2.1, 2.2, 4.2 (loại giun lươn)",
+  "WHO 2017 – Preventive chemotherapy to control soil-transmitted helminth infections – TL-0248 – mục Hookworm; Efficacy of deworming medicines",
+  "WHO 2024 – Guideline on haemoglobin cutoffs to define anaemia – TL-0244 – Bảng 2, Bảng 3",
+  "BSG 2021 – Guidelines for the management of iron deficiency anaemia in adults – TL-0219 – KC 4, 5, 7, 8, 10, 13, 17–21, 24, 25; Bảng 1, 3; mục Definitions, Treatment",
+  "BSG 2021 – Guidelines on the management of irritable bowel syndrome – TL-0220 – Bảng 1 (Rome IV)",
+  "Không có trong tài liệu đã tải: hướng dẫn riêng của BYT điều trị giun móc cho người lớn khám cá thể; liều lặp lại albendazol và khoảng cách ở người lớn; mốc soi phân sau tẩy giun; số trứng, cường độ nhiễm; phân biệt tẩy chưa sạch với tái nhiễm; tiêu chuẩn chuyển tuyến riêng cho thiếu máu thiếu sắt ngoại trú; Hb đích trong công thức sắt tĩnh mạch; thời gian nghỉ việc; điều trị người nhà; cảm nắng."
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-11-30: viết mới cho sổ cái TH-1313 (nhiễm giun sán đường ruột, nữ 31 tuổi, lao công, điển hình, không có siêu âm, 2 lượt, nặng hơn khi tái khám, từng khám 3 nơi, khỏi chậm hơn dự kiến).",
+  "Tài liệu đã đọc: QĐ 6437/2018 (TL-0173) toàn văn; QĐ 3312/2015 (TL-0037) giun móc; QĐ 1832/2022 (kho cũ) Thiếu máu thiếu sắt và Thiếu máu mục 3–4; QĐ 1384/2022 (TL-0165) mục 2, 4; WHO 2017 (TL-0248) giun móc, hiệu quả; WHO 2024 (TL-0244) Bảng 2–3; BSG IDA 2021 (TL-0219) KC 1–37, Bảng 1, 3; BSG IBS 2021 (TL-0220) Bảng 1.",
+  "Thiết kế: giun móc (các ca giun người lớn trước dùng giun lươn, giun đũa/tóc) nối trực tiếp hai chẩn đoán phải loại trừ IBS và thiếu máu thiếu sắt. Lượt 2 nặng hơn do giun còn/tái nhiễm, sắt uống kém hấp thu (kháng acid, trà), quên liều; xử trí đúng là chuyển tuyến trong ngày để sắt tĩnh mạch, không cấp cứu. khoa_cls.nhom = [sieu_am] (app khóa CT, nội soi).",
+  "Mâu thuẫn nguồn: không có mới; theo mục cũ trong sổ (liều sắt, ngưỡng ferritin, ngưỡng truyền khối hồng cầu, vitamin C với sắt, tẩy giun): ghi cả hai cách. Không dùng ảnh (ngứa kẽ chân đã hết, khám da k:0)."
+ ]
+}
