@@ -1,0 +1,798 @@
+{
+ "ma_ca": "TH-0869",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TH_tao_bon_chuc_nang_hoc_sinh",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Táo bón chức năng",
+  "chan_doan_phai_loai_tru": [
+   "Ung thư đại trực tràng",
+   "Tắc ruột"
+  ],
+  "nhom_tuoi": "Học sinh (6–15 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 3,
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Mang chẩn đoán tự tra trên mạng",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "nghe_nghiep": "Học sinh",
+  "yeu_to_khoi_phat": "Tiếp xúc người bệnh ho",
+  "thuoc_dang_dung": "Thuốc ngủ an thần",
+  "ly_do_that_su_den_kham": "Sợ nhồi máu cơ tim",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Võ Thảo Nguyên",
+  "tuoi": 12,
+  "gioi": "Nữ",
+  "nghe": "Học sinh lớp 7",
+  "can_nang": 38,
+  "chieu_cao": 148,
+  "xung_ho": "Bé 12 tuổi, xưng “con”, gọi bác sĩ là “bác sĩ”, trả lời ngắn. Mẹ kể bệnh chính, gọi bác sĩ là “bác sĩ”, xưng “em”; bác sĩ gọi mẹ là “chị”, gọi bé là “con” hoặc “Nguyên”.",
+  "tinh_cach": "Mẹ 38 tuổi, bán hàng online, nói nhanh, hay đọc nhóm Facebook về sức khỏe trẻ em, thương con, sợ bỏ sót bệnh nặng. Bé trầm, kín tiếng, ngại nói chuyện đi vệ sinh, thương ông nội vừa mất.",
+  "kieu_nhieu": "Mang chẩn đoán tự tra trên mạng: mẹ vào phòng nói ngay “con em bị viêm đại tràng mạn, có thể ung thư đại tràng” và đòi nội soi, chụp CT; không giận khi bị từ chối, chịu nghe khi bác sĩ ghi nhận mối lo rồi giải thích từng dấu hiệu. Đôi khi mẹ đúng một phần: bé có bệnh đường ruột thật, chỉ khác tên. Mẹ không biết bé nhịn đi ngoài ở trường, không biết bé sợ nhồi máu cơ tim; chỉ khi bác sĩ hỏi riêng bé thì bé mới nói.",
+  "nguoi_nha": "Mẹ bé, chị Thu, 38 tuổi, đi cùng. Hầu hết câu hỏi do mẹ trả lời (nguoi_noi = nguoi_nha). Khi bác sĩ hỏi thẳng bé (vd “Nguyên lo nhất điều gì?”) thì bé trả lời ngắn (nguoi_noi = benh_nhan).",
+  "ten_nguoi_nha": "Mẹ bé (chị Thu)",
+  "ngoai_hinh": {
+   "da": "#e0b48f",
+   "toc": "#1f1712",
+   "kieuToc": "dai",
+   "ao": "#9cc3d9",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#d9a97f",
+    "toc": "#2a1d15",
+    "kieuToc": "ngan",
+    "ao": "#c9847a",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Tiêu chảy kéo dài 3 tuần, dính phân ra quần lót, đau bụng",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Phòng khám không có máy CT; X-quang, siêu âm và xét nghiệm thường làm được."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé gái 12 tuổi, 38 kg, học sinh lớp 7, mẹ đưa đến vì “tiêu chảy kéo dài” hơn 3 tuần: phân lỏng dính ra quần lót nhiều lần mỗi ngày, đau tức bụng trái, ăn kém. Mẹ đọc trên mạng và nghi viêm đại tràng mạn. Sinh hiệu: nhiệt 36,8 °C, mạch 88 l/p, nhịp thở 20 l/p, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện để “chữa tiêu chảy kéo dài”, truyền dịch và làm xét nghiệm phân: bé không mất nước, không sốt, không nôn, bụng mềm; phân lỏng chỉ là són quanh khối phân ứ, và PEG uống làm sạch phân ứ được ở nhà (ESPGHAN 2014 khuyến cáo 31, tr. 269; QĐ 3312 Táo bón mục 5.2b, tr. 333). Bé phải nghỉ học, nằm ở nhà vệ sinh bệnh viện lạ nên càng ngại đi ngoài; mẹ thêm viện phí mà việc cần làm (uống thuốc đúng cách, tập đi ngoài) vẫn phải làm ở nhà.",
+    "chuyen_tuyen": "Chuyển bé đi nội soi đại tràng hoặc chụp CT bụng ngay theo ý mẹ: chưa có chỉ định vì không có dấu báo động nào (ESPGHAN 2014 Bảng 5, tr. 265), chẩn đoán dựa vào hỏi bệnh và khám (khuyến cáo 2, tr. 262) và bé chưa được làm sạch phân ứ. Bé phải nhịn ăn, chuẩn bị ruột, mẹ tốn tiền và đường xa, trong khi khối phân vẫn còn nguyên và bé vẫn són phân."
+   },
+   "loi_mo": "Bác sĩ ơi, con em bị tiêu chảy hơn ba tuần rồi, quần lót lúc nào cũng dính phân, kêu đau bụng với tức ngực. Em đọc trên mạng thì giống viêm đại tràng mạn, còn nói có thể là ung thư đại tràng nữa. Bác sĩ cho con nội soi, chụp CT giùm em cho chắc.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "102/66",
+    "nhiet": "36,8",
+    "nhip_tho": 20,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mẹ kể: “tiêu chảy” hơn 3 tuần, phân lỏng dính quần lót mỗi ngày, đau bụng, tức ngực trái, ăn kém. Mẹ nghi viêm đại tràng mạn theo bài đọc trên mạng và xin nội soi, chụp CT.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "phan",
+     "noi_dung": "Không có lần đi cầu lỏng nhiều, không đi vội. Phân vàng sệt thấm ra quần lót 2–4 lần/ngày, lượng ít, bé không biết lúc nào ra, mùi nặng. Cứ 5–7 ngày mới có một lần phân to, cứng, đau rặn, có lần làm tắc bồn cầu. Phân không có máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phân thật sự: són do ứ hay tiêu chảy"
+    },
+    {
+     "id": "nin_nhin",
+     "noi_dung": "Từ khi lên lớp 7 (trường mới, nhà vệ sinh chung, bẩn, đông), bé nhịn đi ngoài cả ngày ở trường, đứng bắt chéo chân khi buồn; về nhà tối mới đi hoặc không đi. Mẹ không biết chuyện này.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi riêng bé về chuyện đi vệ sinh ở trường, hoặc hỏi bé có nhịn đi ngoài không.",
+     "y": "Nín nhịn đi ngoài ở trường"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Sau khi ông mất bé khó ngủ. Mẹ mua siro ho “dịu ho, ngủ ngon” ở hiệu thuốc từ lúc bé ho, vẫn cho uống 1 muỗng mỗi tối đã 5 tuần để bé dễ ngủ. Mẹ không nhớ tên hoạt chất; hộp để ở nhà.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi chung “đang dùng thuốc gì” thì mẹ nói không có. Chỉ kể khi bác sĩ hỏi cụ thể thuốc ho, thuốc ngủ, thuốc an thần, hoặc có cho con uống gì để ngủ không.",
+     "y": "Thuốc an thần tự mua"
+    },
+    {
+     "id": "ho",
+     "noi_dung": "Hơn 5 tuần trước bạn cùng bàn và em họ ở cùng nhà ho; bé ho 1 tuần, không sốt, không khó thở, không ho ra máu, không ra mồ hôi đêm. Ho hết sau vài ngày uống siro.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Yếu tố khởi phát: tiếp xúc người ho"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Không sốt, không nôn (không nôn xanh, vàng), không sụt cân (38 kg, như 3 tháng trước), bụng không to lên, vẫn trung tiện, không phân đen hay có máu, không đau bụng dữ dội, không xanh xao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc dấu báo động"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Sinh đủ tháng, đi phân su trong ngày đầu; trước lên lớp 7 đi ngoài mỗi ngày phân mềm. Học tốt, cao và tăng cân đều; không bệnh mạn, không bệnh tuyến giáp. Gia đình không ai bị bệnh đại tràng, ung thư đại tràng hay celiac.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phân su, tăng trưởng, tiền sử gia đình"
+    },
+    {
+     "id": "dau",
+     "noi_dung": "Đau tức vùng bụng trên trái và hố chậu trái, âm ỉ, không khu trú rõ, đỡ phần nào sau lần đi ngoài. Có lúc nặng ngực trái và hồi hộp khi bụng đầy hoặc lúc rặn; không liên quan chạy nhảy, không ngất, không khó thở.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm đau bụng, tức ngực"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Ít rau, hay uống trà sữa, ở trường uống rất ít nước. Đi học bằng xe đạp. Chưa dùng thuốc nhuận tràng, thuốc cầm tiêu chảy hay kháng sinh.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Ông nội mất vì nhồi máu cơ tim cách đây 2 tháng, trước đó kêu “tức bụng trên”. Bé thấy mình cũng tức bụng, nặng ngực, hồi hộp nên sợ cũng bị nhồi máu; không dám nói với mẹ vì sợ mẹ khóc.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi riêng bé con lo nhất điều gì, hoặc hỏi về ông nội, về chuyện nặng ngực.",
+     "y": "Động cơ thật: sợ nhồi máu cơ tim"
+    },
+    {
+     "id": "me_tra",
+     "noi_dung": "Mẹ đọc nhóm Facebook và bài tra cứu: tiêu chảy kéo dài kèm đau bụng giống viêm đại tràng mạn, bệnh Crohn, có bài nói ung thư đại tràng ở trẻ. Mẹ thương con, sợ bỏ sót; chịu nghe khi bác sĩ ghi nhận mối lo trước rồi giải thích từng dấu hiệu.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Chẩn đoán mẹ tự tra trên mạng"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt nhưng ít nói, nhìn xuống khi nói về chuyện đi vệ sinh. Niêm mạc hồng, không vàng da, không phù, không hạch cổ.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân nặng 38 kg, cao 148 cm; tăng trưởng đều theo sổ sức khỏe học đường, không sụt cân.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không nhân.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 88 l/p, T1 T2 rõ, không âm thổi, không tiếng ngựa phi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 88 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng không chướng, không sẹo mổ, nhu động ruột bình thường. Mềm; sờ thấy khối chắc, ranh giới rõ, ấn lõm ở hố chậu trái lên tới sườn trái (khối phân). Ấn khó chịu, không phản ứng thành bụng, không đau hố chậu phải, không đau thượng vị. Gan lách không to.",
+     "k": 1
+    },
+    "quan_sat_hau_mon": {
+     "a": "Quần lót dính phân vàng sệt, mùi nặng; da quanh hậu môn đỏ hăm. Hậu môn đúng vị trí, không nứt kẽ, không lỗ dò, không sẹo, không búi trĩ.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Đã giải thích, có mẹ bên cạnh, bé đồng ý. Cơ thắt trương lực bình thường, không hẹp; bóng trực tràng giãn, đầy khối phân to cứng; rút ngón tay có phân cứng dính găng, không có phân hay hơi phun thành tia, không máu.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Đi đứng bình thường; sức cơ, trương lực, phản xạ gân xương hai chân bình thường; vùng cùng cụt không lỗ lõm hay chùm lông.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "xq_bung": {
+     "v": "n",
+     "r": "Phân ứ nhiều dọc khung đại tràng, không mực nước hơi, không quai ruột giãn.",
+     "n": "Không cần: ESPGHAN 2014 khuyến cáo 6–7 (tr. 265): không dùng thường quy, chỉ khi nghi ứ phân mà khám không đáng tin; QĐ 3312 mục 3.2.1 (tr. 331): chỉ khi không thăm khám được. Bé đã sờ thấy khối phân và thăm trực tràng đủ; không có CT nên loại trừ tắc ruột bằng lâm sàng."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "BC 7,1 G/L · Hb 129 g/L · TC 276 G/L",
+     "n": "Không cần: chẩn đoán dựa vào hỏi bệnh và khám (ESPGHAN khuyến cáo 2, tr. 262; QĐ 3312 mục 4, tr. 332). Không sốt, không xanh xao, không máu trong phân."
+    },
+    "tsh": {
+     "v": "n",
+     "n": "Không cần: ESPGHAN khuyến cáo 13 (tr. 266): không xét nghiệm thường quy tuyến giáp, celiac, canxi khi không có dấu báo động; tăng trưởng và tuyến giáp bình thường."
+    },
+    "celiac": {
+     "v": "n",
+     "n": "Không cần: ESPGHAN khuyến cáo 13 (tr. 266), không có dấu báo động."
+    },
+    "soi_phan": {
+     "v": "n",
+     "n": "Không cần: không phải tiêu chảy thật (són do ứ), không sốt, không máu; kết quả không đổi xử trí. Xét nghiệm phân trong táo bón ở trẻ: không có trong tài liệu đã tải."
+    },
+    "noi_soi_dt": {
+     "v": "n",
+     "n": "Chưa có chỉ định: không có dấu báo động (ESPGHAN 2014 Bảng 5, tr. 265). Nội soi đại tràng ở trẻ táo bón chức năng: không có trong tài liệu đã tải."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 88 l/p, trục bình thường, không thay đổi ST-T.",
+     "n": "Làm được để trấn an bé và mẹ, không bắt buộc: không đau ngực khi gắng sức, tim bình thường. Chỉ định ECG ở trẻ đau ngực: không có trong tài liệu đã tải."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Táo bón chức năng có ứ phân, són phân do tràn bị nhầm là tiêu chảy kéo dài; yếu tố thúc đẩy: nín nhịn ở trường, siro an thần hằng đêm, uống ít nước",
+     "ok": 1,
+     "n": "Đủ tiêu chuẩn Rome III: són phân, nín nhịn, phân to cứng đau rặn, khối phân lớn ở trực tràng (QĐ 3312 mục 4.1; ESPGHAN Bảng 2); QĐ 3312 mục 3.1.1a nêu mẹ hay nhầm són phân với tiêu chảy."
+    },
+    {
+     "t": "Tiêu chảy nhiễm trùng, viêm đại tràng mạn hoặc bệnh viêm ruột (theo mẹ tra mạng)",
+     "n": "Không có lần đi cầu lỏng thật, không sốt, không máu, không sụt cân, tăng trưởng bình thường; bóng trực tràng đầy phân cứng. Ngưỡng calprotectin ở trẻ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ung thư đại trực tràng",
+     "n": "12 tuổi, không máu trong phân, không sụt cân, không thiếu máu, không dấu báo động (ESPGHAN Bảng 5). Ung thư đại trực tràng ở trẻ em: không có trong tài liệu đã tải; TL-0217 chỉ bàn sàng lọc cho người trên 50 tuổi."
+    },
+    {
+     "t": "Tắc ruột",
+     "n": "Bụng mềm, không chướng, nhu động bình thường, còn trung tiện, không nôn mật (ESPGHAN Bảng 5; QĐ 3312 mục 3.1.2a). Không có CT: đủ để loại trừ bằng lâm sàng."
+    },
+    {
+     "t": "Phình đại tràng bẩm sinh (Hirschsprung)",
+     "n": "Phân su ngày đầu, trước đây đi hằng ngày, nín nhịn, bóng trực tràng đầy, không phân hay hơi phun thành tia (ESPGHAN Bảng 4–5; ERNICA 2020 Bảng 1)."
+    },
+    {
+     "t": "Suy giáp, bệnh celiac",
+     "n": "Tăng trưởng đều, tuyến giáp bình thường, không dấu báo động: không xét nghiệm (ESPGHAN khuyến cáo 13)."
+    },
+    {
+     "t": "Nhồi máu cơ tim, bệnh tim",
+     "n": "Tim đều không âm thổi, ECG bình thường, không liên quan gắng sức; nặng ngực xuất hiện khi bụng đầy, rặn và khi lo âu."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ghi nhận mối lo của mẹ, giải thích: “tiêu chảy” là phân lỏng són quanh khối phân cứng ứ lại, không phải viêm đại tràng hay ung thư; không trách bé",
+     "v": "c",
+     "n": "QĐ 3312 Táo bón mục 3.1.1a (tr. 330), 5.2a (tr. 333); ESPGHAN 2014 khuyến cáo 27 (tr. 268)."
+    },
+    {
+     "t": "Hỏi riêng bé: nín nhịn ở trường, thuốc ngủ, nỗi sợ nhồi máu cơ tim; nói rõ tim bình thường để bé yên tâm",
+     "v": "c",
+     "n": "Hỏi thuốc và yếu tố thúc đẩy: ESPGHAN Bảng 4 (tr. 264). Cách trấn an trẻ lo âu: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Làm sạch phân ứ: PEG uống 1–1,5 g/kg/ngày (38–57 g/ngày; chọn 45 g) trong 3 ngày, còn ứ thì kéo dài tối đa 6 ngày liên tiếp; thụt tháo mỗi ngày 3–6 ngày khi không có PEG",
+     "v": "c",
+     "n": "QĐ 3312 mục 5.2b (tr. 333): PEG 1–1,5 g/kg/ngày × 3 ngày; ESPGHAN khuyến cáo 31–32 (tr. 269), Bảng 6: 3–6 ngày, tối đa 6 ngày liên tiếp; thụt khi không có PEG."
+    },
+    {
+     "t": "Dặn trước: vài ngày đầu són phân và phân lỏng có thể tăng, vẫn uống đủ, không tự ngưng thuốc",
+     "v": "c",
+     "n": "ESPGHAN phần 7.1 (tr. 269): PEG liều cao có tỉ lệ són phân cao hơn thụt trong lúc làm sạch phân ứ."
+    },
+    {
+     "t": "Sau khi hết ứ, duy trì PEG 0,4 g/kg/ngày (≈ 15 g, chỉnh 0,2–0,8 g/kg/ngày) hoặc 1 g/kg/ngày (≈ 38 g), ít nhất 2 tháng; hết mọi triệu chứng ≥ 1 tháng mới giảm dần",
+     "v": "c",
+     "n": "ESPGHAN khuyến cáo 33, Bảng 6 (tr. 269–270) và 37 (tr. 270) so với QĐ 3312 mục 5.2c (tr. 333–334): 0,4 g/kg/ngày thận trọng hơn, theo sổ mâu thuẫn mục NH-1091 số 1."
+    },
+    {
+     "t": "Ngưng siro an thần tự mua; không dùng thuốc ho, thuốc ngủ khi chưa hỏi bác sĩ",
+     "v": "c",
+     "n": "ESPGHAN Bảng 3 (tr. 263) nêu thuốc gây táo bón (opiates, anticholinergics, antidepressants), Bảng 4 (tr. 264) nêu thuốc mới là yếu tố thúc đẩy. Thành phần siro và mức ảnh hưởng: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tập đi ngoài sau bữa ăn, ghi nhật ký; ăn đủ rau, uống đủ nước theo bình thường hoặc tăng dịch, xơ",
+     "v": "c",
+     "n": "QĐ 3312 mục 5.2c: tăng dịch, chất xơ; ESPGHAN khuyến cáo 21–22, 27 (tr. 268): xơ, nước ở mức bình thường, không bổ sung xơ; ghi cả hai theo sổ mâu thuẫn NH-1091 số 2."
+    },
+    {
+     "t": "Viết giấy cho cô chủ nhiệm: cho bé đi vệ sinh khi buồn, uống nước ở lớp; hẹn tái khám sau 2 tuần",
+     "v": "a",
+     "n": "Phối hợp với trường: không có trong tài liệu đã tải; ESPGHAN Bảng 4 coi đổi trường là yếu tố thúc đẩy, Hình 2 hộp 10 (tr. 261): đánh giá sau 2 tuần."
+    },
+    {
+     "t": "Cho thuốc cầm tiêu chảy (loperamid) hoặc kháng sinh vì “tiêu chảy kéo dài”",
+     "v": "w",
+     "n": "Không phải tiêu chảy nhiễm trùng. Loperamid không khuyến cáo trong viêm dạ dày ruột cấp ở trẻ (TL-0268 mục 9.3.2, tr. 144); dùng cho són do ứ phân: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Cho men vi sinh hoặc thêm xơ bổ sung thay thuốc nhuận tràng",
+     "v": "w",
+     "n": "ESPGHAN 2014 khuyến cáo 24–25 (tr. 268): không dùng thường quy prebiotics, probiotics; ESPGHAN 2023 (TL-0258, tr. 242): có thể không khuyến cáo (yếu); không ủng hộ bổ sung xơ (phần 6.1)."
+    },
+    {
+     "t": "Cho nội soi đại tràng hoặc chuyển chụp CT bụng ngay",
+     "v": "w",
+     "n": "Không có dấu báo động (ESPGHAN 2014 Bảng 5); khuyến cáo 6, 10, 16 không dùng thường quy hình ảnh; chuyển khi không đáp ứng điều trị tối ưu ≥ 3 tháng (tr. 262)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Táo bón chức năng ở trẻ 12 tuổi (Rome III), có ứ phân (khối phân hố chậu trái, bóng trực tràng đầy phân cứng) kèm són phân do tràn, bị mẹ nhầm là tiêu chảy kéo dài",
+     "Yếu tố thúc đẩy: nín nhịn ở nhà vệ sinh trường mới, uống ít nước, siro ho an thần uống hằng đêm 5 tuần, biến cố tang gia",
+     "Đau tức bụng trái, nặng ngực do ứ phân và lo âu; không có bằng chứng bệnh tim",
+     "Không có dấu báo động: không gợi ý Hirschsprung, viêm ruột, ung thư đại trực tràng hay tắc ruột",
+     "Hoàn cảnh: mẹ mang chẩn đoán tự tra trên mạng; bé sợ nhồi máu cơ tim; phòng khám không có CT"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: phân to cứng đau rặn 5–7 ngày/lần (có lần tắc bồn cầu), són phân hằng ngày, nín nhịn ở trường, khối phân lớn ở trực tràng khi thăm: thỏa ≥ 2 tiêu chuẩn Rome III (QĐ 3312 Táo bón mục 4.1, tr. 332; ESPGHAN 2014 Bảng 2, tr. 261). Tiêu chuẩn Rome V cho trẻ: không có trong tài liệu đã tải; Rome V xếp “Functional constipation” là H2a (TL-0252 Bảng 2, tr. 1085).",
+     "“Tiêu chảy” ở đây là són do tràn: QĐ 3312 (mục 3.1.1a, tr. 330) nêu són phân từng đợt vài lần mỗi ngày, đôi khi mẹ nhầm với tiêu chảy. Phân biệt: lượng ít, không đi vội, không có lần đi cầu lỏng thật, có khối phân hố chậu trái và bóng trực tràng đầy. Són không do ứ (H2b) và tiêu chảy chức năng (H2e) ở trẻ ít hợp vì có ứ phân và nín nhịn; tiêu chuẩn của chúng: không có trong tài liệu đã tải.",
+     "Vì sao không nghĩ bệnh thực thể: khởi phát ở tuổi đi học sau yếu tố rõ (đổi trường, thuốc, tang gia), phân su ngày đầu, trước đây đi hằng ngày, tăng trưởng và tuyến giáp bình thường, bụng không chướng, không nôn mật, không máu, bóng trực tràng đầy (ESPGHAN Bảng 4–5, tr. 264–265; QĐ 3312 mục 4.3, tr. 333; ERNICA 2020 Bảng 1: bộ ba chậm phân su, chướng bụng, nôn mật).",
+     "Ung thư đại trực tràng: bé 12 tuổi, không máu trong phân, không sụt cân, không thiếu máu (ESPGHAN Bảng 5); số liệu ở trẻ em: không có trong tài liệu đã tải; tài liệu đã tải về ung thư đại trực tràng chỉ nói sàng lọc cho người trên 50 tuổi (APCS 2022, TL-0217). Tắc ruột: bụng mềm không chướng, nhu động bình thường, còn trung tiện, không nôn mật (ESPGHAN Bảng 5; QĐ 3312 mục 3.1.2a). Không có CT: loại trừ bằng lâm sàng; X-quang bụng chỉ khi khám không đáng tin (ESPGHAN khuyến cáo 7).",
+     "Đau tức bụng trái, nặng ngực, hồi hộp: đau bụng ở táo bón không đặc trưng, không điểm đau khu trú, giảm khi đi ngoài (QĐ 3312 mục 3.1.1, tr. 331). Tim phổi và ECG bình thường, không liên quan gắng sức; cơ chế gây nặng ngực ở bé: không có trong tài liệu đã tải. Phải hỏi riêng bé mới biết nỗi sợ nhồi máu cơ tim sau khi ông mất.",
+     "Thuốc: siro an thần tự mua uống hằng đêm; ESPGHAN Bảng 3 (tr. 263) liệt kê thuốc gây táo bón gồm opiates, anticholinergics, antidepressants; Bảng 4 (tr. 264) coi thuốc mới là yếu tố thúc đẩy. Thành phần siro và mức ảnh hưởng: không có trong tài liệu đã tải."
+    ],
+    "phan_tich_xu_tri": [
+     "Giải thích trước, không trách bé (QĐ 3312 mục 5.2a; ESPGHAN khuyến cáo 27). Cho mẹ thấy từng dấu báo động đã vắng thì không cần CT hay nội soi (ESPGHAN khuyến cáo 6, 10, 16).",
+     "Làm sạch phân ứ trước, duy trì sau: PEG 1–1,5 g/kg/ngày (38–57 g/ngày, chọn 45 g) × 3 ngày (QĐ 3312 mục 5.2b) hoặc 3–6 ngày, tối đa 6 ngày liên tiếp (ESPGHAN khuyến cáo 31, Bảng 6); thụt tháo chỉ khi không có PEG (khuyến cáo 32). Dặn trước: vài ngày đầu són có thể tăng (ESPGHAN phần 7.1), vì đây là lý do hay khiến gia đình ngưng thuốc.",
+     "Duy trì PEG 0,4 g/kg/ngày (≈ 15 g), chỉnh 0,2–0,8 g/kg/ngày (ESPGHAN khuyến cáo 33, Bảng 6) hoặc 1 g/kg/ngày (≈ 38 g; QĐ 3312 mục 5.2c); 0,4 g/kg/ngày thận trọng hơn. Ít nhất 2 tháng, hết mọi triệu chứng ≥ 1 tháng mới giảm dần (khuyến cáo 37, tr. 270).",
+     "Ngưng siro an thần; nước và chất xơ ở mức bình thường (ESPGHAN khuyến cáo 21–22) hoặc tăng dịch, chất xơ (QĐ 3312 mục 5.2c); tập đi ngoài, nhật ký (ESPGHAN khuyến cáo 27). Phối hợp nhà trường: không có trong tài liệu đã tải.",
+     "Không dùng: thuốc cầm tiêu chảy (TL-0268 mục 9.3.2; tác dụng khi ứ phân: không có trong tài liệu đã tải), men vi sinh (ESPGHAN 2014 khuyến cáo 25; ESPGHAN 2023, tr. 242), xét nghiệm, nội soi, CT thường quy. Không chuyển tuyến: chưa điều trị tối ưu ≥ 3 tháng (ESPGHAN tr. 262). Hẹn tái khám sau 2 tuần (Hình 2 hộp 10)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "PEG 3350 hoặc PEG 4000, không điện giải, gói bột (làm sạch phân ứ)",
+      "ham_luong": "Hàm lượng mỗi gói theo chế phẩm sẵn có (không có trong tài liệu đã tải); tính liều theo gam",
+      "lieu": "45 g/ngày (≈ 1,2 g/kg × 38 kg; khoảng đúng 38–57 g/ngày)",
+      "duong": "Uống, pha với nước theo hướng dẫn trên gói",
+      "thoi_diem": "Bắt đầu từ tối nay; cách chia lần trong ngày: không có trong tài liệu đã tải",
+      "so_ngay": "3 ngày (QĐ 3312); còn ứ phân thì kéo dài, tối đa 6 ngày liên tiếp (ESPGHAN)",
+      "ghi_chu": "QĐ 3312 mục 5.2b: 1–1,5 g/kg/ngày × 3 ngày; ESPGHAN 2014 khuyến cáo 31, Bảng 6: tối đa 6 ngày. Vài ngày đầu són có thể tăng: vẫn uống đủ."
+     },
+     {
+      "thuoc": "PEG không điện giải, gói bột (duy trì)",
+      "ham_luong": "Như trên",
+      "lieu": "15 g/ngày (0,4 g/kg × 38 kg; chỉnh 7,6–30 g/ngày) hoặc 38 g/ngày (1 g/kg theo QĐ 3312); khởi đầu 15 g vì thận trọng hơn",
+      "duong": "Uống",
+      "thoi_diem": "Mỗi sáng, bắt đầu sau khi hết khối phân và phân mềm",
+      "so_ngay": "Ít nhất 2 tháng; hết triệu chứng ≥ 1 tháng rồi giảm dần",
+      "ghi_chu": "ESPGHAN khuyến cáo 33, Bảng 6 và 37; QĐ 3312 mục 5.2c. Chỉnh liều theo đáp ứng ở lần tái khám."
+     }
+    ],
+    "dan_do": [
+     "Con bị táo bón: phân cứng ứ lại trong ruột, phân lỏng dính quần lót là phần tràn quanh khối phân, không phải tiêu chảy hay viêm đại tràng; không ai có lỗi. Không dùng thuốc cầm tiêu chảy (QĐ 3312 mục 3.1.1a, 5.2a).",
+     "Ba ngày đầu uống PEG 45 g mỗi ngày để dọn sạch phân ứ. Vài ngày đầu són phân có thể nhiều hơn, vẫn uống đủ, KHÔNG tự ngưng; sau đó uống 15 g mỗi sáng và đến tái khám để chỉnh (ESPGHAN 2014 khuyến cáo 31, 33, phần 7.1).",
+     "Ngưng siro an thần; không mua thuốc ho, thuốc ngủ khi chưa hỏi bác sĩ. Mẹ con nói chuyện về giấc ngủ và nỗi nhớ ông; nếu bé còn khó ngủ, lo âu thì quay lại (ESPGHAN Hình 2: cân nhắc khám sức khỏe tâm thần; cách xử trí mất ngủ ở trẻ: không có trong tài liệu đã tải).",
+     "Mỗi ngày ngồi nhà vệ sinh sau bữa ăn (thời lượng: không có trong tài liệu đã tải), ghi nhật ký đi ngoài; không nhịn ở trường, cô giáo cho phép đi khi buồn; uống nước đều trong ngày, ăn rau trái đúng bữa.",
+     "Quay lại ngay nếu nôn xanh hoặc vàng, bụng chướng to, đau bụng dữ dội, sốt, phân có máu hoặc đen, sụt cân (ESPGHAN 2014 Bảng 5; ERNICA 2020 Bảng 1). Tái khám sau 2 tuần (ESPGHAN 2014 Hình 2 hộp 10)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 2 tuần",
+   "tiep_don": "Tái khám sau 2 tuần, mẹ đưa bé đến. Mẹ nói thuốc “không ăn thua”: bé vẫn dính phân ra quần lót, đau bụng trái, ăn kém. Cân nặng 38,2 kg. Sinh hiệu: nhiệt 36,8 °C, mạch 84 l/p, nhịp thở 20 l/p, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển bé đi nhi tiêu hóa để sinh thiết trực tràng hay đo áp lực hậu môn trực tràng vì “không đỡ”: chưa đủ điều kiện, vì bé mới uống thuốc 2 ngày rồi ngưng và còn uống siro an thần; “táo bón khó chữa” là không đáp ứng điều trị tối ưu ít nhất 3 tháng (ESPGHAN 2014, tr. 262; Hình 2 hộp 12–13). Mẹ con tốn tiền và công đi lại, rồi vẫn quay về đúng việc phải làm: làm sạch lại và uống thuốc đủ ngày.",
+    "nhap_vien": "Nhập viện để làm sạch phân ứ: bé uống được, không nôn, không đau bụng dữ dội, nên PEG uống hoặc thụt tháo mỗi ngày làm sạch được ngoài viện (ESPGHAN 2014 khuyến cáo 31–32, tr. 269). Nằm viện làm bé ngại đi ngoài hơn và nghỉ học thêm, trong khi điều quyết định là mẹ hiểu vì sao phải uống đủ ngày dù són tăng lúc đầu."
+   },
+   "loi_mo": "Bác sĩ ơi, hai tuần rồi mà con em không đỡ, vẫn dính phân với đau bụng. Em nghĩ chắc bác sĩ chẩn đoán chưa trúng, đúng là viêm đại tràng rồi, bác sĩ cho con nội soi giùm em.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "100/64",
+    "nhiet": "36,8",
+    "nhip_tho": 20,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "khong_do",
+     "noi_dung": "Hai tuần nay bé vẫn són phân 2–3 lần/ngày, đau tức bụng trái, ăn kém. Chưa có lần đi cầu phân to nào dễ dàng.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đỡ sau 2 tuần"
+    },
+    {
+     "id": "ngung_peg",
+     "noi_dung": "Ngày đầu uống PEG bé đi phân lỏng nhiều và són nhiều hơn; mẹ sợ thuốc gây tiêu chảy làm bé mất nước nên ngưng sau 2 ngày. Sau đó không cho thêm thuốc nào vì tưởng “thuốc không hợp”.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi cụ thể đã uống PEG mấy ngày, pha và uống ra sao, phản ứng thế nào, hoặc mẹ có ngưng thuốc lúc nào không.",
+     "y": "Tuân thủ: ngưng PEG sớm"
+    },
+    {
+     "id": "siro",
+     "noi_dung": "Bé vẫn uống siro an thần mỗi tối vì mất ngủ; mẹ nghĩ siro không liên quan đến ruột.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi lại mỗi tối cho bé uống những gì, hoặc thuốc ngủ, thuốc an thần có tiếp tục không.",
+     "y": "Còn dùng thuốc thúc đẩy táo bón"
+    },
+    {
+     "id": "truong",
+     "noi_dung": "Ở trường bé vẫn nhịn đi ngoài, uống rất ít nước; cô chủ nhiệm chưa biết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Còn nín nhịn"
+    },
+    {
+     "id": "khong_moi",
+     "noi_dung": "Không sốt, không nôn, không phân có máu, không sụt cân, bụng không to thêm, vẫn trung tiện.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa có dấu báo động mới"
+    },
+    {
+     "id": "tim",
+     "noi_dung": "Bé còn tức ngực khi đau bụng nhưng đỡ lo hơn từ khi bác sĩ nói tim bình thường; ngủ vẫn kém.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "me",
+     "noi_dung": "Mẹ nghĩ thuốc không hiệu quả tức là chẩn đoán sai, muốn nội soi nhưng ngại tốn tiền; chịu nghe nếu được giải thích vì sao thuốc chưa có cơ hội làm việc.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Mẹ vẫn giữ chẩn đoán tự tra"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, niêm mạc hồng, không vàng da, không phù; ít nói hơn lần trước khi nhắc đến trường.",
+     "k": 0
+    },
+    "nhan_tram_tre": {
+     "a": "Cân nặng 38,2 kg (lần trước 38 kg): không sụt cân.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng không chướng, nhu động bình thường, mềm. Khối phân chắc ở hố chậu trái vẫn còn, không to hơn; không đau khu trú, không phản ứng thành bụng.",
+     "k": 1
+    },
+    "quan_sat_hau_mon": {
+     "a": "Phân sệt dính quanh hậu môn và quần lót, da hăm đỏ nhẹ, không nứt kẽ.",
+     "k": 0
+    },
+    "truc_trang": {
+     "a": "Bóng trực tràng vẫn đầy khối phân cứng, dính găng, không máu.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "xq_bung": {
+     "v": "n",
+     "n": "Không cần: khám bụng và thăm trực tràng đã thấy khối phân (ESPGHAN khuyến cáo 6–7, tr. 265)."
+    },
+    "noi_soi_dt": {
+     "v": "n",
+     "n": "Không có chỉ định: chưa có dấu báo động, chưa điều trị tối ưu (ESPGHAN Bảng 5, tr. 265; Hình 2)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Táo bón chức năng chưa đáp ứng vì ngưng PEG sớm, còn nín nhịn và còn siro an thần: khối phân ứ vẫn còn nguyên",
+     "ok": 1,
+     "n": "Thăm trực tràng vẫn đầy phân cứng; Hình 2 hộp 12–13 hỏi tuân thủ, liều, ứ phân chưa được điều trị trước khi đổi hướng."
+    },
+    {
+     "t": "Táo bón khó chữa hoặc nguyên nhân thực thể (Hirschsprung, bệnh tủy)",
+     "n": "Chưa đủ: khó chữa là không đáp ứng điều trị tối ưu ≥ 3 tháng (ESPGHAN tr. 262); bé mới dùng thuốc 2 ngày; vẫn không dấu báo động (Bảng 5)."
+    },
+    {
+     "t": "Chẩn đoán lượt 1 sai, thật ra là viêm đại tràng mạn (theo mẹ)",
+     "n": "Vẫn đủ tiêu chuẩn Rome III, khối phân và bóng trực tràng đầy, không sốt, máu, sụt cân; thất bại ở đây do tuân thủ."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi lại tuân thủ, cách pha, số ngày uống, thuốc đang dùng; giải thích với mẹ trước khi đổi thuốc hay chuyển tuyến",
+     "v": "c",
+     "n": "ESPGHAN 2014 Hình 2 hộp 12–13 (tr. 261): tái đánh giá tuân thủ, tái giáo dục, liều khác, thuốc khác, ứ phân chưa điều trị."
+    },
+    {
+     "t": "Giải thích: phân lỏng và són tăng lúc đầu là thuốc đẩy phân ứ ra, không phải thuốc gây tiêu chảy; ngưng giữa chừng để lại khối phân ứ, không phải chẩn đoán sai",
+     "v": "c",
+     "n": "ESPGHAN phần 7.1 (tr. 269): PEG liều cao làm són phân nhiều hơn trong lúc làm sạch phân ứ."
+    },
+    {
+     "t": "Làm sạch lại phân ứ: PEG 45 g/ngày (1–1,5 g/kg) 3–6 ngày, hoặc thụt tháo mỗi ngày 3–6 ngày nếu bé không uống nổi PEG (natri phosphat 2,5 mL/kg, tối đa 133 mL/lần ≈ 95 mL)",
+     "v": "c",
+     "n": "ESPGHAN khuyến cáo 31–32 và Bảng 6 (tr. 269); QĐ 3312 mục 5.2b (tr. 333): PEG × 3 ngày, thụt phosphate cho trẻ > 2 tuổi. PEG và thụt hiệu quả ngang nhau, ưu tiên PEG vì uống được."
+    },
+    {
+     "t": "Ngưng hẳn siro an thần; xử trí mất ngủ và nỗi sợ sau tang gia; cân nhắc chuyển sức khỏe tâm thần nếu kéo dài",
+     "v": "c",
+     "n": "ESPGHAN Hình 2 hộp 11, 27, 12: cân nhắc sức khỏe tâm thần khi thất bại; Bảng 3–4 về thuốc. Cách xử trí mất ngủ ở trẻ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Sau khi hết ứ, duy trì PEG 15 g/ngày (0,4 g/kg) mỗi sáng, không ngưng dù đã đi được; tái khám sau 8 tuần, quay lại sớm nếu 2 tuần nữa còn són nhiều",
+     "v": "c",
+     "n": "ESPGHAN khuyến cáo 33, 37 (tr. 270) và Hình 2 hộp 10; liều 1 g/kg/ngày theo QĐ 3312 mục 5.2c: thận trọng chọn 0,4 g/kg (sổ NH-1091 số 1)."
+    },
+    {
+     "t": "Viết giấy cho cô chủ nhiệm: cho bé đi vệ sinh khi buồn, uống nước ở lớp",
+     "v": "a",
+     "n": "Phối hợp với nhà trường: không có trong tài liệu đã tải; nín nhịn ở trường là yếu tố duy trì (ESPGHAN Bảng 4)."
+    },
+    {
+     "t": "Chuyển nhi tiêu hóa để đo áp lực, sinh thiết hoặc nội soi đại tràng",
+     "v": "w",
+     "n": "Chưa điều trị tối ưu ≥ 3 tháng (ESPGHAN tr. 262; Hình 2); chưa có dấu báo động. Theo sổ mâu thuẫn mục TH-0895."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Táo bón chức năng có ứ phân tái lập vì không tuân thủ điều trị (ngưng PEG sau 2 ngày) và còn yếu tố duy trì (nín nhịn, siro an thần, uống ít nước)",
+     "Không phải thất bại thuốc, chưa phải táo bón khó chữa; không có dấu báo động; không cần CT hay nội soi"
+    ],
+    "phan_tich_chan_doan": [
+     "Thất bại điều trị: kiểm theo thứ tự tuân thủ, liều, ứ phân chưa được làm sạch, thuốc gây táo bón, nín nhịn, rồi mới nghĩ chẩn đoán sai (ESPGHAN 2014 Hình 2 hộp 12–13). Ở đây bé chỉ uống PEG 2 ngày, còn siro, còn nhịn ở trường, thăm trực tràng vẫn đầy phân cứng.",
+     "Chuyển nhi tiêu hóa khi không đáp ứng điều trị tối ưu ≥ 3 tháng (ESPGHAN 2014 tr. 262; Hình 2 hộp 28–29); chưa đến mức đó. Không dấu báo động mới, cân nặng 38,2 kg (ESPGHAN Bảng 5). Không có CT: không cần cho ca này."
+    ],
+    "phan_tich_xu_tri": [
+     "Giải thích vì sao thuốc làm són tăng lúc đầu (ESPGHAN phần 7.1) rồi làm sạch lại bằng PEG hoặc thụt (khuyến cáo 31–32; QĐ 3312 mục 5.2b).",
+     "Ngưng siro an thần; duy trì PEG đủ ít nhất 2 tháng rồi mới giảm dần (khuyến cáo 33, 37); 0,4 g/kg/ngày thận trọng hơn 1 g/kg/ngày của QĐ 3312 mục 5.2c.",
+     "Phối hợp nhà trường và hỗ trợ tâm lý: nín nhịn và tang gia là yếu tố duy trì (ESPGHAN Bảng 4; Hình 2 hộp 11, 27)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "PEG không điện giải, gói bột (làm sạch lại)",
+      "ham_luong": "Theo chế phẩm sẵn có (không có trong tài liệu đã tải)",
+      "lieu": "45 g/ngày (≈ 1,2 g/kg × 38,2 kg)",
+      "duong": "Uống",
+      "thoi_diem": "Từ tối nay",
+      "so_ngay": "3 ngày; còn ứ thì tối đa 6 ngày liên tiếp",
+      "ghi_chu": "ESPGHAN 2014 khuyến cáo 31, Bảng 6; QĐ 3312 mục 5.2b. Són tăng vài ngày đầu là bình thường, không ngưng."
+     },
+     {
+      "thuoc": "PEG không điện giải, gói bột (duy trì)",
+      "ham_luong": "Như trên",
+      "lieu": "15 g/ngày (0,4 g/kg; chỉnh 0,2–0,8 g/kg/ngày); hoặc 38 g/ngày theo QĐ 3312",
+      "duong": "Uống",
+      "thoi_diem": "Mỗi sáng, sau khi hết ứ",
+      "so_ngay": "Ít nhất 2 tháng",
+      "ghi_chu": "ESPGHAN khuyến cáo 33, 37; QĐ 3312 mục 5.2c."
+     }
+    ],
+    "dan_do": [
+     "Thuốc làm phân lỏng và són nhiều hơn vài ngày đầu vì đang đẩy khối phân cứng ra; đó là dấu hiệu thuốc đang làm việc, không ngưng giữa chừng (ESPGHAN phần 7.1).",
+     "Ngưng siro an thần; nếu bé còn khó ngủ, lo, nói với bác sĩ. Cô giáo cho bé đi vệ sinh khi buồn, bé uống nước ở lớp.",
+     "Uống PEG đủ ngày theo giấy, ghi nhật ký; tái khám sau 8 tuần, quay lại sớm nếu 2 tuần nữa còn són nhiều hoặc có nôn xanh, bụng chướng, máu trong phân (ESPGHAN 2014 Hình 2 hộp 10, Bảng 5)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 3 · sau 8 tuần",
+   "tiep_don": "Tái khám sau 8 tuần theo hẹn, mẹ đưa bé đến, mang nhật ký đi ngoài. Mẹ nói bé đi ngoài mỗi ngày, hết dính phân; mẹ muốn xin ngưng thuốc. Cân nặng 39 kg. Sinh hiệu: nhiệt 36,7 °C, mạch 80 l/p, nhịp thở 18 l/p, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển nhi tiêu hóa để nội soi hay đo áp lực khi bé đã hết triệu chứng: không có chỉ định, vì bé đáp ứng điều trị và không có dấu báo động (ESPGHAN 2014 Bảng 5, tr. 265; Hình 2 hộp 12–13 chỉ đặt ra khi thất bại điều trị tối ưu). Mẹ con tốn tiền và công đi lại, bé thêm một lần thăm khám xâm lấn không cần, và mẹ càng tin bệnh “nặng” nên khó thực hiện đều việc giảm dần thuốc."
+   },
+   "loi_mo": "Bác sĩ ơi, con em đi cầu mỗi ngày, hết dính quần rồi. Em muốn cho con ngưng thuốc luôn, đọc mạng nói uống lâu bị lờn thuốc, hại thận. Mà bạn con đang ho, em định cho con uống lại siro ngủ ngon giấc còn dư được không bác sĩ?",
+   "sinh_hieu": {
+    "mach": 80,
+    "ha": "102/64",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "on_dinh",
+     "noi_dung": "Mỗi ngày đi cầu 1 lần, phân mềm thành khuôn, không són phân 5 tuần nay, hết đau bụng và tức ngực, ăn ngon, ngủ được.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đã ổn: hết mọi triệu chứng"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Uống PEG 15 g mỗi sáng đều, chỉ quên 2 lần; đã ngưng siro từ sau lần khám trước. Cô giáo cho bé đi vệ sinh khi buồn, bé không còn nhịn và uống nước nhiều hơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ, hết nín nhịn"
+    },
+    {
+     "id": "lo_thuoc",
+     "noi_dung": "Mẹ nghe nói PEG dùng lâu bị lờn thuốc, hại thận nên muốn ngưng hẳn; chưa tự ngưng mà hỏi bác sĩ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mẹ muốn ngưng thuốc ngay"
+    },
+    {
+     "id": "ho_moi",
+     "noi_dung": "Bạn cùng bàn lại ho; bé ho nhẹ 2 ngày nay, không sốt, không khó thở. Mẹ định cho uống lại siro “dịu ho ngủ ngon” còn dư.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi về ho, bệnh gần đây, hoặc mẹ định cho bé uống thuốc gì.",
+     "y": "Yếu tố khởi phát có thể lặp lại"
+    },
+    {
+     "id": "khong_bao_dong",
+     "noi_dung": "Không sốt, không nôn, không máu trong phân, không sụt cân, không bụng chướng.",
+     "che_do": "khi_hoi",
+     "k": 1
+    },
+    {
+     "id": "tim",
+     "noi_dung": "Bé không còn tức ngực; nói “ông bệnh khác con”. Vẫn nhớ ông, thỉnh thoảng buồn.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "nhan_tram_tre": {
+     "a": "Cân nặng 39 kg, cao 148,5 cm; tăng cân tốt, không sụt cân.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không còn khối phân ở hố chậu trái, không đau.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Bóng trực tràng ít phân mềm, không còn khối phân cứng, không máu.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "n",
+     "n": "Không cần: bé hết triệu chứng, không dấu báo động (ESPGHAN khuyến cáo 2, 13)."
+    },
+    "noi_soi_dt": {
+     "v": "n",
+     "n": "Không có chỉ định: bé đã đáp ứng điều trị, không dấu báo động (ESPGHAN Bảng 5, tr. 265)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Táo bón chức năng đã được kiểm soát, đã duy trì ≥ 2 tháng và hết triệu chứng > 1 tháng: đủ điều kiện giảm dần thuốc",
+     "ok": 1,
+     "n": "ESPGHAN khuyến cáo 37 (tr. 270): duy trì ≥ 2 tháng, hết mọi triệu chứng ≥ 1 tháng rồi giảm dần."
+    },
+    {
+     "t": "Khỏi hẳn, ngưng thuốc ngay",
+     "n": "Khuyến cáo 37: phải giảm dần, không ngưng đột ngột; nguy cơ tái phát còn khi nín nhịn và yếu tố thúc đẩy lặp lại."
+    },
+    {
+     "t": "Táo bón khó chữa cần chuyển nhi tiêu hóa",
+     "n": "Bé đáp ứng điều trị; khó chữa là không đáp ứng điều trị tối ưu ≥ 3 tháng (ESPGHAN tr. 262)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giảm dần PEG từ 15 g/ngày, không ngưng đột ngột; theo dõi nhật ký ở từng bước và dùng lại liều trước nếu són hoặc phân cứng trở lại",
+     "v": "c",
+     "n": "ESPGHAN khuyến cáo 37 (tr. 270): giảm dần; bước giảm và khoảng cách giữa các bước: không có trong tài liệu đã tải, bác sĩ chỉnh theo đáp ứng. Hình 2 hộp 14–16: tái phát thì cải thiện điều trị."
+    },
+    {
+     "t": "Giải thích: không ngưng hẳn ngay; lo “lờn thuốc, hại thận” cần nói rõ rằng trong tài liệu đã tải không có bằng chứng ấy, PEG là thuốc duy trì đầu tay",
+     "v": "c",
+     "n": "ESPGHAN khuyến cáo 33 (tr. 270): PEG là thuốc duy trì đầu tay. Lờn thuốc, tác hại lên thận khi dùng PEG ở trẻ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Không cho uống lại siro an thần khi bé ho; hỏi bác sĩ trước khi dùng thuốc ho, thuốc ngủ",
+     "v": "c",
+     "n": "Yếu tố thúc đẩy ban đầu (ESPGHAN Bảng 3–4); nếu ho tái diễn, thuốc dùng cho ho: không thuộc tài liệu về táo bón đã tải."
+    },
+    {
+     "t": "Giữ thói quen: ngồi nhà vệ sinh sau ăn, không nhịn ở trường, uống nước đều; dặn dấu hiệu tái phát và dùng lại PEG sớm rồi quay lại",
+     "v": "c",
+     "n": "ESPGHAN khuyến cáo 27, 37 và Hình 2 hộp 14–16 (tái phát, cải thiện điều trị)."
+    },
+    {
+     "t": "Ngưng PEG hẳn ngay hôm nay vì bé đã khỏi",
+     "v": "w",
+     "n": "ESPGHAN khuyến cáo 37 (tr. 270): phải giảm dần."
+    },
+    {
+     "t": "Chuyển nhi tiêu hóa nội soi hoặc đo áp lực",
+     "v": "w",
+     "n": "Bé đáp ứng điều trị, không dấu báo động; chỉ chuyển khi không đáp ứng điều trị tối ưu ≥ 3 tháng (ESPGHAN 2014 tr. 262)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Táo bón chức năng đã kiểm soát, đủ điều kiện giảm dần PEG",
+     "Còn nguy cơ tái phát: bạn lại ho, mẹ định cho uống lại siro an thần cũ; mẹ muốn ngưng thuốc ngay vì tin lờn thuốc, hại thận"
+    ],
+    "phan_tich_chan_doan": [
+     "Bé đi mỗi ngày phân mềm, không són 5 tuần, thăm trực tràng hết khối phân cứng, cân nặng tăng: đáp ứng điều trị (ESPGHAN 2014 khuyến cáo 37, tr. 270). Không dấu báo động, nên không cần CT, nội soi hay xét nghiệm (Bảng 5; khuyến cáo 6, 10, 13, 16).",
+     "Nỗi sợ nhồi máu cơ tim đã dịu khi tim và ECG bình thường và khi triệu chứng bụng hết. Cách theo dõi tâm lý sau tang gia: không có trong tài liệu đã tải."
+    ],
+    "phan_tich_xu_tri": [
+     "Giảm dần PEG từ 15 g/ngày sau khi đã duy trì ≥ 2 tháng và hết triệu chứng ≥ 1 tháng (ESPGHAN khuyến cáo 37). Mức giảm từng bước: không có trong tài liệu đã tải.",
+     "Lo “lờn thuốc, hại thận”: không có trong tài liệu đã tải; PEG là thuốc duy trì đầu tay (ESPGHAN khuyến cáo 33). Ngưng đột ngột là chấm sai (khuyến cáo 37).",
+     "Tránh siro an thần khi ho lại; giữ thói quen đi ngoài và không nhịn ở trường (ESPGHAN Bảng 3–4, khuyến cáo 27)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "PEG không điện giải, gói bột (giảm dần)",
+      "ham_luong": "Theo chế phẩm sẵn có (không có trong tài liệu đã tải)",
+      "lieu": "Bắt đầu từ 15 g/ngày rồi giảm từng bước; bước giảm: không có trong tài liệu đã tải, bác sĩ chỉnh theo nhật ký",
+      "duong": "Uống",
+      "thoi_diem": "Mỗi sáng",
+      "so_ngay": "Giảm dần, khoảng cách giữa các bước do bác sĩ quyết",
+      "ghi_chu": "ESPGHAN 2014 khuyến cáo 37 (tr. 270): giảm dần, không ngưng đột ngột; khuyến cáo 33: PEG duy trì đầu tay."
+     }
+    ],
+    "dan_do": [
+     "Con đã đỡ nhờ uống đều; giờ giảm thuốc từ từ theo giấy bác sĩ, không tự ngưng hẳn. Nếu són hoặc phân cứng trở lại thì uống lại liều trước và đến khám (ESPGHAN khuyến cáo 37; Hình 2 hộp 14–16).",
+     "Bé ho nhẹ: không cho uống lại siro an thần cũ; cần thuốc ho hay ngủ thì hỏi bác sĩ trước.",
+     "Tiếp tục ngồi nhà vệ sinh sau ăn, không nhịn ở trường, uống nước đều; ghi nhật ký đến khi ngưng thuốc."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bé Nguyên giảm dần PEG theo giấy dặn, không còn són phân, đi ngoài mỗi ngày phân mềm, đi học đều, không còn nhịn ở trường. Mẹ không cho uống lại siro an thần; khi bạn ho, bé chỉ được xử trí ho theo hướng dẫn bác sĩ. Bé không phải nội soi hay chụp CT lần nào; nỗi sợ nhồi máu cơ tim dịu đi khi được nói rõ tim bình thường và bụng hết đau.",
+ "nhieu": [
+  "Mang chẩn đoán tự tra trên mạng: mẹ nghi viêm đại tràng mạn, ung thư đại tràng và đòi nội soi, CT. Ghi nhận mối lo, rồi chỉ ra từng dấu báo động đã vắng (ESPGHAN 2014 Bảng 5); lượt 2 mẹ quay lại với cùng chẩn đoán vì thuốc “không ăn thua”, cần giải thích vì sao thuốc chưa có cơ hội làm việc.",
+  "Không có CT: loại trừ tắc ruột và ung thư bằng lâm sàng (nôn mật, chướng bụng, máu, sụt cân, thiếu máu); không cần hình ảnh khi khối phân đã sờ thấy và thăm trực tràng thực hiện được (ESPGHAN khuyến cáo 6–7).",
+  "Siro an thần tự mua và nỗi sợ nhồi máu cơ tim chỉ lộ khi hỏi cụ thể thuốc ngủ và hỏi riêng bé; không ghi tên hoạt chất vì tài liệu đã tải không có."
+ ],
+ "bai_hoc_bien": [
+  "Táo bón ở trẻ có thể trình bày như “tiêu chảy kéo dài”: són do tràn quanh khối phân ứ (QĐ 3312 mục 3.1.1a). Hỏi tần suất đi cầu thật và kích thước phân, khám bụng và thăm trực tràng trước khi nghĩ tiêu chảy hay viêm đại tràng.",
+  "Mẹ tự tra mạng: ghi nhận mối lo, rồi cho thấy từng dấu hiệu báo động đã vắng; chẩn đoán dựa vào hỏi bệnh và khám (ESPGHAN khuyến cáo 2, Bảng 5).",
+  "Không đỡ ở lượt 2: đi theo thứ tự tuân thủ, liều, ứ phân còn, thuốc gây táo bón, nín nhịn; chỉ nghĩ chẩn đoán sai hay khó chữa sau ≥ 3 tháng điều trị tối ưu (ESPGHAN Hình 2 hộp 12–13, tr. 262).",
+  "Hỏi riêng trẻ lớn: nín nhịn ở trường, thuốc mẹ tự cho, nỗi sợ thật (nhồi máu cơ tim sau khi ông mất).",
+  "PEG: dặn trước là són tăng lúc đầu, duy trì ≥ 2 tháng, giảm dần và không ngưng đột ngột (ESPGHAN phần 7.1, khuyến cáo 37)."
+ ],
+ "diem_nho": [
+  "Rome III cho trẻ từ 4 tuổi: ≥ 2 trong 6 tiêu chuẩn trong ≥ 2 tháng (QĐ 3312 mục 4.1; ESPGHAN 2014 Bảng 2). Tiêu chuẩn Rome V cho trẻ: không có trong tài liệu đã tải.",
+  "Dấu báo động: khởi phát < 1 tháng, phân su > 48 giờ (ERNICA 2020: > 24 giờ), máu trong phân khi không nứt kẽ, chậm lớn, sốt, nôn mật, chướng bụng nặng, tuyến giáp bất thường (ESPGHAN Bảng 5).",
+  "Làm sạch phân ứ: PEG 1–1,5 g/kg/ngày × 3–6 ngày, tối đa 6 ngày (ESPGHAN khuyến cáo 31; QĐ 3312 mục 5.2b × 3 ngày). Duy trì 0,4 g/kg/ngày chỉnh 0,2–0,8 (ESPGHAN khuyến cáo 33) hoặc 1 g/kg/ngày (QĐ 3312 mục 5.2c).",
+  "Không dùng thường quy: X-quang bụng, xét nghiệm tuyến giáp, celiac, canxi, siêu âm trực tràng, thụt barium, men vi sinh (ESPGHAN khuyến cáo 6, 10, 13, 16, 25).",
+  "Khó chữa: không đáp ứng điều trị tối ưu ≥ 3 tháng (ESPGHAN tr. 262); duy trì ≥ 2 tháng và hết triệu chứng ≥ 1 tháng rồi giảm dần (khuyến cáo 37)."
+ ],
+ "nguon": [
+  "QĐ 3312/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị một số bệnh thường gặp ở trẻ em, TL-0037, ĐÃ ĐỌC: Táo bón mục 1–5 (tr. 330–334)",
+  "ESPGHAN/NASPGHAN 2014, Tabbers MM và cs, Evaluation and treatment of functional constipation in infants and children, J Pediatr Gastroenterol Nutr 2014;58(2):258–274, TL-0269, ĐÃ ĐỌC: Bảng 2–6, Hình 2, khuyến cáo 1–16, 21–27, 31–37, phần 7.1",
+  "Rome V 2026, Gastroenterology 2026;170(6), TL-0252, ĐÃ ĐỌC: Bảng 2 (tr. 1085), phân loại H2a, H2b, H2e. Tiêu chuẩn Rome V cho trẻ: không có trong tài liệu đã tải",
+  "ERNICA 2020, Kyrklund K và cs, guidelines for rectosigmoid Hirschsprung's disease, Orphanet J Rare Dis 2020;15:164, TL-0264, ĐÃ ĐỌC: Bảng 1",
+  "ESPGHAN/ESPID 2014, Guarino A và cs, Management of acute gastroenteritis in children in Europe: update 2014, J Pediatr Gastroenterol Nutr 2014;59(1), TL-0268, ĐÃ ĐỌC: mục 9.3.2 (loperamid)",
+  "ESPGHAN 2023, Probiotics for the management of pediatric gastrointestinal disorders, J Pediatr Gastroenterol Nutr 2023;76(2), TL-0258, ĐÃ ĐỌC: phần Functional constipation (tr. 242)",
+  "Asia-Pacific Working Group 2022, Third Asia-Pacific consensus recommendations on colorectal cancer screening, Gut 2022;71(11), TL-0217, ĐÃ ĐỌC: phần mở đầu (sàng lọc trên 50 tuổi)",
+  "CHƯA CÓ TRONG TÀI LIỆU ĐÃ TẢI: tiêu chuẩn Rome V cho táo bón chức năng ở trẻ; tiêu chuẩn của són không do ứ (H2b) và tiêu chảy chức năng ở trẻ (H2e); ung thư đại trực tràng ở trẻ em; ảnh hưởng gây táo bón của thành phần siro ho an thần; cơ chế nặng ngực do ứ phân; chỉ định ECG ở trẻ đau ngực; xử trí mất ngủ và lo âu sau tang gia ở trẻ; bước và khoảng cách giảm dần PEG; hàm lượng mỗi gói PEG; lờn thuốc, tác hại lên thận của PEG ở trẻ; phối hợp nhà trường; xét nghiệm phân và calprotectin ở trẻ táo bón"
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-11-30 (bản 1, viết mới). Ghi cả hai cách theo sổ mâu thuẫn: liều PEG duy trì (ESPGHAN 0,4 g/kg/ngày chỉnh 0,2–0,8 hoặc QĐ 3312 1 g/kg/ngày; mục NH-1091 số 1), nước và chất xơ (NH-1091 số 2), Rome V cho trẻ thiếu tài liệu (NH-1091 số 4), thời điểm chuyển nhi tiêu hóa khi không đáp ứng (TH-0895). Không có mâu thuẫn mới.",
+  "Tài liệu đã đọc: TL-0037 (Táo bón mục 1–5), TL-0269 (các phần chẩn đoán, điều trị, Bảng 2–6, Hình 2), TL-0252 (Bảng 2), TL-0264 (Bảng 1), TL-0268 (mục 9.3.2), TL-0258 (phần táo bón), TL-0217 (phần mở đầu). WGO 2025, AGA-ACG 2023 và AGA CPU 2026 viết cho người lớn, không dùng cho bé 12 tuổi.",
+  "Thiết kế: không điển hình = táo bón biểu hiện như “tiêu chảy” do són do tràn (QĐ 3312 mục 3.1.1a); lượt 2 không đỡ vì mẹ ngưng PEG sau 2 ngày và còn siro an thần; lượt 3 sau 8 tuần (đủ mốc duy trì ≥ 2 tháng, ESPGHAN khuyến cáo 37) để dạy giảm dần và chống ngưng đột ngột. Biến “thuốc ngủ an thần” viết thành siro ho an thần mẹ tự mua; “sợ nhồi máu cơ tim” thành nỗi sợ sau khi ông nội mất vì nhồi máu cơ tim; không có yếu tố tình dục."
+ ]
+}
