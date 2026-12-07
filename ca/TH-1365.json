@@ -1,0 +1,827 @@
+{
+ "ma_ca": "TH-1365",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TH_xo_gan_benh_nao_gan_nhe_thuoc_ha_ap",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Xơ gan (biến chứng ngoại trú)",
+  "chan_doan_phai_loai_tru": [
+   "Ung thư gan",
+   "Suy tim"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Kể lể lộn xộn",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Nội trợ (ông nấu cơm, đi chợ, lo việc nhà cho vợ đau khớp nặng)",
+  "yeu_to_khoi_phat": "Không rõ yếu tố khởi phát",
+  "thuoc_dang_dung": "Thuốc hạ áp đang dùng (perindopril 5 mg mỗi sáng)",
+  "ly_do_that_su_den_kham": "Giấu triệu chứng thật vì ngại ngùng (són phân ra quần, quên bếp)"
+ },
+ "benh_nhan": {
+  "ten": "Lê Văn Tư",
+  "tuoi": 79,
+  "gioi": "Nam",
+  "nghe": "Nội trợ (nấu ăn, đi chợ cho vợ đau khớp)",
+  "can_nang": 51,
+  "chieu_cao": 162,
+  "xung_ho": "Bác sĩ gọi ông là 'ông' hoặc 'cụ'. Ông tự xưng 'tôi' hoặc 'ông', gọi bác sĩ là 'bác sĩ'; gọi con gái là 'con Hạnh'.",
+  "tinh_cach": "Người hiền, hay nói, thương vợ, tự ái nhẹ khi bị cho là lẩn thẩn; rất ngại nói chuyện đại tiện, sợ con và người ngoài chê. Hiểu biết y khoa ít.",
+  "kieu_nhieu": "Kể lể lộn xộn: bị hỏi một câu thì kể sang bà nhà, cháu nội, nồi cháo, chuyện chợ; quên mốc thời gian, hay quay lại chuyện cũ. Cần bác sĩ dẫn dắt lại bằng câu hỏi ngắn, đóng. Chuyện són phân ông giấu, chỉ nói khi được hỏi riêng, tế nhị.",
+  "nguoi_nha": "Con gái, chị Hạnh, 48 tuổi, chở ông đi và ngồi bên. Chị bổ sung chuyện ông ngủ ngày, quên bếp khi được hỏi; chị không biết ông són phân (ông giấu). Câu hỏi về bệnh sử trả lời chủ yếu bởi ông (nguoi_noi = benh_nhan); chị trả lời khi hỏi thẳng chị.",
+  "ten_nguoi_nha": "Con gái (chị Hạnh)",
+  "ngoai_hinh": {
+   "da": "#c9a07c",
+   "toc": "#d8d8d8",
+   "kieuToc": "ngan",
+   "ao": "#8a9a7a",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#e0b894",
+    "toc": "#2b1e17",
+    "kieuToc": "dai",
+    "ao": "#b86b6b",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Mệt, ngủ ngày thức đêm, hay quên, đứng dậy tối sầm",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám chỉ làm xét nghiệm cơ bản tại chỗ: công thức máu, AST/ALT, ure-creatinin, điện giải, đường huyết, nước tiểu, ECG, test nhanh HBsAg/anti-HCV/anti-HIV. Không có X-quang, siêu âm, FibroScan, CT, nội soi. Bilirubin, albumin, INR, AFP gửi labo bệnh viện huyện (cách 18 km), kết quả sau khoảng 3 ngày; siêu âm bụng, siêu âm tim làm ở bệnh viện huyện, nội soi ở bệnh viện tỉnh."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Ông Lê Văn Tư, 79 tuổi, nội trợ, con gái đưa đến vì mệt, ăn kém, ngủ ngày thức đêm, hay quên và chóng mặt khi đứng dậy. Đang dùng thuốc hạ áp. Sinh hiệu: HA 98/58 mmHg, mạch 74 l/p, nhiệt 36,8 °C, SpO₂ 96%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Ông Tư 79 tuổi, tỉnh táo, định hướng đúng, không xuất huyết, không sốt, chỉ có bệnh não gan độ 1 do táo bón và thuốc hạ áp (AASLD/EASL 2014 Bảng 2, 3). Nhập viện chưa cần và còn nguy hiểm theo cách khác: bà nhà liệt khớp ở nhà không ai nấu cơm, ông lo cho vợ ở nhà một mình. Điều ông cần là lactulose, ngưng ức chế men chuyển, ăn đủ đạm và có người theo dõi.",
+    "chuyen_tuyen": "Chuyển ngay lên bệnh viện tỉnh là quá tay: ông không lơ mơ, không xuất huyết, chưa có biến chứng cần can thiệp cấp. Con gái phải bỏ việc đưa đi xa, ông bị đưa vào dòng bệnh nhân cấp cứu, chờ lâu. Các việc cần như siêu âm bụng, AFP, nội soi sàng lọc đều làm theo hẹn được (ACG 2026 KC 7; AASLD 2024 KC 15) mà ông vẫn được chữa bệnh não gan ngay tại phòng khám.",
+    "theo_doi": "Cho ông về uống thuốc 'bổ' rồi không hẹn lại: táo bón ứ phân và tụt HA vẫn còn, bệnh não gan nặng dần từ lú nhẹ sang lơ mơ, té ngã khi đứng dậy (HA đứng 86/52), có thể phải vào cấp cứu. Đảo nhịp ngủ-thức không có thuốc ngủ nào chữa an toàn; nguyên nhân phải xử lý (AASLD/EASL 2014 Bảng 3, tr. 48)."
+   },
+   "loi_mo": "Chào bác sĩ. Con Hạnh nó bắt tôi đi khám. Tôi cũng không biết sao, bà nhà tôi đau khớp nặng, tôi nấu cơm mấy bữa, mà dạo này mệt, ngủ gật suốt... À mà tôi uống thuốc huyết áp đều lắm, ông bác sĩ ngày xưa cho.",
+   "sinh_hieu": {
+    "mach": 74,
+    "ha": "98/58",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 96,
+    "canh_bao": [
+     "HA thấp so với nền, hạ HA tư thế"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mệt, ăn không ngon, ngủ ngày thức đêm, hay quên, đứng dậy thì tối sầm. Con gái bắt đi khám. Ông kể lan man: chuyện bà nhà đau khớp, chuyện cháu, chuyện nồi cơm.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám (kể lộn xộn)"
+    },
+    {
+     "id": "dien_bien",
+     "noi_dung": "Khoảng 3 tuần nay ban ngày ngủ gật, ban đêm tỉnh táo đi lại trong nhà; nói chậm, trả lời lúc được lúc không. Không sốt, không đau bụng, không nôn, không ho.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát, đảo nhịp ngủ-thức"
+    },
+    {
+     "id": "quen_bep",
+     "noi_dung": "Hai lần quên tắt bếp, cháy nồi cháo; con gái nói thêm có lần ông đi chợ về nhầm đường. Ông tự thấy 'già nên lẩn thẩn'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Giảm chú ý, lú lẫn nhẹ"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Perindopril 5 mg mỗi sáng đã 5 năm, uống đều. Không uống thuốc ngủ, thuốc giảm đau, thuốc nam, không tự mua thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc hạ áp đang dùng"
+    },
+    {
+     "id": "tien_su_gan",
+     "noi_dung": "Hơn 4 năm trước đi khám được nói men gan cao, gan to, bác sĩ dặn bỏ rượu; ông bỏ rượu nhưng không tái khám. Trước đó uống rượu gạo gần nửa lít mỗi ngày khoảng 30 năm. Không tiền sử vàng da, không từng nôn ra máu hay đi phân đen, chưa tiêm ngừa viêm gan.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử bệnh gan, rượu"
+    },
+    {
+     "id": "phan",
+     "noi_dung": "Mấy ngày nay đi cầu lỏng ra quần hai lần, mùi hôi, ông không kịp nhận biết; thật ra gần 5 ngày không đi cầu thành khuôn, bụng căng, phân vón cục khô trước đó. Ông xấu hổ, thay quần giấu con, không kể với ai.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Táo bón, són phân tràn (yếu tố khởi phát)",
+     "dieu_kien_lo": "Chỉ nói ra khi bác sĩ hỏi riêng, tế nhị về đại tiện: táo bón, đi cầu mấy ngày một lần, có són hoặc dây ra quần không. Hỏi chung 'đại tiện thế nào' thì ông đáp 'bình thường, hơi lỏng'."
+    },
+    {
+     "id": "nuoc_tieu",
+     "noi_dung": "Tiểu vàng đậm, ít hơn trước. Uống nước ít vì sợ phải đi vệ sinh nhiều.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Uống ít nước"
+    },
+    {
+     "id": "khong_do",
+     "noi_dung": "Không nôn máu, không phân đen, không sốt, không ho, không đau ngực, không khó thở khi nằm, đi bộ trong nhà không hụt hơi. Không đau hạ sườn phải. Cân nặng không rõ, quần áo rộng hơn chút.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không xuất huyết tiêu hóa, không dấu suy tim, không dấu ung thư rõ"
+    },
+    {
+     "id": "chuc_an",
+     "noi_dung": "Ăn ít do chán, bữa chủ yếu cháo loãng, cơm với rau, ít thịt cá vì nghe nói 'gan hư kiêng đạm'. Không uống rượu từ 4 năm nay, xác nhận cả con gái.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dinh dưỡng, kiêng rượu"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Bà nhà bị thoái hóa khớp nặng, ngồi một chỗ; ông lo toàn bộ bếp núc, chợ búa. Con gái ở gần, ghé mỗi tuần, hôm nay đưa ông đi.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Hoàn cảnh nội trợ, chăm vợ"
+    }
+   ],
+   "kham": {
+    "ha_tu_the": {
+     "a": "Nằm 104/62 mmHg, mạch 72; đứng 3 phút 86/52, mạch 80, chóng mặt, phải vịn.",
+     "k": 1,
+     "hien": "Nằm 104/62, đứng 86/52, chóng mặt khi đứng."
+    },
+    "toan_than": {
+     "a": "Tỉnh, gầy (teo cơ thái dương, mô cái). Củng mạc vàng nhạt. Ba sao mạch ở cổ và ngực trước, lòng bàn tay đỏ, niêm mạc nhợt nhẹ. Không hạch thượng đòn.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Tĩnh mạch cổ xẹp, không nổi khi nằm 45 độ. Không hạch cổ, không to tuyến giáp.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 74 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 1,
+     "hien": "Tim đều, tần số 74 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 18 l/p, rì rào phế nang đều hai bên, không ran, đáy phổi không đục.",
+     "k": 1,
+     "hien": "Thở êm, nhịp thở 18 l/p.",
+     "media": [
+      {
+       "vi_tri": "Hai đáy phổi",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng hơi chướng nhẹ, mềm, không đau. Gan bờ sắc, không to, không sờ thấy khối. Lách sờ được 2 cm dưới bờ sườn trái. Gõ đục vùng thấp không thay đổi khi trở mình: không có dấu dịch tự do trên lâm sàng. Quai ruột sờ thấy khối phân ở hố chậu trái.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Phù ấn lõm nhẹ hai mắt cá chân, không phù đùi, không giãn tĩnh mạch.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng thời gian, nơi chốn, người; nói chậm, trả lời chậm; trừ 7 liên tiếp sai hai lần. Không run vẩy tay (asterixis) rõ. Không liệt, không dấu thần kinh khu trú, đồng tử đều.",
+     "k": 1
+    },
+    "sang_loc_sang": {
+     "a": "Tỉnh táo, định hướng đúng, hơi chậm khi đếm ngược các tháng (1 lỗi); không ảo giác, không kích động. Chưa đủ tiêu chuẩn sảng.",
+     "k": 1
+    },
+    "vu": {
+     "a": "Vú to hai bên, mô vú mềm hơi đau khi ấn, không khối cứng, không tiết dịch. Ông ngượng khi được hỏi.",
+     "k": 1,
+     "hien": "Ngực hai bên to hơn bình thường."
+    },
+    "bui_tinh_hoan": {
+     "a": "Tinh hoàn hai bên nhỏ, mềm. Không sưng, không đau.",
+     "k": 0
+    },
+    "truc_trang": {
+     "a": "Bóng trực tràng đầy phân khô cứng, găng không dính máu, không phân đen. Cơ thắt hậu môn trương lực giảm.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "Hb 108 g/L · MCV 103 fL · BC 4,2 G/L · TC 82 G/L",
+     "bang": {
+      "wbc": 4.2,
+      "neu_pct": 62.0,
+      "neu": 2.6,
+      "lym_pct": 28.0,
+      "lym": 1.18,
+      "mono_pct": 7.0,
+      "mono": 0.29,
+      "eos_pct": 2.0,
+      "eos": 0.08,
+      "baso_pct": 1.0,
+      "baso": 0.04,
+      "rbc": 3.2,
+      "hgb": 108,
+      "hct": 0.33,
+      "mcv": 103.0,
+      "mch": 33.7,
+      "mchc": 327,
+      "rdw": 16.2,
+      "plt": 82
+     },
+     "n": "Tiểu cầu giảm và hồng cầu to gợi bệnh gan mạn do rượu, cường lách. TC dùng tính APRI (QĐ 1740/2026 Phụ lục 2)."
+    },
+    "liver": {
+     "v": "e",
+     "r": "AST 68 · ALT 41 U/L (AST/ALT 1,7)",
+     "ab": 1,
+     "n": "APRI = (68 ÷ 40) ÷ 82 × 100 = 2,1; APRI trên 1 gợi xơ gan (QĐ 1740/2026 Phụ lục 2; WHO 2024 Chapter 4, xây dựng cho viêm gan B, dùng tham khảo ở đây khi không có đàn hồi gan)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 9,8 mmol/L · Creatinin 122 µmol/L · eGFR 52 mL/ph/1,73m²",
+     "bang": {
+      "ure": 9.8,
+      "creat": 122,
+      "egfr": 52
+     },
+     "ab": 1,
+     "n": "Creatinin tăng nhẹ khi HA tụt và còn dùng ức chế men chuyển; mất dịch, khối phân ứ. Không tăng gấp đôi nền (không có số nền trong hồ sơ)."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 131 · K 4,9 · Cl 97 mmol/L",
+     "bang": {
+      "na": 131,
+      "k": 4.9,
+      "cl": 97
+     },
+     "ab": 1,
+     "n": "Hạ Na nhẹ là yếu tố khởi phát bệnh não gan (AASLD/EASL 2014 Bảng 3; EASL 2018 mục Complications of diuretic therapy). Ngưỡng hạn chế nước chỉ khi Na ≤ 125 (AASLD 2021): chưa cần."
+    },
+    "glu": {
+     "v": "u",
+     "r": "Glucose máu đói 5,4 mmol/L",
+     "bang": {
+      "glu": 5.4
+     },
+     "n": "Loại trừ hạ/tăng đường huyết gây lú lẫn."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Nước tiểu: protein âm, bạch cầu âm, nitrit âm, hồng cầu âm, bilirubin vết (+), urobilinogen tăng nhẹ.",
+     "n": "Không nhiễm trùng tiểu (một yếu tố khởi phát cần tìm: AASLD/EASL 2014 Bảng 3)."
+    },
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang 72 l/p, trục bình thường, không dày thất, không block, không ST-T đổi.",
+     "n": "Không gợi bệnh tim thực thể."
+    },
+    "test_nhanh_virus": {
+     "v": "u",
+     "r": "HBsAg âm · anti-HCV âm · anti-HIV âm",
+     "n": "Tìm căn nguyên virus: âm nên căn nguyên nghĩ nhiều do rượu."
+    },
+    "chuc_nang_gan": {
+     "v": "e",
+     "r": "Đã lấy máu gửi labo bệnh viện huyện (bilirubin, ALP, GGT, albumin); kết quả hẹn sau 3 ngày, chưa có hôm nay.",
+     "n": "Cần để phân độ Child-Pugh (TL-0169 Phụ lục 4) và quyết định chuyển tuyến; không đổi xử trí hôm nay."
+    },
+    "inr": {
+     "v": "e",
+     "r": "Đã gửi labo bệnh viện huyện, hẹn sau 3 ngày, chưa có hôm nay.",
+     "n": "INR là một phần Child-Pugh (TL-0169 Phụ lục 4)."
+    },
+    "afp": {
+     "v": "u",
+     "r": "Đã gửi labo bệnh viện huyện, hẹn sau 3 ngày, chưa có hôm nay.",
+     "n": "AFP đi kèm siêu âm để tầm soát và hỗ trợ loại trừ ung thư gan (TL-0169 mục 3.2; ACG 2026 KC 7)."
+    },
+    "abdus": {
+     "v": "e",
+     "r": "Gan co nhỏ, bờ nhăn, nhu mô thô; không khối khu trú. Tĩnh mạch cửa 12 mm, lách 135 mm, không dịch ổ bụng. Túi mật, thận bình thường.",
+     "n": "Phòng khám không có siêu âm: chuyển bệnh viện huyện làm trong tuần. Siêu âm không dùng để chẩn đoán ung thư gan nhưng là bước tầm soát đầu tiên (TL-0169 mục 4.2.1a)."
+    },
+    "echo": {
+     "v": "u",
+     "r": "Chức năng thất trái bảo tồn (EF 62%), các buồng tim không giãn, không tăng áp phổi, không tràn dịch màng tim.",
+     "n": "Phòng khám không có siêu âm tim; không cần gấp vì khám không gợi suy tim. Ngưỡng NT-proBNP không có trong tài liệu đã tải."
+    },
+    "noi_soi": {
+     "v": "u",
+     "r": "Hẹn nội soi dạ dày ở bệnh viện tỉnh; chưa làm hôm nay.",
+     "n": "Sàng lọc giãn tĩnh mạch thực quản (AASLD 2024 KC 15; Baveno VIII 1.19)."
+    },
+    "fibroscan": {
+     "n": "FibroScan chỉ có ở tuyến tỉnh; APRI và siêu âm đã đủ gợi ý xơ gan."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Xơ gan (nghi do rượu), có bệnh não gan độ 1 West Haven; yếu tố khởi phát: táo bón ứ phân, hạ HA do thuốc hạ áp kèm creatinin tăng nhẹ, hạ Na nhẹ. Chưa có xuất huyết tiêu hóa, chưa thấy cổ trướng",
+     "ok": 1,
+     "n": "Bệnh sử 30 năm uống rượu, sao mạch, lòng bàn tay đỏ, vú to, lách to, tiểu cầu 82, AST/ALT 1,7, APRI 2,1, HBsAg và anti-HCV âm. Đảo nhịp ngủ-thức, giảm chú ý, nói chậm, định hướng còn đúng = độ 1 (AASLD/EASL 2014 Bảng 2, tr. 47). Táo bón là yếu tố khởi phát (Bảng 3, tr. 48)."
+    },
+    {
+     "t": "Ung thư biểu mô tế bào gan",
+     "n": "Không đau hạ sườn phải, gan không to, không khối; ung thư gan phần lớn chỉ đau mơ hồ hoặc phát hiện tình cờ (TL-0169 mục 4.1). Khám lâm sàng chưa loại trừ hẳn: cần siêu âm và AFP (mục 3.2) và tầm soát 6 tháng sau đó."
+    },
+    {
+     "t": "Suy tim",
+     "n": "Không khó thở khi nằm hay gắng sức, tĩnh mạch cổ xẹp, phổi sạch, ECG bình thường; phù chân nhẹ giải thích bằng giảm albumin. Siêu âm tim hẹn sau, không gấp."
+    },
+    {
+     "t": "Sa sút trí tuệ mới hoặc sảng do nguyên nhân khác",
+     "n": "Diễn tiến ba tuần, đảo nhịp ngủ-thức, đường huyết bình thường, không ngộ độc thuốc, đáp ứng khi chữa yếu tố khởi phát. Sa sút trí tuệ cần đánh giá lại khi ý thức ổn định (tiêu chuẩn đánh giá không có trong tài liệu đã tải)."
+    },
+    {
+     "t": "Xuất huyết tiêu hóa trên làm khởi phát bệnh não gan",
+     "n": "Không nôn máu, không phân đen, găng trực tràng không máu, Hb 108 g/L là thiếu máu hồng cầu to mạn (AASLD/EASL 2014 Bảng 3: chảy máu là yếu tố khởi phát)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Lactulose uống 25 mL/lần, mỗi 1–2 giờ ban ngày cho đến khi đi phân mềm ít nhất 2 lần, sau đó chỉnh liều để đi 2–3 lần phân mềm mỗi ngày",
+     "v": "c",
+     "n": "AASLD/EASL 2014 tr. 25 (liều khởi đầu và đích 2–3 lần/ngày). Cùng lúc điều trị táo bón ứ phân; ACG 2026 KC 1 đánh giá đáp ứng sau 4–8 tuần. Liều duy trì bằng mL mỗi ngày cụ thể không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ngưng perindopril, không thay bằng thuốc hạ áp khác; đo HA ngồi và đứng tại nhà hoặc trạm y tế",
+     "v": "c",
+     "n": "Ức chế men chuyển/ức chế thụ thể, chẹn alpha-1 nên tránh ở xơ gan có cổ trướng vì giảm thể tích động mạch hiệu dụng (AASLD 2021, mục Management of ascites, Guidance Statements). Ông chưa có cổ trướng lâm sàng nhưng HA 98/58, đứng 86/52, creatinin 122: ngưỡng ngưng thuốc hạ áp cụ thể không có trong tài liệu đã tải, quyết định theo lâm sàng."
+    },
+    {
+     "t": "Tìm và xử lý yếu tố khởi phát: tháo ứ phân bằng lactulose, uống đủ nước, tìm nhiễm trùng, chảy máu, rối loạn điện giải",
+     "v": "c",
+     "n": "AASLD/EASL 2014 Bảng 3, tr. 48 (nhiễm trùng, chảy máu tiêu hóa, quá liều lợi tiểu, rối loạn điện giải, táo bón). Thụt tháo hoặc lấy phân bằng tay: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Xét nghiệm: công thức máu, AST/ALT, ure-creatinin, điện giải, glucose, nước tiểu, ECG tại chỗ; gửi labo bilirubin-albumin-INR-AFP, hẹn siêu âm bụng bệnh viện huyện",
+     "v": "c",
+     "n": "Child-Pugh cần bilirubin, albumin, INR, báng bụng, bệnh não gan (TL-0169 Phụ lục 4); siêu âm và AFP (TL-0169 mục 3.2; ACG 2026 KC 7)."
+    },
+    {
+     "t": "Ăn đủ đạm, không kiêng đạm: 1,2–1,5 g/kg/ngày, 30–35 kcal/kg/ngày, chia nhiều bữa; kiêng rượu hoàn toàn",
+     "v": "c",
+     "n": "AASLD/EASL 2014 KC 31, tr. 37 (1,2–1,5 g/kg/ngày, tránh chế độ ít đạm); ACG 2026 KC 15 và mục Nutrition (1,2–1,5 g/kg cân lý tưởng, 30–35 kcal/kg/ngày); ACG 2026 Key concept 5 (sàng lọc rượu mỗi lần khám)."
+    },
+    {
+     "t": "Tránh NSAID; nếu đau dùng paracetamol tối đa 2 g/ngày",
+     "v": "c",
+     "n": "NSAID gây suy thận, hạ Na ở xơ gan (AASLD 2021, mục Management of ascites, Guidance Statements). Paracetamol: WHO AWaRe 2022 (TL-0018) tối đa 2 g/ngày ở suy gan/xơ gan; QĐ 361/2014 Phụ lục NSAID dưới 3 g/ngày ở người cao tuổi, chọn con số thận trọng 2 g."
+    },
+    {
+     "t": "Về nhà có con gái theo dõi, tái khám sau 2 tuần (có kết quả labo, siêu âm), đến ngay nếu lơ mơ gọi không dậy, nôn máu, phân đen, sốt, bụng to nhanh",
+     "v": "c",
+     "n": "Bệnh não gan độ 1, tỉnh, không xuất huyết, không nhiễm trùng nên ngoại trú được. Mốc 2 tuần tham khảo ACG 2026 Key concept 3 (tái khám trong 14 ngày); mốc tái khám cho ca này không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Thêm rifaximin ngay từ lần đầu",
+     "v": "a",
+     "n": "Không sai nhưng không cần: rifaximin dùng thêm vào lactulose để ngừa tái phát (ACG 2026 KC 2; AASLD/EASL 2014 KC 26: sau đợt thứ hai), không khuyến cáo phòng ngừa nguyên phát (ACG 2026 KC 3)."
+    },
+    {
+     "t": "Tiếp tục perindopril 5 mg như cũ",
+     "v": "w",
+     "n": "Còn tụt HA tư thế, creatinin tăng, nguy cơ suy thận cấp (AASLD 2021, mục Management of ascites, Guidance Statements)."
+    },
+    {
+     "t": "Cho furosemid vì phù chân",
+     "v": "w",
+     "n": "Không có cổ trướng; lợi tiểu quai gây mất thể tích, hạ Na, làm nặng bệnh não gan (EASL 2018 mục Complications of diuretic therapy; AASLD 2021 Bảng 6, tr. 1020)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Xơ gan nghi do rượu (30 năm uống rượu, đã bỏ 4 năm), chưa phân độ Child-Pugh vì chờ albumin, INR, bilirubin",
+     "Biến chứng: bệnh não gan độ 1 West Haven, lần đầu",
+     "Yếu tố khởi phát: táo bón ứ phân (són phân tràn), thuốc hạ áp gây tụt HA tư thế, hạ Na 131 mmol/L",
+     "Hội chứng gan thận chưa có: creatinin 122 µmol/L tăng nhẹ, cần theo dõi",
+     "Đã loại trừ: suy tim, xuất huyết tiêu hóa, nhiễm trùng, rối loạn đường huyết; chưa loại hẳn ung thư gan (chờ siêu âm, AFP)"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi bệnh: lý do khám lộn xộn, hỏi cụ thể về giấc ngủ, trí nhớ, tiền sử gan và rượu, thuốc đang dùng, rồi hỏi riêng về đại tiện để lộ điều ông ngại. Hỏi thẳng nhưng tế nhị giúp ông nói ra mà không bị xấu hổ trước con gái.",
+     "Khám: đảo nhịp ngủ-thức, giảm chú ý, nói chậm, định hướng đúng, không run vẩy tay = độ 1 West Haven (AASLD/EASL 2014 Bảng 2, tr. 47). Dấu xơ gan: sao mạch, lòng bàn tay đỏ, vú to, teo tinh hoàn, lách 2 cm, tiểu cầu 82. Không có dấu dịch tự do. Khám bụng và trực tràng tìm khối phân, loại trừ xuất huyết.",
+     "CLS cơ bản đủ để chẩn đoán xơ gan gợi ý và tìm yếu tố khởi phát: tiểu cầu 82, AST/ALT 1,7, APRI 2,1 (QĐ 1740/2026 Phụ lục 2; WHO 2024 Chapter 4, xây dựng cho viêm gan B, chỉ tham khảo), HBsAg và anti-HCV âm, Na 131, creatinin 122. Bilirubin, albumin, INR, AFP, siêu âm gửi tuyến huyện.",
+     "Yếu tố khởi phát bệnh não gan gồm nhiễm trùng, chảy máu tiêu hóa, quá liều lợi tiểu, rối loạn điện giải, táo bón (AASLD/EASL 2014 Bảng 3). Ông có táo bón, hạ Na nhẹ và tụt HA do thuốc hạ áp.",
+     "Ung thư gan và suy tim: lý do loại trừ ghi ở từng mục chẩn đoán. Sa sút trí tuệ không thể kết luận khi đang có yếu tố cấp, đánh giá lại khi ổn định."
+    ],
+    "phan_tich_xu_tri": [
+     "Bệnh não gan độ 1, tỉnh, không xuất huyết hay nhiễm trùng: điều trị ngoại trú, con gái ở bên (ket_luan ve_hen). Nhập viện hoặc chuyển tuyến khi lơ mơ, không uống được, có xuất huyết hoặc nhiễm trùng (tiêu chuẩn nhập viện cụ thể không có trong tài liệu đã tải).",
+     "Lactulose là thuốc đầu tay; khởi đầu 25 mL mỗi 1–2 giờ cho đến khi đi phân mềm ≥ 2 lần rồi chỉnh để đi 2–3 lần mỗi ngày (AASLD/EASL 2014 tr. 25). ACG 2026 (KC 1) chỉ nêu lactulose cho bệnh não gan tối thiểu và dặn đánh giá đáp ứng sau 4–8 tuần; hai nguồn cùng ủng hộ lactulose, khác ở độ nặng của bệnh não gan được nêu.",
+     "Ngưng perindopril: tránh ức chế men chuyển, ức chế thụ thể ở xơ gan (AASLD 2021, mục Management of ascites, Guidance Statements); HA 98/58 và tụt khi đứng. Không tự thêm thuốc hạ áp khác; ngưỡng HA để dùng lại thuốc không có trong tài liệu đã tải.",
+     "Dinh dưỡng: không kiêng đạm, 1,2–1,5 g/kg/ngày (AASLD/EASL 2014 KC 31; ACG 2026 KC 15). Ông đang kiêng đạm sai nên cần dặn kỹ.",
+     "Những việc sai: cho thuốc ngủ an thần để chữa mất ngủ (che dấu ý thức, không có trong tài liệu đã tải), furosemid vì phù, tiếp tục ức chế men chuyển, kiêng đạm, bỏ qua táo bón.",
+     "Vì sao cho về: ông đi lại được, có con gái, không xuất huyết. Hẹn tái khám có xét nghiệm gửi tuyến huyện."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Lactulose sirô",
+      "ham_luong": "10 g/15 mL (chai 200 mL)",
+      "lieu": "25 mL mỗi 1–2 giờ ban ngày đến khi đi phân mềm ≥ 2 lần; sau đó chỉnh để đi 2–3 lần phân mềm mỗi ngày",
+      "duong": "Uống",
+      "thoi_diem": "Ngay hôm nay; con gái ghi số lần đi cầu",
+      "so_ngay": "Duy trì lâu dài sau khi có đợt bệnh não gan, tái khám 2 tuần chỉnh liều",
+      "ghi_chu": "AASLD/EASL 2014 tr. 25, tr. 31 (dự phòng sau đợt đầu); ACG 2026 KC 1 (đánh giá 4–8 tuần). Liều duy trì mL/ngày: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Perindopril",
+      "ham_luong": "5 mg",
+      "lieu": "Ngưng",
+      "duong": "Uống",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Không dùng lại khi chưa hội chẩn chuyên khoa gan",
+      "ghi_chu": "AASLD 2021, mục Management of ascites, Guidance Statements (tránh ức chế men chuyển ở xơ gan có cổ trướng; ca này HA thấp, creatinin tăng)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên mỗi lần, khi đau, tổng không quá 2 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi cần",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "WHO AWaRe 2022 (TL-0018): tối đa 2 g/ngày ở xơ gan; QĐ 361/2014 Phụ lục NSAID: dưới 3 g/ngày; chọn 2 g."
+     }
+    ],
+    "dan_do": [
+     "Cho ông uống lactulose đúng giờ, ghi số lần đi cầu; mục tiêu 2–3 lần phân mềm mỗi ngày (AASLD/EASL 2014 tr. 25); lỏng nhiều hơn thì giảm bớt.",
+     "Không tự dùng thuốc ngủ, thuốc an thần, thuốc giảm đau NSAID, thuốc nam.",
+     "Ăn ba bữa chính và bữa phụ có thịt, cá, trứng, đậu; không kiêng đạm; không uống rượu (AASLD/EASL 2014 KC 31).",
+     "Uống nước đủ, đi cầu mỗi ngày; bị táo bón hay són thì nói với bác sĩ, đây là bệnh gan chứ không phải lỗi của ông.",
+     "Tắt bếp có người trông, không để ông nấu một mình khi còn lú.",
+     "Đến ngay nếu lơ mơ, gọi không dậy, nôn ra máu, đi cầu phân đen, sốt, bụng to nhanh, không uống được.",
+     "Tái khám sau 2 tuần (mốc tham khảo ACG 2026 Key concept 3), mang sổ ghi số lần đi cầu và huyết áp; mang giấy hẹn siêu âm bụng bệnh viện huyện."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 2 tuần",
+   "tiep_don": "Tái khám sau 2 tuần theo hẹn, con gái đưa đến. Ông đã uống lactulose, ngưng perindopril theo hướng dẫn. Có kết quả labo và siêu âm huyện. Sinh hiệu: HA 126/72 mmHg, mạch 68 l/p, nhiệt 36,6 °C, SpO₂ 97%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Ông Tư đã hồi phục tri giác, HA bình thường, không xuất huyết, không báng, nhập viện chỉ để chờ nội soi là quá tay: ông phải xa vợ bệnh, nằm viện nhiều ngày. Siêu âm, AFP, nội soi sàng lọc đều làm theo hẹn ở bệnh viện huyện, tỉnh (ACG 2026 KC 7; AASLD 2024 KC 15).",
+    "chuyen_tuyen": "Chuyển ông sang chuyên khoa gan tỉnh ngay trong ngày không có nhu cầu cấp: không còn bệnh não gan, không xuất huyết, không báng. Giấy giới thiệu có hẹn nội soi và gặp chuyên khoa tốt hơn là đi gấp, tốn công con gái đưa đi, mất ngày chợ búa của ông. Điều bắt buộc là lịch nội soi hoặc chẹn beta (AASLD 2024 KC 15–16).",
+    "theo_doi": "Cho ông về không hẹn tầm soát, cho ngưng lactulose vì đã khỏe: vài tuần sau bệnh não gan quay lại vì táo bón (AASLD/EASL 2014 tr. 31); nếu có giãn tĩnh mạch thực quản thì không ai phát hiện cho đến khi nôn máu. Siêu âm và AFP mỗi 6 tháng sẽ bị bỏ lỡ (ACG 2026 KC 7)."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi khỏe nhiều rồi, ngủ được, nấu cơm không cháy nữa. Con Hạnh nó bảo mang giấy tờ lên cho bác sĩ coi. Khỏi rồi thì tôi ngưng thuốc xổ này được chưa?",
+   "sinh_hieu": {
+    "mach": 68,
+    "ha": "126/72",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "do_hoan_toan",
+     "noi_dung": "Hai tuần nay ngủ ban đêm được, ban ngày tỉnh táo, nấu cơm không quên bếp, nói chuyện trôi chảy. Không còn chóng mặt khi đứng. Ông vui, kể nhiều chuyện nhưng gọn hơn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đỡ hoàn toàn"
+    },
+    {
+     "id": "lactulose",
+     "noi_dung": "Uống lactulose đều, mỗi ngày đi cầu 2–3 lần phân mềm vàng, không són. Đầy hơi nhẹ hai ngày đầu rồi hết. Không dám để con gái biết chuyện són, nay đã nói với con.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ, đi cầu đạt mục tiêu"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Đã ngưng perindopril, không uống thuốc hạ áp nào khác. Con gái đo HA ở nhà 118–126/68–74.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dùng thuốc hạ áp"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Ăn ngày 3 bữa có thịt, cá, trứng; nặng thêm khoảng 1 kg. Không rượu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dinh dưỡng, kiêng rượu"
+    },
+    {
+     "id": "khong_bien_chung",
+     "noi_dung": "Không nôn máu, không phân đen, không sốt, không bụng to nhanh, không phù tăng, không lơ mơ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu hiệu mất bù mới"
+    },
+    {
+     "id": "hoi_ve_bien",
+     "noi_dung": "Ông hỏi 'khỏi rồi thì ngưng lactulose được chưa?' và 'còn siêu âm gì nữa không?'",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Câu hỏi về ngưng thuốc và tầm soát"
+    }
+   ],
+   "kham": {
+    "ha_tu_the": {
+     "a": "Nằm 126/72 mmHg, đứng 3 phút 120/70, không chóng mặt.",
+     "k": 1,
+     "hien": "Nằm 126/72, đứng 120/70."
+    },
+    "toan_than": {
+     "a": "Tỉnh, vẻ mặt tươi, vẫn gầy. Củng mạc vàng rất nhạt. Sao mạch như cũ.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng, nói trôi chảy, trừ 7 liên tiếp đúng. Không run vẩy tay, không dấu thần kinh khu trú.",
+     "k": 1
+    },
+    "sang_loc_sang": {
+     "a": "Tỉnh táo, định hướng đúng, đếm ngược các tháng đúng, không lỗi; không ảo giác.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không dấu dịch tự do. Lách sờ được 2 cm dưới sườn trái, gan không to, không khối. Không khối phân hố chậu trái.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Hết phù mắt cá, không phù.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 68 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 68 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "chuc_nang_gan": {
+     "v": "e",
+     "r": "Bilirubin toàn phần 31 µmol/L · Albumin 31 g/L · ALP 118 U/L · GGT 96 U/L",
+     "ab": 1,
+     "n": "Kết quả gửi từ lượt 1. Bilirubin dưới 34 = 1 điểm, albumin 28–35 = 2 điểm (TL-0169 Phụ lục 4)."
+    },
+    "inr": {
+     "v": "e",
+     "r": "INR 1,4",
+     "ab": 1,
+     "n": "INR dưới 1,70 = 1 điểm (TL-0169 Phụ lục 4). Child-Pugh: bilirubin 1 + albumin 2 + INR 1 + không báng 1 + bệnh não gan kiểm soát bằng thuốc 2 = 7 điểm, loại B (7–9 điểm)."
+    },
+    "afp": {
+     "v": "e",
+     "r": "AFP 5,1 ng/mL",
+     "n": "AFP bình thường không loại trừ ung thư gan; phải đi cùng siêu âm (TL-0169 mục 3.2)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 6,2 mmol/L · Creatinin 94 µmol/L · eGFR 74 mL/ph/1,73m²",
+     "bang": {
+      "ure": 6.2,
+      "creat": 94,
+      "egfr": 74
+     },
+     "n": "Creatinin về gần bình thường sau khi ngưng ức chế men chuyển (AASLD 2021, mục Management of ascites, Guidance Statements)."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 136 · K 4,3 · Cl 100 mmol/L",
+     "bang": {
+      "na": 136,
+      "k": 4.3,
+      "cl": 100
+     },
+     "n": "Na về bình thường; cho thấy hạ Na lượt 1 là yếu tố khởi phát đã xử lý."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Hb 112 g/L · MCV 101 fL · BC 4,4 G/L · TC 86 G/L",
+     "bang": {
+      "wbc": 4.4,
+      "neu_pct": 61.0,
+      "neu": 2.68,
+      "lym_pct": 29.0,
+      "lym": 1.28,
+      "mono_pct": 7.0,
+      "mono": 0.31,
+      "eos_pct": 2.0,
+      "eos": 0.09,
+      "baso_pct": 1.0,
+      "baso": 0.04,
+      "rbc": 3.4,
+      "hgb": 112,
+      "hct": 0.34,
+      "mcv": 101.0,
+      "mch": 32.9,
+      "mchc": 326,
+      "rdw": 15.8,
+      "plt": 86
+     },
+     "n": "Tiểu cầu thấp còn gợi cường lách và tăng áp cửa (AASLD 2024 KC 15–16: cần nội soi hoặc dùng chẹn beta không chọn lọc)."
+    },
+    "abdus": {
+     "v": "e",
+     "r": "Gan co nhỏ, bờ nhăn, nhu mô thô; không khối khu trú. Tĩnh mạch cửa 12 mm, lách 135 mm, không dịch ổ bụng.",
+     "n": "Làm ở bệnh viện huyện sau lượt 1. Xơ gan, tăng áp cửa, chưa thấy khối (TL-0169 mục 4.2.1a: siêu âm dùng tầm soát)."
+    },
+    "echo": {
+     "v": "e",
+     "r": "EF 62%, buồng tim không giãn, không tăng áp phổi, không tràn dịch màng tim.",
+     "n": "Xác nhận không suy tim."
+    },
+    "noi_soi": {
+     "v": "u",
+     "r": "Hẹn nội soi dạ dày bệnh viện tỉnh; chưa làm hôm nay.",
+     "n": "AASLD 2024 KC 15; Baveno VIII 1.19. Phòng khám không có nội soi."
+    },
+    "ecg": {
+     "v": "n",
+     "r": "Nhịp xoang 68 l/p, không bất thường.",
+     "n": "Không cần làm lại."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Xơ gan nghi do rượu, Child-Pugh B (7 điểm), đã từng có bệnh não gan độ 1, nay đã hết sau điều trị lactulose; chưa có cổ trướng, chưa có xuất huyết tiêu hóa",
+     "ok": 1,
+     "n": "Tri giác bình thường, đi cầu 2–3 lần/ngày, Na 136, creatinin 94; Child-Pugh tính từ bilirubin 31, albumin 31, INR 1,4 (TL-0169 Phụ lục 4). Siêu âm gan nhăn, lách 135 mm, không khối."
+    },
+    {
+     "t": "Ung thư biểu mô tế bào gan",
+     "n": "Siêu âm không có khối khu trú, AFP 5,1; không loại trừ vĩnh viễn nên tầm soát siêu âm và AFP định kỳ (ACG 2026 KC 7; TL-0169 mục 3.1–3.2)."
+    },
+    {
+     "t": "Suy tim",
+     "n": "Siêu âm tim EF 62%, không giãn buồng, hết phù khi albumin cải thiện nhờ ăn đủ đạm."
+    },
+    {
+     "t": "Bệnh não gan tái phát",
+     "n": "Hiện hết: tỉnh, nói trôi chảy, không run vẩy tay; đang duy trì lactulose (AASLD/EASL 2014 tr. 31)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Tiếp tục lactulose, chỉnh liều để đi 2–3 lần phân mềm mỗi ngày; không tự ngưng dù đã khỏe",
+     "v": "c",
+     "n": "AASLD/EASL 2014 tr. 31: lactulose dự phòng tái phát sau đợt đầu; thời gian dùng cụ thể và thời điểm ngưng không có trong tài liệu đã tải. ACG 2026 KC 2: thêm rifaximin chỉ khi bệnh não gan nặng xảy ra dù đã dùng lactulose."
+    },
+    {
+     "t": "Giữ ngưng perindopril; HA hiện 126/72 không cần thuốc; không dùng ức chế men chuyển, ức chế thụ thể, chẹn alpha-1, NSAID",
+     "v": "c",
+     "n": "AASLD 2021, mục Management of ascites, Guidance Statements. Chọn thuốc hạ áp thay thế nếu HA tăng lại: không có trong tài liệu đã tải (ngoài nhóm nên tránh)."
+    },
+    {
+     "t": "Tầm soát ung thư gan: siêu âm gan và AFP mỗi 6 tháng nếu ông đủ sức điều trị, hẹn lần kế tiếp sau 6 tháng",
+     "v": "c",
+     "n": "ACG 2026 KC 7 (mỗi 6 tháng, người có thể điều trị); TL-0169 mục 3.1–3.2: xơ gan không do virus xếp nhóm nguy cơ cao, 6 tháng (3 tháng chỉ cho xơ gan do HBV/HCV; không áp dụng, HBsAg và anti-HCV âm)."
+    },
+    {
+     "t": "Sàng lọc giãn tĩnh mạch thực quản: giấy giới thiệu nội soi dạ dày bệnh viện tỉnh, hoặc bắt đầu chẹn beta không chọn lọc (carvedilol) khi HA ổn, không cần nội soi",
+     "v": "c",
+     "n": "Không có đàn hồi gan, tiểu cầu 86, tăng áp cửa: AASLD 2024 KC 15 (nội soi mọi người xơ gan khi không có TE và không dùng NSBB), KC 16 (người đã dùng NSBB không cần nội soi); ACG 2026 KC 4 (carvedilol hoặc thắt cho giãn nguy cơ cao); Baveno VIII 1.19. Thận trọng NSBB khi HA tâm thu dưới 90, Na dưới 130, creatinin trên 1,5 mg/dL (AASLD 2021, mục Management of Refractory Ascites, Guidance Statements). Liều carvedilol: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tiêm ngừa: thử miễn dịch và tiêm viêm gan A, cúm hằng năm; thử miễn dịch viêm gan B; tiêm phòng RSV (từ 50 tuổi)",
+     "v": "c",
+     "n": "ACG 2026 KC 10, 11, 12, 14."
+    },
+    {
+     "t": "Dinh dưỡng đủ đạm 1,2–1,5 g/kg/ngày, vận động đều; tiếp tục kiêng rượu",
+     "v": "c",
+     "n": "ACG 2026 KC 15, 16 và Key concept 5; AASLD/EASL 2014 KC 31."
+    },
+    {
+     "t": "Tái khám sau 4–8 tuần rồi mỗi 3 tháng, có xét nghiệm Na, creatinin, CTM",
+     "v": "c",
+     "n": "ACG 2026 mục Hepatic encephalopathy (đánh giá lactulose sau 4–8 tuần). Mốc 3 tháng sau đó không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Thêm rifaximin vào lactulose",
+     "v": "a",
+     "n": "Chưa có chỉ định: mới một đợt bệnh não gan, đáp ứng tốt (ACG 2026 KC 2; AASLD/EASL 2014 KC 26: sau đợt tái phát thứ hai)."
+    },
+    {
+     "t": "Ngưng lactulose vì đã hết triệu chứng",
+     "v": "w",
+     "n": "AASLD/EASL 2014 tr. 31 khuyến cáo dùng để phòng tái phát sau đợt đầu; ngưng sớm dễ tái phát."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Xơ gan nghi do rượu, Child-Pugh B 7 điểm",
+     "Bệnh não gan độ 1 đã hồi phục khi điều trị lactulose và loại bỏ yếu tố khởi phát",
+     "Tăng áp cửa: tiểu cầu 86, lách 135 mm; chưa biết có giãn tĩnh mạch thực quản",
+     "Chưa có cổ trướng, chưa có xuất huyết",
+     "Đã loại trừ suy tim (siêu âm tim); chưa thấy ung thư gan (siêu âm, AFP), tầm soát định kỳ"
+    ],
+    "phan_tich_chan_doan": [
+     "Tiêu chí xác nhận hết bệnh não gan: tỉnh, ngủ đúng nhịp, nói trôi chảy, trừ 7 liên tiếp đúng, không run vẩy tay (AASLD/EASL 2014 Bảng 2: độ 0). Không có tiêu chí khỏi riêng cho xơ gan: bệnh nền vẫn còn, 'khỏi' chỉ là hết đợt bệnh não gan.",
+     "Child-Pugh: bilirubin 31 µmol/L = 1, albumin 31 g/L = 2, INR 1,4 = 1, không báng = 1, bệnh não gan kiểm soát bằng thuốc = 2; tổng 7 = Child B (TL-0169 Phụ lục 4).",
+     "Siêu âm hẹn từ lượt 1: gan nhăn, lách to, TMC 12 mm, không dịch, không khối; AFP 5,1: chưa thấy ung thư gan. Siêu âm tim EF 62%: không suy tim.",
+     "Vì sao cần nội soi hoặc chẹn beta: tiểu cầu thấp, tăng áp cửa, không có đàn hồi gan; AASLD 2024 KC 15–16; ACG 2026 KC 4. Child B 7 điểm không phải là chỉ định nhập viện; QĐ 1740/2026 mục 4.5 (xơ gan mất bù Child B, C cần chuyển cấp chuyên sâu) là quy định cho viêm gan B; ông HBsAg âm nên không áp dụng, chỉ cần giấy giới thiệu có hẹn."
+    ],
+    "phan_tich_xu_tri": [
+     "Tiếp tục lactulose, không ngưng sớm (AASLD/EASL 2014 tr. 31); ACG 2026 KC 2: rifaximin chỉ khi bệnh não gan tái phát dù có lactulose.",
+     "Không dùng lại perindopril: HA 126/72 không thuốc, creatinin về 94 (AASLD 2021, mục Management of ascites, Guidance Statements).",
+     "Tầm soát HCC mỗi 6 tháng (ACG 2026 KC 7; TL-0169 mục 3.1–3.2) vì xơ gan không do virus; ghi rõ 'nếu ông còn đủ sức điều trị' vì ông 79 tuổi.",
+     "Giãn tĩnh mạch: hai cách đều đúng: nội soi sàng lọc theo AASLD 2024 KC 15, Baveno VIII 1.19; hoặc dùng chẹn beta không chọn lọc khi không có nội soi (AASLD 2024 KC 16). Khác nhau do bối cảnh có hay không có đàn hồi gan, nội soi, và HA nền.",
+     "Tiêm ngừa và dinh dưỡng theo ACG 2026. Dặn người nhà dấu hiệu tái phát: ngủ ngày thức đêm, quên, run tay, đi cầu ít lại."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Lactulose sirô",
+      "ham_luong": "10 g/15 mL",
+      "lieu": "Chỉnh để đi 2–3 lần phân mềm mỗi ngày (liều đang dùng ở lượt 1 của ông)",
+      "duong": "Uống",
+      "thoi_diem": "Hằng ngày",
+      "so_ngay": "Duy trì; thời gian ngưng không có trong tài liệu đã tải",
+      "ghi_chu": "AASLD/EASL 2014 tr. 25, 31; ACG 2026 KC 1–2."
+     },
+     {
+      "thuoc": "Vắc-xin viêm gan A, cúm, RSV",
+      "ham_luong": "Theo nhà sản xuất",
+      "lieu": "Theo lịch",
+      "duong": "Tiêm",
+      "thoi_diem": "Sau khi thử miễn dịch viêm gan A, B",
+      "so_ngay": "Theo lịch từng vắc-xin",
+      "ghi_chu": "ACG 2026 KC 10, 12, 14; lịch tiêm chi tiết không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Tiếp tục uống lactulose mỗi ngày, ghi số lần đi cầu; không ngưng khi khỏe, chỉ chỉnh liều theo số lần đi.",
+     "Không uống thuốc hạ áp cũ; đo HA tại nhà; nếu HA lên trên mức bác sĩ dặn, quay lại hỏi trước khi dùng thuốc.",
+     "Đi siêu âm gan và thử AFP mỗi 6 tháng (ACG 2026 KC 7); đi nội soi dạ dày tỉnh theo giấy hẹn, mang theo kết quả này.",
+     "Báo người nhà các dấu hiệu tái phát: ngủ ngày thức đêm, quên, nói chậm, tay run vẩy; đi cầu ít hơn 2 lần/ngày (AASLD/EASL 2014 tr. 25); nôn máu, phân đen thì đi cấp cứu ngay.",
+     "Không rượu, không NSAID, không thuốc nam; ăn đủ đạm."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Sáu tháng sau ông vẫn đi cầu 2–3 lần phân mềm mỗi ngày, không tái phát bệnh não gan, HA ổn không thuốc. Nội soi ở bệnh viện tỉnh không thấy giãn tĩnh mạch thực quản; hẹn nội soi lại sau 3 năm vì đã bỏ rượu (AASLD 2024 KC 15). Siêu âm và AFP lần 6 tháng không có khối. Ông vẫn nấu ăn cho vợ, con gái phụ đi chợ.",
+ "nhieu": [
+  "Kể lể lộn xộn: ông xen chuyện vợ, cháu, nồi cháo; bác sĩ phải dùng câu hỏi ngắn, đóng để dẫn lại, cấu trúc hóa bệnh sử theo thứ tự thời gian: ngủ, trí nhớ, thuốc, đại tiện.",
+  "Huyết áp thấp, đứng tụt: không phải suy tim mà do thuốc hạ áp ở người xơ gan; chóng mặt khi đứng không nên chỉ nghĩ đến thiếu máu não.",
+  "Phù chân nhẹ không đồng nghĩa suy tim; tĩnh mạch cổ xẹp, phổi sạch, ECG bình thường là đủ để không phải làm siêu âm tim gấp.",
+  "Chỉ có xét nghiệm cơ bản: tiểu cầu, AST/ALT, Na, creatinin cho đủ lập luận; bilirubin, albumin, INR gửi labo huyện, kết quả sau 3 ngày nên xử trí lượt 1 không chờ."
+ ],
+ "bai_hoc_bien": [
+  "Người cao tuổi xơ gan có bệnh não gan nhẹ thường biểu hiện bằng đảo nhịp ngủ-thức, quên, chậm chạp, không phải hôn mê; dễ bị gán là già lẫn.",
+  "Triệu chứng người bệnh ngại nói (són phân, táo bón) có thể là yếu tố khởi phát; hỏi riêng, tế nhị và nói thẳng đó là chuyện thường gặp.",
+  "Ngưng ức chế men chuyển ở xơ gan khi HA thấp và creatinin tăng (AASLD 2021, mục Management of ascites, Guidance Statements).",
+  "Không kiêng đạm ở người xơ gan và bệnh não gan (AASLD/EASL 2014 KC 31).",
+  "Đỡ hoàn toàn không có nghĩa là ngưng lactulose: duy trì phòng tái phát (AASLD/EASL 2014 tr. 31), tầm soát ung thư gan mỗi 6 tháng và sàng lọc giãn tĩnh mạch thực quản vẫn cần (ACG 2026 KC 7; AASLD 2024 KC 15–16).",
+  "Child-Pugh B không tự động là chỉ định chuyển cấp ở bệnh nhân không có viêm gan B (xem QĐ 1740/2026 mục 4.5, chỉ cho viêm gan B)."
+ ],
+ "diem_nho": [
+  "Bệnh não gan độ 1 West Haven: đảo nhịp ngủ-thức, giảm chú ý, vẫn định hướng đúng (AASLD/EASL 2014 Bảng 2).",
+  "Yếu tố khởi phát: nhiễm trùng, chảy máu, lợi tiểu quá liều, rối loạn điện giải, táo bón (AASLD/EASL 2014 Bảng 3).",
+  "Lactulose 25 mL mỗi 1–2 giờ đến khi đi phân mềm ≥ 2 lần, rồi chỉnh để 2–3 lần/ngày (AASLD/EASL 2014 tr. 25).",
+  "Tránh NSAID, ức chế men chuyển, ức chế thụ thể, chẹn alpha-1 ở xơ gan có cổ trướng (AASLD 2021, mục Management of ascites, Guidance Statements).",
+  "Siêu âm gan và AFP mỗi 6 tháng (ACG 2026 KC 7); xơ gan do virus: TL-0169 ghi 3 tháng.",
+  "Child-Pugh: bilirubin, albumin, INR, báng, bệnh não gan (TL-0169 Phụ lục 4).",
+  "Đạm 1,2–1,5 g/kg/ngày, không kiêng đạm (AASLD/EASL 2014 KC 31; ACG 2026 KC 15)."
+ ],
+ "nguon": [
+  "AASLD/EASL 2014 – Hepatic encephalopathy in chronic liver disease (Hepatology 2014;60:715–735) – nguồn bổ sung tự tìm – https://www.aasld.org/sites/default/files/2022-07/Hepatic%20Encephalopathy%20in%20Chronic%20Liver%20Disease%202014.pdf – Bảng 2 (West Haven, tr. 47), Bảng 3 (yếu tố khởi phát, tr. 48), tr. 25 (lactulose), tr. 31 (dự phòng), KC 26 (rifaximin), KC 31 (đạm, tr. 37)",
+  "AASLD 2021 – Ascites, SBP, HRS – TL-0222 – mục Management of ascites, Guidance Statements (tránh NSAID, ACEI, ARB), Bảng 6 (tr. 1020), mục Refractory ascites (NSBB)",
+  "ACG 2026 – Preventive care in cirrhosis – TL-0182 – KC 1–4, 7, 10–12, 14–16, Key concept 3, 5; mục Hepatic encephalopathy (đánh giá lactulose 4–8 tuần), mục Nutrition (dinh dưỡng)",
+  "AASLD 2024 – Portal hypertension – TL-0059 – KC 15, 16",
+  "Baveno VIII 2026 – TL-0186 – khuyến cáo 1.19, 3.18",
+  "BYT QĐ 3129/2020 – Ung thư biểu mô tế bào gan – TL-0169 – mục 3.1, 3.2, 4.1, 4.2.1a, Phụ lục 4 (Child-Pugh)",
+  "EASL 2018 – Decompensated cirrhosis (kho cũ) – mục Complications of diuretic therapy",
+  "BYT QĐ 1740/2026 – Viêm gan B – TL-0164 – Phụ lục 2 (APRI), mục 4.5; WHO 2024 – TL-0180 – Chapter 4",
+  "WHO AWaRe 2022 – TL-0018 – paracetamol, suy gan/xơ gan tối đa 2 g/ngày; BYT QĐ 361/2014 – TL-0286 – Phụ lục NSAID"
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-07: viết bản 1. Tài liệu đã đọc: TL-0222 (mục Management of ascites, Bảng 6, phần NSBB), TL-0182 (Bảng 2–3, tr. 4, tr. 8), TL-0059 (KC 15–16), TL-0186 (1.19), TL-0169 (mục 3.1–3.2, 4.1, Phụ lục 4), EASL 2018 (diuretic complications), WHO AWaRe 2022 (paracetamol).",
+  "Nguồn bổ sung tự tìm: AASLD/EASL 2014 bệnh não gan (kho chưa có hướng dẫn riêng về bệnh não gan); số trang theo bản PDF của aasld.org. ACG 2026 theo bản chữ đã tải.",
+  "Không có trong tài liệu đã tải: liều duy trì lactulose bằng mL/ngày, tiêu chuẩn nhập viện bệnh não gan, thời điểm ngưng lactulose, thụt tháo/lấy phân ứ, ngưỡng HA để dừng thuốc hạ áp, liều carvedilol, thuốc hạ áp thay thế ở xơ gan, ngưỡng NT-proBNP, lịch vắc-xin cụ thể, tiêu chuẩn đánh giá sa sút trí tuệ, mốc tái khám 3 tháng.",
+  "Diễn giải biến: nghề 'nội trợ' ở nam 79 tuổi là người nấu ăn, chợ búa cho vợ bệnh; 'giấu triệu chứng thật vì ngại ngùng' = són phân tràn do táo bón ứ phân (yếu tố khởi phát) và quên bếp; 'thuốc hạ áp đang dùng' = perindopril gây hạ HA tư thế, nên ngưng. 'Chỉ có xét nghiệm cơ bản' khai nhom xquang+sieu_am như TH-1072; chức năng gan mở rộng, INR, AFP gửi labo huyện. Không khai ảnh da, không dùng media mới.",
+  "Child-Pugh B 7 điểm ở lượt 2 ghi theo TL-0169 Phụ lục 4; không dùng QĐ 1740 mục 4.5 để buộc chuyển tuyến vì bệnh nhân HBsAg âm (xem mục mâu thuẫn TH-1367). Nội soi hoặc chẹn beta gộp một mục c.",
+  "Sổ mâu thuẫn đã tra bằng rg: lactulose, rifaximin, paracetamol, tầm soát HCC (6 tháng/3 tháng), Child-Pugh B và chuyển cấp (TH-1367), APRI. Dùng lại các mục đó."
+ ]
+}
