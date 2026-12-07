@@ -1,0 +1,994 @@
+{
+ "ma_ca": "TH-0757",
+ "phien_ban_kho": "0.3",
+ "benh": "TH_ngo_doc_thuc_pham",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Ngộ độc thực phẩm",
+  "chan_doan_phai_loai_tru": [
+   "Tả",
+   "Viêm ruột thừa",
+   "Nhiễm khuẩn huyết"
+  ],
+  "nhom_tuoi": "Học sinh (6–15 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 3,
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Từng khám 3 nơi không khỏi",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "nghe_nghiep": "Học sinh",
+  "yeu_to_khoi_phat": "Đổi thuốc điều trị",
+  "thuoc_dang_dung": "Thuốc kháng đông đang dùng (warfarin, van tim cơ học)",
+  "ly_do_that_su_den_kham": "Lo lắng về khả năng sinh sản",
+  "loai_ket_cuc": "Tái phát"
+ },
+ "benh_nhan": {
+  "ten": "Trần Thảo Vy",
+  "tuoi": 13,
+  "gioi": "Nữ",
+  "nghe": "Học sinh lớp 8",
+  "can_nang": 42,
+  "chieu_cao": 151,
+  "xung_ho": "Bé tự xưng 'con', gọi bác sĩ là 'bác'. Mẹ là chị Hạnh, 41 tuổi, bán tạp hóa: gọi bác sĩ là 'bác sĩ', tự xưng 'em'. Bác sĩ gọi mẹ là 'chị', gọi bé là 'cháu' hoặc 'Vy'.",
+  "tinh_cach": "Bé hiền, ít nói, mệt, hay ngại nhất là chuyện kinh nguyệt; trả lời ngắn khi hỏi thẳng. Mẹ nói nhanh, lo xa, đã chạy ba nơi mà con chưa khỏi nên nửa tin nửa ngờ, hay đòi 'làm xét nghiệm cho chắc' và 'truyền nước cho mau'. Mẹ tin lời truyền miệng của hàng xóm.",
+  "kieu_nhieu": "Từng khám 3 nơi không khỏi: mẹ mang theo cả túi thuốc và phiếu kết quả của ba nơi, giọng mỏi mệt: 'đi ba chỗ rồi mà con vẫn vậy, chắc chỗ nào cũng như nhau'. Chỉ yên tâm khi bác sĩ xem hết giấy tờ, nói rõ chỗ trước đã làm gì, và không bắt làm lại xét nghiệm vô ích.",
+  "nguoi_nha": "Mẹ bé, chị Hạnh, 41 tuổi, đi cùng. Hầu hết câu hỏi do mẹ trả lời (nguoi_noi = nguoi_nha). Khi bác sĩ hỏi thẳng bé hoặc hỏi riêng chuyện kinh nguyệt thì bé trả lời ngắn (nguoi_noi = benh_nhan).",
+  "ten_nguoi_nha": "Mẹ bé (chị Hạnh)",
+  "ngoai_hinh": {
+   "da": "#e9c19d",
+   "toc": "#1c1512",
+   "kieuToc": "dai",
+   "ao": "#9ec5e8",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#e0b48c",
+    "toc": "#2a1d16",
+    "kieuToc": "dai",
+    "ao": "#c97b84",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Đau quặn bụng, tiêu chảy 4 ngày chưa khỏi, giờ chảy máu chân răng",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Phòng khám không có máy CT; nếu cần CT phải gửi bệnh viện tỉnh, cách 45 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé Trần Thảo Vy, 13 tuổi, học sinh lớp 8, nặng 42 kg, đã từng mổ tim. Mẹ đưa đến vì đau quặn bụng và tiêu chảy bốn ngày vẫn chưa khỏi dù đã khám ba nơi, sáng nay thêm chảy máu chân răng. Sinh hiệu: mạch 96 l/p, HA 100/62 mmHg, nhiệt 37,3 °C, nhịp thở 20 l/p, SpO₂ 99%. Mẹ mang theo túi thuốc và phiếu kết quả của ba nơi.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bé Vy tiêu chảy ngày thứ 4, chưa mất nước (uống được, tiểu đủ, mạch và HA ổn), xuất huyết chỉ ở mức nhẹ, INR 5,4. Nhập viện truyền dịch là không cần: bù nước bằng ORS uống là đủ (QĐ 3312/2015, Tiêu chảy cấp, mục 4.1 phác đồ A; IDSA 2017 khuyến cáo 39). Bé nghỉ học thêm, mẹ bỏ quán, chi phí tăng; nếu nơi nhận tiếp tục thêm thuốc mới mà không rà thuốc đang dùng thì INR dễ bị đẩy cao thêm.",
+    "chuyen_tuyen": "Chuyển bé Vy lên bệnh viện tỉnh ngay hôm nay là quá tay: xuất huyết nhẹ, huyết động ổn, Hb 112 g/L, chưa có xuất huyết vùng trọng yếu hay mất ≥ 2 g/dL Hb (QĐ 3908/2023, Sơ đồ xử trí xuất huyết, tr. 55–56). Xử trí INR cao làm được ngay tại phòng khám. Đi xa 45 km lúc bé đang mệt, mẹ lại kể lại từ đầu, chi phí đi lại tăng, niềm tin vốn đã yếu càng giảm."
+   },
+   "loi_mo": "Bác sĩ ơi, em đưa cháu đi ba chỗ rồi mà cháu vẫn đau bụng, đi cầu hoài. Sáng nay lại thấy chảy máu chân răng, em sợ quá.",
+   "sinh_hieu": {
+    "mach": 96,
+    "ha": "100/62",
+    "nhiet": "37,3",
+    "nhip_tho": 20,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đau quặn bụng, tiêu chảy bốn ngày chưa khỏi dù đã khám ba nơi; sáng nay chảy máu chân răng.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Chủ nhật tuần trước bé dự tiệc sinh nhật bạn: gà rán, gỏi gà, nem chua, bánh kem và kem. Tối hôm đó bé đau quặn quanh rốn, nôn 5 lần, sốt 38,5 °C, rồi tiêu chảy phân lỏng nước.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh sử: sau ăn tiệc"
+    },
+    {
+     "id": "nguoi_cung_an",
+     "noi_dung": "Có ba bạn trong lớp cùng ăn tiệc cũng nôn và đi cầu lỏng cùng đêm; một bạn phải nằm viện truyền nước, theo lời cô chủ nhiệm. Ở nhà không ai khác bị vì không ai ăn các món đó.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nhiều người cùng ăn cùng bị (dịch tễ ngộ độc thực phẩm)"
+    },
+    {
+     "id": "dac_diem_phan",
+     "noi_dung": "Phân lỏng, màu vàng nâu, có ít nhầy, không máu, không mùi tanh như nước vo gạo. Ngày đầu 8 lần, hôm qua 6 lần, hôm nay mới 4 lần. Hết nôn từ ngày thứ ba. Sốt chỉ có hai ngày đầu, từ ngày thứ ba không sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm tiêu chảy, loại trừ tả và lỵ"
+    },
+    {
+     "id": "dau_bung",
+     "noi_dung": "Đau quặn từng cơn quanh rốn rồi đỡ sau khi đi cầu, không dồn xuống bụng dưới bên phải, đi lại, ho không đau thêm. Bé ăn được cháo, không chê ăn như hồi mới ốm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau bụng: phân biệt viêm ruột thừa"
+    },
+    {
+     "id": "uong_nuoc",
+     "noi_dung": "Bé uống nước và oresol được, không khát dữ dội, đi tiểu khoảng 3 lần mỗi ngày nước vàng. Không li bì, không chóng mặt khi đứng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đánh giá mất nước"
+    },
+    {
+     "id": "ba_noi",
+     "noi_dung": "Ngày 1: trạm y tế phường cho oresol, men vi sinh, berberin. Ngày 2: phòng khám tư đổi sang ciprofloxacin 500 mg uống 2 lần mỗi ngày kèm Smecta (bé uống đến sáng nay). Ngày 3: bệnh viện huyện truyền một chai Ringer lactat, tiêm thuốc chống nôn, làm xét nghiệm máu và siêu âm bụng rồi cho về, dặn tiếp tục ciprofloxacin. Mỗi nơi đổi thuốc một kiểu, không nơi nào hỏi bé uống thuốc gì hằng ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ba nơi đã khám, thuốc đã dùng (đổi thuốc liên tục)"
+    },
+    {
+     "id": "ket_qua_cu",
+     "noi_dung": "Phiếu bệnh viện huyện ngày 3: bạch cầu 11,6 G/L, CRP 22 mg/L; siêu âm bụng: quai ruột thành dày nhẹ, ít dịch, hạch mạc treo nhỏ, không thấy ruột thừa viêm, không dịch tự do. Không có xét nghiệm đông máu và không cấy phân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kết quả các nơi trước: không cần làm lại"
+    },
+    {
+     "id": "tien_su_tim",
+     "noi_dung": "Bé bị thấp tim từ nhỏ, hai năm trước được mổ thay van hai lá bằng van cơ học ở bệnh viện tuyến trên. Từ đó bé uống thuốc hằng ngày, tái khám tim mạch ba tháng một lần.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Tiền sử van tim cơ học"
+    },
+    {
+     "id": "warfarin",
+     "noi_dung": "Mỗi tối bé uống Marevan (warfarin) 3 mg, đúng một viên, chưa bao giờ bỏ hay uống gấp đôi. Bác sĩ tim mạch đặt mục tiêu INR 2,5–3,5; lần đo gần nhất cách đây ba tuần là 3,1. Trong ba nơi vừa khám, không nơi nào đo INR hay hỏi về thuốc này; mẹ nghĩ 'thuốc tim thì để bác sĩ tim lo'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'đang dùng thuốc gì' thì mẹ chỉ kể thuốc của ba nơi. Chỉ kể warfarin khi bác sĩ hỏi cụ thể thuốc uống hằng ngày, thuốc tim, thuốc chống đông, thuốc sau mổ van.",
+     "k": 1,
+     "y": "Thuốc kháng đông đang dùng (warfarin)"
+    },
+    {
+     "id": "chay_mau",
+     "noi_dung": "Hai ngày nay thấy rỉ máu chân răng khi đánh răng, sáng nay rỉ hơn. Có vài vết bầm xanh ở cẳng chân, không nhớ va chạm. Không đi cầu phân đen, không nôn máu, không chảy máu cam, không đau đầu, không yếu liệt chân tay.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Biểu hiện xuất huyết do kháng đông"
+    },
+    {
+     "id": "kinh_nguyet",
+     "noi_dung": "Bé có kinh lần đầu năm 12 tuổi, chu kỳ chưa đều. Kỳ này đến đúng ngày thứ hai của đợt bệnh, ra nhiều hơn mọi lần: 6–7 miếng băng thấm mỗi ngày, có cục máu nhỏ, đến nay ngày thứ ba. Bé ngại nên không nói với bác sĩ ba nơi trước, chỉ thủ thỉ với mẹ khi về nhà.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi riêng bé hoặc hỏi mẹ về kinh nguyệt, chu kỳ, ra máu ở vùng kín; hỏi chung chung 'có chảy máu ở đâu không' thì chỉ kể chân răng.",
+     "k": 1,
+     "y": "Rong kinh khi INR cao"
+    },
+    {
+     "id": "lo_sinh_san",
+     "noi_dung": "Điều mẹ lo nhất mà chưa dám hỏi: hàng xóm nói 'uống thuốc chống đông lâu năm cộng thêm kháng sinh, kinh nhiều như vậy là hư buồng trứng, sau này con gái khó có con'. Bé nghe được nên cũng sợ 'sau này con có bị vô sinh không'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi hai mẹ con lo nhất điều gì, còn băn khoăn gì chưa hỏi, hoặc nhắc lại chuyện kinh nguyệt một cách nhẹ nhàng.",
+     "k": 1,
+     "y": "Động cơ thật: lo khả năng sinh sản"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, hơi mệt, môi hơi khô, mắt không trũng, nếp véo da mất nhanh, uống được, niêm mạc hơi nhạt, không vàng da. Không xuất huyết dưới da dạng chấm.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, nhu động ruột tăng, ấn đau nhẹ quanh rốn, không đau khu trú hố chậu phải, McBurney và Rovsing âm tính, không phản ứng thành bụng, gan lách không to, không khối.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 96 l/p, tiếng click van cơ học rõ và đều, không thấy âm thổi mới, không tiếng ngựa phi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 96 l/p."
+    },
+    "hong_tai_mui": {
+     "a": "Nướu rỉ máu ít quanh răng hàm, không loét miệng; họng không đỏ, không mủ, không chảy máu cam.",
+     "k": 1
+    },
+    "da": {
+     "a": "Hai mảng bầm tím 2–3 cm ở cẳng chân phải, không chấm xuất huyết, không ban, không nốt dưới móng, không đường vằn dưới móng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "inr": {
+     "v": "e",
+     "r": "INR 5,4 (mục tiêu của bé 2,5–3,5)",
+     "ab": 1,
+     "n": "Bé có van cơ học dùng kháng vitamin K nên phải đo INR khi có xuất huyết (QĐ 3908/2023, Sơ đồ xử trí xuất huyết, xét nghiệm đặc hiệu: kháng vitamin K đo PT, INR). Mục tiêu 2,5–3,5 là thông tin do bác sĩ tim mạch đặt cho bé; mục tiêu INR cho trẻ có van cơ học không có trong tài liệu đã tải."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Hb 112 g/L (cách đây 3 tuần 124) · TC 268 G/L · BC 10,8 G/L",
+     "n": "Có xuất huyết nên cần mốc Hb để theo dõi (QĐ 3908/2023, Sơ đồ xử trí xuất huyết: mất > 2 g/dL Hb là xuất huyết nặng). Hb giảm 12 g/L, chưa thuộc mức nặng.",
+     "bang": {
+      "wbc": 10.8,
+      "neu_pct": 74.0,
+      "neu": 7.99,
+      "lym_pct": 18.0,
+      "lym": 1.94,
+      "mono_pct": 6.0,
+      "mono": 0.65,
+      "eos_pct": 1.5,
+      "eos": 0.16,
+      "baso_pct": 0.5,
+      "baso": 0.05,
+      "rbc": 4.2,
+      "hgb": 112,
+      "hct": 0.34,
+      "mcv": 81.0,
+      "mch": 26.7,
+      "mchc": 329,
+      "rdw": 13.4,
+      "plt": 268
+     }
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 6,8 mmol/L · Creatinin 58 µmol/L · eGFR 112 mL/ph/1,73m²",
+     "bang": {
+      "ure": 6.8,
+      "creat": 58,
+      "egfr": 112
+     },
+     "n": "Chức năng thận bình thường, không gợi ý hội chứng ure huyết tán huyết (IDSA 2017 khuyến cáo 23)."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 135 · K 3,3 · Cl 101 mmol/L",
+     "bang": {
+      "na": 135,
+      "k": 3.3,
+      "cl": 101
+     },
+     "n": "Hạ kali nhẹ (< 3,5 mmol/L) do tiêu chảy (QĐ 3312/2015, mục 3.1 biến chứng rối loạn điện giải)."
+    },
+    "soi_phan": {
+     "v": "u",
+     "r": "Phân lỏng vàng nâu, ít nhầy. Bạch cầu 8–10/vi trường, hồng cầu 0–1/vi trường, không thấy trứng ký sinh trùng.",
+     "n": "Có sốt, đau quặn bụng (IDSA 2017 khuyến cáo 8); bạch cầu phân không dùng để xác định nguyên nhân (khuyến cáo 20)."
+    },
+    "cay_phan": {
+     "v": "e",
+     "r": "Đã lấy mẫu gửi phòng xét nghiệm; kết quả và kháng sinh đồ hẹn sau 48–72 giờ, chưa có hôm nay.",
+     "n": "Sốt, đau quặn bụng, nhiều người cùng ăn bị bệnh (IDSA 2017 khuyến cáo 8, 11); bé có bệnh van tim nên cần biết chủng và kháng sinh đồ (Bảng 6). Độ trễ: kết quả không kịp cho hôm nay."
+    },
+    "crp": {
+     "n": "Đã làm ở bệnh viện huyện ngày 3 (22 mg/L). Không lặp lại vì không đổi quyết định hôm nay."
+    },
+    "abdus": {
+     "n": "Đã làm ở bệnh viện huyện ngày 3, không thấy ruột thừa viêm, không dịch tự do. Không lặp lại; đau bụng hôm nay không dồn xuống hố chậu phải, khám bụng không có dấu viêm phúc mạc."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Ngộ độc thực phẩm do nhiễm khuẩn (viêm dạ dày ruột cấp sau ăn tiệc, nghi Salmonella), ngày thứ 4, chưa mất nước, hạ kali nhẹ; kèm INR tăng cao (5,4) ở bé có van hai lá cơ học dùng warfarin, xuất huyết nhẹ (rỉ nướu, bầm da, kinh nhiều), do tiêu chảy, ăn kém và đổi kháng sinh",
+     "ok": 1,
+     "n": "Nhiều người cùng ăn tiệc cùng bị, khởi phát cấp có nôn, sốt, đau quặn quanh rốn, tiêu chảy không máu, giảm dần (IDSA 2017 Bảng 2: tiệc, gà, trứng chưa chín, Salmonella). INR 5,4 sau ba lần đổi thuốc có ciprofloxacin, xuất huyết nhẹ (QĐ 3908/2023). Nguồn bổ sung tự tìm: fluoroquinolon làm tăng INR (Vega 2023, Life 13:1661)."
+    },
+    {
+     "t": "Tả",
+     "n": "Phân vàng nâu có nhầy, không phải nước vo gạo, hết nôn, giảm số lần đi cầu, không ở vùng dịch; người bệnh tả thường không sốt và ít đau bụng (QĐ 4178/2007, bệnh tả, phần lâm sàng)."
+    },
+    {
+     "t": "Viêm ruột thừa",
+     "n": "Đau quanh rốn không dồn xuống hố chậu phải, McBurney, Rovsing âm tính, không phản ứng thành bụng, siêu âm ngày 3 không thấy ruột thừa viêm. Ở trẻ em không chẩn đoán chỉ dựa thang điểm (WSES 2020 khuyến cáo 1.5)."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết (kể cả viêm nội tâm mạc trên van nhân tạo)",
+     "n": "Hiện không sốt từ ngày 3, mạch 96, HA 100/62, nhịp thở 20, không dấu hiệu rối loạn tuần hoàn, hô hấp, đông máu do nhiễm trùng (Phoenix 2024: nhiễm khuẩn huyết ở trẻ = nghi nhiễm trùng + điểm Phoenix ≥ 2). Bé có van cơ học nên phải theo dõi sát: sốt lại là chỉ định cấy máu (IDSA 2017 khuyến cáo 34)."
+    },
+    {
+     "t": "Rong kinh do bệnh phụ khoa hoặc rối loạn đông máu bẩm sinh",
+     "n": "Kinh nhiều đúng lúc INR cao, kèm xuất huyết niêm mạc nơi khác; thuốc kháng đông gây chảy máu tử cung bất thường (FIGO 2018, AUB-C). Đánh giá lại nếu INR về mục tiêu mà kinh vẫn nhiều."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Bù nước bằng ORS áp lực thẩm thấu thấp, uống từng ngụm sau mỗi lần đi cầu, trẻ ≥ 10 tuổi uống đến khi hết khát (khoảng 2000 mL/ngày)",
+     "v": "c",
+     "n": "QĐ 3312/2015, Tiêu chảy cấp, mục 4.1 phác đồ A (tr. 320–321); ORS giảm áp lực thẩm thấu là lựa chọn hàng đầu (IDSA 2017 khuyến cáo 39; ESPGHAN 2014 mục 9.1.1). Chưa mất nước nên không truyền dịch."
+    },
+    {
+     "t": "Cho ăn lại bình thường, không kiêng cữ, ăn nhiều bữa nhỏ",
+     "v": "c",
+     "n": "Ăn trở lại ngay khi bù xong (IDSA 2017 khuyến cáo 45; QĐ 3312/2015 mục 4.4)."
+    },
+    {
+     "t": "Ngừng ciprofloxacin, không dùng kháng sinh kinh nghiệm trong lúc chờ cấy phân",
+     "v": "c",
+     "n": "Tiêu chảy phân nước ở người miễn dịch bình thường không dùng kháng sinh kinh nghiệm (IDSA 2017 khuyến cáo 36; QĐ 3312/2015 mục 4.2; ESPGHAN 2014 mục 9.4); ciprofloxacin thường không khuyến cáo ở trẻ em (ESPGHAN 2014 Bảng 7, chú thích) và làm tăng INR (Vega 2023, https://pmc.ncbi.nlm.nih.gov/articles/PMC10455514/). Mâu thuẫn QĐ 5642/2015 về kháng sinh khi có sốt: xem mau_thuan.md (TH-0715); bé hết sốt và là trẻ em nên không kháng sinh."
+    },
+    {
+     "t": "Gửi cấy phân kèm soi phân, hẹn lấy kết quả sau 48–72 giờ",
+     "v": "c",
+     "n": "IDSA 2017 khuyến cáo 8 (sốt, đau quặn bụng) và khuyến cáo 11 (nhiều người cùng ăn bị bệnh); QĐ 3312/2015 mục 3.2 chỉ định cấy phân cho tiêu chảy nặng, kéo dài. Chủng Salmonella và kháng sinh đồ quyết định bước sau vì bé có bệnh van tim (IDSA 2017 Bảng 6)."
+    },
+    {
+     "t": "Ngừng warfarin tối nay (không uống viên 3 mg), cầm máu tại chỗ ở nướu, theo dõi sát, đo lại INR sáng mai rồi mới quyết định uống lại; không ngừng kéo dài",
+     "v": "c",
+     "n": "Xuất huyết nhẹ: ngừng thuốc, theo dõi, cầm máu tại chỗ (QĐ 3908/2023, Bảng 1). Van hai lá cơ học: nếu ngừng thì không quá 14 ngày, dựa vào INR (QĐ 3908/2023, mục 3.3.1b). Mốc đo lại sau 24 giờ và ngưỡng uống lại là lựa chọn của ca theo bác sĩ tim mạch, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Vitamin K uống 2,5 mg (hoặc tiêm tĩnh mạch 2,5 mg) để hạ INR",
+     "v": "a",
+     "n": "Tài liệu ghi cho xuất huyết mức độ trung bình khi INR 4,5–8 (QĐ 3908/2023, Bảng 1). Ở bé xuất huyết nhẹ, có van cơ học, nguy cơ hạ INR quá mức và tắc van, nên không bắt buộc; chấp nhận nếu bác sĩ cân nhắc và theo dõi INR lại."
+    },
+    {
+     "t": "Trả lời đúng nỗi lo: ra kinh nhiều lúc này là do INR cao, sẽ giảm khi INR về mục tiêu; bệnh ruột nhiễm khuẩn và kháng sinh ngắn ngày không phải nguyên nhân làm hỏng buồng trứng; tư vấn tim mạch–sản khoa khi lớn về thuốc kháng đông và sinh sản",
+     "v": "c",
+     "n": "Thuốc kháng đông gây chảy máu tử cung bất thường (FIGO 2018, AUB-C; US MEC 2024, người dùng kháng đông có nguy cơ rong kinh/kéo dài). Ảnh hưởng của tiêu chảy, kháng sinh ngắn ngày hay warfarin lên khả năng sinh sản và thai kỳ sau này: không có trong tài liệu đã tải, nên không hứa suông; hẹn tư vấn chuyên khoa khi bé lớn."
+    },
+    {
+     "t": "Bổ sung kẽm 20 mg/ngày trong 10–14 ngày",
+     "v": "a",
+     "n": "QĐ 3312/2015 mục 4.3 (trẻ ≥ 6 tháng); WHO 2024 chỉ trẻ ≤ 10 tuổi: xem mau_thuan.md mục 'Kẽm cho trẻ trên 10 tuổi' (TH-0715): chấm a, không bắt buộc."
+    },
+    {
+     "t": "Xem hết phiếu của ba nơi, nói rõ nơi trước đã làm gì, không lặp lại CRP và siêu âm bụng; hẹn tái khám có mốc và ghi số điện thoại phòng khám",
+     "v": "c",
+     "n": "Tái lập niềm tin, tránh xét nghiệm vô ích (xét nghiệm CRP và hình ảnh không đổi quyết định, IDSA 2017 khuyến cáo 22). Mốc tái khám 2–3 ngày là lựa chọn của ca vì cấy phân trả sau 48–72 giờ."
+    },
+    {
+     "t": "Dặn dấu hiệu nguy hiểm đi khám ngay: sốt trở lại hoặc rét run, nôn nhiều không uống được, đi cầu phân đen hoặc máu, chảy máu nhiều không cầm, đau đầu dữ dội, yếu liệt, khó thở, đau ngực",
+     "v": "c",
+     "n": "Sốt lại ở bé có van nhân tạo là dấu hiệu cần cấy máu (IDSA 2017 khuyến cáo 34); xuất huyết trọng yếu và dấu hiệu tắc van là chỉ định cấp cứu (QĐ 3908/2023, Sơ đồ xử trí xuất huyết; mục 3.3.1b)."
+    },
+    {
+     "t": "Cho thuốc cầm tiêu loperamide để bé đỡ đi cầu",
+     "v": "w",
+     "n": "Không dùng thuốc chống nhu động ruột cho trẻ < 18 tuổi bị tiêu chảy cấp (IDSA 2017 khuyến cáo 47)."
+    },
+    {
+     "t": "Tiêm vitamin K liều cao hoặc truyền huyết tương, PCC để đưa INR về bình thường",
+     "v": "w",
+     "n": "Chất hóa giải mạnh dành cho xuất huyết đe dọa tính mạng hoặc nặng (QĐ 3908/2023, Bước 2); bé có van cơ học dễ tắc van nếu hạ INR quá mức (mục 3.3.1b)."
+    },
+    {
+     "t": "Ngừng warfarin vài tuần cho đến khi hết bệnh ruột",
+     "v": "w",
+     "n": "Van cơ học, đặc biệt van hai lá: nếu phải ngừng không quá 14 ngày và dựa vào INR (QĐ 3908/2023, mục 3.3.1b)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Ngộ độc thực phẩm do nhiễm khuẩn (viêm dạ dày ruột cấp sau ăn tiệc, nghi Salmonella không thương hàn), ngày thứ 4, chưa mất nước",
+     "Hạ kali nhẹ (3,3 mmol/L) do tiêu chảy",
+     "INR tăng cao 5,4 ở bé có van hai lá cơ học dùng warfarin (mục tiêu 2,5–3,5), do tiêu chảy, ăn kém và đổi kháng sinh (ciprofloxacin); xuất huyết nhẹ: rỉ nướu, bầm da, rong kinh; Hb 112 g/L",
+     "Chưa có dấu hiệu bụng ngoại khoa, nhiễm khuẩn huyết hay hội chứng ure huyết tán huyết",
+     "Nỗi lo ẩn của mẹ và bé: khả năng sinh sản sau này"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi: khởi phát sau bữa tiệc, ba bạn cùng bệnh, nôn–sốt–đau quặn rồi tiêu chảy không máu, giảm dần (IDSA 2017 Bảng 2). Hỏi riêng thuốc uống hằng ngày mới ra warfarin; hỏi riêng bé mới ra kinh nhiều; hỏi mẹ lo điều gì mới ra nỗi lo sinh sản.",
+     "Khám: không mất nước (QĐ 3312/2015 mục 3); bụng mềm, McBurney và Rovsing âm tính nên không nghĩ viêm ruột thừa (WSES 2020 khuyến cáo 1.5: ở trẻ em không chẩn đoán chỉ dựa điểm, ca này dựa thêm siêu âm ngày 3, không cần CT). Rỉ nướu, bầm da báo hiệu INR cao.",
+     "Cận lâm sàng: INR 5,4 quyết định; Hb 112 g/L, K 3,3; không lặp CRP, siêu âm. Cấy phân gửi vì bé có bệnh van tim (IDSA 2017 Bảng 6), có kết quả sau 2–3 ngày.",
+     "Loại trừ: tả (QĐ 4178/2007), viêm ruột thừa, nhiễm khuẩn huyết (chưa sốt, chưa rối loạn cơ quan; Phoenix 2024).",
+     "INR cao do ăn kém, tiêu chảy và ciprofloxacin (Vega 2023); ba nơi đổi thuốc mà không ai hỏi thuốc hằng ngày."
+    ],
+    "phan_tich_xu_tri": [
+     "ORS, ăn lại, không kháng sinh kinh nghiệm, không loperamide (IDSA 2017 khuyến cáo 36, 39, 45, 47; QĐ 3312/2015 mục 4.1–4.2). Ngừng ciprofloxacin vì không có chỉ định và đang đẩy INR lên.",
+     "INR 5,4 xuất huyết nhẹ: ngừng warfarin tối nay, cầm máu tại chỗ, theo dõi (QĐ 3908/2023, Bảng 1); không ngừng kéo dài vì van cơ học (mục 3.3.1b). Vitamin K 2,5 mg dành cho xuất huyết trung bình (Bảng 1): chấm a. Không PCC, huyết tương.",
+     "Không chuyển tuyến, không nhập viện: huyết động ổn, Hb giảm 12 g/L, không xuất huyết vùng trọng yếu (QĐ 3908/2023, Sơ đồ xử trí xuất huyết).",
+     "Nỗi lo sinh sản: kinh nhiều do kháng đông cao (FIGO 2018 AUB-C); không có tài liệu đã tải về ảnh hưởng lên sinh sản nên hẹn tư vấn chuyên khoa. Xem hết phiếu ba nơi, không làm lại xét nghiệm."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oresol (ORS áp lực thẩm thấu thấp)",
+      "ham_luong": "Gói pha theo hướng dẫn nhà sản xuất",
+      "lieu": "Uống từng ngụm sau mỗi lần đi cầu; trẻ ≥ 10 tuổi uống đến khi hết khát, khoảng 2000 mL/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Cả ngày",
+      "so_ngay": "Đến khi hết tiêu chảy",
+      "ghi_chu": "QĐ 3312/2015, Tiêu chảy cấp, mục 4.1 phác đồ A; IDSA 2017 khuyến cáo 39, 43."
+     },
+     {
+      "thuoc": "Warfarin (Marevan)",
+      "ham_luong": "3 mg",
+      "lieu": "Tối nay KHÔNG uống; đo INR sáng mai rồi quyết định uống lại hoặc hiệu chỉnh",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối",
+      "so_ngay": "Tạm ngừng 1 liều, không quá 14 ngày",
+      "ghi_chu": "QĐ 3908/2023, Bảng 1 (xuất huyết nhẹ: ngừng thuốc, theo dõi); mục 3.3.1b (van cơ học: không ngừng quá 14 ngày). Ngưỡng uống lại theo bác sĩ tim mạch, không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Ciprofloxacin",
+      "ham_luong": "500 mg",
+      "lieu": "Ngừng",
+      "duong": "Uống",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Ngừng hẳn",
+      "ghi_chu": "Không chỉ định kháng sinh kinh nghiệm (IDSA 2017 khuyến cáo 36); ESPGHAN 2014 Bảng 7 chú thích: ciprofloxacin thường không khuyến cáo ở trẻ em; làm tăng INR (Vega 2023)."
+     },
+     {
+      "thuoc": "Kẽm (elemental)",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn",
+      "so_ngay": "10–14 ngày",
+      "ghi_chu": "Không bắt buộc (a): QĐ 3312/2015 mục 4.3; WHO 2024 chỉ trẻ ≤ 10 tuổi."
+     }
+    ],
+    "dan_do": [
+     "Uống oresol từng ngụm sau mỗi lần đi cầu, ăn lại bình thường, không kiêng, không tự mua thuốc cầm tiêu.",
+     "Ngừng ciprofloxacin; tối nay không uống warfarin; sáng mai đưa bé đến đo INR rồi mới uống lại theo chỉ định của bác sĩ. Nhắc mọi nơi khám sau này: bé có van tim cơ học và đang dùng warfarin.",
+     "Cầm máu nướu bằng gạc ấn nhẹ; tránh va đập, tránh thuốc giảm đau chống viêm.",
+     "Lấy kết quả cấy phân sau 48–72 giờ; mang theo toàn bộ giấy tờ ba nơi cho lần tái khám.",
+     "Đến ngay nếu sốt hoặc rét run, nôn nhiều không uống được, phân đen hoặc máu, chảy máu nhiều không cầm, đau đầu dữ dội, yếu liệt, khó thở, đau ngực."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 3 ngày",
+   "tiep_don": "Bé Vy tái khám sau 3 ngày. Mẹ làm theo dặn: bé ngừng ciprofloxacin, uống oresol, nghỉ warfarin một đêm; sáng hôm sau INR đo ở trạm y tế là 3,4 nên từ hai tối nay bé uống lại warfarin 3 mg. Tiêu chảy còn nhưng đỡ, nhưng từ chiều qua bé sốt lại. Sinh hiệu: mạch 108 l/p, HA 98/60 mmHg, nhiệt 38,1 °C, nhịp thở 22 l/p, SpO₂ 98%. Mẹ mang theo giấy trả kết quả cấy phân.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Bé Vy có van hai lá cơ học, cấy phân ra Salmonella, sốt lại và CRP tăng: cho thuốc uống rồi hẹn vài ngày là bỏ qua nhóm nguy cơ nhiễm khuẩn xâm lấn (IDSA 2017 Bảng 6; ESPGHAN 2014 mục 9.4.2). Chủng giảm nhạy ciprofloxacin không đáp ứng, cotrimoxazol đẩy INR lên mạnh (Vega 2023). Sốt kéo dài mà chưa cấy máu có thể làm chậm chẩn đoán nhiễm khuẩn huyết.",
+    "cap_cuu": "Gọi xe cấp cứu ngay là quá mức: bé tỉnh, nhịp thở 22 l/p, SpO₂ 98%, HA 98/60, chưa có rối loạn cơ quan (Phoenix 2024). Cần chuyển sớm trong ngày bằng xe thường kèm giấy chuyển đầy đủ để tuyến trên cấy máu và dùng kháng sinh tĩnh mạch. Gọi cấp cứu làm mẹ hoảng, tốn kém, và nếu không ghi rõ van cơ học, warfarin, INR thì tuyến trên dễ lặp lại sai sót của ba nơi trước."
+   },
+   "loi_mo": "Bác sĩ ơi, cháu đỡ đi cầu rồi nhưng chiều qua lại sốt, người ớn lạnh. Giấy xét nghiệm phân họ mới trả đây, em đọc không hiểu.",
+   "sinh_hieu": {
+    "mach": 108,
+    "ha": "98/60",
+    "nhiet": "38,1",
+    "nhip_tho": 22,
+    "spo2": 98,
+    "canh_bao": [
+     "Sốt trở lại ở bé có van tim cơ học",
+     "Mạch 108 l/p"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "do_mot_phan",
+     "noi_dung": "Đi cầu còn 2–3 lần mỗi ngày, phân sệt có ít nhầy, không máu. Đau bụng đỡ nhiều, bé ăn được cháo và cơm, vẫn uống oresol. Kinh nguyệt đã sạch từ ngày thứ 5, chân răng không còn rỉ máu.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đỡ một phần"
+    },
+    {
+     "id": "sot_lai",
+     "noi_dung": "Chiều qua bé sốt 38,0 °C, tối 38,3 °C, hơi ớn lạnh; sáng nay mẹ đo 37,8 °C. Hai ngày đầu bệnh có sốt rồi hết từ ngày thứ ba.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt lại sau khi đã hết sốt"
+    },
+    {
+     "id": "thuoc_sau_dan",
+     "noi_dung": "Đã ngừng ciprofloxacin từ hôm khám. Tối hôm khám bé nghỉ warfarin; sáng sau INR 3,4 ở trạm y tế; hai tối nay uống lại warfarin 3 mg như cũ. Không uống thêm thuốc nào khác, không dùng thuốc hạ sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ xử trí lượt trước; thuốc đang dùng"
+    },
+    {
+     "id": "dau_hieu_noi_tam_mac",
+     "noi_dung": "Bé không đau ngực, không khó thở, không phát ban hay nốt đau ở đầu ngón tay, không đau khớp, không yếu liệt, không đau đầu, nói năng bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc biến chứng van tim và xâm lấn"
+    },
+    {
+     "id": "ket_qua_phan",
+     "noi_dung": "Giấy cấy phân: Salmonella enterica nhóm D (S. Enteritidis), nhạy ceftriaxone, ampicillin; giảm nhạy ciprofloxacin (kháng acid nalidixic).",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kết quả cấy phân và kháng sinh đồ"
+    },
+    {
+     "id": "tin_tuong",
+     "noi_dung": "Mẹ nói: 'Lần này bác sĩ xem kỹ hơn mấy chỗ kia, em tin hơn.' Nhưng sợ lại phải đi xa; nhà cách bệnh viện nhi tỉnh 45 km, chồng có xe chở được hôm nay.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khả năng chuyển tuyến hôm nay; niềm tin"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, hơi mệt, da ấm, không mất nước, niêm mạc hồng nhẹ, không vàng da, không hạch cổ.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim nhanh đều 108 l/p, tiếng click van cơ học đều, không có âm thổi mới.",
+     "k": 1,
+     "hien": "Tim đều, tần số 108 l/p."
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn đau nhẹ quanh rốn, không đau hố chậu phải, không phản ứng thành bụng, lách không to.",
+     "k": 1
+    },
+    "da": {
+     "a": "Không chấm xuất huyết, không nốt Osler hay Janeway, không đường vằn dưới móng; hai vết bầm cũ đã nhạt.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "cay_phan": {
+     "v": "e",
+     "r": "Salmonella enterica nhóm D (S. Enteritidis). Nhạy ceftriaxone, ampicillin; giảm nhạy ciprofloxacin (kháng acid nalidixic).",
+     "ab": 1,
+     "n": "Salmonella không thương hàn thường không cần kháng sinh, nhưng nên cân nhắc ở người bệnh tim van (IDSA 2017 Bảng 6; ESPGHAN 2014 mục 9.4.2 nêu nhóm nguy cơ cao, ceftriaxone 50–100 mg/kg/ngày ở Bảng 7). Kết quả về sau 3 ngày, đúng độ trễ đã báo ở lượt 1."
+    },
+    "inr": {
+     "v": "e",
+     "r": "INR 3,3 (mục tiêu 2,5–3,5)",
+     "n": "Trong mục tiêu sau khi ngừng ciprofloxacin và nghỉ một liều. Cần đo lại khi bắt đầu kháng sinh mới vì kháng sinh có thể làm INR tăng muộn (Vega 2023, Life 13:1661)."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "BC 13,2 G/L (N 80%) · Hb 118 g/L · TC 252 G/L",
+     "n": "Bạch cầu tăng so với 10,8 G/L ở lượt 1; Hb hồi nhẹ sau khi kinh nhiều đã hết. IDSA 2017 khuyến cáo 22: bạch cầu máu không dùng để xác định nguyên nhân, nhưng hữu ích để theo dõi.",
+     "bang": {
+      "wbc": 13.2,
+      "neu_pct": 80.0,
+      "neu": 10.56,
+      "lym_pct": 12.0,
+      "lym": 1.58,
+      "mono_pct": 6.0,
+      "mono": 0.79,
+      "eos_pct": 1.5,
+      "eos": 0.2,
+      "baso_pct": 0.5,
+      "baso": 0.07,
+      "rbc": 4.4,
+      "hgb": 118,
+      "hct": 0.36,
+      "mcv": 81.8,
+      "mch": 26.8,
+      "mchc": 328,
+      "rdw": 13.2,
+      "plt": 252
+     }
+    },
+    "crp": {
+     "v": "e",
+     "r": "CRP 46 mg/L (22 mg/L ngày thứ 3)",
+     "ab": 1,
+     "bang": {
+      "crp": 46
+     },
+     "n": "CRP tăng và sốt lại ở bé có van nhân tạo: không loại trừ xâm lấn; cần cấy máu và chuyển tuyến (IDSA 2017 khuyến cáo 34)."
+    },
+    "cay": {
+     "v": "e",
+     "r": "Đã lấy hai bộ cấy máu ở hai tay trước kháng sinh, gửi cùng giấy chuyển; kết quả sau 48–72 giờ.",
+     "n": "Salmonella xâm lấn chẩn đoán bằng cấy máu hiếu khí (IDSA 2017, phần chẩn đoán Salmonella xâm lấn, tr. e62). Độ trễ: kết quả không kịp cho quyết định chuyển tuyến hôm nay, nên không chờ."
+    },
+    "abdus": {
+     "n": "Đã làm ở bệnh viện huyện ngày 3; đau bụng đã đỡ, không có dấu hiệu bụng ngoại khoa; không lặp lại."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Ngộ độc thực phẩm do Salmonella enterica nhóm D (S. Enteritidis, không thương hàn), đỡ một phần, sốt trở lại ở bé có van hai lá cơ học (nhóm nguy cơ nhiễm khuẩn xâm lấn); INR 3,3 trong mục tiêu",
+     "ok": 1,
+     "n": "Tiêu chảy đỡ nhưng sốt lại, CRP tăng, cấy phân Salmonella (IDSA 2017 Bảng 6: bệnh tim van cân nhắc kháng sinh)."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết do Salmonella (kể cả viêm nội tâm mạc van cơ học)",
+     "n": "Chưa loại trừ được: sốt lại, CRP tăng, mạch 108. Hiện chưa có rối loạn cơ quan nên chưa đủ điểm Phoenix ≥ 2 (Phoenix 2024); cần cấy máu và kháng sinh tĩnh mạch ở tuyến có điều kiện."
+    },
+    {
+     "t": "Viêm ruột thừa",
+     "n": "Đau nhẹ quanh rốn, không khu trú hố chậu phải, siêu âm ngày 3 không thấy ruột thừa, không dấu phúc mạc; ở trẻ em không chẩn đoán chỉ dựa điểm lâm sàng (WSES 2020 khuyến cáo 1.5)."
+    },
+    {
+     "t": "Tả",
+     "n": "Đã định danh Salmonella, phân không phải nước vo gạo (QĐ 4178/2007)."
+    },
+    {
+     "t": "Tiêu chảy do kháng sinh hoặc C. difficile",
+     "n": "Tiêu chảy khởi phát trước khi dùng kháng sinh, đã đỡ sau khi ngừng ciprofloxacin; nghĩ ít nhưng nhớ đã dùng kháng sinh (IDSA 2017, phần C. difficile)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển bé đến bệnh viện nhi hoặc tim mạch có nội trú trong ngày hôm nay (ô tô nhà, có mẹ đi cùng) để cấy máu, dùng ceftriaxone tĩnh mạch và theo dõi INR",
+     "v": "c",
+     "n": "Salmonella không thương hàn thường không cần kháng sinh nhưng nên xem xét ở người bệnh tim van (IDSA 2017 Bảng 6); ESPGHAN 2014 mục 9.4.2: kháng sinh ở nhóm nguy cơ cao để giảm nguy cơ nhiễm khuẩn huyết và nhiễm khuẩn ngoài ruột, chọn ceftriaxone 50–100 mg/kg/ngày (Bảng 7). Chủng giảm nhạy ciprofloxacin nên không dùng lại. Thời gian dùng kháng sinh không có trong tài liệu đã tải: để tuyến trên quyết định. Sốt lại và CRP tăng là lý do chuyển trong ngày, không chờ cấy máu."
+    },
+    {
+     "t": "Lấy hai bộ cấy máu trước kháng sinh nếu làm được ngay, không để việc này làm chậm chuyển tuyến",
+     "v": "c",
+     "n": "Cấy máu hiếu khí là xét nghiệm thường quy khi nghi Salmonella xâm lấn (IDSA 2017 tr. e62); thu mẫu trước kháng sinh khi có dấu hiệu nhiễm khuẩn huyết (IDSA 2017 khuyến cáo 34)."
+    },
+    {
+     "t": "Ghi giấy chuyển: van hai lá cơ học, warfarin 3 mg mỗi tối, mục tiêu INR 2,5–3,5, INR 5,4 ngày 4 và 3,3 hôm nay; kết quả cấy phân và kháng sinh đồ; ciprofloxacin đã dùng 3 ngày; CRP, Hb",
+     "v": "c",
+     "n": "Giấy chuyển đầy đủ để tuyến trên không lặp sai sót của ba nơi trước. Kháng sinh mới (kể cả ceftriaxone) có thể làm INR tăng, cần đo lại INR sau vài ngày (Vega 2023, Life 13:1661, nguồn bổ sung tự tìm; mốc ngày cụ thể không có trong tài liệu đã tải). Không ngừng warfarin quá 14 ngày (QĐ 3908/2023, mục 3.3.1b)."
+    },
+    {
+     "t": "Tiếp tục warfarin 3 mg mỗi tối khi chờ chuyển, không tự ngừng; tiếp tục ORS và ăn uống bình thường",
+     "v": "c",
+     "n": "INR 3,3 trong mục tiêu; van cơ học nguy cơ tắc van nếu ngừng (QĐ 3908/2023, mục 3.3.1b); ORS và ăn lại (IDSA 2017 khuyến cáo 43, 45)."
+    },
+    {
+     "t": "Giải thích rõ cho mẹ vì sao lần này chuyển tuyến mà không phải 'thêm một chỗ đổi thuốc', nêu rõ ai làm gì, và nhắc kinh nhiều đã hết",
+     "v": "c",
+     "n": "Tái lập niềm tin sau ba nơi không khỏi; mẹ chấp nhận khi hiểu lý do (nhóm nguy cơ, cấy máu)."
+    },
+    {
+     "t": "Tiêm hoặc truyền ceftriaxone một liều tại phòng khám trước khi chuyển (sau khi đã lấy cấy máu)",
+     "v": "a",
+     "n": "Hợp lý nếu có sẵn và không làm chậm chuyển; ceftriaxone là lựa chọn đầu ở Salmonella xâm lấn nguy cơ (ESPGHAN 2014 Bảng 7). Liều tối đa mỗi ngày cho bé 42 kg không có trong tài liệu đã tải, để tuyến trên quyết định."
+    },
+    {
+     "t": "Cho kháng sinh uống (ciprofloxacin hoặc cotrimoxazol) và hẹn tái khám 5 ngày",
+     "v": "w",
+     "n": "Chủng giảm nhạy ciprofloxacin; ciprofloxacin thường không khuyến cáo ở trẻ em (ESPGHAN 2014 Bảng 7 chú thích); cotrimoxazol làm INR tăng mạnh (Vega 2023). Hẹn muộn trong lúc sốt lại ở bé có van nhân tạo là chậm cấy máu."
+    },
+    {
+     "t": "Chỉ tiếp tục ORS, không kháng sinh vì Salmonella không thương hàn thường tự khỏi",
+     "v": "w",
+     "n": "Quy tắc 'thường không cần kháng sinh' có ngoại lệ là bệnh tim van (IDSA 2017 Bảng 6); ca này còn sốt lại, CRP tăng."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Ngộ độc thực phẩm do Salmonella không thương hàn (nhóm D, S. Enteritidis), tiêu chảy đỡ một phần",
+     "Sốt trở lại, CRP 46 mg/L ở bé có van hai lá cơ học: nguy cơ nhiễm khuẩn xâm lấn, cần cấy máu",
+     "INR 3,3 trong mục tiêu 2,5–3,5; chảy máu đã hết, kinh đã sạch",
+     "Chưa có bằng chứng bụng ngoại khoa; chưa có rối loạn cơ quan do nhiễm trùng"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi: tiêu chảy đỡ nhưng sốt lại sau hết sốt, ớn lạnh; hỏi thuốc, tuân thủ, dấu hiệu van tim. Khám: tim nhanh đều 108, click đều, không âm thổi mới, không dấu ngoại biên; bụng mềm.",
+     "Cận lâm sàng: cấy phân Salmonella nhóm D giảm nhạy ciprofloxacin; bạch cầu 13,2, CRP 46 tăng so lượt 1. Không lặp siêu âm bụng.",
+     "Loại trừ: viêm ruột thừa (WSES 2020 khuyến cáo 1.5), tả; nhiễm khuẩn huyết chưa khẳng định nhưng chưa loại trừ nên chuyển tuyến."
+    ],
+    "phan_tich_xu_tri": [
+     "Cùng Salmonella không thương hàn: người khỏe không kháng sinh (IDSA 2017 khuyến cáo 36), bệnh tim van thì cân nhắc (Bảng 6): khác bối cảnh, không phải mâu thuẫn.",
+     "Chuyển tuyến trong ngày: cấy máu, ceftriaxone tĩnh mạch, theo dõi INR; không CT vì không có chỉ định. Tiếp tục warfarin (INR trong mục tiêu, van cơ học: QĐ 3908/2023, mục 3.3.1b); báo tuyến trên đo lại INR khi dùng kháng sinh (Vega 2023)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Warfarin (Marevan)",
+      "ham_luong": "3 mg",
+      "lieu": "3 mg × 1 lần/ngày, như cũ",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối",
+      "so_ngay": "Dùng tiếp; INR đo lại khi bắt đầu kháng sinh",
+      "ghi_chu": "INR 3,3 trong mục tiêu của bác sĩ tim mạch; QĐ 3908/2023 mục 3.3.1b (van cơ học). Đo lại INR sau vài ngày kháng sinh: Vega 2023; mốc ngày không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Ceftriaxone (một liều trước chuyển, không bắt buộc)",
+      "ham_luong": "Theo lọ",
+      "lieu": "50–100 mg/kg/ngày theo ESPGHAN; liều tối đa ngày và thời gian không có trong tài liệu đã tải",
+      "duong": "Tĩnh mạch hoặc tiêm bắp",
+      "thoi_diem": "Sau khi đã lấy cấy máu",
+      "so_ngay": "Tuyến trên quyết định",
+      "ghi_chu": "ESPGHAN 2014 Bảng 7 (Salmonella không thương hàn nhóm nguy cơ cao); IDSA 2017 Bảng 6."
+     },
+     {
+      "thuoc": "Oresol",
+      "ham_luong": "Gói pha theo nhà sản xuất",
+      "lieu": "Từng ngụm sau mỗi lần đi cầu",
+      "duong": "Uống",
+      "thoi_diem": "Cả ngày",
+      "so_ngay": "Đến khi hết tiêu chảy",
+      "ghi_chu": "QĐ 3312/2015 mục 4.1; IDSA 2017 khuyến cáo 43."
+     }
+    ],
+    "dan_do": [
+     "Đi bệnh viện nhi hoặc tim mạch ngay hôm nay, mang giấy chuyển, túi thuốc, phiếu cấy phân và sổ INR.",
+     "Tối nay vẫn uống warfarin 3 mg như cũ; khi bác sĩ kê thêm kháng sinh thì nói ngay là bé đang dùng warfarin và xin đo INR lại.",
+     "Uống oresol, ăn bình thường; không tự mua thuốc cầm tiêu hay thuốc hạ sốt chống viêm.",
+     "Đến cấp cứu ngay nếu li bì, thở nhanh, đau ngực, đau đầu dữ dội, yếu liệt, chảy máu nhiều."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 3 · sau 4 tuần",
+   "tiep_don": "Bé Vy tái khám sau 4 tuần. Sau lần chuyển tuyến bé nằm bệnh viện nhi 8 ngày: cấy máu hai bộ âm tính, siêu âm tim không thấy sùi trên van, dùng ceftriaxone tĩnh mạch, hết sốt sau 2 ngày, INR ổn 2,9 khi ra viện. Bé khỏe 3 tuần, nhưng hai ngày nay lại đau quặn bụng và đi cầu lỏng. Sinh hiệu: mạch 98 l/p, HA 104/64 mmHg, nhiệt 37,6 °C, nhịp thở 20 l/p, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bé Vy đi cầu lỏng 5–6 lần mỗi ngày nhưng uống được, không mất nước, sốt nhẹ 37,6 °C, mạch 98, HA ổn, cấy máu lần trước âm tính. Nhập viện lại là không cần: ORS và theo dõi là đủ (IDSA 2017 khuyến cáo 39, 43). Bé lại nghỉ học, nằm viện dễ nhiễm thêm, mẹ thêm một đợt tốn kém; kháng sinh tĩnh mạch kinh nghiệm có thể làm INR dao động (Vega 2023).",
+    "chuyen_tuyen": "Chuyển bé Vy lên tuyến tỉnh ngay vì 'tái phát ở trẻ có van nhân tạo' là quá tay khi bé không sốt cao, mạch 98, không mất nước, CRP thấp, cấy máu 4 tuần trước âm tính. Việc cần làm là cấy phân, hỏi chế độ ăn gần đây, theo dõi INR và dặn dấu hiệu nguy hiểm (IDSA 2017 khuyến cáo 8, 34). Đi xa 45 km làm bé mệt, mẹ mất cả ngày, tuyến trên có thể lặp lại xét nghiệm đã làm."
+   },
+   "loi_mo": "Bác sĩ ơi, cháu khỏe được ba tuần rồi hai hôm nay lại đau bụng, đi cầu lỏng. Em sợ bệnh cũ tái lại, em chữa hoài mà không dứt.",
+   "sinh_hieu": {
+    "mach": 98,
+    "ha": "104/64",
+    "nhiet": "37,6",
+    "nhip_tho": 20,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Khỏe hẳn khoảng ba tuần sau ra viện, đi học lại. Hai ngày nay đau quặn quanh rốn, đi cầu lỏng 5–6 lần mỗi ngày, phân nước, không máu. Có buồn nôn nhẹ, nôn 1 lần. Chưa sốt cao, sáng nay 37,6 °C.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, tiêu chảy tái phát"
+    },
+    {
+     "id": "uong_duoc",
+     "noi_dung": "Uống được nước và oresol, đi tiểu 4 lần mỗi ngày nước vàng nhạt, không li bì, mắt không trũng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đánh giá mất nước"
+    },
+    {
+     "id": "nguoi_khac",
+     "noi_dung": "Người trong nhà không ai bị tiêu chảy; bé không ăn tiệc, không ăn quà vặt cổng trường tuần này, nước uống là nước đun sôi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dịch tễ: loại trừ nguồn chung"
+    },
+    {
+     "id": "bo_bo_trung",
+     "noi_dung": "Từ khi ra viện, nghe hàng xóm bảo 'bồi bổ máu, bổ buồng trứng cho con gái', mẹ cho bé uống mỗi sáng một quả trứng gà ta đánh với đường và sữa nóng, trứng không nấu chín. Bé uống đều 4 ngày; sáng ngày thứ ba thì bắt đầu đau bụng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi cụ thể mẹ có cho bé ăn uống gì thêm, bồi bổ gì, trứng, sữa, đồ tái sống kể từ khi ra viện. Hỏi chung 'ăn gì' thì mẹ chỉ kể cơm, cháo.",
+     "k": 1,
+     "y": "Nguyên nhân tái phát: trứng sống (tái nhiễm)"
+    },
+    {
+     "id": "lo_sinh_san",
+     "noi_dung": "Mẹ nói thẳng: 'Em chỉ muốn con sau này có sức khỏe, sinh con được. Kinh bé kỳ vừa rồi bình thường 5 ngày, nhưng em sợ thiếu máu thì buồng trứng yếu nên mới bồi bổ.' Mẹ không biết trứng sống nguy hiểm.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi vì sao mẹ cho bé uống trứng, hoặc hỏi mẹ lo nhất điều gì.",
+     "k": 1,
+     "y": "Động cơ thật: lo khả năng sinh sản dẫn tới bồi bổ sai cách"
+    },
+    {
+     "id": "thuoc_dang_dung",
+     "noi_dung": "Vẫn uống Marevan 3 mg mỗi tối, đều đặn, không uống thêm thuốc nào. INR đo cách đây 10 ngày là 3,0. Bé không còn kháng sinh nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc kháng đông đang dùng, INR gần nhất"
+    },
+    {
+     "id": "chay_mau_khong",
+     "noi_dung": "Không chảy máu chân răng, không bầm da, kinh kỳ vừa rồi bình thường, không phân đen.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không xuất huyết"
+    },
+    {
+     "id": "dau_hieu_xam_lan",
+     "noi_dung": "Không rét run, không đau ngực, không khó thở, không phát ban, không đau đầu, không yếu liệt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc nhiễm khuẩn huyết, nội tâm mạc"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, vẻ mệt nhẹ, không mất nước (mắt không trũng, nếp véo da mất nhanh), niêm mạc hồng.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn đau nhẹ quanh rốn, nhu động ruột tăng, không đau hố chậu phải, McBurney và Rovsing âm tính, không phản ứng thành bụng.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 98 l/p, click van cơ học đều, không âm thổi mới.",
+     "k": 1,
+     "hien": "Tim đều, tần số 98 l/p."
+    }
+   },
+   "cls": {
+    "cay_phan": {
+     "v": "e",
+     "r": "Đã lấy mẫu gửi; kết quả hẹn sau 48–72 giờ, chưa có hôm nay.",
+     "n": "Tiêu chảy tái phát, sốt nhẹ, đau quặn bụng, có bệnh van tim: cấy phân (IDSA 2017 khuyến cáo 8). Độ trễ: hôm nay xử trí theo lâm sàng."
+    },
+    "inr": {
+     "v": "e",
+     "r": "INR 3,1 (mục tiêu 2,5–3,5)",
+     "n": "Tiêu chảy, ăn kém làm INR dao động nên đo ngay; trong mục tiêu, không đổi liều. Mốc đo lại 2–3 ngày là lựa chọn của ca; không có trong tài liệu đã tải."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "BC 9,8 G/L · Hb 126 g/L · TC 245 G/L",
+     "bang": {
+      "wbc": 9.8,
+      "neu_pct": 68.0,
+      "neu": 6.66,
+      "lym_pct": 24.0,
+      "lym": 2.35,
+      "mono_pct": 6.0,
+      "mono": 0.59,
+      "eos_pct": 1.5,
+      "eos": 0.15,
+      "baso_pct": 0.5,
+      "baso": 0.05,
+      "rbc": 4.6,
+      "hgb": 126,
+      "hct": 0.38,
+      "mcv": 82.6,
+      "mch": 27.4,
+      "mchc": 332,
+      "rdw": 13.0,
+      "plt": 245
+     },
+     "n": "Không tăng bạch cầu, Hb trở về bình thường: không gợi ý nhiễm trùng xâm lấn."
+    },
+    "crp": {
+     "v": "u",
+     "r": "CRP 12 mg/L",
+     "bang": {
+      "crp": 12
+     },
+     "n": "Thấp hơn nhiều so với 46 mg/L ở lượt 2."
+    },
+    "cay": {
+     "v": "u",
+     "r": "Đã lấy 2 bộ cấy máu; kết quả 48–72 giờ, chưa có hôm nay.",
+     "n": "Không bắt buộc ở bé không sốt cao, huyết động ổn, CRP thấp; vẫn hợp lý vì có van nhân tạo (IDSA 2017 khuyến cáo 34; nguy cơ ở người bệnh tim van, Bảng 6)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Ngộ độc thực phẩm tái phát (viêm dạ dày ruột cấp nghi Salmonella tái nhiễm) sau uống trứng gà sống 'bồi bổ', ngày thứ 2, chưa mất nước; INR 3,1 trong mục tiêu",
+     "ok": 1,
+     "n": "Khỏe 3 tuần rồi khởi phát cấp sau 3 ngày uống trứng sống; trứng chưa chín là nguồn Salmonella (IDSA 2017 Bảng 2). Không sốt cao, CRP 12, không xuất huyết."
+    },
+    {
+     "t": "Tái phát do điều trị Salmonella lần trước chưa dứt (thất bại điều trị)",
+     "n": "Đã khỏi hẳn 3 tuần, cấy máu âm, hết sốt sau 2 ngày ceftriaxone; tái phát có yếu tố phơi nhiễm mới rõ. Cấy phân sẽ định danh chủng để phân biệt."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết hoặc viêm nội tâm mạc trên van cơ học",
+     "n": "Không sốt cao, không rét run, CRP 12, bạch cầu bình thường, không dấu ngoại biên; sốt lại hoặc rét run thì cấy máu và chuyển tuyến (IDSA 2017 khuyến cáo 34)."
+    },
+    {
+     "t": "Viêm ruột thừa",
+     "n": "Đau quanh rốn, không khu trú hố chậu phải, khám bụng mềm; không cần CT (WSES 2020 khuyến cáo 1.5)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Bù nước bằng ORS, ăn uống bình thường, không dùng thuốc cầm tiêu; chưa cần truyền dịch",
+     "v": "c",
+     "n": "QĐ 3312/2015 mục 4.1 phác đồ A, 4.4; IDSA 2017 khuyến cáo 39, 43, 45, 47."
+    },
+    {
+     "t": "Lấy cấy phân gửi ngay hôm nay để định danh chủng và kháng sinh đồ; chưa dùng kháng sinh kinh nghiệm khi bé ổn định",
+     "v": "c",
+     "n": "Kháng sinh kinh nghiệm không khuyến cáo ở tiêu chảy phân nước người miễn dịch bình thường (IDSA 2017 khuyến cáo 36); bé có van tim nên nếu cấy ra Salmonella thì cân nhắc kháng sinh theo kết quả (IDSA 2017 Bảng 6; khuyến cáo 38)."
+    },
+    {
+     "t": "Đo INR hôm nay, không đổi liều warfarin, hẹn đo lại sau 2–3 ngày vì tiêu chảy; không tự ngừng warfarin",
+     "v": "c",
+     "n": "INR 3,1 trong mục tiêu; van cơ học không ngừng quá 14 ngày (QĐ 3908/2023, mục 3.3.1b). Tiêu chảy làm INR dao động; mốc đo lại 2–3 ngày là chọn lựa của ca, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hỏi và chặn nguồn lây tái phát: ngừng ngay trứng sống và đồ chưa chín; nấu chín kỹ trứng, thịt gia cầm; rửa tay, tách dao thớt sống–chín",
+     "v": "c",
+     "n": "Trứng chưa chín là nguồn Salmonella (IDSA 2017 Bảng 2); vệ sinh tay và an toàn thực phẩm (IDSA 2017 khuyến cáo 52, 54)."
+    },
+    {
+     "t": "Giải thích cho mẹ: lần này là tái nhiễm do nguồn mới, không phải điều trị trước 'chưa hết bệnh'; thương con đúng cách là nấu chín, thiếu máu thì kiểm tra Hb chứ không phải trứng sống; chuyện sinh sản sau này sẽ do tim mạch–sản khoa tư vấn",
+     "v": "c",
+     "n": "Hb 126 g/L bình thường (xét nghiệm hôm nay). Tài liệu đã tải không có nội dung 'bồi bổ buồng trứng' hay ảnh hưởng của bệnh và thuốc lên sinh sản (không có trong tài liệu đã tải); thuốc kháng đông gây kinh nhiều là FIGO 2018 AUB-C, US MEC 2024."
+    },
+    {
+     "t": "Dặn dấu hiệu quay lại ngay: sốt ≥ 38 °C hoặc rét run, phân máu, nôn nhiều, không uống được, chảy máu, đau ngực, yếu liệt, và hẹn tái khám 48–72 giờ lấy cấy phân",
+     "v": "c",
+     "n": "Sốt lại ở bé có van nhân tạo cần cấy máu và chuyển tuyến (IDSA 2017 khuyến cáo 34). Mốc 48–72 giờ theo độ trễ cấy phân (ca)."
+    },
+    {
+     "t": "Cấy máu hai bộ ngay hôm nay",
+     "v": "a",
+     "n": "Hợp lý vì có van nhân tạo và có sốt nhẹ nhưng không bắt buộc khi CRP thấp, không sốt cao, huyết động ổn."
+    },
+    {
+     "t": "Cho ceftriaxone hoặc azithromycin ngay vì 'tái phát ở bé có van'",
+     "v": "w",
+     "n": "Chưa có chủng, chưa có sốt cao hay nhiễm khuẩn huyết; IDSA 2017 khuyến cáo 36, 38; ESPGHAN 2014 mục 9.4: không dùng kháng sinh cho Salmonella ở trẻ khỏe, kháng sinh thêm có thể làm INR dao động (Vega 2023)."
+    },
+    {
+     "t": "Ngừng warfarin trong lúc tiêu chảy",
+     "v": "w",
+     "n": "Van hai lá cơ học: không ngừng quá 14 ngày và dựa vào INR; INR đang trong mục tiêu (QĐ 3908/2023, mục 3.3.1b)."
+    },
+    {
+     "t": "Nhập viện hoặc chuyển tuyến ngay",
+     "v": "w",
+     "n": "Huyết động ổn, chưa mất nước, CRP thấp, cấy máu lần trước âm tính; ORS tại nhà và theo dõi (IDSA 2017 khuyến cáo 39)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Ngộ độc thực phẩm tái phát (viêm dạ dày ruột cấp, nghi Salmonella tái nhiễm) sau uống trứng gà sống, chưa mất nước",
+     "Không có dấu hiệu nhiễm khuẩn huyết hay viêm nội tâm mạc (không sốt cao, CRP 12, bạch cầu 9,8)",
+     "INR 3,1 trong mục tiêu, không xuất huyết; Hb 126 g/L",
+     "Nguyên nhân nền chưa xử lý: hành vi 'bồi bổ' bằng trứng sống vì nỗi lo sinh sản của mẹ"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi: khỏe 3 tuần rồi khởi phát cấp; hỏi riêng ăn uống thêm từ khi ra viện mới ra trứng sống, hỏi mẹ lo điều gì mới ra nỗi lo sinh sản. Khám: không mất nước, bụng mềm, tim click đều, không dấu ngoại biên.",
+     "Cận lâm sàng: INR 3,1, CRP 12, bạch cầu 9,8. Cấy phân gửi, chưa có kết quả. Tái nhiễm khác thất bại điều trị ở chỗ có phơi nhiễm mới và đã khỏi 3 tuần; cấy phân định danh chủng sẽ xác nhận (IDSA 2017 Bảng 2; khuyến cáo 8)."
+    ],
+    "phan_tich_xu_tri": [
+     "ORS, ăn lại, không loperamide (IDSA 2017 khuyến cáo 39, 45, 47). Không kháng sinh kinh nghiệm lúc này; nếu cấy ra Salmonella hoặc sốt lại thì xem xét vì bé có van tim (Bảng 6).",
+     "Warfarin tiếp tục, đo lại INR sau 2–3 ngày (mốc của ca); gỡ nguyên nhân nền: ngừng trứng sống, an toàn thực phẩm (IDSA 2017 khuyến cáo 52, 54). Nỗi lo sinh sản: lo thiếu máu thì đo Hb; không có tài liệu đã tải về 'bồi bổ buồng trứng'."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oresol",
+      "ham_luong": "Gói pha theo nhà sản xuất",
+      "lieu": "Từng ngụm sau mỗi lần đi cầu, ≥ 10 tuổi uống đến khi hết khát",
+      "duong": "Uống",
+      "thoi_diem": "Cả ngày",
+      "so_ngay": "Đến khi hết tiêu chảy",
+      "ghi_chu": "QĐ 3312/2015 mục 4.1; IDSA 2017 khuyến cáo 39, 43."
+     },
+     {
+      "thuoc": "Warfarin (Marevan)",
+      "ham_luong": "3 mg",
+      "lieu": "3 mg × 1 lần/ngày, như cũ",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối",
+      "so_ngay": "Dùng tiếp, đo lại INR sau 2–3 ngày",
+      "ghi_chu": "QĐ 3908/2023 mục 3.3.1b; mốc đo lại là của ca."
+     },
+     {
+      "thuoc": "Kháng sinh",
+      "ham_luong": "Không kê",
+      "lieu": "Không",
+      "duong": "–",
+      "thoi_diem": "–",
+      "so_ngay": "–",
+      "ghi_chu": "IDSA 2017 khuyến cáo 36; xem lại khi có kết quả cấy phân, sốt lại, hoặc cấy máu dương tính."
+     }
+    ],
+    "dan_do": [
+     "Dừng ngay trứng sống, sữa tươi đánh trứng; trứng, thịt gà, hải sản phải nấu chín kỹ.",
+     "Rửa tay xà phòng trước ăn và sau vệ sinh; dao thớt sống và chín để riêng.",
+     "Uống oresol; ăn cháo, cơm bình thường.",
+     "Vẫn uống warfarin mỗi tối; đo INR lại sau 2–3 ngày.",
+     "Quay lại ngay nếu sốt ≥ 38 °C hoặc rét run, phân có máu, nôn nhiều, chảy máu, đau ngực, yếu liệt."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ba ngày sau, cấy phân lượt 3 cho Salmonella nhóm B (S. Typhimurium), khác chủng nhóm D của đợt đầu: tái nhiễm từ trứng sống, không phải điều trị trước thất bại. Bé chỉ cần oresol, hết tiêu chảy sau ba ngày, cấy máu 2 bộ âm tính, INR 3,0 rồi 2,9, không cần kháng sinh. Mẹ ngừng trứng sống, được hẹn tim mạch và sản khoa nhi tư vấn khi bé lớn; kinh kỳ sau trở lại bình thường.",
+ "nhieu": [
+  "Ba nơi, ba lần đổi thuốc mà không nơi nào hỏi thuốc uống hằng ngày; không lặp lại CRP, siêu âm đã làm.",
+  "Mẹ đòi tiêm, truyền vì sắp thi: bé chưa mất nước, ORS là đủ.",
+  "Rong kinh dễ gợi bệnh phụ khoa, thật ra là INR cao; không cần siêu âm phụ khoa, thử thai.",
+  "Không có CT: không cần, viêm ruột thừa loại trừ bằng khám bụng và siêu âm ngày 3."
+ ],
+ "bai_hoc_bien": [
+  "Khám 3 nơi không khỏi: xem hết giấy tờ, hỏi mỗi nơi đã làm gì, không lặp xét nghiệm, hỏi điều chưa ai hỏi (thuốc uống hằng ngày).",
+  "Van tim cơ học dùng warfarin mà tiêu chảy, đổi kháng sinh: nghĩ INR tăng, đo INR; không ngừng warfarin quá 14 ngày (QĐ 3908/2023).",
+  "Salmonella không thương hàn: người khỏe thường không cần kháng sinh, bệnh tim van thì cân nhắc, sốt lại thì cấy máu và chuyển tuyến (IDSA 2017 Bảng 6; khuyến cáo 34, 36).",
+  "Tái phát không phải lúc nào cũng là thất bại điều trị: hỏi phơi nhiễm mới; ở đây là trứng sống vì nỗi lo sinh sản của mẹ."
+ ],
+ "diem_nho": [
+  "Tiêu chảy cấp ≥ 10 tuổi: ORS áp lực thẩm thấu thấp, uống đến hết khát (QĐ 3312/2015 mục 4.1 phác đồ A); không loperamide dưới 18 tuổi (IDSA 2017 khuyến cáo 47).",
+  "Salmonella ở bệnh tim van: cân nhắc kháng sinh (IDSA 2017 Bảng 6), ceftriaxone 50–100 mg/kg/ngày (ESPGHAN 2014 Bảng 7).",
+  "Xuất huyết nhẹ do kháng vitamin K: ngừng thuốc, theo dõi, cầm máu tại chỗ; vitamin K 2,5 mg khi trung bình và INR 4,5–8 (QĐ 3908/2023 Bảng 1); van cơ học ngừng không quá 14 ngày (mục 3.3.1b).",
+  "Trứng chưa chín là nguồn Salmonella (IDSA 2017 Bảng 2); thuốc kháng đông gây chảy máu tử cung bất thường (FIGO 2018 AUB-C)."
+ ],
+ "nguon": [
+  "BYT QĐ 3312/2015 – TL-0037 – Tiêu chảy cấp: mục 3 (tr. 318–319), 3.2, 4.1–4.4",
+  "IDSA 2017 – TL-0230 – khuyến cáo 8, 11, 21–23, 27, 28, 34, 36, 38, 39, 41, 43, 45, 47, 52, 54; Bảng 2, Bảng 6",
+  "ESPGHAN/ESPID 2014 – TL-0268 – mục 9.1.1, 9.4, Bảng 7",
+  "BYT QĐ 3908/2023 – TL-0126 – Sơ đồ xử trí xuất huyết (Bước 1–3, Bảng 1), mục 3.3.1b",
+  "FIGO 2018 AUB – TL-0642; CDC US MEC 2024 – TL-0620; WSES 2020 – TL-0263 (1.5); Phoenix 2024 – TL-0277; BYT QĐ 4178/2007 – TL-0176; QĐ 3875/2020 – TL-0171",
+  "Nguồn bổ sung tự tìm: Vega AJ et al. Life 2023;13(8):1661, https://pmc.ncbi.nlm.nih.gov/articles/PMC10455514/ (kháng sinh làm tăng INR ở người dùng warfarin)",
+  "Không có trong tài liệu đã tải: mục tiêu INR cho trẻ có van cơ học; ngưỡng uống lại warfarin sau INR cao; liều bù kali cho trẻ; liều tối đa và thời gian ceftriaxone cho Salmonella ở trẻ có van; mốc đo lại INR; ảnh hưởng của tiêu chảy, kháng sinh, warfarin lên sinh sản và thai kỳ."
+ ],
+ "phien_ban_ca": "1 – viết mới (2026-12-07)",
+ "ghi_chu_bien_tap": [
+  "2026-12-07 viết mới. Đã đọc: TL-0037 (QĐ 3312/2015 Tiêu chảy cấp mục 3–4), TL-0230 (IDSA 2017), TL-0268 (ESPGHAN 2014), TL-0126 (QĐ 3908/2023), TL-0642, TL-0620, TL-0263, TL-0176, TL-0277.",
+  "Diễn giải 'thuốc kháng đông đang dùng': bé 13 tuổi có bệnh nền thật (van hai lá cơ học sau thấp tim, warfarin). 'Đổi thuốc điều trị' = ba nơi đổi thuốc liên tục (oresol, berberin → ciprofloxacin → truyền dịch), làm INR tăng và gây chảy máu, là lý do mẹ đưa bé đến.",
+  "Diễn giải 'lo sinh sản': nỗi lo của mẹ (nghe hàng xóm nói kháng đông và kháng sinh làm hư buồng trứng) và của bé tuổi dậy thì; lượt 3 dẫn mẹ 'bồi bổ' bằng trứng sống làm bé tái nhiễm.",
+  "Mục tiêu INR 2,5–3,5 là dữ kiện của ca (bác sĩ tim mạch đặt), không phải khuyến cáo. Chủng Salmonella D rồi B và các mốc đo lại INR là thiết kế của ca, không có nguồn. Cấy phân/cấy máu hẹn 48–72 giờ là độ trễ có chủ ý.",
+  "Mâu thuẫn: dùng lại mục 'Kháng sinh kinh nghiệm khi tiêu chảy cấp có sốt…' và 'Kẽm cho trẻ trên 10 tuổi' (TH-0715) trong mau_thuan.md."
+ ]
+}
