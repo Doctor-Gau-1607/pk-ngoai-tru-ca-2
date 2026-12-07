@@ -1,0 +1,882 @@
+{
+ "ma_ca": "TH-1036",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TH_viem_gan_b_man",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Viêm gan B mạn",
+  "chan_doan_phai_loai_tru": [
+   "Xơ gan",
+   "Ung thư gan (HCC)"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Mang chẩn đoán tự tra trên mạng",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 3,
+  "nghe_nghiep": "Lập trình viên",
+  "yeu_to_khoi_phat": "Sau dùng NSAID (thuốc giảm đau chống viêm không steroid)",
+  "thuoc_dang_dung": "Thuốc bắc không rõ thành phần",
+  "ly_do_that_su_den_kham": "Tái khám theo hẹn"
+ },
+ "benh_nhan": {
+  "ten": "Đinh Quốc Thịnh",
+  "tuoi": 34,
+  "gioi": "Nam",
+  "nghe": "Lập trình viên (phát triển phần mềm) ở công ty công nghệ",
+  "can_nang": 74,
+  "chieu_cao": 170,
+  "xung_ho": "Bác sĩ gọi anh là 'anh Thịnh'. Anh tự xưng 'em', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Logic, nói gọn, quen tìm thông tin trên mạng và diễn đàn nên hay mang theo tờ giấy in sẵn câu hỏi. Ngồi máy 10–12 giờ mỗi ngày, ngủ muộn, hay ăn mì gói đêm. Sống một mình ở nhà trọ, mẹ ở quê hay gửi thuốc bắc lên. Không muốn bị coi là 'bệnh nhân', sợ bệnh ảnh hưởng công việc.",
+  "kieu_nhieu": "Mang chẩn đoán tự tra trên mạng: đưa tờ giấy in kết luận 'xơ gan sớm, có thể ung thư gan', đòi chụp CT và thử AFP ngay, hỏi dồn 'có hay không'. Không hạ thấp anh: phần anh đúng là bệnh thật sự cần thuốc kháng vi rút lâu dài; phần anh sai là xơ gan và ung thư. Hỏi chung 'đang uống thuốc gì' thì anh nói không; chỉ kể thuốc giảm đau và thuốc bắc khi hỏi cụ thể.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#e0b48a",
+   "toc": "#1a1613",
+   "kieuToc": "ngan",
+   "ao": "#4a5568",
+   "aoKieu": "thun",
+   "kinh": true,
+   "nep": 0,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Tái khám viêm gan B theo hẹn, lo xơ gan, ung thư gan",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Anh Đinh Quốc Thịnh, 34 tuổi, lập trình viên, đến tái khám viêm gan B theo giấy hẹn (đã quá hạn khoảng 5 tháng). Anh mang theo tờ giấy in từ mạng và nói dạo này hơi mệt. Sinh hiệu: HA 122/78 mmHg, mạch 74 l/p, nhiệt 36,8 °C, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Anh Thịnh mệt nhẹ, bilirubin 15 µmol/L, INR 1,0, không bệnh não gan: chưa chạm tiêu chí viêm gan B cấp nặng dùng làm tham chiếu (ít nhất 2 trong: bệnh não gan, bilirubin > 51 µmol/L, INR > 1,5; QĐ 1740/2026 mục 3.3.2, đây là tiêu chí viêm gan B cấp, dùng tạm vì tài liệu không có tiêu chí nhập viện cho đợt tăng men gan ở người mạn tính). Nằm viện không đổi điều trị cốt lõi (ngưng NSAID và thuốc bắc, uống thuốc kháng vi rút mỗi ngày một lần; QĐ 1740 mục 4.2.2, Bảng 3), chỉ thêm chi phí, nghỉ làm giữa dự án, và làm anh tin hơn vào chuyện 'sắp ung thư gan' trên tờ giấy in.",
+    "chuyen_tuyen": "Gửi anh lên tuyến trên làm CT, MRI hay sinh thiết vì lo xơ gan, ung thư là quá tay: siêu âm tại chỗ không thấy khối, AFP 3,2 ng/mL, tiểu cầu 218 G/L, albumin 44 g/L, FibroScan 8,4 kPa thấp hơn ngưỡng xơ gan 12,5 kPa (QĐ 1740 Phụ lục 2); CT hoặc MRI chỉ khi siêu âm có khối hoặc chỉ dấu ung thư gan tăng (QĐ 1740 Bảng 5; QĐ 3129/2020 mục 3.2). Phòng khám đủ phương tiện để khởi thuốc và theo dõi. Anh chờ lịch nhiều ngày, chưa có thuốc trong lúc ALT còn 118 U/L, và có nguy cơ lại bỏ hẹn như lần trước."
+   },
+   "loi_mo": "Chào bác sĩ. Em đến tái khám theo giấy hẹn. Lần trước men gan em 58, em tra thì bài nào cũng nói gấp đôi bình thường là viêm gan B mạn thể hoạt động, dễ thành xơ gan rồi ung thư gan. Bác sĩ cho em chụp CT với thử AFP luôn đi.",
+   "sinh_hieu": {
+    "mach": 74,
+    "ha": "122/78",
+    "nhiet": "36,8",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Em đến tái khám theo giấy hẹn. Dạo này hơi mệt, chiều ăn không ngon. Em có in kết quả em tự tra ra đây.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "to_giay",
+     "noi_dung": "Tờ giấy in từ mạng ghi: 'ALT gấp đôi bình thường là viêm gan B mạn thể hoạt động; nguy cơ xơ gan sớm và ung thư gan; cần CT bụng, AFP, sinh thiết gan'. Anh muốn bác sĩ cho CT và AFP ngay, hỏi dồn 'có hay không'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Chẩn đoán tự tra và đòi hỏi"
+    },
+    {
+     "id": "hen_cu",
+     "noi_dung": "Tám tháng trước khám sức khỏe công ty phát hiện HBsAg dương. Anh đến phòng khám này: ALT 58 U/L, bác sĩ dặn làm HBV DNA, siêu âm bụng và tái khám sau 3 tháng. Anh bận dự án nên bỏ, đến khi có tin nhắn nhắc hẹn tuần trước mới đi. Anh không tự đến vì lo bệnh, chỉ đến vì có hẹn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử HBsAg dương, lý do thật sự đến khám"
+    },
+    {
+     "id": "trieu_chung",
+     "noi_dung": "Mệt chiều khoảng 2 tuần, ăn kém, mấy hôm nay nước tiểu vàng đậm. Không vàng mắt, không sốt, không ngứa, phân không bạc màu, không sụt cân, không nôn máu, không phân đen, bụng không to, chân không phù, không lú lẫn. Hỏi 'có mệt nhiều không' thì anh nói 'bình thường'; hỏi việc cụ thể (ăn mấy bát, leo mấy tầng) thì anh kể thật.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng và dấu hiệu nặng"
+    },
+    {
+     "id": "nsaid",
+     "noi_dung": "Đau thắt lưng 3 tuần do ngồi 10–12 giờ mỗi ngày. Anh mua diclofenac 50 mg uống 2 viên mỗi ngày sau ăn khoảng 12 ngày, hết thì uống ibuprofen 400 mg khi đau; ngưng 3 ngày trước ngày khám.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi chung 'đang uống thuốc gì' thì anh nói 'không có'. Chỉ kể khi bác sĩ hỏi cụ thể thuốc giảm đau, thuốc xương khớp hoặc hỏi về đau lưng.",
+     "y": "NSAID, yếu tố có thể làm ALT tăng thêm"
+    },
+    {
+     "id": "thuoc_bac",
+     "noi_dung": "Mẹ ở quê gửi lên gói thuốc bắc 'bổ gan, mát gan' của ông lang quen, anh nấu một chén mỗi tối khoảng 3 tuần. Gói không nhãn, không rõ thành phần; còn túi thuốc ở nhà, anh có chụp ảnh. Không thấy đổi mặt hay tăng cân.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ kể khi hỏi cụ thể thuốc nam, thuốc bắc, thực phẩm chức năng, hoặc hỏi nhà có gửi gì cho anh uống 'bổ gan'.",
+     "y": "Thuốc bắc không rõ thành phần"
+    },
+    {
+     "id": "ruou_bia",
+     "noi_dung": "Bia 1–2 lon cuối tuần, khoảng 2 lần mỗi tháng; không rượu mạnh. Cà phê 3 ly mỗi ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ bệnh gan do rượu"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Mẹ HBsAg dương từ lâu. Không ai trong nhà bị xơ gan hay ung thư gan. Anh chưa tiêm vắc xin viêm gan B. Có bạn gái 1 năm, chưa nói với cô về bệnh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử gia đình, người tiếp xúc gần"
+    },
+    {
+     "id": "sinh_hoat",
+     "noi_dung": "Ngủ lúc 2–3 giờ sáng, hay ăn mì gói đêm, ít vận động. Không tiêm chích, không xăm, chưa truyền máu.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc nhanh. Cân nặng 74 kg, cao 170 cm (BMI 25,6). Củng mạc và da không vàng. Không sao mạch, không ban đỏ lòng bàn tay, không phù, không chấm xuất huyết, không hạch. Mặt không tròn, không vết rạn tím.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng. Gan bờ dưới ngang bờ sườn, mật độ mềm, ấn tức nhẹ hạ sườn phải, Murphy âm tính. Lách không sờ thấy, không dấu sóng vỗ.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Co cứng nhẹ cơ cạnh sống thắt lưng hai bên, ấn đau cơ L4–S1, không điểm đau gai sống. Lasègue âm tính, sức cơ và phản xạ gân xương hai chi dưới bình thường, không đau về đêm.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "liver": {
+     "v": "e",
+     "r": "AST 76 · ALT 118 U/L (ALT gấp 3,9 lần ULN 30 U/L của nam)",
+     "ab": 1,
+     "n": "ULN ALT nam 30 U/L (QĐ 1740 mục 4.1.2b); EASL 2025 coi trên 40 U/L là cao. 118 vượt cả hai. ALT tám tháng trước 58 U/L, nghĩa là đã tăng trước khi anh dùng thuốc giảm đau."
+    },
+    "chuc_nang_gan": {
+     "v": "e",
+     "r": "Bilirubin toàn phần 15, trực tiếp 5 µmol/L · ALP 86 · GGT 61 U/L · Albumin 44 g/L · INR 1,0",
+     "n": "Đánh giá chức năng gan, xơ gan (QĐ 1740 mục 4.1.2b; Child-Pugh Phụ lục 2)."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Hb 150 g/L · BC 6,6 G/L · TC 218 G/L",
+     "bang": {
+      "wbc": 6.6,
+      "neu_pct": 58.0,
+      "neu": 3.83,
+      "lym_pct": 32.0,
+      "lym": 2.11,
+      "mono_pct": 7.0,
+      "mono": 0.46,
+      "eos_pct": 2.0,
+      "eos": 0.13,
+      "baso_pct": 1.0,
+      "baso": 0.07,
+      "rbc": 5.0,
+      "hgb": 150,
+      "hct": 0.44,
+      "mcv": 88.0,
+      "mch": 30.0,
+      "mchc": 340,
+      "rdw": 13.0,
+      "plt": 218
+     },
+     "n": "Tiểu cầu để đánh giá xơ hóa (APRI) và xơ gan (QĐ 1740 mục 4.1.2b)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 4,6 mmol/L · Creatinin 82 µmol/L · eGFR 110 mL/ph/1,73m²",
+     "bang": {
+      "ure": 4.6,
+      "creat": 82,
+      "egfr": 110
+     },
+     "n": "Đánh giá thận trước khi chọn thuốc kháng vi rút (QĐ 1740 mục 4.2.3b)."
+    },
+    "virus_mau": {
+     "v": "e",
+     "r": "HBsAg dương tính · Anti-HCV âm tính · HIV âm tính",
+     "ab": 1,
+     "n": "Loại trừ đồng nhiễm HCV, HIV (QĐ 1740 mục 4.1.2c)."
+    },
+    "hbv_huyet_thanh": {
+     "v": "e",
+     "r": "HBsAg dương, HBsAg định lượng 1.200 IU/mL · HBeAg âm · anti-HBe dương · anti-HBc IgM âm · anti-HBc toàn phần dương · anti-HDV âm",
+     "ab": 1,
+     "n": "HBeAg âm, anti-HBe dương, IgM anti-HBc âm: viêm gan B mạn HBeAg âm, không phải viêm gan B cấp (QĐ 1740 Phụ lục 1, Bảng 1). Loại trừ HDV (QĐ 1740 mục 4.1.2c)."
+    },
+    "hbv_dna": {
+     "v": "e",
+     "r": "HBV DNA 5,2 × 10^4 IU/mL (4,72 log10)",
+     "ab": 1,
+     "n": "HBV DNA trên 2.000 IU/mL kèm ALT trên ULN: đủ tiêu chuẩn điều trị (QĐ 1740 mục 4.2.3a; EASL 2025 Fig. 1; WHO 2024 Chapter 5)."
+    },
+    "abdus": {
+     "v": "e",
+     "r": "Gan kích thước bình thường, bờ đều, nhu mô đồng nhất, không khối khu trú. Tĩnh mạch cửa 10 mm. Lách 95 mm. Mật, tụy, thận bình thường. Không dịch ổ bụng.",
+     "n": "Phát hiện sớm HCC và dấu xơ gan (QĐ 1740 Bảng 5; QĐ 3129/2020 mục 3.2)."
+    },
+    "afp": {
+     "v": "u",
+     "r": "AFP 3,2 ng/mL (bình thường dưới 20 theo QĐ 3129/2020; labo dưới 10)",
+     "n": "AFP có thể tăng khi viêm gan hoạt động (QĐ 3129/2020 mục 4.3.1): lần này bình thường nên ít ý nghĩa gây nhiễu."
+    },
+    "fibroscan": {
+     "v": "u",
+     "r": "Độ đàn hồi gan 8,4 kPa (đo khi ALT 118 U/L), CAP 241 dB/m. Vượt 7,0 kPa; dưới 12,5 kPa.",
+     "ab": 1,
+     "n": "QĐ 1740 Phụ lục 2: F2 là 7,0–9,5 kPa; EASL 2025 Fig. 1: trên 7 kPa là xơ hóa đáng kể, trên 8 kPa là xơ hóa tiến triển. Hai nguồn đều dẫn tới điều trị. Kết quả có thể cao giả vì đang tăng men gan (EASL 2025: LSM có thể bị đánh giá quá cao trong đợt viêm; QĐ 1740 Bảng 5: chỉ nên đo khi ALT dưới 5 lần ULN, ở đây 3,9 lần)."
+    },
+    "huyet_thanh_hav_hev": {
+     "v": "a",
+     "r": "IgM anti-HAV âm tính · IgM anti-HEV âm tính · IgM anti-HBc âm tính",
+     "n": "Chấp nhận để loại trừ viêm gan A, E (QĐ 1740 mục 4.1.2c nêu HEV) nhưng không bắt buộc vì HBsAg đã dương từ 8 tháng và không vàng da."
+    },
+    "anti_hbs_hbc": {
+     "v": "a",
+     "r": "Anti-HBs âm tính (dưới 10 mIU/mL) · Anti-HBc toàn phần dương tính",
+     "n": "Không thay đổi điều trị của anh; hữu ích hơn khi thử cho người tiếp xúc gần."
+    },
+    "ct_bung": {
+     "v": "n",
+     "r": "Không phát hiện bất thường.",
+     "n": "Không cần: siêu âm không khối, AFP bình thường. CT hoặc MRI khi siêu âm có khối hoặc chỉ dấu tăng (QĐ 1740 Bảng 5; QĐ 3129/2020 mục 3.2)."
+    },
+    "hbv_khang_thuoc": {
+     "v": "n",
+     "r": "Không phát hiện đột biến kháng thuốc nucleos(t)ide ở vùng polymerase HBV.",
+     "n": "Chưa dùng thuốc kháng vi rút nên chưa có chỉ định."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm gan B mạn HBeAg âm (thể tái hoạt động), ALT 118 U/L (gấp 3,9 lần ULN), HBV DNA 5,2 × 10^4 IU/mL, chưa xơ gan, đủ tiêu chuẩn điều trị; ALT có thể bị đẩy cao thêm bởi diclofenac, ibuprofen và thuốc bắc không rõ",
+     "ok": 1,
+     "n": "HBsAg dương từ 8 tháng, HBeAg âm, anti-HBe dương, IgM anti-HBc âm, ALT tăng, DNA trên 2.000 IU/mL (QĐ 1740 Phụ lục 1, mục 4.2.3a). ALT đã 58 U/L trước khi dùng thuốc giảm đau nên NSAID và thuốc bắc chỉ góp phần."
+    },
+    {
+     "t": "Xơ gan",
+     "n": "Tiểu cầu 218 G/L, albumin 44 g/L, INR 1,0, không sao mạch, không lách to, siêu âm gan bờ đều, FibroScan 8,4 kPa dưới 12,5 kPa, APRI 0,87 (dưới 1) (QĐ 1740 mục 4.1.2b, Phụ lục 2). APRI và FibroScan có thể cao giả khi ALT đang tăng."
+    },
+    {
+     "t": "Ung thư gan (HCC)",
+     "n": "Không khối trên siêu âm, AFP 3,2 ng/mL, không sụt cân, không gan to rõ (QĐ 3129/2020 mục 3.2, 4.3.1). Vẫn thuộc nhóm cần tầm soát định kỳ."
+    },
+    {
+     "t": "Tổn thương gan do thuốc (NSAID, thuốc bắc) đơn thuần",
+     "n": "Không giải thích hết vì ALT đã 58 U/L trước khi dùng thuốc, HBV DNA cao. Tài liệu đã tải không nêu tiêu chuẩn chẩn đoán tổn thương gan do NSAID hay thảo dược; QĐ 1740 mục 4.2.3b chỉ dặn thận trọng với acetaminophen, thảo dược, thực phẩm chức năng không rõ nguồn gốc."
+    },
+    {
+     "t": "Viêm gan B cấp mới nhiễm; đồng nhiễm HCV, HIV, HDV; viêm gan A, E; viêm gan do rượu",
+     "n": "IgM anti-HBc âm, HBsAg dương từ 8 tháng; anti-HCV, HIV, anti-HDV âm; IgM anti-HAV, anti-HEV âm; bia rất ít, AST thấp hơn ALT."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ngưng ngay diclofenac, ibuprofen và mọi NSAID; ngưng thuốc bắc không rõ thành phần, mang túi thuốc lần sau",
+     "v": "c",
+     "n": "QĐ 1740 mục 4.2.3b: thận trọng thuốc giảm đau/hạ sốt, thuốc thảo dược, thực phẩm chức năng không rõ nguồn gốc. QĐ 361/2014 Phụ lục NSAID bảng nguy cơ cao: có bệnh gan thì tránh NSAID nếu có thể. Thuốc bắc dùng khoảng 3 tuần, không dạng Cushing: không cần giảm dần, dặn dò (ESE/ES 2024 R 2.1, R 2.10; mục sổ 'ngưng glucocorticoid ẩn')."
+    },
+    {
+     "t": "Đau thắt lưng: duy trì vận động, đứng dậy đi lại mỗi 45–60 phút, chỉnh ghế và màn hình, tập giãn cơ; không dùng đai lưng",
+     "v": "c",
+     "n": "NICE NG59 (bản 07/2026) khuyến cáo 1.2.1 (tự chăm sóc), 1.2.2 (tập luyện), 1.2.3 (không đai nẹp), 1.2.15 (duy trì sinh hoạt, đi làm). Nguyên nhân cơ học, Lasègue âm tính (QĐ 361/2014 Hội chứng đau thắt lưng mục 3.1, 3.3)."
+    },
+    {
+     "t": "Paracetamol dưới 3 g/ngày chỉ khi đau nhiều",
+     "v": "a",
+     "n": "QĐ 361/2014 Phụ lục NSAID bảng nguy cơ cao (bệnh gan): acetaminophen dưới 3 g/ngày; QĐ 1740 mục 4.2.3b: thận trọng với acetaminophen; paracetamol đơn độc không phải điều trị chính (NICE NG59 1.2.26). Theo mục sổ TH-1033: chấp nhận được, không ưu tiên."
+    },
+    {
+     "t": "Khởi thuốc kháng vi rút ngay hôm nay: entecavir 0,5 mg hoặc tenofovir disoproxil 300 mg hoặc tenofovir alafenamide 25 mg, uống 1 lần/ngày, lâu dài",
+     "v": "c",
+     "n": "HBV DNA trên 2.000 IU/mL kèm ALT trên ULN (QĐ 1740 mục 4.2.3a; EASL 2025 Fig. 1; WHO 2024 Chapter 5, 5.1 tr. 35). Cả ba thuốc đầu tay (QĐ 1740 Bảng 3, Phụ lục 5; EASL 2025; WHO 2024 Chapter 6: TDF hoặc ETV). Anh trẻ, eGFR 110, không yếu tố nguy cơ thận nên TDF không bị loại; QĐ 1740 Bảng 3 ghi TAF có thể tăng cân, tăng cholesterol."
+    },
+    {
+     "t": "Giải thích không hạ thấp: anh đúng ở chỗ đây là viêm gan B mạn đang hoạt động cần thuốc lâu dài; chưa xơ gan, chưa thấy khối; không tự ngưng thuốc",
+     "v": "c",
+     "n": "Tư vấn thông tin, tiên lượng, tuân thủ ngay sau chẩn đoán (QĐ 1740 mục 4.2.3b, 4.2.2: điều trị NAs lâu dài, có thể suốt đời)."
+    },
+    {
+     "t": "Tái khám sau 4 tuần (creatinin, nước tiểu, ALT, tuân thủ), sau đó 12 tuần/lần trong năm đầu với HBV DNA ở tuần 12, 24, 48",
+     "v": "c",
+     "n": "QĐ 1740 Bảng 5: creatinin và nước tiểu ở tháng đầu; DNA tuần 12, 24, 48; tái khám và cấp thuốc 12 tuần/lần ở năm đầu. EASL 2025: ALT và DNA mỗi 3–6 tháng đến khi đáp ứng virus."
+    },
+    {
+     "t": "Tầm soát ung thư gan lâu dài: siêu âm bụng và AFP mỗi 6 tháng, hoặc siêu âm 12–24 tuần và chỉ dấu 24 tuần; hôm nay đã làm, lần kế khoảng tuần 24–26",
+     "v": "c",
+     "n": "QĐ 3129/2020 (TL-0169) mục 3.1, 3.2 và EASL 2025: 6 tháng; QĐ 1740 Bảng 5: siêu âm 12–24 tuần, chỉ dấu 24 tuần. WHO 2024 Chapter 18, 18.1 (tr. 165) hẹp hơn (xơ gan, tiền sử gia đình, trên 40 tuổi kèm DNA trên 20.000), anh chưa thuộc nhóm đó nhưng thuộc nhóm của hai nguồn kia (mục sổ TH-1056)."
+    },
+    {
+     "t": "Bạn gái: xét nghiệm HBsAg, anti-HBs, anti-HBc, tiêm vắc xin nếu chưa nhiễm và chưa có kháng thể; dùng bao cao su; không dùng chung dao cạo, bàn chải",
+     "v": "c",
+     "n": "QĐ 1740 mục 4.2.3b (phòng lây nhiễm), 5.1, 5.4. Lịch các mũi vắc xin: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ngưng NSAID và thuốc bắc, hoãn thuốc kháng vi rút 4 tuần xem ALT rồi mới quyết định",
+     "v": "a",
+     "n": "Anh đã đủ tiêu chuẩn theo DNA và ALT (QĐ 1740 mục 4.1.2: điều trị càng sớm càng tốt; mục 4.2.3a). Tài liệu không nói chờ là gây hại và không nêu khoảng chờ: chấp nhận, không ưu tiên."
+    },
+    {
+     "t": "Chụp CT hoặc MRI bụng có cản quang ngay hôm nay theo ý anh",
+     "v": "a",
+     "n": "Không cần vì siêu âm không khối, AFP bình thường (QĐ 1740 Bảng 5; QĐ 3129/2020 mục 3.2)."
+    },
+    {
+     "t": "Cho thuốc bổ gan, thảo dược 'giải độc gan', hoặc cho anh tiếp tục thuốc bắc của mẹ",
+     "v": "w",
+     "n": "QĐ 1740 mục 4.2.3b: thận trọng thuốc thảo dược, thực phẩm chức năng không rõ nguồn gốc."
+    },
+    {
+     "t": "Cho tiếp diclofenac hoặc đổi sang NSAID khác để trị đau lưng",
+     "v": "w",
+     "n": "QĐ 361/2014 Phụ lục NSAID bảng nguy cơ cao (bệnh gan): tránh NSAID nếu có thể. Theo mục sổ TH-1033."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm gan B mạn HBeAg âm (thể tái hoạt động), đợt ALT tăng 118 U/L, HBV DNA 5,2 × 10^4 IU/mL",
+     "Chưa xơ gan (tiểu cầu, albumin, INR bình thường; siêu âm bờ gan đều, FibroScan 8,4 kPa đo lúc ALT cao); chưa thấy ung thư gan (siêu âm không khối, AFP 3,2)",
+     "Yếu tố góp phần làm ALT cao thêm: diclofenac, ibuprofen và thuốc bắc không rõ",
+     "Đã đủ tiêu chuẩn điều trị thuốc kháng vi rút; đau thắt lưng cơ học do ngồi nhiều"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi lý do thật (có hẹn, bỏ hẹn), triệu chứng và dấu nặng; hỏi cụ thể thuốc giảm đau, thuốc bắc, bia rượu, gia đình; khám da, sao mạch, bụng; xét nghiệm men gan, chức năng gan, công thức máu, huyết thanh và DNA HBV, siêu âm, AFP, FibroScan; rồi kết luận.",
+     "Vì sao là viêm gan B mạn HBeAg âm: HBsAg dương từ 8 tháng, HBeAg âm, anti-HBe dương, IgM anti-HBc âm, ALT tăng, DNA 5,2 × 10^4 IU/mL (QĐ 1740 Phụ lục 1, Bảng 1, mục 4.1.1).",
+     "Loại xơ gan: không sao mạch, lách không to, tiểu cầu 218, albumin 44, INR 1,0, siêu âm bờ gan đều, lách 95 mm. FibroScan 8,4 kPa là F2 theo QĐ 1740 Phụ lục 2 (7,0–9,5), vượt mốc 8 kPa 'xơ hóa tiến triển' của EASL 2025; cả hai đều là chỉ định điều trị nên không cần phân xử, và con số có thể cao giả vì ALT 3,9 lần ULN (EASL 2025; QĐ 1740 Bảng 5).",
+     "Loại ung thư gan: không khối, AFP 3,2. CT hoặc MRI chỉ khi nghi ngờ (QĐ 1740 Bảng 5). Nhưng anh thuộc nhóm tầm soát định kỳ (QĐ 3129/2020 mục 3.1).",
+     "NSAID và thuốc bắc: ALT đã 58 trước khi dùng nên không giải thích hết; vẫn phải ngưng. Tài liệu đã tải không nêu thành phần hay mức độc gan của thuốc bắc anh dùng."
+    ],
+    "phan_tich_xu_tri": [
+     "Khởi thuốc ngay: DNA trên 2.000 IU/mL và ALT trên ULN (QĐ 1740 mục 4.2.3a; EASL 2025 Fig. 1; WHO 2024 Chapter 5). Ba thuốc đều đạt; ETV không cần chỉnh theo thận ở anh. Cách uống so với bữa ăn: không có trong tài liệu đã tải.",
+     "Ngưng thuốc giảm đau NSAID và thuốc bắc; đau lưng điều trị bằng vận động và chỉnh tư thế (NICE NG59 1.2.1–1.2.3); paracetamol dưới 3 g/ngày chỉ khi cần (QĐ 361/2014 Phụ lục NSAID bảng nguy cơ cao).",
+     "Tầm soát ung thư gan: ghi cả hai cách (6 tháng theo QĐ 3129/2020 và EASL 2025; 12–24 tuần siêu âm, 24 tuần chỉ dấu theo QĐ 1740 Bảng 5) vì hai nguồn khác nhau về nơi áp dụng; WHO 2024 hẹp hơn nên anh chưa thuộc nhóm WHO.",
+     "Việc sai: hoãn thuốc chờ ALT (chấp nhận được nhưng chậm), CT/MRI ngay, thuốc bổ gan, tiếp tục NSAID.",
+     "Vì sao không làm thêm: CT, MRI, sinh thiết gan, giải trình tự kháng thuốc đều không có chỉ định lúc này (QĐ 1740 Bảng 5)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Entecavir",
+      "ham_luong": "0,5 mg",
+      "lieu": "0,5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Mỗi ngày cùng một giờ (cách uống so với bữa ăn: không có trong tài liệu đã tải)",
+      "so_ngay": "Cấp 4 tuần, tái khám; điều trị lâu dài, có thể suốt đời",
+      "ghi_chu": "QĐ 1740 Bảng 3: 0,5 mg/ngày (1 mg nếu từng dùng lamivudine hoặc xơ gan mất bù; anh không thuộc). TDF 300 mg hoặc TAF 25 mg cũng là thuốc đầu tay (Bảng 3, Phụ lục 5)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên mỗi lần, cách ít nhất 6 giờ, tối đa 4 viên/ngày (2 g)",
+      "duong": "Uống sau ăn",
+      "thoi_diem": "Chỉ khi đau lưng nhiều",
+      "so_ngay": "Khi cần, báo lại nếu cần quá vài ngày",
+      "ghi_chu": "Dưới 3 g/ngày (QĐ 361/2014 Phụ lục NSAID bảng nguy cơ cao); thận trọng với acetaminophen khi gan có bệnh (QĐ 1740 mục 4.2.3b)."
+     }
+    ],
+    "dan_do": [
+     "Uống entecavir mỗi ngày, đặt báo thức trên điện thoại; không tự ngưng dù thấy khỏe (QĐ 1740 mục 4.2.2).",
+     "Không dùng lại diclofenac, ibuprofen, thuốc bắc của mẹ, thực phẩm chức năng 'bổ gan'; mang túi thuốc bắc lần sau; hỏi bác sĩ trước khi uống bất kỳ thuốc nào.",
+     "Tránh rượu bia; ngủ sớm hơn; đứng dậy đi lại mỗi 45–60 phút khi ngồi máy; báo bác sĩ về HBV trước khi điều trị bệnh khác (QĐ 1740 mục 4.2.3b).",
+     "Đưa bạn gái đi xét nghiệm và tiêm vắc xin; bao cao su; không dùng chung dao cạo, bàn chải.",
+     "Quay lại ngay nếu vàng mắt, nước tiểu sẫm hơn, nôn nhiều, bụng chướng, lú lẫn."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 4 tuần",
+   "tiep_don": "Anh Thịnh tái khám đúng hẹn sau 4 tuần uống entecavir 0,5 mg mỗi tối. Anh nói mệt đỡ khoảng một nửa, đau lưng đỡ nhưng 2 hôm nay đau lại, chiều vẫn uể oải, và hỏi sao men gan chưa về bình thường. Sinh hiệu: HA 120/76 mmHg, mạch 72 l/p, nhiệt 36,7 °C, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Anh Thịnh mệt nhẹ, bilirubin 12 µmol/L, INR 1,0, không bệnh não gan, ALT 84 U/L đang giảm từ 118: không có tiêu chí nặng nào (dùng tạm QĐ 1740 mục 3.3.2). Nhập viện không thêm việc gì cho gan, chỉ làm anh nghỉ làm giữa dự án và tin rằng 'thuốc không hiệu quả, bệnh nặng hơn'.",
+    "chuyen_tuyen": "Chuyển anh lên tuyến trên vì 'không đáp ứng' là sai: HBV DNA đã giảm 1,1 log10 sau 4 tuần, trong khi thất bại điều trị ban đầu chỉ xét khi DNA giảm dưới 1 log10 trong 3 tháng (QĐ 1740 mục 4.4.1) và EASL 2025 (Box 1) xét ở 6 tháng. Anh lại chờ lịch, thuốc có thể bị đổi hoặc phối hợp không cần thiết (QĐ 1740 mục 4.4.2: chỉ đổi sau khi tăng cường tuân thủ và xác định có thất bại), còn nguyên nhân thật là thuốc bắc và ibuprofen anh dùng lại thì không ai hỏi."
+   },
+   "loi_mo": "Bác sĩ ơi, em uống thuốc đều mà men gan chưa về bình thường. Trên diễn đàn nói một tháng không về là thuốc không hiệu quả, phải đổi thuốc hoặc uống thêm thuốc nữa, đúng không?",
+   "sinh_hieu": {
+    "mach": 72,
+    "ha": "120/76",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Tái khám theo hẹn 4 tuần; muốn biết 'men gan đã hết chưa'. Mệt đỡ một nửa, nhưng 2 hôm nay đau lưng lại.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "tu_tra2",
+     "noi_dung": "Anh đọc trên diễn đàn: 'men gan chưa về sau 1 tháng nghĩa là thuốc không hiệu quả, nên đổi thuốc hoặc thêm thuốc'. Anh sợ bị 'kháng thuốc' như lời một người trong nhóm chat.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Chẩn đoán tự tra: cho là thất bại điều trị"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Uống entecavir mỗi tối 22 giờ, đặt báo thức. Quên 1 lần ở tuần 2, uống bù sáng hôm sau. Không buồn nôn, không đau bụng, không đau cơ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ điều trị"
+    },
+    {
+     "id": "dung_lai",
+     "noi_dung": "Mẹ gọi nhắc, sợ thuốc tây hại gan nên anh vẫn nấu thuốc bắc khoảng 3–4 tối mỗi tuần 'cho mát gan'. Hai hôm trước đau lưng lại, anh uống 2 lần ibuprofen 400 mg. Chưa kể vì sợ bị mắng.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi cụ thể từ lần khám trước có uống lại thuốc bắc, thuốc nam, thuốc giảm đau, thuốc bổ nào không, hoặc hỏi vì sao đau lưng lại thì uống gì.",
+     "y": "Dùng lại thuốc bắc và NSAID, lý do ALT chưa về"
+    },
+    {
+     "id": "cong_viec",
+     "noi_dung": "Sắp đến hạn dự án, ngủ khoảng 5 giờ mỗi đêm, ngồi liền 3–4 giờ không đứng dậy.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, cân nặng 74 kg. Củng mạc, da không vàng. Không sao mạch, không phù, mặt không tròn.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, gan bờ dưới ngang bờ sườn, ấn không đau, lách không sờ thấy, không dấu sóng vỗ.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Co cứng nhẹ cơ cạnh sống thắt lưng, Lasègue âm tính, sức cơ bình thường.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "liver": {
+     "v": "e",
+     "r": "AST 54 · ALT 84 U/L (gấp 2,8 lần ULN 30 U/L; trước đó 118)",
+     "ab": 1,
+     "n": "ALT giảm một phần. 84 vượt cả ULN 30 (QĐ 1740 mục 4.1.2b) lẫn 40 (EASL 2025). Tài liệu đã tải không nêu ALT phải về bình thường sau bao lâu; EASL 2025 xếp ALT bình thường là điểm cuối bổ sung, DNA là mục tiêu chính."
+    },
+    "hbv_dna": {
+     "v": "e",
+     "r": "HBV DNA 3,9 × 10^3 IU/mL (3,59 log10), giảm 1,1 log10 so với 5,2 × 10^4",
+     "ab": 1,
+     "n": "DNA đã giảm trên 1 log10 sau 4 tuần: không phải thất bại ban đầu (QĐ 1740 mục 4.4.1). Mốc DNA chính thức ở tuần 12, 24, 48 (Bảng 5)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 4,5 mmol/L · Creatinin 80 µmol/L · eGFR 112 mL/ph/1,73m²",
+     "bang": {
+      "ure": 4.5,
+      "creat": 80,
+      "egfr": 112
+     },
+     "n": "Creatinin và nước tiểu ở tháng đầu sau khi bắt đầu NAs (QĐ 1740 Bảng 5)."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Không protein · Không glucose · Không hồng cầu · Bilirubin âm tính",
+     "n": "QĐ 1740 Bảng 5: tổng phân tích nước tiểu ở tháng đầu."
+    },
+    "chuc_nang_gan": {
+     "v": "a",
+     "r": "Bilirubin toàn phần 12, trực tiếp 4 µmol/L · ALP 80 · GGT 48 U/L · Albumin 45 g/L · INR 1,0",
+     "n": "Chấp nhận để theo dõi; bình thường, không bắt buộc vì chưa xơ gan (QĐ 1740 Bảng 5: 12–24 tuần cho người xơ gan hoặc nghi xơ gan)."
+    },
+    "fibroscan": {
+     "v": "n",
+     "r": "(Chưa nên đo lại: ALT còn 84 U/L.)",
+     "n": "Xơ hóa 24–48 tuần/lần (QĐ 1740 Bảng 5); EASL 2025: LSM có thể cao giả khi viêm."
+    },
+    "hbv_khang_thuoc": {
+     "v": "n",
+     "r": "Không phát hiện đột biến kháng thuốc nucleos(t)ide ở vùng polymerase HBV.",
+     "n": "Không cần: DNA đang giảm, tuân thủ tốt (QĐ 1740 mục 4.4.1)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm gan B mạn HBeAg âm đang điều trị entecavir tuần 4, đáp ứng một phần: DNA giảm 1,1 log10, ALT 118 → 84 U/L; ALT còn bị đẩy lên bởi thuốc bắc và ibuprofen dùng lại",
+     "ok": 1,
+     "n": "DNA giảm rõ, tuân thủ tốt; ALT giảm nhưng chưa về vì còn dùng thuốc bắc, ibuprofen (hỏi cụ thể mới kể)."
+    },
+    {
+     "t": "Thất bại điều trị ban đầu hoặc kháng thuốc",
+     "n": "DNA giảm trên 1 log10 sau 4 tuần; tiêu chí thất bại: DNA giảm dưới 1 log10 trong 3 tháng (QĐ 1740 mục 4.4.1); EASL 2025 Box 1: dưới 1 log10 ở 6 tháng. Tuần 4 chưa đủ để kết luận gì."
+    },
+    {
+     "t": "Xơ gan hoặc ung thư gan",
+     "n": "Đã loại ở lượt 1 (siêu âm không khối, AFP 3,2; tiểu cầu, albumin, INR bình thường); lần này không thêm dấu hiệu mới."
+    },
+    {
+     "t": "Tác dụng phụ thuốc (thận, nhiễm toan lactic)",
+     "n": "Creatinin 80 µmol/L, không buồn nôn, không đau cơ (QĐ 1740 Bảng 3)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Tiếp tục entecavir 0,5 mg mỗi ngày, không đổi thuốc, không thêm thuốc",
+     "v": "c",
+     "n": "QĐ 1740 mục 4.4.2: chỉ đổi thuốc sau khi đã tăng cường tuân thủ và xác định có thất bại; phối hợp NA không khuyến cáo thường quy. EASL 2025: DNA và ALT mỗi 3–6 tháng đến khi đáp ứng virus."
+    },
+    {
+     "t": "Hỏi lại cụ thể thuốc bắc và thuốc giảm đau; yêu cầu ngưng hẳn, không trách; nhờ anh mang túi thuốc bắc lần sau",
+     "v": "c",
+     "n": "QĐ 1740 mục 4.2.3b (thận trọng thảo dược không rõ nguồn gốc, acetaminophen). Thuốc bắc dùng gián đoạn tổng khoảng 7 tuần, không dạng Cushing; không có bằng chứng thuốc có corticoid, chỉ dặn dò dấu hiệu suy thượng thận nếu ngưng sau dùng dài (ESE/ES 2024 R 2.1, R 2.10, mục sổ). Xét nghiệm thành phần thuốc bắc: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giải thích kết quả: DNA giảm hơn 1 log10 trong 4 tuần là đáp ứng tốt, chưa thể kết luận thuốc không hiệu quả; ALT còn cao vì nguyên nhân chồng (HBV, thuốc bắc, ibuprofen); không đổi hay thêm thuốc",
+     "v": "c",
+     "n": "QĐ 1740 mục 4.4.1; EASL 2025 Box 1. Thời gian ALT về bình thường: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Đau lưng: tiếp tục vận động và đổi tư thế, không NSAID; paracetamol dưới 3 g/ngày chỉ khi cần",
+     "v": "c",
+     "n": "NICE NG59 1.2.1–1.2.3; QĐ 361/2014 Phụ lục NSAID bảng nguy cơ cao. Paracetamol dùng như lượt 1 (a)."
+    },
+    {
+     "t": "Tái khám sau 8 tuần (tuần 12): HBV DNA, ALT, công thức máu; hỗ trợ tuân thủ bằng báo thức, hộp chia thuốc; cấp thuốc đến tuần 12",
+     "v": "c",
+     "n": "QĐ 1740 Bảng 5: DNA tuần 12; công thức máu, AST/ALT 12–24 tuần; năm đầu tái khám và cấp thuốc 12 tuần/lần; đánh giá tuân thủ mỗi lần khám."
+    },
+    {
+     "t": "Đo lại FibroScan hôm nay để 'xem còn xơ hóa không'",
+     "v": "a",
+     "n": "Không cần sớm: QĐ 1740 Bảng 5 là 24–48 tuần/lần, và ALT đang còn 84 U/L."
+    },
+    {
+     "t": "Đổi sang thuốc khác hoặc phối hợp thêm thuốc kháng vi rút vì men gan chưa về",
+     "v": "w",
+     "n": "QĐ 1740 mục 4.4.1, 4.4.2: chưa có tiêu chuẩn thất bại, không phối hợp thường quy; EASL 2025: kiểm tra tuân thủ trước."
+    },
+    {
+     "t": "Cho anh tiếp tục thuốc bắc 'vì mẹ buồn' hoặc thêm thuốc bổ gan",
+     "v": "w",
+     "n": "QĐ 1740 mục 4.2.3b."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm gan B mạn HBeAg âm đang điều trị entecavir 4 tuần, đáp ứng virus tốt (DNA giảm 1,1 log10), đáp ứng ALT một phần",
+     "ALT còn cao do thuốc bắc và ibuprofen dùng lại; chưa có bằng chứng thất bại điều trị",
+     "Chưa xơ gan, chưa ung thư gan (đã loại ở lượt 1)"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi tuân thủ, tác dụng phụ; hỏi cụ thể thuốc bắc, thuốc giảm đau; khám da, bụng; ALT, DNA, creatinin, nước tiểu.",
+     "DNA 52.000 → 3.900 IU/mL: giảm 1,1 log10 sau 4 tuần. Thất bại ban đầu là giảm dưới 1 log10 trong 3 tháng (QĐ 1740 mục 4.4.1); EASL 2025 Box 1 xét ở 6 tháng.",
+     "ALT 118 → 84: đỡ một phần; phần còn lại giải thích bằng thuốc bắc và ibuprofen anh dùng lại. Không dựa vào ALT đơn độc để kết luận thuốc kém.",
+     "Không cần đo lại FibroScan, siêu âm hay AFP: chưa đến mốc (QĐ 1740 Bảng 5), và lượt 1 đã loại xơ gan, ung thư."
+    ],
+    "phan_tich_xu_tri": [
+     "Giữ nguyên thuốc: chỉ đổi khi đã xác định thất bại và đã tăng cường tuân thủ (QĐ 1740 mục 4.4.2).",
+     "Gỡ nhiễu: ngưng thuốc bắc, ibuprofen; giải thích để anh không còn tin lời diễn đàn 'một tháng không về là kháng thuốc'; cho anh số liệu của chính anh (DNA giảm 1,1 log10).",
+     "Mốc kế tiếp: tuần 12 với DNA (QĐ 1740 Bảng 5).",
+     "Việc sai: đổi hoặc thêm thuốc, đo lại FibroScan sớm, tiếp tục thuốc bắc."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Entecavir",
+      "ham_luong": "0,5 mg",
+      "lieu": "0,5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Mỗi ngày cùng một giờ",
+      "so_ngay": "Cấp 8 tuần, tái khám tuần 12; lâu dài",
+      "ghi_chu": "QĐ 1740 Bảng 3, mục 4.2.2."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên mỗi lần, tối đa 4 viên/ngày (2 g)",
+      "duong": "Uống sau ăn",
+      "thoi_diem": "Chỉ khi đau lưng nhiều",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "Dưới 3 g/ngày (QĐ 361/2014 Phụ lục NSAID bảng nguy cơ cao)."
+     }
+    ],
+    "dan_do": [
+     "Không dùng thuốc bắc, ibuprofen hay NSAID khác; đau lưng thì đi lại, tập giãn cơ, báo bác sĩ.",
+     "Không tự ngưng entecavir; quên liều thì báo ngày tái khám (cách xử trí quên liều: không có trong tài liệu đã tải).",
+     "Tái khám tuần 12 với xét nghiệm DNA; quay lại sớm nếu vàng mắt, nước tiểu sẫm, nôn nhiều."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 3 · sau 12 tuần điều trị",
+   "tiep_don": "Anh Thịnh tái khám sau 8 tuần nữa (đúng tuần 12 uống thuốc). Anh khỏe hơn nhiều, hết mệt, ăn ngon, đã ngưng thuốc bắc và ibuprofen. Nhưng anh nóng ruột vì 'ba tháng rồi men gan vẫn chưa về hẳn, vi rút chưa âm', và muốn hỏi có thể ngưng thuốc chưa. Sinh hiệu: HA 118/74 mmHg, mạch 70 l/p, nhiệt 36,6 °C, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Anh Thịnh khỏe, không triệu chứng, bilirubin 11 µmol/L, INR 1,0, ALT 44 U/L đang giảm: nhập viện để 'theo dõi men gan' là không có chỉ định (không chạm tiêu chí nặng dùng tạm ở QĐ 1740 mục 3.3.2). Anh nghỉ làm vô ích, tốn kém, và càng tin rằng thuốc 'không có tác dụng' nên sẽ dễ tự ngưng.",
+    "chuyen_tuyen": "Gửi anh lên tuyến trên làm sinh thiết gan hoặc đổi thuốc vì ALT chưa về dưới 30 và DNA chưa dưới 20 là không cần: DNA đã giảm 2,7 log10 và còn dưới 2.000 IU/mL, FibroScan đo khi ALT thấp hơn là 6,8 kPa, không có tiêu chí thất bại (QĐ 1740 mục 4.4.1; EASL 2025: DNA thấp dưới 2.000 IU/mL, chưa xơ hóa tiến triển thì không cần đổi thuốc ngay). Anh chờ lịch, mất thêm thời gian tin vào lời diễn đàn 'phải đổi thuốc', và ý định ngưng thuốc 'cho gan nghỉ' càng mạnh."
+   },
+   "loi_mo": "Thưa bác sĩ, ba tháng rồi mà em vẫn chưa hết men gan, vi rút cũng chưa âm. Em đọc người ta nói uống 3 tháng là được nghỉ. Em tính ngưng thuốc 1–2 tháng cho gan nghỉ, rồi xét nghiệm lại, được không ạ?",
+   "sinh_hieu": {
+    "mach": 70,
+    "ha": "118/74",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Tái khám theo hẹn tuần 12; hỏi 'ba tháng rồi sao chưa hết', muốn ngưng thuốc 1–2 tháng cho gan nghỉ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám và ý định ngưng thuốc"
+    },
+    {
+     "id": "tu_tra3",
+     "noi_dung": "Anh in một bài nói người HBeAg âm 'có thể ngưng khi DNA không phát hiện và men gan bình thường', và một bình luận diễn đàn nói 'uống 3 tháng là gan nghỉ được'. Anh hiểu DNA 'chưa âm' nghĩa là thuốc chưa đủ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Chẩn đoán tự tra: có thể ngưng thuốc"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Uống entecavir mỗi tối đều, quên 2 lần trong 12 tuần, uống bù ngay hôm sau. Không buồn nôn, không đau cơ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ"
+    },
+    {
+     "id": "het_thuoc_bac",
+     "noi_dung": "Đã ngưng thuốc bắc và ibuprofen từ lần khám trước; mẹ vẫn gửi nhưng anh để trong tủ, hứa với mẹ 'bác sĩ cấm'. Đau lưng ổn nhờ cứ 45 phút đứng dậy đi lại theo phần mềm nhắc; không uống thuốc giảm đau nào. Bia: không uống từ khi đi khám.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã ngưng thuốc bắc và NSAID"
+    },
+    {
+     "id": "ban_gai",
+     "noi_dung": "Anh đã nói với bạn gái; cô xét nghiệm HBsAg âm tính, anti-HBs âm tính, đã tiêm mũi đầu vắc xin.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, cân nặng 73 kg. Củng mạc, da không vàng. Không sao mạch, không phù.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, gan bờ dưới ngang bờ sườn, ấn không đau, lách không sờ thấy.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "liver": {
+     "v": "e",
+     "r": "AST 31 · ALT 44 U/L (gấp 1,5 lần ULN 30 U/L; trước đó 84)",
+     "ab": 1,
+     "n": "Vẫn trên cả ULN 30 (QĐ 1740 mục 4.1.2b) lẫn 40 (EASL 2025), đang giảm. EASL 2025: ALT bình thường là điểm cuối bổ sung; ALT về bình thường gặp nhiều hơn ở nhóm TAF so với TDF, ý nghĩa lâm sàng chưa rõ."
+    },
+    "hbv_dna": {
+     "v": "e",
+     "r": "HBV DNA 112 IU/mL (2,05 log10), giảm 2,7 log10 so với ban đầu; chưa dưới 20 IU/mL",
+     "ab": 1,
+     "n": "Mốc tuần 12 (QĐ 1740 Bảng 5). Đáp ứng virus tốt: giảm trên 1 log10 (mục 4.4.1), còn dưới 2.000 IU/mL, đang giảm đều (EASL 2025 Box 1)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Hb 149 g/L · BC 6,4 G/L · TC 224 G/L",
+     "bang": {
+      "wbc": 6.4,
+      "neu_pct": 58.0,
+      "neu": 3.71,
+      "lym_pct": 32.0,
+      "lym": 2.05,
+      "mono_pct": 7.0,
+      "mono": 0.45,
+      "eos_pct": 2.0,
+      "eos": 0.13,
+      "baso_pct": 1.0,
+      "baso": 0.06,
+      "rbc": 5.0,
+      "hgb": 149,
+      "hct": 0.44,
+      "mcv": 88.0,
+      "mch": 30.0,
+      "mchc": 338,
+      "rdw": 13.0,
+      "plt": 224
+     },
+     "n": "Công thức máu 12–24 tuần/lần khi dùng NAs (QĐ 1740 Bảng 5)."
+    },
+    "fibroscan": {
+     "v": "a",
+     "r": "Độ đàn hồi gan 6,8 kPa (đo khi ALT 44 U/L), CAP 238 dB/m. Không vượt 7,0 kPa.",
+     "n": "Làm sớm hơn lịch 24–48 tuần (QĐ 1740 Bảng 5), chấp nhận để giải thích nỗi lo xơ gan: 6,8 kPa là F0–F1 (Phụ lục 2), cho thấy 8,4 kPa lượt 1 phần lớn do viêm (EASL 2025)."
+    },
+    "creat": {
+     "v": "n",
+     "r": "Ure 4,6 mmol/L · Creatinin 81 µmol/L · eGFR 111 mL/ph/1,73m²",
+     "bang": {
+      "ure": 4.6,
+      "creat": 81,
+      "egfr": 111
+     },
+     "n": "Sau tháng đầu: 24–48 tuần/lần (QĐ 1740 Bảng 5)."
+    },
+    "abdus": {
+     "v": "n",
+     "r": "Gan bờ đều, nhu mô đồng nhất, không khối khu trú, lách bình thường.",
+     "n": "Chưa đến mốc: siêu âm 12–24 tuần (QĐ 1740 Bảng 5) hoặc 6 tháng (QĐ 3129/2020, EASL 2025) tính từ lượt 1."
+    },
+    "afp": {
+     "v": "n",
+     "r": "AFP 3,0 ng/mL (bình thường dưới 10).",
+     "n": "Chỉ dấu ung thư gan 24 tuần/lần (QĐ 1740 Bảng 5)."
+    },
+    "hbv_huyet_thanh": {
+     "v": "n",
+     "r": "HBsAg dương, HBsAg định lượng 1.100 IU/mL · HBeAg âm · anti-HBe dương.",
+     "n": "HBeAg và anti-HBe 48 tuần/lần; qHBsAg 48 tuần/lần sau khi DNA dưới ngưỡng (QĐ 1740 Bảng 5)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm gan B mạn HBeAg âm đang điều trị entecavir tuần 12: đáp ứng virus tốt (DNA giảm 2,7 log10, còn 112 IU/mL), ALT còn gấp 1,5 lần ULN và đang giảm, chưa xơ gan; ALT về chậm hơn dự kiến của anh",
+     "ok": 1,
+     "n": "ALT chậm hơn DNA là thường gặp: tài liệu không nêu thời gian chuẩn của ALT, EASL 2025 xếp ALT bình thường là điểm cuối bổ sung, DNA là mục tiêu chính."
+    },
+    {
+     "t": "Thất bại điều trị hoặc đáp ứng virus một phần",
+     "n": "DNA giảm trên 1 log10, còn dưới 2.000 IU/mL và đang giảm (QĐ 1740 mục 4.4.1; EASL 2025 Box 1). Chưa phải cao nguyên."
+    },
+    {
+     "t": "Xơ hóa đáng kể (F2) thật sự, xơ gan",
+     "n": "FibroScan 6,8 kPa khi ALT thấp (Phụ lục 2: F0–F1 khi dưới hoặc bằng 7,0); APRI 0,35 (AST 31/40 × 100 / TC 224); tiểu cầu, albumin bình thường."
+    },
+    {
+     "t": "Còn tác nhân độc gan (thuốc bắc, NSAID, rượu)",
+     "n": "Anh đã ngưng; bia không uống; ALT đang giảm."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Tiếp tục entecavir 0,5 mg mỗi ngày; không ngưng, không đổi",
+     "v": "c",
+     "n": "QĐ 1740 mục 4.2.2: điều trị NAs lâu dài, có thể suốt đời; mục 4.4.2: chỉ đổi khi có thất bại. EASL 2025: DNA thấp dưới 2.000 mà chưa tới ngưỡng thất bại, chưa xơ hóa tiến triển thì không cần đổi ngay."
+    },
+    {
+     "t": "Giải thích tiêu chuẩn ngừng: HBeAg âm cần DNA dưới ngưỡng phát hiện ít nhất 3–4 năm và HBsAg định lượng dưới 100 IU/mL (EASL 2025: dưới 100 ở người châu Á); anh còn rất xa (HBsAg 1.100 IU/mL)",
+     "v": "c",
+     "n": "QĐ 1740 mục 4.2.5b; EASL 2025 mục Stopping NA therapy (mục sổ TH-1074: cùng hướng). Ngưng sai cách có thể gây đợt bùng phát (QĐ 1740 mục 4.2.6i)."
+    },
+    {
+     "t": "Giải thích 'khỏi chậm hơn anh nghĩ': virus đã giảm gần 3 log10 trong 3 tháng; men gan về chậm hơn virus, hẹn xét lại ở tuần 24; không hạ thấp việc anh tự đọc tài liệu",
+     "v": "c",
+     "n": "QĐ 1740 mục 4.4.1; EASL 2025 Box 1 và mục Treatment goals (ALT là điểm cuối bổ sung). Thời điểm ALT về bình thường: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hẹn tuần 24 (sau 12 tuần): HBV DNA, ALT, công thức máu, kèm siêu âm bụng và AFP (đủ 6 tháng từ lượt 1); sau đó cấp thuốc và tái khám 12 tuần/lần trong năm đầu",
+     "v": "c",
+     "n": "QĐ 1740 Bảng 5 (DNA tuần 24; siêu âm 12–24 tuần; chỉ dấu 24 tuần); QĐ 3129/2020 mục 3.2 và EASL 2025 (6 tháng). Gộp: 6 tháng hoặc 12–24 tuần/24 tuần, theo mục sổ TH-1056."
+    },
+    {
+     "t": "Tiếp tục tránh NSAID, thuốc bắc, thực phẩm chức năng không rõ nguồn gốc, rượu bia; báo tình trạng HBV khi điều trị bệnh khác; bạn gái hoàn tất tiêm vắc xin rồi thử anti-HBs",
+     "v": "c",
+     "n": "QĐ 1740 mục 4.2.3b, 5.1. Lịch các mũi vắc xin, thời điểm thử anti-HBs: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Chuyển bác sĩ chuyên khoa gan để làm thêm sinh thiết gan vì ALT chưa về",
+     "v": "a",
+     "n": "Không có chỉ định trong tài liệu đã tải: không xơ hóa tiến triển, DNA giảm tốt."
+    },
+    {
+     "t": "Cho anh ngưng thuốc 1–2 tháng 'cho gan nghỉ', hoặc ngưng khi men gan về bình thường",
+     "v": "w",
+     "n": "Chưa đạt tiêu chuẩn ngừng (QĐ 1740 mục 4.2.5b); ngưng thuốc kháng HBV là yếu tố thuận lợi của đợt bùng phát (mục 4.2.6i)."
+    },
+    {
+     "t": "Đổi sang thuốc khác hoặc phối hợp hai thuốc vì DNA chưa dưới 20 IU/mL",
+     "v": "w",
+     "n": "QĐ 1740 mục 4.4.1, 4.4.2; EASL 2025: chưa đủ tiêu chuẩn thất bại, phối hợp không thường quy."
+    },
+    {
+     "t": "Thêm thuốc bổ gan, thảo dược 'giúp men gan về nhanh'",
+     "v": "w",
+     "n": "QĐ 1740 mục 4.2.3b."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm gan B mạn HBeAg âm đang điều trị entecavir 12 tuần: đáp ứng virus tốt (DNA 112 IU/mL, giảm 2,7 log10), ALT 44 U/L còn gấp 1,5 lần ULN và đang giảm",
+     "Chưa xơ gan: FibroScan 6,8 kPa khi ALT thấp, APRI 0,35; FibroScan 8,4 kPa ở lượt 1 là cao giả do viêm",
+     "Chưa có chỉ định ngưng thuốc; chưa đạt tiêu chuẩn thất bại điều trị"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi tuân thủ, đã ngưng thuốc bắc, NSAID, bia chưa; khám da, bụng; xét nghiệm ALT, DNA mốc tuần 12, công thức máu; FibroScan khi ALT thấp (chấp nhận).",
+     "Đáp ứng virus: DNA 52.000 → 3.900 → 112 IU/mL (QĐ 1740 Bảng 5: mốc tuần 12). Không thất bại (mục 4.4.1) và không phải cao nguyên (EASL 2025).",
+     "ALT 44 vẫn cao hơn cả ULN 30 (QĐ 1740) và 40 (EASL); ALT đang giảm, thuốc bắc và NSAID đã ngưng.",
+     "FibroScan 6,8 kPa khi ALT 44 cho thấy lượt 1 (8,4 kPa) bị đẩy lên bởi viêm; ghi cả hai ngưỡng (QĐ 1740 Phụ lục 2 và EASL 2025 Fig. 1)."
+    ],
+    "phan_tich_xu_tri": [
+     "Giữ thuốc, không ngưng: điều kiện ngừng của HBeAg âm là DNA dưới ngưỡng ít nhất 3–4 năm kèm HBsAg định lượng dưới 100 IU/mL (QĐ 1740 mục 4.2.5b).",
+     "Không đổi thuốc: chưa đạt tiêu chuẩn thất bại (QĐ 1740 mục 4.4.1, 4.4.2).",
+     "Mốc tuần 24 gộp DNA, ALT với siêu âm và AFP: đúng 6 tháng từ lượt 1, nằm trong khoảng 12–24 tuần của QĐ 1740 Bảng 5 và 6 tháng của QĐ 3129/2020, EASL 2025.",
+     "Việc sai: tự ngưng, đổi thuốc, thêm thuốc bổ gan, sinh thiết gan không chỉ định."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Entecavir",
+      "ham_luong": "0,5 mg",
+      "lieu": "0,5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Mỗi ngày cùng một giờ",
+      "so_ngay": "Cấp 12 tuần, tái khám tuần 24; lâu dài",
+      "ghi_chu": "QĐ 1740 Bảng 3; Bảng 5: năm đầu cấp thuốc 12 tuần/lần."
+     }
+    ],
+    "dan_do": [
+     "Không tự ngưng entecavir kể cả khi men gan và DNA về bình thường; mọi quyết định ngưng do bác sĩ chuyên khoa (QĐ 1740 mục 4.2.5b).",
+     "Tiếp tục tránh thuốc bắc, NSAID, thực phẩm chức năng không rõ nguồn; hạn chế tối đa rượu bia.",
+     "Hẹn tuần 24: siêu âm bụng, AFP, HBV DNA, ALT (QĐ 1740 Bảng 5; QĐ 3129/2020 mục 3.2); sau đó 12 tuần/lần trong năm đầu (Bảng 5).",
+     "Quay lại sớm nếu vàng mắt, nước tiểu sẫm, nôn nhiều, bụng chướng."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Anh Thịnh uống entecavir đều và không ngưng. Ở tuần 24, ALT về 27 U/L, HBV DNA dưới 20 IU/mL, siêu âm bụng không khối, AFP bình thường. Men gan về bình thường chậm hơn anh dự kiến 'một tháng', nhưng đúng quỹ đạo: virus xuống trước, men gan về sau. Anh bỏ hẳn thuốc bắc, nói với mẹ bằng lời bác sĩ, đặt lịch tái khám 12 tuần/lần, và nhờ bạn gái nhắc kỳ siêu âm. Anh nói tờ giấy 'sắp ung thư gan' lúc đầu đúng về chỗ cần uống thuốc, sai về chỗ xơ gan.",
+ "nhieu": [
+  "Tờ giấy tự tra 'xơ gan, ung thư gan': đúng ở chỗ viêm gan B hoạt động cần thuốc, sai ở xơ gan và ung thư (tiểu cầu, albumin, INR, siêu âm, AFP bình thường); FibroScan 8,4 kPa lượt 1 cao giả vì ALT 3,9 lần ULN.",
+  "NSAID và thuốc bắc làm khó đọc ALT: ALT đã 58 U/L tám tháng trước khi dùng thuốc, nên không thể quy hết cho thuốc.",
+  "CT bụng, AFP, sinh thiết gan theo ý anh: không cần vì siêu âm không khối, AFP 3,2; AFP có thể tăng khi viêm gan hoạt động (QĐ 3129/2020 mục 4.3.1).",
+  "Lượt 2, 3: ALT về chậm hơn DNA, anh tưởng thuốc kém hoặc muốn ngưng thuốc; DNA đã giảm trên 1 log10 từ tuần 4."
+ ],
+ "bai_hoc_bien": [
+  "Người đến 'vì có hẹn' có thể không có ý định đi khám: hỏi vì sao bỏ hẹn, khai thác việc cụ thể thay vì cảm giác.",
+  "Mang chẩn đoán từ mạng: ghi nhận phần đúng (cần thuốc kháng vi rút lâu dài), sửa phần sai bằng số liệu của chính họ (tiểu cầu, albumin, siêu âm, AFP, FibroScan).",
+  "Hỏi chung 'đang dùng thuốc gì' bỏ sót thuốc giảm đau và thuốc bắc: phải hỏi cụ thể; thuốc bắc nghi trộn corticoid chỉ ngưng và dặn dò khi dùng dưới 3–4 tuần, không dạng Cushing.",
+  "Đỡ một phần không đồng nghĩa với thất bại: DNA giảm trên 1 log10 sau 4 tuần là đáp ứng tốt, thất bại ban đầu chỉ xét sau 3–6 tháng (QĐ 1740 mục 4.4.1; EASL 2025 Box 1).",
+  "FibroScan và APRI đo khi ALT cao có thể cao giả; làm lại khi ALT lắng.",
+  "Muốn ngưng thuốc 'cho gan nghỉ' là nguy cơ tái phát: giải thích tiêu chuẩn ngừng, không phán xét."
+ ],
+ "diem_nho": [
+  "Điều trị khi DNA trên 2.000 IU/mL và ALT trên ULN (ULN nam 30 U/L), hoặc xơ hóa đáng kể (APRI trên 0,5, FibroScan trên 7 kPa), không phụ thuộc DNA, ALT (QĐ 1740 mục 4.2.3a).",
+  "Theo dõi khi điều trị: tái khám 12 tuần/lần năm đầu, DNA tuần 12, 24, 48, creatinin ở tháng đầu, siêu âm 12–24 tuần, chỉ dấu 24 tuần (QĐ 1740 Bảng 5).",
+  "FibroScan chỉ nên đo khi ALT dưới 5 lần ULN (QĐ 1740 Bảng 5); EASL 2025: LSM cao giả trong đợt viêm.",
+  "Thất bại ban đầu: DNA giảm dưới 1 log10 trong 3 tháng (QĐ 1740 mục 4.4.1); EASL 2025 Box 1: dưới 1 log10 ở 6 tháng.",
+  "Ngừng NAs HBeAg âm: DNA dưới ngưỡng 3–4 năm và HBsAg định lượng dưới 100 IU/mL (QĐ 1740 mục 4.2.5b).",
+  "Đau lưng ở người có bệnh gan: vận động, không NSAID, paracetamol dưới 3 g/ngày (NICE NG59; QĐ 361/2014)."
+ ],
+ "nguon": [
+  "QĐ 1740/QĐ-BYT/2026 – viêm gan vi rút B – TL-0164 – mục 3.3.2, 4.1.1, 4.1.2 (b, c), 4.2.2, 4.2.3 (a, b), 4.2.5b, 4.2.6i, 4.4.1, 4.4.2, 5.1, 5.4, Bảng 1, 3, 5, Phụ lục 1, 2, 5",
+  "WHO 2024 – chronic hepatitis B guidelines – TL-0180 – Chapter 5 (5.1, tr. 35), Chapter 6 (6.1, tr. 53), Chapter 18 (18.1, tr. 165)",
+  "EASL 2025 – hepatitis B – TL-0197 – Treatment indications (Fig. 1 và chú thích LSM 7, 8 kPa), mục NA therapy long term (monitoring, LSM trong đợt viêm, Box 1), Stopping NA therapy, HCC surveillance",
+  "QĐ 3129/QĐ-BYT/2020 – ung thư biểu mô tế bào gan – TL-0169 – mục 3.1, 3.2, 4.3.1",
+  "QĐ 361/QĐ-BYT/2014 – cơ xương khớp – TL-0286 – Hội chứng đau thắt lưng mục 3.1, 3.3, 4.2.1; Phụ lục NSAID bảng nguy cơ cao",
+  "NICE NG59 – low back pain and sciatica – TL-0372 – khuyến cáo 1.2.1–1.2.3, 1.2.15, 1.2.26",
+  "ESE/Endocrine Society 2024 – suy thượng thận do glucocorticoid – TL-0063 – R 2.1, R 2.10 (theo mục sổ ngưng glucocorticoid ẩn)",
+  "Không có trong tài liệu đã tải: tiêu chuẩn chẩn đoán tổn thương gan do NSAID hoặc thảo dược; thành phần, độc tính thuốc bắc của anh; tiêu chí nhập viện cho đợt tăng men gan ở người mạn (dùng tạm QĐ 1740 mục 3.3.2); thời gian ALT về bình thường khi dùng NAs; cách uống entecavir so với bữa ăn (EASL 2025 có nêu riêng cho tenofovir, theo mục sổ); cách xử trí quên liều; lịch các mũi vắc xin viêm gan B và thời điểm thử anti-HBs; độ che phủ BHYT cho TAF."
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-07: viết ca mới. Tài liệu đã đọc: TL-0164 (mục 3.3.2, 4.1–4.4, 5.1, 5.4, Bảng 1, 3, 5, Phụ lục 1, 2, 5); TL-0197 (Treatment indications, Fig. 1, NA therapy long term, Box 1, Stopping NA); TL-0169 (mục 3.1, 3.2, 4.3.1); TL-0286 (Hội chứng đau thắt lưng, Phụ lục NSAID); TL-0372 (NG59); TL-0063 (R 2.1, R 2.10); TL-0180 (Chapter 5, 6, 18 theo mục sổ).",
+  "Biến sổ cái: 'sau dùng NSAID' = diclofenac rồi ibuprofen cho đau thắt lưng do ngồi máy, giấu ở lượt 1, dùng lại ở lượt 2; 'thuốc bắc không rõ' = thuốc của mẹ, giấu, dùng lại lượt 2; 'tái khám theo hẹn' = lý do thật, bỏ hẹn 5 tháng; 'tự tra trên mạng' = 'xơ gan, ung thư gan' ở lượt 1, 'không đáp ứng' ở lượt 2, 'ngưng 3 tháng' ở lượt 3; 'đỡ một phần' = lượt 2; 'khỏi chậm' = kết cục; nguồn lực đầy đủ nên không có khoa_cls.",
+  "Mục sổ đã theo: tầm soát HCC (TH-1056 và TH-1074: gộp 6 tháng và 12–24 tuần, WHO hẹp hơn); ngưỡng FibroScan (TH-1062; 8,4 kPa nằm giữa 8 kPa của EASL và 9,5 kPa của BYT, cả hai dẫn tới điều trị); ULN ALT 30 và 40 (TH-1074); paracetamol và NSAID khi có bệnh gan (TH-1033); đau thắt lưng (NICE NG59 và QĐ 361); thuốc bắc nghi corticoid (MT-0333); tiêu chuẩn ngừng NAs (TH-1074); mốc xác định không đáp ứng 3 tháng (QĐ 1740 mục 4.4.1) và 6 tháng (EASL 2025 Box 1) (TH-1057); tiêu chí nhập viện dùng tạm (TH-1078).",
+  "Chỗ thiếu tài liệu: xem mục nguon. Thời điểm tái khám 4 tuần ở lượt 1 và số liệu DNA, ALT các lượt là thiết kế của ca."
+ ]
+}
