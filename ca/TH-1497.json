@@ -1,0 +1,854 @@
+{
+ "ma_ca": "TH-1497",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết mới (2026-12-07)",
+ "benh": "TH_nut_ke_hau_mon",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Nứt kẽ hậu môn",
+  "chan_doan_phai_loai_tru": [
+   "Trĩ",
+   "Ung thư ống hậu môn"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 3,
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Mang chẩn đoán tự tra trên mạng",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "nghe_nghiep": "Lập trình viên",
+  "yeu_to_khoi_phat": "Sau dùng NSAID (ibuprofen 10 ngày do đau lưng, sau đó táo bón, phân cứng)",
+  "thuoc_dang_dung": "Thuốc bắc không rõ thành phần (5 gói đồng nghiệp biếu, anh nấu uống 4 ngày); ngoài ra kem trĩ tự mua và ibuprofen đã ngưng",
+  "ly_do_that_su_den_kham": "Tái khám theo hẹn (giấy hẹn đau lưng); chuyện hậu môn chỉ 'tiện thể' vì ngại",
+  "loai_ket_cuc": "Xử trí ẩu nhưng may mắn không sao"
+ },
+ "benh_nhan": {
+  "ten": "Trịnh Minh Khôi",
+  "tuoi": 28,
+  "gioi": "Nam",
+  "nghe": "Lập trình viên (ngồi làm việc 10–11 giờ mỗi ngày)",
+  "can_nang": 70,
+  "chieu_cao": 175,
+  "xung_ho": "Anh xưng 'em', gọi bác sĩ là 'bác sĩ'. Bác sĩ gọi anh là 'anh Khôi'.",
+  "tinh_cach": "Lý luận, thích số liệu, nói nhanh, hay dùng thuật ngữ đọc trên mạng; được giải thích bằng dữ kiện thì chịu nghe. Ngại nói chuyện hậu môn nên hay đùa cho đỡ ngượng, hay hoãn việc cá nhân vì tiến độ.",
+  "kieu_nhieu": "Mang chẩn đoán tự tra: đọc diễn đàn, hỏi chatbot, tin mình bị 'trĩ nội độ 2', sợ 'ibuprofen gây chảy máu' và 'máu hậu môn là ung thư'; xin thuốc trĩ và nội soi đại tràng. Không sai hết: máu hậu môn không mặc định là trĩ; bác sĩ ghi nhận điều đúng, sửa điều sai, không hạ thấp anh.",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#d4a27a",
+   "toc": "#1c1713",
+   "kieuToc": "ngan",
+   "ao": "#2f3b4d",
+   "aoKieu": "thun",
+   "kinh": true,
+   "nep": 0,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Tái khám đau lưng theo giấy hẹn; nhân tiện hỏi chuyện rát hậu môn, đi cầu có máu",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Anh Trịnh Minh Khôi, 28 tuổi, lập trình viên, đến tái khám đau thắt lưng theo giấy hẹn 2 tuần của phòng khám; lần trước anh được kê ibuprofen. Anh nói thêm có chuyện đi cầu ra máu. Sinh hiệu: mạch 74 l/p, HA 118/74 mmHg, nhiệt độ 36,7 độ C, nhịp thở 16 l/p, SpO₂ 99%. Cân nặng 70 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển anh Khôi lên tuyến trên để nội soi đại tràng hay mổ ngay hôm nay là quá tay: nứt mới khoảng 1 tuần, chưa thử bảo tồn đủ, không áp xe, không dấu báo động; bảo tồn là bước đầu cho nứt cấp (ASCRS 2023, khuyến cáo 1), nội soi đại tràng chỉ ở người chọn lọc (ASCRS 2024, khuyến cáo 2). Anh nghỉ làm giữa lúc tiến độ, tốn tiền đi lại, bị soi khi hậu môn còn đau mà nỗi lo chưa được gỡ.",
+    "nhap_vien": "Nhập viện là không cần: sinh hiệu ổn, máu chỉ dính giấy, không áp xe; làm mềm phân, ngâm nước ấm, giảm đau ngoại trú là đủ (ASCRS 2023, khuyến cáo 1; ACPGBI 2023, khuyến cáo 2, 3). Nằm viện anh vẫn phải học lại những việc ấy rồi làm ở nhà, mất ngày công, chi phí, và nghĩ mình bệnh nặng."
+   },
+   "loi_mo": "Chào bác sĩ. Em đến tái khám lưng theo giấy hẹn, lưng đỡ nhiều rồi. Tiện đây em hỏi luôn: mấy hôm nay đi cầu em thấy rát và có dính máu. Em tra mạng thì giống trĩ nội độ 2, mà ibuprofen cũng làm chảy máu nữa. Bác sĩ cho em thuốc trĩ với nội soi đại tràng cho chắc.",
+   "sinh_hieu": {
+    "mach": 74,
+    "ha": "118/74",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đến theo giấy hẹn tái khám đau thắt lưng cơ học (2 tuần trước được kê ibuprofen); lưng đã đỡ nhiều, không tê yếu chân, không rối loạn tiểu tiện. Nhân tiện hỏi chuyện rát hậu môn và có máu khi đi cầu. Đọc trên mạng nghĩ là trĩ nội, sợ cả chảy máu do ibuprofen.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "tra_mang",
+     "noi_dung": "Đã đọc diễn đàn và hỏi chatbot. Kết quả anh tin: 'máu đỏ tươi và rát hậu môn là trĩ nội độ 2', 'máu kéo dài thì phải loại trừ ung thư đại trực tràng, ung thư hậu môn'. Anh xin thuốc trĩ và nội soi đại tràng ngay.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Chẩn đoán tự tra trên mạng"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Hai tuần trước được kê ibuprofen cho đau lưng, uống đủ 10 ngày theo toa, ngưng cách đây 4 ngày. Khoảng ngày thứ 6 của đợt thuốc phân bắt đầu cứng, to, phải rặn. Khoảng 1 tuần nay đi cầu thấy rát bỏng rồi có máu trên giấy. Trước đó đi cầu đều, mỗi ngày một lần, phân mềm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát: sau ibuprofen, táo bón, phân cứng"
+    },
+    {
+     "id": "dac_diem_dau",
+     "noi_dung": "Không đau xé khi rặn. Rát bỏng, nặng tức ở hậu môn bắt đầu lúc đi cầu và kéo dài khoảng 1–2 giờ; ngồi làm việc lâu thì rát lại. Hôm phân mềm thì đỡ hơn. Không đau khi đứng hoặc nằm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tính chất đau (không điển hình: âm ỉ, kéo dài, không xé)"
+    },
+    {
+     "id": "mau",
+     "noi_dung": "Máu đỏ tươi, vài vệt dính giấy khi lau, khoảng 3 lần trong tuần. Không nhỏ giọt, không lẫn trong phân, không cục máu, không phân đen.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tính chất máu"
+    },
+    {
+     "id": "thoi_quen",
+     "noi_dung": "Ngồi lập trình 10–11 giờ mỗi ngày, uống 3–4 ly cà phê, ăn cơm hộp, ít rau, uống ít nước. Hay nín đi cầu khi họp hoặc gấp tiến độ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thói quen ăn uống, ngồi lâu, nín đi cầu"
+    },
+    {
+     "id": "kem_tri",
+     "noi_dung": "Tự mua kem trị trĩ ở hiệu thuốc, trên tuýp có ghi hydrocortisone; bôi ngoài hậu môn ngày 2 lần được 4 ngày, thấy 'dịu một chút'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kem trĩ chứa corticoid tự mua"
+    },
+    {
+     "id": "thuoc_bac",
+     "noi_dung": "Đồng nghiệp biếu 5 gói thuốc bắc 'thanh nhiệt, mát gan', không nhãn. Anh nấu uống 4 ngày lúc thấy nóng rát hậu môn, có một lần đi phân nát, rồi bỏ. Không biết thành phần.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'đang dùng thuốc gì' thì anh chỉ kể ibuprofen và kem trĩ. Chỉ kể gói thuốc bắc khi bác sĩ hỏi thuốc đông y, thuốc nam, thuốc 'thanh nhiệt' hoặc thực phẩm chức năng.",
+     "k": 1,
+     "y": "Thuốc bắc không rõ thành phần"
+    },
+    {
+     "id": "bao_dong_am",
+     "noi_dung": "Không sụt cân, không đổi thói quen đi cầu kéo dài, không đau bụng, không mót rặn, không sốt, không tiêu chảy kéo dài. Bố mẹ khỏe, không ai bị ung thư đại trực tràng hay bệnh viêm ruột.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc dấu báo động"
+    },
+    {
+     "id": "tieu_hoa_tren",
+     "noi_dung": "Không đau thượng vị, không ợ chua, không nôn ra máu, không phân đen. Không uống rượu bia đáng kể, không dùng aspirin.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại chảy máu tiêu hóa trên do ibuprofen"
+    },
+    {
+     "id": "tinh_duc",
+     "noi_dung": "Một bạn gái ổn định, không quan hệ hậu môn, không loét sinh dục, không đặt vật gì vào hậu môn.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nguy cơ loét hậu môn do nhiễm trùng"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Anh đến vì tờ giấy hẹn ghi đúng ngày hôm nay. Không có giấy chắc anh còn chịu thêm vài ngày vì ngại nói chuyện hậu môn và đang chạy tiến độ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi vì sao hôm nay mới nhắc chuyện hậu môn hoặc anh ngại điều gì.",
+     "k": 1,
+     "y": "Động cơ thật: tái khám theo hẹn, ngại nói chuyện hậu môn"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, thể trạng khá, 70 kg, cao 1,75 m (BMI 22,9). Niêm mạc hồng, không vàng da. Không hạch bẹn. Anh ngồi nghiêng một bên mông.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng phẳng, mềm, không điểm đau, không khối, gan lách không sờ thấy.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Cột sống thắt lưng: co cứng nhẹ cơ cạnh sống, Lasègue âm tính, sức cơ và phản xạ hai chân bình thường.",
+     "k": 0
+    },
+    "quan_sat_hau_mon": {
+     "a": "Nằm nghiêng trái, gối co, banh nhẹ hai mông: một vết nứt dọc ở đường giữa phía trước (về phía bìu), dài khoảng 1 cm, nông, bờ gọn, đáy hồng đỏ, rỉ ít máu tươi; chưa thấy sợi cơ trắng ở đáy, chưa có mẩu da thừa. Da quanh hậu môn đỏ nhạt, không sưng, không lỗ rò, không búi trĩ ngoại căng tím, không khối. Cơ thắt co khít khi chạm.",
+     "k": 1,
+     "hien": "Có một vết nứt dọc ở đường giữa phía trước. Không áp xe, không lỗ rò, không búi trĩ ngoại căng tím, không khối."
+    },
+    "truc_trang": {
+     "a": "Anh kêu đau khi ngón tay chạm bờ hậu môn, cơ thắt co khít; bác sĩ dừng, không đưa ngón vào (khám hậu môn đang đau rất khó: ACPGBI 2023, mục Diagnosis).",
+     "k": 0,
+     "hien": "Chưa thăm trực tràng bằng ngón được vì đau."
+    },
+    "soi_hau_mon": {
+     "a": "Không làm được: cơ thắt co thắt, đau nên ống soi không vào; bác sĩ ngừng, không ép. AGA 2026 (BPA 4) soi hậu môn 'khi có thể' ở người mới nghi trĩ; ASCRS 2024 (khuyến cáo 1) 'có thể cân nhắc'. Hẹn soi khi hết đau.",
+     "k": 0,
+     "hien": "Chưa soi hậu môn được vì đau."
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "u",
+     "r": "BC 7,0 G/L · Neutrophil 58% · Hb 150 g/L · TC 250 G/L",
+     "bang": {
+      "wbc": 7.0,
+      "neu_pct": 58,
+      "neu": 4.06,
+      "lym_pct": 32,
+      "lym": 2.24,
+      "mono_pct": 6,
+      "mono": 0.42,
+      "eos_pct": 3,
+      "eos": 0.21,
+      "baso_pct": 1,
+      "baso": 0.07,
+      "rbc": 5.1,
+      "hgb": 150,
+      "hct": 0.45,
+      "mcv": 88.2,
+      "mch": 29.4,
+      "mchc": 333,
+      "rdw": 12.7,
+      "plt": 250
+     },
+     "n": "Không cần để chẩn đoán nứt (nhìn trực tiếp: ACPGBI 2023, khuyến cáo 1); có ích xác nhận chưa thiếu máu vì chảy máu hậu môn không mặc định do trĩ (ASCRS 2024, khuyến cáo 2). Làm hay không đều chấp nhận được."
+    },
+    "fit": {
+     "n": "Không cần: nguồn máu nhìn thấy là vết nứt; có khối hoặc loét hậu môn thì chuyển khẩn, không cần FIT (BSG 2022, mục Scope). Máu dai dẳng sau điều trị thì soi sigma (BSG 2022, khuyến cáo 13)."
+    },
+    "noi_soi_dt": {
+     "n": "Chưa có chỉ định: nguồn máu rõ, 28 tuổi, không đau bụng, không đổi thói quen đi cầu, không sụt cân, không tiền sử gia đình (ASCRS 2024, khuyến cáo 2). Cân nhắc lại nếu máu dai dẳng sau khi lành."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nứt kẽ hậu môn cấp (khoảng 1 tuần, đường giữa phía trước) sau đợt ibuprofen kèm táo bón, phân cứng, ở người ngồi lâu; chưa thăm trực tràng và soi hậu môn được vì đau",
+     "ok": 1,
+     "n": "Rát vài giờ sau đi cầu, máu đỏ tươi dính giấy, thấy vết nứt (ACPGBI 2023, khuyến cáo 1, 3). Giữa trước gặp ở 8% nam, không phải dấu báo động; chỉ lệch bên hoặc nhiều vết mới không điển hình (ASCRS 2023, Statement of the Problem). Dưới 6 tuần là cấp (ACPGBI 2023, mục Definitions). Ibuprofen nằm trong thuốc liên quan táo bón (WGO 2025 Bảng 4), táo bón dẫn tới nứt (ASCRS 2023); NSAID gây nứt trực tiếp: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Trĩ",
+     "n": "Trĩ chỉ đau đáng kể khi tắc mạch; rát khi đi cầu nhiều khả năng là nứt (AGA 2026, BPA 1). Không búi trĩ ngoại tím căng; trĩ nội chưa loại vì chưa soi được, nứt và trĩ cùng có tới 20% thì chữa nứt trước (AGA 2026, bàn luận BPA 1; BPA 4)."
+    },
+    {
+     "t": "Ung thư ống hậu môn",
+     "n": "Vết nứt vị trí giữa, bờ gọn, không khối, không loét cứng, 28 tuổi, không dấu báo động. Chưa loại tuyệt đối khi chưa soi: không lành sau điều trị đủ thì khám dưới gây tê kèm sinh thiết (ACPGBI 2023, mục Diagnosis). Máu hậu môn không mặc định là trĩ (ASCRS 2024, khuyến cáo 2): anh đúng chỗ này nên cần kế hoạch theo dõi."
+    },
+    {
+     "t": "Chảy máu tiêu hóa trên do ibuprofen",
+     "n": "Máu đỏ tươi dính giấy, không phân đen, không nôn máu, không đau thượng vị, Hb 150 g/L; nguồn máu thấy ở hậu môn."
+    },
+    {
+     "t": "Áp xe, rò hậu môn; Crohn, lao, giang mai, HIV gây loét hậu môn",
+     "n": "Da quanh hậu môn không đỏ sưng, lỗ rò, sốt (ACPGBI 2023, khuyến cáo 20); một vết ở vị trí giữa, không đau bụng, tiêu chảy kéo dài, không quan hệ hậu môn (ASCRS 2023, Statement of the Problem)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi nỗi lo, giải thích đây là vết rách ở hậu môn sau đợt phân cứng, thường chữa được không cần mổ; ghi nhận anh đúng ở chỗ máu hậu môn không mặc định là trĩ nên có kế hoạch theo dõi; không hứa 'chắc chắn không ung thư'",
+     "v": "c",
+     "n": "ASCRS 2023, khuyến cáo 1 (1B): bảo tồn là bước đầu, gần một nửa nứt cấp khỏi; ASCRS 2024, khuyến cáo 2."
+    },
+    {
+     "t": "Làm mềm phân: macrogol (PEG) 17 g mỗi sáng, chỉnh theo đáp ứng, tránh tiêu chảy",
+     "v": "c",
+     "n": "ACPGBI 2023, khuyến cáo 2; PEG 17 g/ngày, không có liều tối đa rõ (AGA-ACG 2023, Bảng 4)."
+    },
+    {
+     "t": "Tăng chất xơ và uống đủ nước",
+     "v": "c",
+     "n": "Xơ ít nhất 30 g/ngày (ACPGBI 2023, khuyến cáo 2) hoặc tổng 20–30 g/ngày (AGA-ACG 2023, Bảng 4): ghi cả hai. Xơ + ngâm giảm đau hơn thuốc tê hay hydrocortisone (91% so với 60% và 68%; ASCRS 2023, khuyến cáo 1). Lượng nước mL: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ngâm hậu môn nước ấm sau mỗi lần đi cầu; dặn thói quen: đi ngay khi buồn, không nín khi họp, không rặn, không ngồi lâu trong nhà vệ sinh, giữ khô sạch",
+     "v": "c",
+     "n": "ACPGBI 2023, khuyến cáo 3 (ngâm: an toàn, tăng hài lòng; nhiệt độ và thời gian ngâm không có trong tài liệu đã tải), khuyến cáo 4."
+    },
+    {
+     "t": "Giảm đau hậu môn bằng paracetamol; ngưng ibuprofen vì lưng đã đỡ và ibuprofen nằm trong thuốc liên quan táo bón",
+     "v": "c",
+     "n": "Paracetamol 500–1.000 mg mỗi lần, cách 6–8 giờ, không quá 4 g/24 giờ (QĐ 361/2014, Phụ lục thuốc giảm đau, mục 3.1; ACPGBI 2023, khuyến cáo 3). Ibuprofen: WGO 2025 Bảng 4. Lưng đau lại: NSAID liều thấp nhất, ngắn nhất (NICE NG59, 1.2.22–1.2.24); không dùng paracetamol đơn độc cho đau lưng (1.2.26)."
+    },
+    {
+     "t": "Kem trĩ chứa hydrocortisone: ưu tiên xơ và ngâm; nếu còn dùng thì ngắn ngày, tổng không quá 2 tuần",
+     "v": "c",
+     "n": "Steroid bôi không quá 2 tuần mỗi đợt (AGA 2026, BPA 3); dùng kéo dài gây dị ứng, mẫn cảm (ASCRS 2024, khuyến cáo 4)."
+    },
+    {
+     "t": "Tạm ngưng gói thuốc bắc không rõ thành phần, mang gói thuốc lần sau",
+     "v": "c",
+     "n": "Thành phần và tác động lên hậu môn hay phân: không có trong tài liệu đã tải. Tạm ngưng khi chưa biết thành phần là nhận xét thận trọng (như mục thuốc bắc trong sổ, từ HH-0185, TH-0882)."
+    },
+    {
+     "t": "Hẹn tái khám sau 3 tuần; dặn quay lại sớm nếu đau tăng, sưng nóng hay có mủ, sốt, máu nhiều, phân đen",
+     "v": "c",
+     "n": "Mốc 3 tuần là lựa chọn của ca, không có trong tài liệu đã tải. Xem lại nếu không lành, nghĩ chẩn đoán khác (ACPGBI 2023, khuyến cáo 6)."
+    },
+    {
+     "t": "Bôi lidocaine tại chỗ trước khi đi cầu khi rát nhói",
+     "v": "a",
+     "n": "ACPGBI 2023, khuyến cáo 3; kém hơn xơ + ngâm (ASCRS 2023, khuyến cáo 1). Nồng độ, số lần: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Bôi diltiazem 2% hoặc GTN 0,4% ngay từ lượt này",
+     "v": "a",
+     "n": "Thuốc bôi giãn cơ thắt ghi cho nứt mạn (ASCRS 2023, khuyến cáo 2–3; ACPGBI 2023, khuyến cáo 5); nứt cấp ưu tiên không phẫu thuật (ASCRS 2023, khuyến cáo 1). Sớm chưa sai nhưng chưa cần."
+    },
+    {
+     "t": "Nội soi đại tràng hoặc FIT ngay theo yêu cầu của anh",
+     "v": "a",
+     "n": "Chưa có chỉ định (ASCRS 2024, khuyến cáo 2; BSG 2022, mục Scope). Chấp nhận nếu giải thích rõ và anh đồng ý, nhưng hậu môn đang đau."
+    },
+    {
+     "t": "Dùng kem trĩ chứa corticoid kéo dài, không giới hạn ngày",
+     "v": "w",
+     "n": "Không phải trĩ; dùng kéo dài gây dị ứng, mẫn cảm (ASCRS 2024, khuyến cáo 4); không quá 2 tuần mỗi đợt (AGA 2026, BPA 3)."
+    },
+    {
+     "t": "Chuyển bệnh viện tuyến trên hoặc nhập viện ngay hôm nay",
+     "v": "w",
+     "n": "Không có chỉ định: nứt cấp, sinh hiệu ổn, không áp xe (ASCRS 2023, khuyến cáo 1)."
+    },
+    {
+     "t": "Nong hậu môn bằng tay cho dễ đi cầu",
+     "v": "h",
+     "n": "Nguy cơ không tự chủ cao hơn (OR 4,03; ASCRS 2023, khuyến cáo 6)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nứt kẽ hậu môn cấp (khoảng 1 tuần), đường giữa phía trước",
+     "Yếu tố thúc đẩy: ibuprofen 10 ngày kèm táo bón, phân cứng; ngồi lập trình 10–11 giờ, nín đi cầu, ít xơ, ít nước, nhiều cà phê",
+     "Chưa thăm trực tràng, soi hậu môn được vì đau; chưa loại tuyệt đối trĩ nội nên có hẹn khám lại; nỗi lo thật: ung thư, ibuprofen gây chảy máu"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: rát bỏng, âm ỉ vài giờ sau đi cầu và máu đỏ tươi dính giấy gợi nứt (ACPGBI 2023, khuyến cáo 1, 3). Anh nói đau 'không xé' nên dễ bị đẩy sang trĩ: hỏi thời điểm, thuốc đã dùng (kể cả thuốc bắc, kem tự mua), dấu báo động. Chuyện hậu môn chỉ lộ khi bác sĩ hỏi.",
+     "Khám: nhìn trực tiếp là cách chẩn đoán (ACPGBI 2023, khuyến cáo 1). Vị trí giữa trước gặp ở 8% nam, vẫn là vị trí giữa; chỉ lệch bên hoặc nhiều vết mới cần đánh giá rộng (ASCRS 2023, Statement of the Problem). Khám hậu môn đang đau rất khó (ACPGBI 2023, mục Diagnosis): không ép.",
+     "CLS không cần để chẩn đoán; không FIT (BSG 2022, mục Scope), không nội soi đại tràng (ASCRS 2024, khuyến cáo 2). Loại trừ: trĩ chỉ đau khi tắc mạch (AGA 2026, BPA 1), soi hậu môn khi có thể (BPA 4); ung thư ống hậu môn nghĩ khi không điển hình hoặc không lành, khi đó khám dưới gây tê kèm sinh thiết (ACPGBI 2023, mục Diagnosis). Dưới 6 tuần là cấp; lành 100% khi dưới 1 tháng, 33,3% khi trên 6 tháng (ASCRS 2023)."
+    ],
+    "phan_tich_xu_tri": [
+     "Nứt cấp: điều trị không phẫu thuật là bước đầu (ASCRS 2023, khuyến cáo 1): xơ, nước, ngâm, giảm đau, thói quen đi cầu (ACPGBI 2023, khuyến cáo 2–4). Xơ: ACPGBI ít nhất 30 g/ngày, AGA-ACG Bảng 4 tổng 20–30 g/ngày: ghi cả hai (mục sổ 'chất xơ', từ TH-1478).",
+     "Ngưng ibuprofen (WGO 2025 Bảng 4); kem hydrocortisone chỉ ngắn ngày, tổng không quá 2 tuần (AGA 2026, BPA 3); tạm ngưng thuốc bắc vì không biết thành phần. Không nong hậu môn bằng tay (ASCRS 2023, khuyến cáo 6).",
+     "Chưa kê thuốc bôi giãn cơ thắt: ghi cho nứt mạn (ASCRS 2023, khuyến cáo 2–3; ACPGBI 2023, khuyến cáo 5). Hẹn 3 tuần (mốc của ca).",
+     "Gỡ nỗi lo: nói rõ nguyên nhân máu, vì sao chưa nội soi, dấu hiệu nào sẽ khiến soi; ghi nhận điều anh tra đúng, sửa điều sai."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Macrogol 3350 (PEG) gói bột pha uống",
+      "ham_luong": "Tương đương 17 g PEG/gói",
+      "lieu": "17 g × 1 lần/ngày, pha với 1 cốc nước; giảm nếu phân lỏng",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng đều, đánh giá lại sau 3 tuần",
+      "ghi_chu": "AGA-ACG 2023, Bảng 4; ACPGBI 2023, khuyến cáo 2."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1–2 viên mỗi lần khi đau, cách 6–8 giờ; không quá 4 g/24 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau, sau ăn",
+      "so_ngay": "Khi cần, dùng thưa",
+      "ghi_chu": "QĐ 361/2014, Phụ lục thuốc giảm đau, mục 3.1; ACPGBI 2023, khuyến cáo 3."
+     }
+    ],
+    "dan_do": [
+     "Đi cầu ngay khi buồn, không nín khi họp; không rặn, không ngồi lâu trong nhà vệ sinh; lau nhẹ, giữ khô sạch (ACPGBI 2023, khuyến cáo 4).",
+     "Uống nước đều, ăn thêm rau, trái cây, ngũ cốc nguyên hạt, bớt cà phê; ngâm nước ấm sau đi cầu (ACPGBI 2023, khuyến cáo 2–3).",
+     "Uống macrogol mỗi sáng, không bỏ ngang (AGA-ACG 2023, Bảng 4). Ngưng ibuprofen; kem trĩ không quá 2 tuần (AGA 2026, BPA 3); tạm ngưng thuốc bắc, mang gói đến lần sau.",
+     "Quay lại sớm nếu đau tăng, sưng nóng hoặc mủ, sốt, máu nhiều, phân đen; máu không hết dù vết nứt đã lành thì phải soi (BSG 2022, khuyến cáo 13).",
+     "Hẹn tái khám sau 3 tuần (mốc của ca, không có trong tài liệu đã tải)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 3 tuần",
+   "tiep_don": "Anh Khôi tái khám theo giấy hẹn sau 3 tuần, đã làm theo hướng dẫn lượt trước ở mức nào đó. Anh nói đỡ khoảng một nửa nhưng chưa hết. Sinh hiệu: mạch 72 l/p, HA 120/76 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 l/p, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển anh Khôi lên chuyên khoa để mổ cắt cơ thắt hoặc nội soi đại tràng ngay là quá tay: nứt mới khoảng 4 tuần, đã nhỏ lại, hết máu, soi không khối loét, còn lỗ hổng tuân thủ chưa sửa (ACPGBI 2023, khuyến cáo 6). Cắt cơ thắt có nguy cơ không tự chủ 8–30% và ASCRS 2023 chỉ ghi cho nứt mạn (khuyến cáo 5). Anh bỏ dự án, sợ hãi hơn mà nguyên nhân chưa được gỡ.",
+    "nhap_vien": "Nhập viện chỉ vì 'chưa lành hẳn' là không cần: sinh hiệu ổn, đã hết máu, không áp xe, không sốt; điều trị ngoại trú là đủ (ASCRS 2023, khuyến cáo 1). Nằm viện anh vẫn phải học lại việc uống macrogol, ngâm và không nín đi cầu rồi làm ở nhà, tốn chi phí và ngày công."
+   },
+   "loi_mo": "Chào bác sĩ. Em đỡ chừng một nửa rồi, hết máu nhưng vẫn rát sau khi đi cầu. Em đọc trên mạng nói ba tuần chưa lành hẳn là phải nghĩ ung thư hậu môn. Bác sĩ coi giùm, hay là em nội soi đại tràng luôn đi?",
+   "sinh_hieu": {
+    "mach": 72,
+    "ha": "120/76",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Tái khám theo giấy hẹn sau 3 tuần: đỡ khoảng một nửa nhưng vẫn rát sau đi cầu. Lo vì đọc trên mạng 'nứt hậu môn không lành sau vài tuần có thể là ung thư'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Hết máu từ khoảng 1 tuần nay. Rát sau đi cầu giảm từ 1–2 giờ xuống khoảng 30–45 phút; ngồi làm việc lâu vẫn hơi khó chịu. Không đau xé. Chưa lành hẳn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đỡ một phần: mức độ và hướng diễn tiến"
+    },
+    {
+     "id": "macrogol",
+     "noi_dung": "Hai tuần đầu uống macrogol 17 g mỗi sáng và ngâm nước ấm sau đi cầu khá đều: phân mềm, đỡ rõ. Hết gói từ tuần trước, 5 ngày nay ngưng vì chưa kịp mua. Hai hôm nay phân cứng lại và rát nhiều hơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ: đứt quãng thuốc làm mềm phân"
+    },
+    {
+     "id": "kem_tri",
+     "noi_dung": "Kem trĩ hydrocortisone vẫn bôi ngày 2 lần suốt 3 tuần nay, hết một tuýp, mua tuýp thứ hai vì 'bôi vào thấy dịu hẳn'. Anh nhớ lời dặn nhưng nghĩ 'bôi ngoài thì không sao'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có dùng thuốc gì không' thì anh nói không dùng thuốc gì ngoài macrogol. Chỉ kể khi bác sĩ hỏi cụ thể còn bôi kem hay thuốc ngoài nào không.",
+     "k": 1,
+     "y": "Kem steroid dùng quá 2 tuần"
+    },
+    {
+     "id": "ngoi_lau",
+     "noi_dung": "Công việc vẫn ngồi 10 giờ mỗi ngày; sắp phát hành bản mới nên 3 hôm trước anh nín đi cầu ở công ty, tối mới đi và đau nhiều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố cản trở lành: nghề, nín đi cầu"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Không sụt cân, không đổi thói quen đi cầu (ngoài 2 hôm cứng lại), không máu lẫn trong phân, không đau bụng, không sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc dấu báo động"
+    },
+    {
+     "id": "cuc_mu",
+     "noi_dung": "Không thấy cục lồi hay sờ thấy cục ở hậu môn. Không sưng nóng, không chảy mủ, không sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu áp xe, rò"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Anh đến đúng ngày giấy hẹn; nếu không có giấy chắc để thêm ít ngày vì sắp phát hành. Nỗi sợ ung thư nặng hơn anh nói: một đồng nghiệp cùng tuổi mới được chẩn đoán ung thư đại tràng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi anh lo nhất điều gì hoặc vì sao anh tra mạng nhiều như vậy.",
+     "k": 1,
+     "y": "Động cơ thật: giấy hẹn; nỗi sợ ung thư từ đồng nghiệp"
+    }
+   ],
+   "kham": {
+    "quan_sat_hau_mon": {
+     "a": "Vết nứt ở đường giữa phía trước vẫn còn, ngắn lại khoảng 5 mm, nông, đáy hồng, chưa thấy sợi cơ trắng ở đáy, chưa có mẩu da thừa, không rỉ máu. Da quanh hậu môn đỏ nhạt, không sưng, không lỗ rò, không búi trĩ ngoại.",
+     "k": 1,
+     "hien": "Vết nứt ở đường giữa phía trước còn, ngắn hơn lần trước. Không áp xe, không lỗ rò, không búi trĩ ngoại."
+    },
+    "truc_trang": {
+     "a": "Thăm trực tràng bằng ngón có bôi gel: vào được nhưng anh khó chịu, trương lực cơ thắt cao, ấn đau nhẹ bờ vết nứt phía trước; không khối trong ống hậu môn và trực tràng thấp, không điểm đau thành bên, găng không dính máu.",
+     "k": 1,
+     "hien": "Vào được, khó chịu; không khối."
+    },
+    "soi_hau_mon": {
+     "a": "Ống soi nhỏ bôi gel, đưa nhẹ làm được: niêm mạc ống hậu môn và trực tràng thấp hồng, không búi trĩ nội, không khối, không loét; vết nứt chỉ thấy ở bờ trước, không máu. (AGA 2026, BPA 4: soi hậu môn khi có thể; ASCRS 2024, khuyến cáo 1.)",
+     "k": 1,
+     "hien": "Soi được ống hậu môn: không búi trĩ nội, không khối, không loét."
+    }
+   },
+   "cls": {
+    "fit": {
+     "n": "Không cần: nguồn máu đã rõ, đã hết máu, soi hậu môn không khối loét (BSG 2022, mục Scope). Máu dai dẳng hoặc tái phát sau điều trị thì cân nhắc soi đại tràng sigma (BSG 2022, khuyến cáo 13)."
+    },
+    "noi_soi_dt": {
+     "n": "Chưa có chỉ định: 4 tuần chưa lành chưa phải thất bại với nứt, hết máu, soi hậu môn bình thường, không dấu báo động. Bệnh nhân đòi soi vì nỗi sợ ung thư: giải thích bằng dữ kiện, không chỉ định theo nỗi sợ (ASCRS 2024, khuyến cáo 2)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nứt kẽ hậu môn cấp (khoảng 4 tuần, đường giữa phía trước), đáp ứng một phần với điều trị bảo tồn, có đứt macrogol 5 ngày và dùng kem steroid hơn 3 tuần",
+     "ok": 1,
+     "n": "Đỡ một nửa, hết máu, vết nứt ngắn lại, chưa dấu mạn; dưới 6 tuần vẫn là cấp (ASCRS 2023; ACPGBI 2023, mục Definitions). Đỡ chậm kèm đứt quãng điều trị là hồi phục chậm, chưa phải thất bại; trước khi nâng bậc kiểm tra tuân thủ, thói quen, thời gian điều trị, chẩn đoán khác (ACPGBI 2023, khuyến cáo 6)."
+    },
+    {
+     "t": "Trĩ",
+     "n": "Soi hậu môn không búi trĩ nội, không búi trĩ ngoại; rát sau đi cầu là của nứt (AGA 2026, BPA 1, 4)."
+    },
+    {
+     "t": "Ung thư ống hậu môn",
+     "n": "Soi và thăm trực tràng không khối, không loét; vết nứt vị trí giữa, đang ngắn lại, 28 tuổi. Chỉ khi không lành sau điều trị đủ mới khám dưới gây tê kèm sinh thiết (ACPGBI 2023, mục Diagnosis); 4 tuần chưa phải mốc đó."
+    },
+    {
+     "t": "Áp xe, rò hậu môn; Crohn, lao, giang mai, HIV",
+     "n": "Không sưng, mủ, lỗ rò (ACPGBI 2023, khuyến cáo 20); một vết giữa đang lành, không đau bụng hay tiêu chảy kéo dài (ASCRS 2023, Statement of the Problem)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích đỡ một nửa sau 3 tuần là diễn tiến chấp nhận được, chưa phải thất bại; chưa đủ 6 tuần nên vẫn là cấp; nói thẳng chỗ chưa lành hết là đứt thuốc làm mềm phân và nín đi cầu",
+     "v": "c",
+     "n": "ASCRS 2023, khuyến cáo 1; lành 100% khi dưới 1 tháng, 33,3% khi trên 6 tháng (ASCRS 2023); kiểm tra tuân thủ trước khi nâng bậc (ACPGBI 2023, khuyến cáo 6)."
+    },
+    {
+     "t": "Uống macrogol 17 g mỗi sáng đều, không bỏ ngang; duy trì xơ và nước; ngâm nước ấm sau đi cầu; không nín đi cầu khi gấp tiến độ",
+     "v": "c",
+     "n": "AGA-ACG 2023, Bảng 4; ACPGBI 2023, khuyến cáo 2–4. Xơ ít nhất 30 g/ngày (ACPGBI) hoặc 20–30 g/ngày (AGA-ACG): ghi cả hai. Duy trì xơ giảm tái phát (16% so với 60%; ASCRS 2023)."
+    },
+    {
+     "t": "Ngưng hẳn kem trĩ hydrocortisone và gói thuốc bắc còn lại",
+     "v": "c",
+     "n": "Steroid bôi không quá 2 tuần mỗi đợt (AGA 2026, BPA 3); dùng kéo dài gây dị ứng, mẫn cảm, không có lợi ích lâu dài (ASCRS 2024, khuyến cáo 4); xơ + ngâm tốt hơn hydrocortisone (91% so với 68%; ASCRS 2023, khuyến cáo 1). Thuốc bắc: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Paracetamol khi đau hậu môn hoặc lưng",
+     "v": "c",
+     "n": "500–1.000 mg mỗi lần, cách 6–8 giờ, không quá 4 g/24 giờ (QĐ 361/2014, Phụ lục thuốc giảm đau, mục 3.1; ACPGBI 2023, khuyến cáo 3)."
+    },
+    {
+     "t": "Gọi tên nỗi sợ ung thư; giải thích vì sao chưa nội soi, soi hậu môn hôm nay không khối loét; nêu mốc sẽ làm gì nếu vẫn không lành",
+     "v": "c",
+     "n": "Không lành sau điều trị đủ thì khám dưới gây tê kèm sinh thiết (ACPGBI 2023, mục Diagnosis); máu dai dẳng thì soi sigma (BSG 2022, khuyến cáo 13)."
+    },
+    {
+     "t": "Hẹn tái khám sau 3 tuần (đủ 6 tuần là nứt mạn); dặn quay lại sớm nếu đau tăng, sưng mủ, sốt, máu lại",
+     "v": "c",
+     "n": "Mốc 3 tuần là của ca, không có trong tài liệu đã tải. Từ 6 tuần là mạn (ASCRS 2023; ACPGBI 2023, mục Definitions)."
+    },
+    {
+     "t": "Bắt đầu diltiazem 2% hoặc GTN 0,4% bôi ngay từ lượt này",
+     "v": "a",
+     "n": "Thuốc bôi ghi cho nứt mạn (ASCRS 2023, khuyến cáo 2–3; ACPGBI 2023, khuyến cáo 5); nứt mới 4 tuần và đang đứt quãng làm mềm phân. Sớm chưa sai nhưng chưa cần."
+    },
+    {
+     "t": "Nội soi đại tràng theo yêu cầu vì lo ung thư",
+     "v": "a",
+     "n": "Không có chỉ định (ASCRS 2024, khuyến cáo 2; BSG 2022, mục Scope). Chấp nhận nếu giải thích rõ và anh chủ động chọn."
+    },
+    {
+     "t": "Chuyển chuyên khoa ngay để bàn cắt cơ thắt trong bên",
+     "v": "a",
+     "n": "ASCRS 2023, khuyến cáo 5: có thể ở người chọn lọc chưa dùng thuốc, cho nứt mạn; ACPGBI 2023, khuyến cáo 13: nam còn nứt sau nhuận tràng và thuốc bôi (mục sổ 'nam nứt mạn', từ TH-1473). Mới 4 tuần chưa phải mạn nên chưa cần."
+    },
+    {
+     "t": "Tiếp tục bôi kem trĩ hydrocortisone cho đến khi hết hẳn",
+     "v": "w",
+     "n": "Đã quá 2 tuần mỗi đợt (AGA 2026, BPA 3); dùng kéo dài gây dị ứng, mẫn cảm (ASCRS 2024, khuyến cáo 4)."
+    },
+    {
+     "t": "Chuyển bệnh viện tuyến trên hoặc nhập viện vì 'chưa lành'",
+     "v": "w",
+     "n": "Không có chỉ định: nứt cấp, đỡ dần, không áp xe (ASCRS 2023, khuyến cáo 1)."
+    },
+    {
+     "t": "Nong hậu môn bằng tay để 'cho giãn cơ thắt'",
+     "v": "h",
+     "n": "Nguy cơ không tự chủ cao hơn (OR 4,03; ASCRS 2023, khuyến cáo 6)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nứt kẽ hậu môn cấp (khoảng 4 tuần), đường giữa phía trước, đáp ứng một phần",
+     "Yếu tố cản trở lành: đứt macrogol 5 ngày, nín đi cầu khi gấp tiến độ, ngồi 10 giờ/ngày; kem steroid bôi hơn 3 tuần",
+     "Đã soi hậu môn và thăm trực tràng: không búi trĩ nội, không khối, không loét",
+     "Nỗi lo thật: ung thư (đồng nghiệp cùng tuổi)"
+    ],
+    "phan_tich_chan_doan": [
+     "Phân biệt hồi phục chậm với thất bại điều trị sớm: đỡ một nửa, hết máu, vết nứt ngắn lại, còn dưới 6 tuần, có lỗ hổng tuân thủ nên là hồi phục chậm. Chưa nâng bậc mà kiểm tra tuân thủ, thói quen, thời gian, chẩn đoán khác (ACPGBI 2023, khuyến cáo 6).",
+     "Hỏi từng việc đã làm (macrogol, ngâm, kem, thuốc bắc) vì anh chỉ kể kem khi được hỏi riêng; hỏi nỗi lo khi anh tra mạng nhiều.",
+     "Khám: soi hậu môn và thăm trực tràng làm được, không búi trĩ nội, khối, loét (AGA 2026, BPA 4; ASCRS 2024, khuyến cáo 1). Chưa sợi cơ trắng, chưa mẩu da thừa: chưa có dấu mạn (ASCRS 2023, Statement of the Problem). Ung thư chỉ nghĩ lại nếu không lành sau điều trị đủ (ACPGBI 2023, mục Diagnosis)."
+    ],
+    "phan_tich_xu_tri": [
+     "Tiếp tục bảo tồn đầy đủ, không đứt quãng (ASCRS 2023, khuyến cáo 1; ACPGBI 2023, khuyến cáo 2–4). Chưa thuốc bôi giãn cơ thắt vì chưa đủ 6 tuần (ASCRS 2023, khuyến cáo 2–3; ACPGBI 2023, khuyến cáo 5).",
+     "Ngưng kem hydrocortisone: quá 2 tuần (AGA 2026, BPA 3), nguy cơ dị ứng khi dùng kéo dài (ASCRS 2024, khuyến cáo 4). Nội soi đại tràng chưa chỉ định: không theo nỗi sợ nhưng phải trả lời nỗi sợ (ASCRS 2024, khuyến cáo 2).",
+     "Đặt mốc: từ 6 tuần là mạn thì dùng thuốc bôi (ASCRS 2023; ACPGBI 2023, mục Definitions). Hẹn 3 tuần (mốc của ca)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Macrogol 3350 (PEG) gói bột pha uống",
+      "ham_luong": "Tương đương 17 g PEG/gói",
+      "lieu": "17 g × 1 lần/ngày, pha với 1 cốc nước; giảm nếu phân lỏng",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, mỗi ngày",
+      "so_ngay": "Liên tục, đánh giá lại sau 3 tuần; mua đủ thuốc cho cả đợt",
+      "ghi_chu": "AGA-ACG 2023, Bảng 4; ACPGBI 2023, khuyến cáo 2."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1–2 viên mỗi lần khi đau, cách 6–8 giờ; không quá 4 g/24 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau, sau ăn",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "QĐ 361/2014, Phụ lục thuốc giảm đau, mục 3.1."
+     }
+    ],
+    "dan_do": [
+     "Ngưng kem trĩ hydrocortisone và gói thuốc bắc còn lại; mang gói thuốc bắc đến cho bác sĩ xem.",
+     "Uống macrogol mỗi sáng không bỏ ngang, mua dư vài gói; đi cầu ngay khi buồn dù đang họp; ngâm nước ấm; uống nước đều, ăn thêm rau, trái cây (ACPGBI 2023, khuyến cáo 2–4).",
+     "Bác sĩ đã soi, chưa thấy khối hay loét. Đủ 6 tuần chưa lành sẽ đổi sang thuốc bôi; không lành sau điều trị đủ thì khám kỹ hơn, có thể sinh thiết (ACPGBI 2023, mục Diagnosis).",
+     "Quay lại sớm nếu đau tăng, sưng nóng hoặc mủ, sốt, máu lại (BSG 2022, khuyến cáo 13); hẹn tái khám sau 3 tuần (mốc của ca)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 3 · sau 4 tuần nữa",
+   "tiep_don": "Anh Khôi tái khám sau 4 tuần (hẹn 3 tuần, đến trễ 1 tuần). Anh nói đỡ nhiều nhưng chưa hết, và lo vì có một cục nhỏ ở rìa hậu môn. Sinh hiệu: mạch 76 l/p, HA 116/72 mmHg, nhiệt độ 36,6 độ C, nhịp thở 16 l/p, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển ngay anh Khôi, 28 tuổi, đi mổ cắt cơ thắt khi chưa dùng thuốc bôi là quá tay: cắt cơ thắt lành 88–100% nhưng không tự chủ 8–30% (ASCRS 2023, khuyến cáo 5), ACPGBI 2023 (khuyến cáo 13) chỉ cân nhắc ở nam còn nứt sau nhuận tràng và thuốc bôi. Anh có thể mất kiểm soát hơi hay phân dù lỗi vốn có thể chữa bằng thuốc bôi, và nghỉ làm giữa lúc phát hành.",
+    "nhap_vien": "Nhập viện là không cần: không áp xe, không sốt, không máu, sinh hiệu ổn; thuốc bôi và chế độ ngoại trú là bước kế tiếp (ASCRS 2023, khuyến cáo 2–3; ACPGBI 2023, khuyến cáo 5). Anh tốn ngày công và chi phí, và càng tin rằng cục ở rìa là bệnh nặng."
+   },
+   "loi_mo": "Chào bác sĩ. Em đỡ nhiều rồi nhưng vẫn rát nhẹ, với lại mới thấy một cục nhỏ ở rìa hậu môn, tra mạng nói là trĩ ngoại hay u gì đó. Em đọc cắt cơ thắt khỏi 95%, bác sĩ cắt luôn cho em đi, khỏi bôi thuốc lâu.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "116/72",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Tái khám sau 4 tuần (hẹn 3 tuần, đến trễ 1 tuần vì phát hành bản mới): hết đau nhói, còn rát nhẹ 20–30 phút sau đi cầu. Lo vì thấy một cục nhỏ ở rìa hậu môn, tra mạng thì nói 'trĩ ngoại' hoặc 'u'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Đỡ khoảng 70% so với lần đầu nhưng vẫn rát nhẹ, thỉnh thoảng nhói khi phân cứng. Không còn máu. Tổng thời gian bệnh khoảng 8 tuần. Cục nhỏ ở rìa mới thấy 1–2 tuần nay, không đau, không to dần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đỡ một phần: nứt đã mạn"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Uống macrogol khá đều 3 tuần, hay quên cuối tuần; ngâm nước ấm khi nhớ. Đã bỏ kem trĩ và thuốc bắc hoàn toàn. Vẫn ngồi 10 giờ/ngày, còn nín đi cầu mỗi tuần 1–2 lần khi gấp việc. Xơ vẫn ít vì ăn cơm hộp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ điều trị bảo tồn"
+    },
+    {
+     "id": "dau_dau",
+     "noi_dung": "Hay đau đầu khi thiếu ngủ hoặc uống nhiều cà phê. Huyết áp bình thường, không bệnh tim, không dùng thuốc nào khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử đau đầu: chọn diltiazem hay GTN"
+    },
+    {
+     "id": "muon_mo",
+     "noi_dung": "Anh đọc cắt cơ thắt 'lành 95%' nên muốn mổ cho nhanh, khỏi bôi thuốc 2 tháng. Chưa biết nguy cơ không tự chủ. Nếu nghe nguy cơ rồi vẫn muốn bàn thêm thì nhờ bác sĩ giải thích cả hai cách.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mong muốn mổ vì tra mạng"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Không sụt cân, không đổi thói quen đi cầu, không máu trong phân, không đau bụng, không sốt, không chảy mủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc dấu báo động"
+    }
+   ],
+   "kham": {
+    "quan_sat_hau_mon": {
+     "a": "Vết nứt ở đường giữa phía trước vẫn còn, dài khoảng 6 mm, nông nhưng ở đáy thấy một vệt sợi trắng (cơ thắt trong); ở bờ ngoài có một mẩu da thừa nhỏ khoảng 4 mm, mềm, không đau, không tím. Không rỉ máu, không sưng, không lỗ rò, không búi trĩ ngoại.",
+     "k": 1,
+     "hien": "Vết nứt ở đường giữa phía trước còn, ở đáy thấy vệt trắng; có một mẩu da thừa nhỏ ở bờ ngoài, mềm, không đau."
+    },
+    "truc_trang": {
+     "a": "Thăm trực tràng bằng ngón có bôi gel: vào được, trương lực cơ thắt cao, ấn đau bờ trước; không khối, không điểm đau thành bên, không mủ.",
+     "k": 1,
+     "hien": "Vào được; không khối."
+    },
+    "soi_hau_mon": {
+     "a": "Soi nhẹ: niêm mạc ống hậu môn và trực tràng thấp hồng, không búi trĩ nội, không khối, không loét; vết nứt ở bờ trước.",
+     "k": 1,
+     "hien": "Không búi trĩ nội, không khối, không loét."
+    }
+   },
+   "cls": {
+    "noi_soi_dt": {
+     "n": "Chưa có chỉ định: hết máu, soi hậu môn không khối loét, không dấu báo động, 28 tuổi (ASCRS 2024, khuyến cáo 2). Mẩu da thừa không phải khối ác tính. Nếu máu dai dẳng hoặc tái phát sau khi nứt lành thì soi sigma (BSG 2022, khuyến cáo 13)."
+    },
+    "fit": {
+     "n": "Không cần: không máu, nguồn đã rõ, không khối hay loét hậu môn (BSG 2022, mục Scope)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nứt kẽ hậu môn mạn (khoảng 8 tuần; ở đáy thấy sợi cơ thắt trong, ở bờ ngoài có mẩu da thừa), đường giữa phía trước, đáp ứng một phần với điều trị bảo tồn",
+     "ok": 1,
+     "n": "Từ 6 tuần là mạn; dấu mạn gồm mẩu da thừa ở bờ ngoài và cơ thắt trong lộ ở đáy, cơ chế là cơ thắt trong tăng trương lực gây thiếu máu, lành kém (ASCRS 2023, Statement of the Problem; ACPGBI 2023, mục Definitions). Bảo tồn còn lỗ hổng (xơ ít, nín đi cầu) nhưng đã thử đủ; bước tiếp là thuốc bôi (ASCRS 2023, khuyến cáo 2–3; ACPGBI 2023, khuyến cáo 5)."
+    },
+    {
+     "t": "Trĩ",
+     "n": "Mẩu da thừa mềm, không đau, ở bờ ngoài vết nứt, không phải búi trĩ; soi không búi trĩ nội. Da thừa vô hại, để yên (AGA 2026, bàn luận BPA 1); trĩ chỉ đau khi tắc mạch (BPA 1)."
+    },
+    {
+     "t": "Ung thư ống hậu môn",
+     "n": "28 tuổi, vết nứt vị trí giữa, soi và thăm trực tràng không khối, không loét. Đã 8 tuần nhưng đang đỡ và chưa dùng thuốc bôi; không lành sau thuốc bôi đủ thì khám dưới gây tê và sinh thiết (ACPGBI 2023, mục Diagnosis)."
+    },
+    {
+     "t": "Áp xe, rò hậu môn; Crohn, lao, giang mai, HIV",
+     "n": "Không sưng, mủ, lỗ rò, sốt; nứt mạn nên khám tìm áp xe, rò (ACPGBI 2023, khuyến cáo 20); một vết giữa, không tiêu chảy kéo dài (ASCRS 2023, Statement of the Problem)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Bôi diltiazem 2% hoặc GTN 0,4% trong 2 tháng, chọn theo từng người (hay đau đầu thì nghiêng về diltiazem); dặn bôi đủ thời gian, không ngưng sớm",
+     "v": "c",
+     "n": "ACPGBI 2023, khuyến cáo 5: lành tuần 8 là 63,6% nitrat, 52,3% diltiazem; diltiazem ít đau đầu hơn (RR 0,15), GTN có chế phẩm cấp phép cho đau hậu môn, diltiazem thì không. ASCRS 2023, khuyến cáo 2–3: tương đương, diltiazem ít tác dụng phụ (1B). Lượng, số lần bôi, chế phẩm diltiazem trong nước: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giải thích nứt đã sang mạn (từ 6 tuần) nên cần thuốc giãn cơ thắt; cục nhỏ là mẩu da thừa của nứt mạn, không đau, vô hại, để yên",
+     "v": "c",
+     "n": "ASCRS 2023, Statement of the Problem; ACPGBI 2023, mục Definitions. Da thừa vô hại (AGA 2026, bàn luận BPA 1); da thừa lớn không kèm trĩ có thể cắt (BPA 10)."
+    },
+    {
+     "t": "Duy trì macrogol đều, tăng xơ và nước, ngâm nước ấm, không nín đi cầu",
+     "v": "c",
+     "n": "ACPGBI 2023, khuyến cáo 2–4; AGA-ACG 2023, Bảng 4. Duy trì xơ giảm tái phát (16% so với 60%; ASCRS 2023)."
+    },
+    {
+     "t": "Nói rõ cả hai hướng: tiếp tục thuốc bôi trước, hoặc chuyển chuyên khoa bàn cắt cơ thắt trong bên (lành 88–100%, không tự chủ 8–30%) hay botulinum; giải thích vì sao chưa mổ ngay với người 28 tuổi",
+     "v": "c",
+     "n": "ASCRS 2023, khuyến cáo 4–6 (cắt cơ thắt có thể ở người chọn lọc chưa dùng thuốc); ACPGBI 2023, khuyến cáo 9, 13 (nam còn nứt sau nhuận tràng và thuốc bôi thì cân nhắc cắt, hoặc botulinum nếu không muốn cắt). Ghi cả hai (mục sổ 'nam nứt mạn', từ TH-1473)."
+    },
+    {
+     "t": "Hẹn tái khám sau 4 tuần xem dung nạp, tuân thủ; đủ 8 tuần đánh giá lành; chưa lành thì kiểm tra tuân thủ rồi chuyển chuyên khoa; dặn máu dai dẳng sau lành thì soi",
+     "v": "c",
+     "n": "Mốc 4 tuần là của ca, không có trong tài liệu đã tải. ACPGBI 2023, khuyến cáo 6, mục Diagnosis; BSG 2022, khuyến cáo 13."
+    },
+    {
+     "t": "Chuyển chuyên khoa ngay để bàn cắt cơ thắt trong bên hoặc botulinum khi chưa dùng thuốc bôi",
+     "v": "a",
+     "n": "ASCRS 2023, khuyến cáo 4–6 cho phép ở người chọn lọc chưa dùng thuốc; ACPGBI 2023, khuyến cáo 9, 13 xếp sau thuốc bôi. Không bên nào ghi có hại, nhưng phải nói rõ nguy cơ không tự chủ 8–30%."
+    },
+    {
+     "t": "Chỉ tiếp tục xơ, nước, ngâm, chưa thêm thuốc bôi",
+     "v": "a",
+     "n": "Nứt mạn có sẹo, đổi chế độ ăn đơn thuần lợi ích hạn chế (ACPGBI 2023, khuyến cáo 2); không có tài liệu nói gây hại."
+    },
+    {
+     "t": "Nội soi đại tràng hoặc cắt mẩu da thừa 'cho chắc'",
+     "v": "a",
+     "n": "Chưa có chỉ định nội soi (ASCRS 2024, khuyến cáo 2); da thừa không đau, vô hại, để yên (AGA 2026, bàn luận BPA 1)."
+    },
+    {
+     "t": "Bôi lại kem trĩ hydrocortisone cho cục nhỏ",
+     "v": "w",
+     "n": "Không phải trĩ; dùng kéo dài gây dị ứng, mẫn cảm (ASCRS 2024, khuyến cáo 4); không quá 2 tuần mỗi đợt (AGA 2026, BPA 3)."
+    },
+    {
+     "t": "Nhập viện hoặc chuyển cấp cứu vì 'nứt không lành'",
+     "v": "w",
+     "n": "Không áp xe, sốt, máu; điều trị ngoại trú (ASCRS 2023; ACPGBI 2023, khuyến cáo 5)."
+    },
+    {
+     "t": "Nong hậu môn bằng tay cho nhanh khỏi",
+     "v": "h",
+     "n": "Không tự chủ OR 4,03 (ASCRS 2023, khuyến cáo 6)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nứt kẽ hậu môn mạn (khoảng 8 tuần), đường giữa phía trước, có mẩu da thừa và cơ thắt trong lộ ở đáy; đáp ứng một phần với điều trị bảo tồn",
+     "Yếu tố duy trì: ngồi lâu, nín đi cầu, ít xơ, macrogol chưa đều",
+     "Đã loại trừ trĩ (soi không búi trĩ nội; cục là mẩu da thừa); chưa gợi ý ung thư ống hậu môn, có mốc nghĩ lại",
+     "Nỗi lo thật: cục lồi, ung thư; mong muốn mổ cho nhanh"
+    ],
+    "phan_tich_chan_doan": [
+     "Đỡ một phần ở tuần 8: đỡ khoảng 70%, hết máu nhưng đã có dấu mạn (sợi cơ trắng ở đáy, mẩu da thừa; ASCRS 2023; ACPGBI 2023, mục Definitions). Điểm chuyển bậc: nứt mạn có sẹo thì chế độ ăn đơn thuần ít hiệu quả (ACPGBI 2023, khuyến cáo 2). Da thừa không đau vô hại (AGA 2026, bàn luận BPA 1); soi không búi trĩ nội, khối, loét (BPA 4); đã tìm áp xe, rò (ACPGBI 2023, khuyến cáo 20).",
+     "Câu hỏi dạy: hồi phục chậm hay thất bại? Bảo tồn còn lỗ hổng nên chưa kết luận thất bại, nhưng dấu mạn nói đã đến lúc dùng thuốc bôi. Ung thư nghĩ lại nếu không lành sau thuốc bôi đủ (ACPGBI 2023, mục Diagnosis); máu dai dẳng sau lành thì soi sigma (BSG 2022, khuyến cáo 13)."
+    ],
+    "phan_tich_xu_tri": [
+     "Diltiazem 2% hoặc GTN 0,4% trong 2 tháng (ACPGBI 2023, khuyến cáo 5; ASCRS 2023, khuyến cáo 2–3). Anh hay đau đầu nên nghiêng về diltiazem (RR đau đầu 0,15); GTN có chế phẩm cấp phép, diltiazem thì không. Hai cách đều đúng, ghi cả hai (mục sổ 'diltiazem hay GTN', từ TH-1478). Xơ: ACPGBI ít nhất 30 g/ngày, AGA-ACG Bảng 4 tổng 20–30 g/ngày.",
+     "Nếu không lành sau 2 tháng: kiểm tra tuân thủ, thói quen, chẩn đoán khác (ACPGBI 2023, khuyến cáo 6); rồi cắt cơ thắt trong bên (ASCRS 2023, khuyến cáo 5; ACPGBI 2023, khuyến cáo 13) hoặc botulinum toxin (ASCRS 2023, khuyến cáo 4; ACPGBI 2023, khuyến cáo 9). Giải thích cả hai nguồn cho anh.",
+     "Không nong hậu môn bằng tay (OR 4,03; ASCRS 2023, khuyến cáo 6); không dùng lại kem steroid (AGA 2026, BPA 3). Hẹn 4 tuần (mốc của ca); nói rõ tỉ lệ lành thật của thuốc để anh không hiểu lầm khi chưa lành."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Diltiazem 2% bôi hậu môn (một trong hai: diltiazem hoặc GTN)",
+      "ham_luong": "2%; chế phẩm trong nước: không có trong tài liệu đã tải",
+      "lieu": "Lượng và số lần bôi: không có trong tài liệu đã tải",
+      "duong": "Bôi tại chỗ",
+      "thoi_diem": "Sau đi cầu và ngâm nước ấm (cách dùng của ca)",
+      "so_ngay": "2 tháng",
+      "ghi_chu": "ACPGBI 2023, khuyến cáo 5; ASCRS 2023, khuyến cáo 3. Ngứa tại chỗ ở 13,6% (ACPGBI 2023). Dặn không ngưng sớm."
+     },
+     {
+      "thuoc": "Glyceryl trinitrate (GTN) 0,4% (hoặc diltiazem ở trên)",
+      "ham_luong": "0,4%",
+      "lieu": "Lượng và số lần bôi: không có trong tài liệu đã tải",
+      "duong": "Bôi tại chỗ",
+      "thoi_diem": "Sau đi cầu và ngâm nước ấm",
+      "so_ngay": "2 tháng",
+      "ghi_chu": "ACPGBI 2023, khuyến cáo 5; đau đầu nặng 24% ở 0,4%, ngưng thuốc tới 20% (ASCRS 2023, khuyến cáo 2). Anh hay đau đầu nên ưu tiên diltiazem."
+     },
+     {
+      "thuoc": "Macrogol 3350 (PEG) gói bột pha uống",
+      "ham_luong": "Tương đương 17 g PEG/gói",
+      "lieu": "17 g × 1 lần/ngày; giảm nếu phân lỏng",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, kể cả cuối tuần",
+      "so_ngay": "Dùng đều trong đợt bôi thuốc",
+      "ghi_chu": "AGA-ACG 2023, Bảng 4; ACPGBI 2023, khuyến cáo 2."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1–2 viên mỗi lần khi đau, cách 6–8 giờ; không quá 4 g/24 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau, sau ăn",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "QĐ 361/2014, Phụ lục thuốc giảm đau, mục 3.1."
+     }
+    ],
+    "dan_do": [
+     "Bôi thuốc đủ 2 tháng dù hết đau sớm: tuần 8 chỉ khoảng 52% (diltiazem) đến 64% (nitrat) lành hẳn (ACPGBI 2023, khuyến cáo 5); ngưng sớm dễ tái phát.",
+     "Đau đầu nhiều hoặc chóng mặt khi đứng dậy sau bôi: báo lại ngay (đau đầu: ACPGBI 2023, khuyến cáo 5).",
+     "Macrogol mỗi sáng kể cả cuối tuần; thêm rau, trái cây, uống nước; ngâm nước ấm; không nín đi cầu (ACPGBI 2023, khuyến cáo 2–4). Cục nhỏ là mẩu da thừa, không đau thì để yên, không tự bôi kem trĩ (AGA 2026, bàn luận BPA 1, BPA 3).",
+     "Sau 2 tháng chưa lành thì bàn mổ cắt cơ thắt hoặc botulinum; máu dai dẳng sau lành thì phải soi (BSG 2022, khuyến cáo 13). Hẹn tái khám sau 4 tuần (mốc của ca)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Anh Khôi bôi diltiazem 2% (anh hay đau đầu nên chọn diltiazem), uống macrogol và ngâm nước ấm. Đau hết sau khoảng 3 tuần. Đến tuần thứ 5 anh tự ngưng thuốc bôi vì 'hết đau rồi', bỏ hẹn tuần 4, quay lại ăn cơm hộp ít rau và bỏ macrogol. Tuần thứ 9 vết nứt đã liền, mẩu da thừa còn nhỏ, hết máu. Đây là kết cục may: anh dừng thuốc sớm hơn đợt 2 tháng (ACPGBI 2023, khuyến cáo 5) khi lành sau 8 tuần chỉ khoảng 52,3% với diltiazem, 63,6% với nitrat; trước đó anh bôi kem hydrocortisone hơn 3 tuần, quá mốc 2 tuần (AGA 2026, BPA 3) mà không dị ứng hay mẫn cảm (ASCRS 2024, khuyến cáo 4). Kết cục tốt không biến cách làm đó thành đúng: nứt dễ tái phát khi bỏ xơ (16% so với 60% khi duy trì xơ; ASCRS 2023). Anh được dặn quay lại nếu rát lại hoặc máu không hết (BSG 2022, khuyến cáo 13). Chatbot sai khi gọi là trĩ nội độ 2 nhưng đúng khi nói máu hậu môn không mặc định là trĩ (ASCRS 2024, khuyến cáo 2).",
+ "nhieu": [
+  "Chẩn đoán tự tra 'trĩ nội độ 2' và 'ung thư': anh đúng một phần (máu hậu môn không mặc định do trĩ: ASCRS 2024, khuyến cáo 2) nên bác sĩ nhìn và soi thật (AGA 2026, BPA 4), đặt mốc nghĩ lại, không bác bỏ cũng không chiều theo nội soi đại tràng (ASCRS 2024, khuyến cáo 2; BSG 2022, mục Scope).",
+  "Anh đến vì giấy hẹn đau lưng nên chuyện hậu môn chỉ lộ khi hỏi; ibuprofen, thuốc bắc và kem trĩ steroid chỉ kể khi hỏi riêng từng loại. Ibuprofen nằm trong thuốc liên quan táo bón (WGO 2025, Bảng 4); thuốc bắc: không có trong tài liệu đã tải.",
+  "Đau 'âm ỉ, không xé' và vị trí giữa trước (8% nam) dễ làm nghĩ trĩ; thực ra vị trí giữa vẫn điển hình, chỉ lệch bên hoặc nhiều vết mới đáng lo (ASCRS 2023, Statement of the Problem; ACPGBI 2023, khuyến cáo 3).",
+  "Nguồn lực đầy đủ nhưng FIT, nội soi đại tràng, CRP, calprotectin, huyết thanh giang mai/HIV đều không có chỉ định (ASCRS 2024, khuyến cáo 2; BSG 2022, mục Scope; ACPGBI 2023, mục Diagnosis); chỉ CTM làm được để xác nhận chưa thiếu máu."
+ ],
+ "bai_hoc_bien": [
+  "Bệnh nhân đến vì giấy hẹn việc khác: hỏi 'còn gì khác không' và hỏi thuốc vừa dùng (NSAID liên quan táo bón: WGO 2025, Bảng 4), thuốc đông y, kem tự mua.",
+  "Nứt không điển hình về vị trí (giữa trước, 8% nam) và tính chất đau vẫn là nứt khi nhìn thấy vết nứt ở đường giữa; chỉ vết lệch bên hoặc nhiều vết mới cần đánh giá rộng (ASCRS 2023).",
+  "Mang chẩn đoán tự tra: ghi nhận điều đúng, nhìn và soi thật, đặt mốc cụ thể thay cho lời hứa 'không ung thư'.",
+  "Đỡ một phần: hồi phục chậm (đỡ dần, dưới 6 tuần, có lỗ hổng tuân thủ: sửa lỗ hổng, hẹn lại) khác thất bại (đã mạn, đủ thuốc mà không lành mới nâng bậc; ACPGBI 2023, khuyến cáo 6).",
+  "Kết cục tốt không hợp thức hóa cách làm sai: anh tự ngưng thuốc bôi sớm, bỏ hẹn mà may mắn lành; vẫn phải dặn bôi đủ 2 tháng và duy trì xơ."
+ ],
+ "diem_nho": [
+  "Cấp dưới 6 tuần, mạn từ 6 tuần; giữa sau 73%, giữa trước 13% nữ và 8% nam; lệch bên hoặc nhiều vết thì nghĩ HIV, Crohn, giang mai, lao, huyết học, ung thư (ASCRS 2023; ACPGBI 2023).",
+  "Nứt cấp: xơ + ngâm + giảm đau, gần một nửa khỏi; duy trì xơ giảm tái phát 16% so với 60% (ASCRS 2023, khuyến cáo 1; ACPGBI 2023, khuyến cáo 2–4).",
+  "Nứt mạn: diltiazem 2% hoặc GTN 0,4% trong 2 tháng, lành tuần 8: 63,6% nitrat, 52,3% diltiazem (ACPGBI 2023, khuyến cáo 5; ASCRS 2023, khuyến cáo 2–3).",
+  "Cắt cơ thắt trong bên lành 88–100%, không tự chủ 8–30% (ASCRS 2023, khuyến cáo 5); nam còn nứt sau thuốc bôi: cắt (ACPGBI 2023, khuyến cáo 13) hoặc botulinum (khuyến cáo 9). Không nong hậu môn bằng tay (OR 4,03; ASCRS 2023, khuyến cáo 6).",
+  "Trĩ chỉ đau khi tắc mạch; steroid bôi không quá 2 tuần mỗi đợt (AGA 2026, BPA 1, 3); máu hậu môn không mặc định do trĩ (ASCRS 2024, khuyến cáo 2); máu dai dẳng sau lành thì soi sigma (BSG 2022, khuyến cáo 13)."
+ ],
+ "nguon": [
+  "ASCRS 2023 – Clinical Practice Guidelines for the Management of Anal Fissures (Dis Colon Rectum 2023;66:190–199) – TL-0210 – Statement of the Problem, khuyến cáo 1–6",
+  "ACPGBI 2023 – Guideline on the management of anal fissure (Colorectal Dis 2023;25:2423–2457) – TL-0211 – Definitions, Diagnosis, khuyến cáo 1–6, 9, 13, 20 (tr. 2426–2430)",
+  "AGA 2026 – Clinical Practice Update on Diagnosis and Treatment of Hemorrhoids (Clin Gastroenterol Hepatol 2026;24:1773–1781) – TL-0183 – BPA 1, 3, 4, 10 và bàn luận BPA 1",
+  "ASCRS 2024 – Clinical Practice Guidelines for the Management of Hemorrhoids – TL-0205 – khuyến cáo 1, 2, 4",
+  "BSG 2022 – Faecal immunochemical testing in patients with signs or symptoms of suspected colorectal cancer (Gut 2022) – TL-0214 – mục Scope, khuyến cáo 13",
+  "AGA-ACG 2023 – Pharmacological management of chronic idiopathic constipation – TL-0208 – Bảng 4",
+  "WGO 2025 – Constipation global guideline (kho cũ tltk-10000-ca) – Bảng 4 (thuốc liên quan táo bón: ibuprofen, aspirin)",
+  "BYT QĐ 361/2014 – Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp – TL-0286 – Phụ lục thuốc giảm đau, mục 3.1",
+  "NICE NG59 – Low back pain and sciatica in over 16s (TL-0372) – khuyến cáo 1.2.22–1.2.24, 1.2.26",
+  "Không có trong tài liệu đã tải: NSAID gây nứt kẽ trực tiếp; thành phần và tác động của thuốc bắc; lượng và số lần bôi diltiazem/GTN/lidocaine, chế phẩm diltiazem trong nước; nhiệt độ, thời gian ngâm; lượng nước mL/ngày; mốc tái khám 3 và 4 tuần; đứng dậy xen kẽ khi ngồi làm việc; hạ huyết áp tư thế do GTN."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 07/12/2026. Tài liệu đã đọc: TL-0210 (ASCRS 2023: Statement of the Problem, khuyến cáo 1–6), TL-0211 (ACPGBI 2023: Definitions, Diagnosis, khuyến cáo 1–6, 9, 13, 20), TL-0183 (AGA 2026: BPA 1, 3, 4, 10), TL-0205 (ASCRS 2024: khuyến cáo 1, 2, 4), TL-0214 (BSG 2022: Scope, khuyến cáo 13), TL-0208 (AGA-ACG 2023: Bảng 4), WGO 2025 (Bảng 4), TL-0286 (QĐ 361/2014, Phụ lục thuốc giảm đau 3.1), TL-0372 (NICE NG59: 1.2.22–1.2.26). Áp dụng các mục sổ mâu thuẫn đã có (diltiazem hay GTN; chất xơ; nam nứt mạn cắt cơ thắt sớm hay sau thuốc bôi; soi hậu môn và nội soi đại tràng; thuốc bắc không rõ). Không có mâu thuẫn mới; thiếu tài liệu: NSAID và nứt kẽ (TH-1497_mau_thuan.md).",
+  "Thiết kế: 'không điển hình' ở vị trí (giữa trước, 8% nam, vẫn vị trí giữa nên không phải cờ đỏ) và tính chất đau (bỏng rát âm ỉ). Lượt 2 (tuần 4) đỡ một nửa, còn cấp, có lỗ hổng tuân thủ: sửa lỗ hổng, chưa nâng bậc. Lượt 3 (tuần 8) đã mạn: diltiazem hoặc GTN 2 tháng. Cả 3 lượt ket_luan = ve_hen; mọi hướng quá tay có neu_sai. Kết cục 'xử trí ẩu may mắn': ẩu ở phía người bệnh (ngưng thuốc sớm, bỏ hẹn, kem steroid quá 2 tuần), may là lành, ca nêu tỉ lệ lành thật. Không dùng ảnh; khoa_cls = null.",
+  "Kem trĩ hydrocortisone chấm 'c' khi ngắn ngày (lượt 1: ASCRS 2023 liệt kê steroid bôi trong biện pháp không phẫu thuật; AGA 2026 BPA 3 giới hạn 2 tuần) và 'w' khi kéo dài (lượt 2, 3)."
+ ]
+}
