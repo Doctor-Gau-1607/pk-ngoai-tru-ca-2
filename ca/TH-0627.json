@@ -1,0 +1,827 @@
+{
+ "ma_ca": "TH-0627",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TH_tieu_chay_cap_nhiem_trung_warfarin",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Tiêu chảy cấp nhiễm trùng",
+  "chan_doan_phai_loai_tru": [
+   "Tả",
+   "Lỵ trực trùng",
+   "Viêm ruột thừa"
+  ],
+  "nhom_tuoi": "Học sinh (6–15 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Có",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Xuất hiện triệu chứng mới",
+  "nhieu_benh_nhan": "Từng khám 3 nơi không khỏi",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "nghe_nghiep": "Học sinh",
+  "yeu_to_khoi_phat": "Đổi thuốc điều trị",
+  "thuoc_dang_dung": "Thuốc kháng đông đang dùng",
+  "ly_do_that_su_den_kham": "Lo lắng về khả năng sinh sản",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến"
+ },
+ "benh_nhan": {
+  "ten": "Đoàn Bảo Châu",
+  "tuoi": 13,
+  "gioi": "Nữ",
+  "nghe": "Học sinh lớp 8",
+  "can_nang": 38,
+  "chieu_cao": 149,
+  "xung_ho": "Bác sĩ gọi bé là 'con' hoặc 'cháu Châu'; Châu xưng 'con', gọi bác sĩ là 'bác'. Mẹ gọi bé là 'cháu', xưng 'em' với bác sĩ, được bác sĩ gọi là 'chị'.",
+  "tinh_cach": "Châu hiền, ít nói, trả lời ngắn, hay nhìn mẹ. Mẹ (chị Thu, 40 tuổi, bán hàng ở chợ) thương con, lo xa, mệt mỏi và hơi mất niềm tin sau nhiều nơi khám; nói nhanh, hay kể lại từng nơi đã đi và thuốc đã cho, ôm theo một túi ni lông đựng giấy tờ và vỏ thuốc. Bé sắp thi cuối kỳ nên mẹ muốn khỏi thật nhanh.",
+  "kieu_nhieu": "Từng khám 3 nơi không khỏi: mẹ nản, nửa tin nửa ngờ, nói 'đi ba chỗ rồi chỗ nào cũng cho thuốc mà không khỏi', dễ đòi 'cho thuốc mạnh hơn' hoặc 'chích cho nhanh'. Mẹ không chủ động đưa giấy tờ; chỉ đưa kết quả xét nghiệm cũ khi được hỏi đã làm xét nghiệm gì, và chỉ kể thuốc tim khi được hỏi bệnh nền hoặc thuốc uống hằng ngày.",
+  "nguoi_nha": "Mẹ bé, chị Thu, 40 tuổi, đi cùng và kể bệnh sử; Châu bổ sung ngắn khi được hỏi thẳng về đau bụng, đi ngoài, cảm giác của bé.",
+  "ten_nguoi_nha": "Mẹ bé (chị Thu)",
+  "ngoai_hinh": {
+   "da": "#e6bf9b",
+   "toc": "#1e1713",
+   "kieuToc": "buoc",
+   "ao": "#9fb7d6",
+   "aoKieu": "phong",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#dcae86",
+    "toc": "#2b1f18",
+    "kieuToc": "bui",
+    "ao": "#b78a8a",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Đi ngoài phân lỏng 6 ngày, khám 3 nơi chưa khỏi",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Phòng khám không có máy chụp cắt lớp (CT)."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé gái Đoàn Bảo Châu, 13 tuổi, học sinh lớp 8, mẹ đưa đến vì đi ngoài phân lỏng đã 6 ngày chưa khỏi dù đã khám ba nơi. Sinh hiệu: nhiệt 37,8 °C, mạch 104 l/p, huyết áp 100/64 mmHg, nhịp thở 20 l/p, SpO₂ 98%. Cân nặng hôm nay 38,0 kg. Bé tỉnh, mệt, ngồi cạnh mẹ.",
+   "ket_luan": "theo_doi",
+   "neu_sai": {
+    "ve_hen": "Cho Châu về ngay với toa ORS khi bé sụt khoảng 2 kg (5%), môi khô, mạch 104 l/p và có bệnh tim: bù nước chưa được đánh giá lại sau 4 giờ, mẹ lại vừa nghe ba nơi khuyên ba kiểu khác nhau nên bé dễ uống ít, nôn rồi mất nước thêm (QĐ 3312/2015 mục 4.1 Phác đồ B; mục 5.1, tr. 323–324). Phòng khám cũng bỏ lỡ dịp kiểm tra INR khi bé vừa uống ciprofloxacin cùng warfarin (QĐ 4815/2020, Phụ lục 3 mục 2).",
+    "cap_cuu": "Chuyển cấp cứu 115 là quá tay: Châu còn uống được, tỉnh, chân tay ấm, mất nước khoảng 5%, ORS đường uống là đủ; truyền tĩnh mạch Phác đồ C dành cho mất nước nặng hoặc ORS thất bại (QĐ 3312/2015 mục 4.1, mục 5.1; IDSA 2017 khuyến cáo 41). Gia đình mất nửa ngày, tốn kém, bé bị đặt đường truyền không cần thiết."
+   },
+   "loi_mo": "Chào bác sĩ. Cháu nó đi ngoài sáu ngày rồi mà chưa khỏi. Em đưa đi ba chỗ rồi, chỗ nào cũng cho thuốc mà không hết. Giờ bác sĩ xem giúp em với.",
+   "sinh_hieu": {
+    "mach": 104,
+    "ha": "100/64",
+    "nhiet": "37,8",
+    "nhip_tho": 20,
+    "spo2": 98,
+    "canh_bao": [
+     "mach",
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đi ngoài phân lỏng 6 ngày, đau quặn quanh rốn từng cơn. Ngày đầu sốt 38,6 °C và nôn 2 lần. Đã khám ba nơi mà chưa khỏi.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, thời gian bệnh (QĐ 3312 mục 1: tiêu chảy cấp kéo dài không quá 14 ngày)"
+    },
+    {
+     "id": "dac_diem_phan",
+     "noi_dung": "Mỗi ngày 6–8 lần, kể cả ban đêm 2 lần. Phân lỏng vàng, có ít nhầy trong, không thấy máu, không thấy như nước vo gạo, không mót rặn. Hết nôn từ ngày thứ 2.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tính chất phân: loại tả và lỵ (QĐ 4178/2007 mục II.1a, II.2b; QĐ 5642/2015 mục 3.2)"
+    },
+    {
+     "id": "dau_bung",
+     "noi_dung": "Đau quặn quanh rốn trước mỗi lần đi, đi xong đỡ. Không đau cố định ở hố chậu phải, đi xóc hoặc ho không đau thêm. Ăn kém, còn buồn nôn nhẹ, hôm nay sốt 37,8 °C, không rét run.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm đau bụng: loại viêm ruột thừa (WSES 2020 Topic 1)"
+    },
+    {
+     "id": "dich_te",
+     "noi_dung": "Bé ăn trưa ở căng-tin trường bán trú đúng hôm trước khi bệnh. Hai bạn cùng lớp cũng bị tiêu chảy, đã khỏi sau 3–4 ngày. Không đi tỉnh khác, không ăn hải sản sống, mắm tôm, không uống nước giếng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dịch tễ: nguồn thức ăn chung, loại tả (QĐ 4178/2007 mục II.1c; IDSA 2017 khuyến cáo 11, 16)"
+    },
+    {
+     "id": "mat_nuoc",
+     "noi_dung": "Uống nước ít, ăn vài thìa cháo. Hôm qua đi tiểu 2 lần, nước tiểu sẫm. Khát, môi khô. Không li bì, không chóng mặt khi đứng. Cân trong sổ khám tim mạch 12 ngày trước là 40,0 kg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mất nước (QĐ 3312 mục 3.1b: sụt cân 5–10% là mất nước vừa/nhẹ)"
+    },
+    {
+     "id": "ba_noi_kham",
+     "noi_dung": "Ngày thứ 2 ở phòng khám tư gần nhà: loperamid (Imodium) 2 viên rồi 1 viên sau mỗi lần đi, Smecta, men vi sinh. Ngày thứ 4 ở bệnh viện huyện: xét nghiệm máu và soi phân, ciprofloxacin 500 mg × 2 lần/ngày × 5 ngày kèm oresol, đến sáng nay bé đã uống 5 liều. Ngày thứ 5 ở thầy thuốc nam: berberin và lá ổi sắc. Cả ba nơi chỉ hỏi bé có dị ứng thuốc không; không nơi nào hỏi bé đang uống thuốc gì hằng ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đã dùng ở 3 nơi (ciprofloxacin, loperamid, thuốc tự dùng)"
+    },
+    {
+     "id": "ket_qua_cu",
+     "noi_dung": "Kết quả bệnh viện huyện ngày thứ 4: bạch cầu 9,8 G/L, bạch cầu trung tính 68%, Hb 128 g/L, tiểu cầu 268 G/L; soi phân bạch cầu 3–5/vi trường, hồng cầu 0, không ký sinh trùng; không cấy phân.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ ôm túi giấy tờ nhưng chỉ đưa khi bác sĩ hỏi đã làm xét nghiệm gì chưa, hoặc xin xem kết quả cũ.",
+     "k": 1,
+     "y": "Kết quả cũ: không lặp lại xét nghiệm vô ích"
+    },
+    {
+     "id": "thuoc_tim",
+     "noi_dung": "Hai năm trước bé bị thấp tim nặng, được thay van hai lá cơ học. Từ đó uống thuốc loãng máu hằng ngày, kiểm INR định kỳ ở bệnh viện tim tỉnh. 12 ngày trước bác sĩ tim đổi từ acenocoumarol sang warfarin 3 mg uống tối vì thuốc cũ hết, dặn kiểm INR sau 1 tuần: INR 7 ngày trước là 2,8; trong sổ bác sĩ tim ghi tay mục tiêu INR 2,5–3,5. Mẹ nghĩ 'thuốc tim mới nóng nên bé mới bị tiêu chảy'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'bé có uống thuốc gì không' mẹ chỉ nói 'thuốc tim'. Chỉ kể đầy đủ (thay van, warfarin, mới đổi thuốc, sổ INR) khi bác sĩ hỏi bệnh nền, tiền sử tim, thuốc loãng máu hoặc thuốc dùng hằng ngày.",
+     "k": 1,
+     "y": "Van cơ học + warfarin mới đổi (bệnh nền, thuốc, yếu tố khởi phát)"
+    },
+    {
+     "id": "chay_mau_am",
+     "noi_dung": "Chưa thấy chảy máu chân răng, chảy máu cam, bầm tím, tiểu máu hay phân đen. Kinh nguyệt có từ năm 12 tuổi, lần gần nhất cách 3 tuần, lượng bình thường. Không dùng aspirin hay thuốc giảm đau khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc chảy máu ở người dùng thuốc kháng vitamin K"
+    },
+    {
+     "id": "lo_sinh_san",
+     "noi_dung": "Mẹ lo nhất: 'con gái uống thuốc loãng máu từ nhỏ, giờ lại uống kháng sinh liên tục, lớn lên có sinh con được không?'. Mẹ nghe người quen nói kháng sinh và thuốc loãng máu làm hại buồng trứng nên không dám hỏi bác sĩ tim.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi mẹ lo nhất điều gì, còn điều gì muốn hỏi hoặc băn khoăn gì thêm, hoặc khi mời Châu ra ngoài.",
+     "k": 1,
+     "y": "Động cơ thật: lo khả năng sinh sản của con"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, mệt, tiếp xúc tốt. Cân nặng 38,0 kg (40,0 kg trong sổ 12 ngày trước: sụt khoảng 5%). Môi khô, mắt hơi trũng, uống nước mời khá háo hức. Nếp véo da bụng trở lại chậm nhẹ (1–2 giây). Chi ấm, đổ đầy mao mạch dưới 2 giây. Niêm mạc hồng, không vàng da.",
+     "k": 1,
+     "hien": "Tỉnh, mệt, môi khô. Cân nặng 38,0 kg."
+    },
+    "bung": {
+     "a": "Bụng không chướng, mềm. Nhu động ruột tăng. Ấn quanh rốn khó chịu, không đau khu trú. Điểm McBurney không đau, nghiệm pháp Rovsing âm, không đề kháng, không phản ứng dội. Ho và nhảy trên một chân không đau hố chậu phải. Gan lách không to, không khối.",
+     "k": 1,
+     "hien": "Bụng không chướng, mềm."
+    },
+    "tim": {
+     "a": "Tim đều 104 l/p. Tiếng van cơ học đóng–mở nghe rõ (click), không âm thổi mới, không tiếng ngựa phi, gan không to.",
+     "k": 1,
+     "hien": "Tim đều, tần số 104 l/p."
+    },
+    "phoi": {
+     "a": "Nhịp thở 20 l/p, đều, không rút lõm. Rì rào phế nang rõ hai bên, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 20 l/p. Không rút lõm lồng ngực."
+    },
+    "da": {
+     "a": "Da ấm, hồng. Không bầm tím, không chấm xuất huyết, không ban. Lòng bàn tay, bàn chân, dưới móng không có tổn thương.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "inr": {
+     "v": "e",
+     "r": "INR 3,3 (mục tiêu ghi tay trong sổ 2,5–3,5; 7 ngày trước 2,8).",
+     "n": "Bắt buộc: bé có van cơ học dùng warfarin vừa uống 5 liều ciprofloxacin; ciprofloxacin–warfarin tăng nguy cơ xuất huyết, cần theo dõi chặt INR để chỉnh liều (QĐ 4815/2020, Phụ lục 3 mục 2, tr. 57). Mục tiêu INR cho trẻ van cơ học: không có trong tài liệu đã tải (dùng mục tiêu bác sĩ tim ghi trong sổ)."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "BC 9,6 G/L · Neutrophil 68% · Hb 127 g/L · TC 270 G/L",
+     "bang": {
+      "wbc": 9.6,
+      "neu_pct": 68.0,
+      "neu": 6.53,
+      "lym_pct": 24.0,
+      "lym": 2.3,
+      "mono_pct": 6.0,
+      "mono": 0.58,
+      "eos_pct": 1.5,
+      "eos": 0.14,
+      "baso_pct": 0.5,
+      "baso": 0.05,
+      "rbc": 4.4,
+      "hgb": 127,
+      "hct": 0.38,
+      "mcv": 86.0,
+      "mch": 28.9,
+      "mchc": 334,
+      "rdw": 13.0,
+      "plt": 270
+     },
+     "n": "Chấp nhận, không bắt buộc vì đã có kết quả 2 ngày trước. Đa số tiêu chảy cấp không cần xét nghiệm thường quy (QĐ 3312 mục 3.2); làm lại để có Hb nền ở trẻ dùng kháng đông là lựa chọn của ca. Ở trẻ nghi viêm ruột thừa, xét nghiệm sinh học không tăng giúp xếp lại vào nhóm nguy cơ thấp (WSES 2020 Topic 1, câu hỏi 1.4)."
+    },
+    "crp": {
+     "v": "a",
+     "r": "CRP 8 mg/L",
+     "bang": {
+      "crp": 8
+     },
+     "n": "Chấp nhận, không bắt buộc (QĐ 3312 mục 3.2: CRP khi nghi nhiễm khuẩn kèm theo; ESPGHAN/ESPID 2014 mục 7.2: không khuyến cáo CRP thường quy để tìm vi khuẩn)."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 138 · K 3,6 · Cl 101 mmol/L",
+     "bang": {
+      "na": 138,
+      "k": 3.6,
+      "cl": 101
+     },
+     "n": "Chấp nhận, không bắt buộc: QĐ 3312 mục 3.2 chỉ định điện giải khi điều trị tại bệnh viện và có mất nước; ca mất nước vừa/nhẹ uống được không cần."
+    },
+    "soi_phan": {
+     "v": "a",
+     "r": "Phân vàng lỏng, ít nhầy. Bạch cầu 3–5/vi trường, hồng cầu 0, không thấy ký sinh trùng.",
+     "n": "Chấp nhận, không bắt buộc: có kết quả cũ cùng nội dung; QĐ 5642/2015 mục 3.3 nêu soi phân; IDSA 2017 khuyến cáo 20 không dùng bạch cầu phân để xác định nguyên nhân."
+    },
+    "cay_phan": {
+     "v": "u",
+     "r": "Đã lấy phân gửi phòng xét nghiệm cấy (Salmonella, Shigella, Campylobacter, Vibrio cholerae). Hẹn trả kết quả sau 48–72 giờ, mẹ giữ phiếu mang theo khi tái khám.",
+     "n": "Nên làm: sốt kèm đau quặn bụng, nhiều bạn cùng lớp mắc (IDSA 2017 khuyến cáo 8, 11, 16; ESPGHAN/ESPID 2014 mục 7.1: lấy phân khi có ổ dịch ở trường học); QĐ 3312 mục 3.2 chỉ định cấy phân cho tiêu chảy kéo dài nặng. Bé đã uống ciprofloxacin nên kết quả âm tính không loại trừ nhiễm khuẩn (nhận xét lâm sàng của ca). Kết quả không quyết định xử trí hôm nay."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Ruột thừa không quan sát rõ, không dấu gián tiếp (không dịch tự do hố chậu phải, không tăng echo mỡ mạc treo, đầu dò ấn không đau khu trú). Quai ruột nhu động tăng, chứa dịch. Gan, tụy, lách bình thường.",
+     "n": "Chấp nhận, không bắt buộc: Alvarado/PAS thấp (< 5) và khám bụng lặp đủ để loại viêm ruột thừa (WSES 2020 Topic 1, Statement 1.5); khi không có CT, siêu âm là hình ảnh phù hợp trẻ em nếu còn nghi."
+    },
+    "ct_bung": {
+     "n": "Không cần: nguy cơ viêm ruột thừa thấp, bụng mềm không khu trú; phòng khám không có CT và siêu âm đã đủ (WSES 2020 Topic 1)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tiêu chảy cấp nhiễm trùng (viêm dạ dày ruột cấp) ngày thứ 6, mất nước vừa/nhẹ khoảng 5%, ở bé mang van hai lá cơ học đang dùng warfarin, đã uống ciprofloxacin (tương tác với warfarin) và loperamid",
+     "ok": 1,
+     "n": "Phân lỏng nhầy không máu, đau quặn quanh rốn, sốt thấp, 2 bạn cùng lớp bị, bạch cầu bình thường; khởi phát cấp, không quá 14 ngày (QĐ 3312 mục 1); sụt 5% cân (mục 3.1b)."
+    },
+    {
+     "t": "Tả",
+     "n": "Không phải: phân không như nước vo gạo, chỉ 6–8 lần/ngày, có sốt và đau quặn (QĐ 4178/2007 mục II.1a; QĐ 5642/2015 mục 3.2); không đến vùng dịch."
+    },
+    {
+     "t": "Lỵ trực trùng (Shigella)",
+     "n": "Không phải: không nhầy máu mủ, không mót rặn, sốt không cao, 6–8 lần/ngày, bạch cầu và soi phân bình thường (QĐ 5642/2015, Bệnh lỵ trực khuẩn mục 3.1c, 3.3; QĐ 4178/2007 mục II.2b)."
+    },
+    {
+     "t": "Viêm ruột thừa",
+     "n": "Không phải: đau quặn quanh rốn không khu trú, McBurney và Rovsing âm, ho/nhảy không đau, bạch cầu bình thường; Alvarado/PAS < 5 loại trừ (độ nhạy 99%: WSES 2020 Topic 1, Statement 1.5); cần khám bụng lặp."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết hoặc viêm nội tâm mạc trên van cơ học",
+     "n": "Chưa nghĩ: sốt thấp rồi giảm, không nhiễm độc, không dấu ngoại biên, không âm thổi mới (IDSA 2017 khuyến cáo 9). Sốt kéo dài hoặc có âm thổi mới thì nghĩ lại."
+    },
+    {
+     "t": "Tiêu chảy do thuốc (đổi thuốc tim, kháng sinh)",
+     "n": "Ít nghĩ: tiêu chảy bắt đầu trước khi dùng ciprofloxacin; 2 bạn cùng lớp cũng bị, bé sốt và đau quặn. Tiêu chảy do thuốc là một nguyên nhân (QĐ 3312 mục 2), nhưng nguồn đã tải không nêu tiêu chảy do đổi acenocoumarol sang warfarin."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Bù nước đường uống bằng ORS áp lực thẩm thấu thấp theo Phác đồ B tại phòng khám: 75 ml × 38 kg ≈ 2.850 ml trong 4 giờ, uống từng ngụm; nôn thì ngừng 10 phút rồi uống chậm hơn; sau 4 giờ đánh giá lại",
+     "v": "c",
+     "n": "QĐ 3312/2015 mục 4.1 Phác đồ B (tr. 321): 75 ml/kg trong 4 giờ, mất nước 5–10% là vừa/nhẹ (mục 3.1b); ORS giảm thẩm thấu là đầu tay (ESPGHAN/ESPID 2014 mục 9.1.1; IDSA 2017 khuyến cáo 42). Bảng dấu hiệu mất nước QĐ 3312 viết cho trẻ 2 tháng–5 tuổi, áp dụng tham khảo cho trẻ lớn."
+    },
+    {
+     "t": "Theo dõi tại phòng khám trong 4 giờ bù nước rồi quyết định: hết mất nước thì chuyển Phác đồ A và cho về, còn mất nước thì tiếp tục Phác đồ B hoặc chuyển bệnh viện",
+     "v": "c",
+     "n": "QĐ 3312 mục 4.1 Phác đồ B (đánh giá lại sau 4 giờ) và mục 5.1 (tr. 323–324): bệnh tim mạch kèm theo cần theo dõi tại cơ sở y tế; ESPGHAN/ESPID 2014 mục 6.1: bệnh nền nặng cần khám đánh giá. Nhập viện nội trú ngay chấm a vì bé uống được và mất nước vừa/nhẹ."
+    },
+    {
+     "t": "Hỏi kỹ thuốc đang dùng và bệnh nền khi ca đã khám 3 nơi; hỏi riêng thuốc tim, thuốc loãng máu và việc mới đổi thuốc",
+     "v": "c",
+     "n": "Cả 3 nơi trước không hỏi thuốc hằng ngày; cần hỏi để nhận ra tương tác ciprofloxacin–warfarin (QĐ 4815/2020 Phụ lục 3 mục 2)."
+    },
+    {
+     "t": "Ngưng ciprofloxacin, không kê thêm kháng sinh khác (phân không máu, không nhiễm khuẩn huyết, đã uống 5 liều); hoặc nếu bác sĩ vẫn cân nhắc kháng sinh vì có sốt thì phải kèm theo dõi INR sát",
+     "v": "c",
+     "n": "Không kháng sinh: QĐ 3312 mục 4.2 (tr. 322); IDSA 2017 khuyến cáo 36; ESPGHAN/ESPID 2014 mục 9.4. Cân nhắc kháng sinh khi có sốt: QĐ 5642/2015 mục 4.2.1 (liều trẻ 13 tuổi: không có trong tài liệu đã tải). Hai cách đều chấp nhận (sổ mâu thuẫn, TH-0715); riêng ca này ciprofloxacin còn tương tác với warfarin (QĐ 4815/2020 Phụ lục 3 mục 2)."
+    },
+    {
+     "t": "Ngưng loperamid, berberin và lá ổi tự dùng",
+     "v": "c",
+     "n": "Loperamid không cho trẻ < 18 tuổi, tránh khi tiêu chảy có sốt (IDSA 2017 khuyến cáo 47; QĐ 3312 mục 4.5; ESPGHAN/ESPID 2014 mục 9.3.2). Berberin, lá ổi: không có chỉ định trong tài liệu đã tải (sổ mâu thuẫn, NH-0466)."
+    },
+    {
+     "t": "Làm INR hôm nay, hẹn kiểm INR lại sau 2–3 ngày và báo bác sĩ tim mạch đang theo dõi về đợt ciprofloxacin, tiêu chảy, ăn uống kém",
+     "v": "c",
+     "n": "Ciprofloxacin–warfarin: theo dõi chặt INR (QĐ 4815/2020 Phụ lục 3 mục 2). Mốc 2–3 ngày là lựa chọn của ca; đích INR và lịch kiểm INR ở trẻ van cơ học: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tiếp tục warfarin 3 mg mỗi tối như cũ, không tự ngưng, không tự tăng hay giảm liều khi INR 3,3 còn trong mục tiêu của sổ",
+     "v": "c",
+     "n": "Van hai lá cơ học: hết sức cân nhắc khi ngừng kháng đông vì có thể tắc van, nếu ngừng không quá 14 ngày, không dùng NOAC (QĐ 3908/2023 tr. 65). INR 3,3 nằm trong mục tiêu ghi tay (2,5–3,5)."
+    },
+    {
+     "t": "Cho ăn lại sớm khẩu phần thường ngày sau bù nước, chia nhiều bữa nhỏ",
+     "v": "c",
+     "n": "Ăn sớm 4–6 giờ sau bù nước (QĐ 3312 mục 4.4, tr. 323); ESPGHAN/ESPID 2014 mục 9.2.1; IDSA 2017 khuyến cáo 45."
+    },
+    {
+     "t": "Dặn dấu hiệu phải quay lại ngay: ăn uống kém, sốt cao, tiêu chảy tăng, nôn nhiều hoặc nôn tất cả, phân nhầy máu, khát nhiều, mệt lả; và dấu hiệu chảy máu (chảy máu chân răng hay cam, bầm tím, phân đen, tiểu máu)",
+     "v": "c",
+     "n": "QĐ 3312 mục 5.1–5.2 (tr. 323–324). Dấu chảy máu cho trẻ dùng warfarin ở nhà: không có trong tài liệu đã tải (lập luận của ca)."
+    },
+    {
+     "t": "Hẹn tái khám sau 2–3 ngày kèm sổ INR và kết quả cấy phân; hoặc mốc 1–2 ngày (QĐ 4068), hoặc 5 ngày (WHO 2013)",
+     "v": "c",
+     "n": "Mốc 1–2 ngày: QĐ 4068 ô [8]; mốc 5 ngày: WHO 2013 mục 5.2.3, tr. 137 (sổ mâu thuẫn, mục lịch tái khám; NH-0400). Ca chọn 2–3 ngày vì phải kiểm INR lại."
+    },
+    {
+     "t": "Ghi nhận và trả lời thật lo lắng về khả năng sinh sản: không hứa chắc, không dọa; hẹn trao đổi với bác sĩ tim mạch (và sản khoa khi đến tuổi) về thuốc loãng máu và thai kỳ",
+     "v": "c",
+     "n": "Tài liệu đã tải không nói ciprofloxacin hay warfarin làm giảm khả năng sinh sản; chỉ nêu warfarin qua hàng rào rau thai (QĐ 3610/2015 mục 1, tr. 74). Nguồn riêng về sinh sản ở trẻ dùng warfarin: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kẽm 20 mg/ngày × 10–14 ngày",
+     "v": "a",
+     "n": "Không bắt buộc: QĐ 3312 mục 4.3 (tr. 323) trẻ ≥ 6 tháng 20 mg/ngày, không nêu tuổi trên; WHO 2024 chỉ cho trẻ ≤ 10 tuổi (sổ mâu thuẫn, kẽm trên 10 tuổi)."
+    },
+    {
+     "t": "Men vi sinh (S. boulardii 200–250 mg/ngày × 5–6 ngày)",
+     "v": "a",
+     "n": "Chấp nhận, không bắt buộc: QĐ 3312 mục 4.5; ESPGHAN 2023 cho chủng chọn lọc; WHO 2024 khuyến cáo 4a không dùng ở phân nước (sổ mâu thuẫn, probiotic)."
+    },
+    {
+     "t": "Nhập viện nội trú theo dõi ngay",
+     "v": "a",
+     "n": "Chấp nhận: QĐ 3312 mục 5.1 nêu bệnh tim mạch kèm theo; nhưng bé uống được, mất nước vừa/nhẹ nên theo dõi tại phòng khám là đủ (ESPGHAN/ESPID 2014 mục 6.1, 8.1)."
+    },
+    {
+     "t": "Cho loperamid hoặc thuốc cầm tiêu khác để bé đỡ đi ngoài trước kỳ thi",
+     "v": "w",
+     "n": "IDSA 2017 khuyến cáo 47 (không cho trẻ < 18 tuổi; tránh khi có sốt); QĐ 3312 mục 4.5; ESPGHAN/ESPID 2014 mục 9.3.2."
+    },
+    {
+     "t": "Ngưng warfarin vài ngày vì sợ tiêu chảy làm chảy máu",
+     "v": "w",
+     "n": "Van hai lá cơ học: ngừng kháng đông có thể gây tắc van (QĐ 3908/2023, tr. 65). INR 3,3 đang trong mục tiêu."
+    },
+    {
+     "t": "Kê thêm một kháng sinh mạnh hơn (cefixim, ceftriaxon) vì ba nơi chưa khỏi",
+     "v": "w",
+     "n": "Phân nước không máu không có chỉ định kháng sinh (QĐ 3312 mục 4.2; IDSA 2017 khuyến cáo 36; WHO 2024 khuyến cáo 1a); ciprofloxacin còn tương tác warfarin (QĐ 4815/2020 Phụ lục 3 mục 2)."
+    },
+    {
+     "t": "Truyền tĩnh mạch ngay (Phác đồ C) cho nhanh",
+     "v": "w",
+     "n": "Phác đồ C dành cho mất nước nặng (QĐ 3312 mục 4.1; IDSA 2017 khuyến cáo 41); bé uống được, mất nước vừa/nhẹ."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tiêu chảy cấp nhiễm trùng (nhiều khả năng viêm dạ dày ruột, có ổ dịch ở trường), ngày thứ 6",
+     "Mất nước vừa/nhẹ khoảng 5% (38,0 kg so với 40,0 kg), còn uống được",
+     "Đã loại trừ tả, lỵ trực trùng, viêm ruột thừa (khám bụng, bạch cầu, điểm lâm sàng thấp)",
+     "Bệnh nền nguy cơ: van hai lá cơ học sau thấp tim, dùng warfarin mới đổi thuốc; INR 3,3 trong mục tiêu của sổ",
+     "Thuốc đã dùng không phù hợp: loperamid, ciprofloxacin (tương tác warfarin), thuốc tự dùng",
+     "Nỗi lo thật của mẹ: khả năng sinh sản của con"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hợp lý: hỏi phân, sốt, đau bụng, dịch tễ, mất nước, thuốc đã dùng → hỏi bệnh nền và thuốc hằng ngày (then chốt) → khám, cân nặng, bụng, tim → INR, cấy phân → chẩn đoán → xử trí.",
+     "Vì sao nhiễm trùng: tiêu chảy cấp dưới 14 ngày (QĐ 3312 mục 1), phân lỏng nhầy không máu, đau quặn quanh rốn, sốt thấp, hai bạn cùng lớp bị sau bữa ăn chung; bạch cầu bình thường. Ổ dịch ở trường cần lấy phân (ESPGHAN/ESPID 2014 mục 7.1; IDSA 2017 khuyến cáo 16).",
+     "Loại tả: không nước vo gạo, có sốt, đau bụng (QĐ 4178/2007 mục II.1a; QĐ 5642/2015 mục 3.2). Loại lỵ: không nhầy máu, không mót rặn (QĐ 5642/2015 mục 3.1–3.3).",
+     "Loại viêm ruột thừa khi không có CT: đau quanh rốn không khu trú, McBurney và Rovsing âm, bạch cầu bình thường, Alvarado < 5 đủ nhạy để loại (WSES 2020 Topic 1, Statement 1.5). Bảng điểm chi tiết không có trong tài liệu đã tải.",
+     "Mất nước: sụt 2 kg trên 40 kg là 5%, môi khô, mắt hơi trũng, nếp véo chậm nhẹ, tiểu ít: vừa/nhẹ (QĐ 3312 mục 3.1b), Phác đồ B. Bảng dấu hiệu QĐ 3312 dành cho trẻ nhỏ nên chỉ tham khảo.",
+     "Điểm dễ sót: ba nơi không hỏi thuốc hằng ngày. Bé dùng warfarin mới đổi thuốc, vừa uống 5 liều ciprofloxacin: tăng nguy cơ xuất huyết nên phải xem INR (QĐ 4815/2020 Phụ lục 3 mục 2). INR 3,3 trong mục tiêu ghi tay; mục tiêu cho trẻ: không có trong tài liệu đã tải."
+    ],
+    "phan_tich_xu_tri": [
+     "Theo dõi tại phòng khám: ORS Phác đồ B 4 giờ rồi đánh giá lại, vì có bệnh tim kèm theo (QĐ 3312 mục 5.1). Hết mất nước thì về với Phác đồ A (QĐ 3312 mục 4.1).",
+     "Ngưng ciprofloxacin (không chỉ định, tương tác warfarin), loperamid (không cho dưới 18 tuổi), thuốc tự dùng. Hai cách về kháng sinh khi có sốt (QĐ 3312/IDSA/ESPGHAN không dùng; QĐ 5642 cân nhắc) đều chấp nhận.",
+     "Giữ warfarin liều cũ, kiểm INR sau 2–3 ngày, báo bác sĩ tim; không tự ngưng vì nguy cơ tắc van (QĐ 3908/2023 tr. 65).",
+     "Hẹn tái khám sớm vì tiêu chảy chưa dứt và INR đang tăng; dặn dấu quay lại ngay (QĐ 3312 mục 5.2) và dấu chảy máu.",
+     "Nỗi lo sinh sản: trung thực, không có nguồn nói thuốc hại buồng trứng, không hứa chắc; hẹn bác sĩ tim mạch."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oresol (ORS áp lực thẩm thấu thấp)",
+      "ham_luong": "1 gói pha đúng thể tích ghi trên gói",
+      "lieu": "Phác đồ B: 75 ml × 38 kg ≈ 2.850 ml trong 4 giờ tại phòng khám; sau đó Phác đồ A: uống đến hết khát, chuẩn bị 2.000 ml/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Từng ngụm; nôn thì ngừng 10 phút rồi uống chậm hơn",
+      "so_ngay": "Đến khi hết tiêu chảy",
+      "ghi_chu": "QĐ 3312/2015 mục 4.1 (Phác đồ A, B, tr. 320–321); ESPGHAN/ESPID 2014 mục 9.1.1."
+     },
+     {
+      "thuoc": "Warfarin (đang dùng)",
+      "ham_luong": "3 mg",
+      "lieu": "1 viên mỗi tối như cũ",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối, cùng giờ mỗi ngày",
+      "so_ngay": "Dùng tiếp, chỉnh theo INR do bác sĩ tim mạch",
+      "ghi_chu": "Giữ nguyên liều đang dùng; không ngừng vì nguy cơ tắc van cơ học (QĐ 3908/2023 tr. 65). Liều chỉnh theo INR: không có trong tài liệu đã tải cho trẻ."
+     },
+     {
+      "thuoc": "Ciprofloxacin 500 mg (đã kê ở nơi trước)",
+      "ham_luong": "500 mg",
+      "lieu": "Ngưng, không uống tiếp",
+      "duong": "Uống",
+      "thoi_diem": "Không",
+      "so_ngay": "Đã uống 5 liều",
+      "ghi_chu": "Không có chỉ định kháng sinh (QĐ 3312 mục 4.2; IDSA 2017 khuyến cáo 36); tương tác warfarin (QĐ 4815/2020 Phụ lục 3 mục 2)."
+     },
+     {
+      "thuoc": "Loperamid, berberin, lá ổi (tự dùng ở nơi trước)",
+      "ham_luong": "—",
+      "lieu": "Ngưng",
+      "duong": "Uống",
+      "thoi_diem": "Không",
+      "so_ngay": "Không dùng",
+      "ghi_chu": "Loperamid: IDSA 2017 khuyến cáo 47; QĐ 3312 mục 4.5. Berberin, lá ổi: không có chỉ định trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Kẽm (tùy chọn)",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn",
+      "so_ngay": "10–14 ngày",
+      "ghi_chu": "QĐ 3312 mục 4.3; không bắt buộc ở trẻ trên 10 tuổi (WHO 2024 khuyến cáo 3a chỉ ≤ 10 tuổi)."
+     }
+    ],
+    "dan_do": [
+     "Uống ORS từng ngụm đều đặn, cứ mỗi lần đi ngoài uống thêm; ăn lại cơm cháo thường ngày, chia nhiều bữa nhỏ (QĐ 3312 mục 4.1, 4.4).",
+     "Không tự mua thuốc cầm tiêu hay kháng sinh; trước khi uống bất cứ thuốc nào, nói với bác sĩ và nhà thuốc là bé đang uống warfarin.",
+     "Vẫn uống warfarin mỗi tối như cũ, không tự ngưng vì nguy cơ tắc van cơ học (QĐ 3908/2023 tr. 65); mang sổ INR theo mỗi lần khám; tái khám sau 2–3 ngày để kiểm INR lại và đánh giá tiêu chảy.",
+     "Đưa đến ngay nếu ăn uống kém, sốt cao, tiêu chảy tăng, nôn nhiều, phân nhầy máu, khát nhiều, mệt lả (QĐ 3312 mục 5.2); hoặc chảy máu chân răng, cam, bầm tím mới, phân đen, tiểu đỏ.",
+     "Rửa tay xà phòng sau đi vệ sinh và trước khi ăn (QĐ 3312 mục 6; IDSA 2017 khuyến cáo 52). Thời gian nghỉ học: không có trong tài liệu đã tải; theo y tế địa phương (IDSA 2017 khuyến cáo 26).",
+     "Chuyện lo về sinh con: hẹn trao đổi riêng với bác sĩ tim mạch của bé; tài liệu không cho biết thuốc làm giảm khả năng sinh sản."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 3 ngày",
+   "tiep_don": "Tái khám sau 3 ngày theo hẹn, mẹ đưa đến, mang sổ INR. Bé đã bỏ ciprofloxacin và các thuốc tự dùng, uống ORS và warfarin theo dặn. Đi ngoài còn 3–4 lần/ngày, phân sệt, hết sốt; từ hôm kia chảy máu chân răng khi đánh răng và nổi nhiều chấm tím ở đùi. Sinh hiệu: nhiệt 36,9 °C, mạch 92 l/p, huyết áp 104/66 mmHg, nhịp thở 18 l/p, SpO₂ 99%. Cân nặng 38,6 kg.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Cho Châu về nhà, chỉ nghỉ một liều warfarin rồi hẹn lại: bé có van cơ học, INR cao kèm chảy máu còn tiếp diễn, tiêu chảy chưa hết nên INR còn dao động. Ở nhà không ai quyết định được vitamin K, ngừng thêm hay kháng đông tiêm (QĐ 3908/2023 Bảng 1, tr. 56 và tr. 65). Nếu chảy máu tăng trong đêm, gia đình phải tự đi cấp cứu; ngừng thuốc kéo dài không ai theo dõi thì có nguy cơ tắc van.",
+    "theo_doi": "Giữ Châu theo dõi tại phòng khám cả ngày: nơi này không có bác sĩ tim mạch nhi hay huyết học để quyết định vitamin K, ngừng hay chuyển kháng đông tiêm (QĐ 3908/2023 Bảng 1, tr. 56). Việc chuyển lên bị chậm, gia đình phải đi muộn vào chiều tối, liều warfarin tối nay vẫn chưa ai quyết định.",
+    "cap_cuu": "Gọi 115 chuyển ngay là quá tay: bé tỉnh, mạch 92 l/p, huyết áp 104/66, Hb 125 g/L, chảy máu nhẹ–trung bình, chưa ở vị trí trọng yếu nên chưa phải xuất huyết nặng (QĐ 3908/2023 Bước 1, tr. 55). Cần chuyển cùng ngày nhưng đi xe nhà kèm giấy chuyển và điện thoại báo trước; xe cấp cứu thêm chi phí mà không thêm lợi ích."
+   },
+   "loi_mo": "Bác sĩ ơi, cháu hết đau bụng, đi ngoài đỡ hơn rồi. Nhưng hai hôm nay chảy máu chân răng, đùi lại nổi mấy chấm tím tím. Em sợ lắm.",
+   "sinh_hieu": {
+    "mach": 92,
+    "ha": "104/66",
+    "nhiet": "36,9",
+    "nhip_tho": 18,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Chảy máu chân răng 2 ngày và nổi chấm, mảng tím ở đùi. Tiêu chảy còn 3–4 lần/ngày.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám lượt 2: triệu chứng mới"
+    },
+    {
+     "id": "tieu_chay",
+     "noi_dung": "Phân sệt vàng, 3–4 lần/ngày, hết đau quặn, không nhầy máu, hết sốt từ đêm sau lần khám trước. Uống ORS khoảng 1,5 lít mỗi ngày, ăn được nửa bát cháo mỗi bữa; mẹ cho ăn cháo trắng, kiêng rau xanh vì sợ đi ngoài.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến tiêu chảy, ăn uống"
+    },
+    {
+     "id": "chay_mau",
+     "noi_dung": "Chảy máu chân răng mỗi khi đánh răng, cầm sau vài phút; hôm qua chảy máu cam một bên một lần ngắn. Đùi và cẳng chân nổi chấm đỏ tím rồi vài mảng tím nhỏ, không đau, không va chạm trước đó. Tiểu bình thường, phân vàng không đen, không nôn máu, không đau đầu, không yếu liệt. Kinh nguyệt chưa đến.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mô tả chảy máu, loại xuất huyết nặng và nội sọ"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Mẹ làm đúng dặn: ngưng ciprofloxacin, loperamid, berberin và lá ổi từ hôm khám trước. Warfarin 3 mg mỗi tối không quên, không uống thêm; không dùng aspirin hay thuốc giảm đau, không thuốc mới.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ, thuốc khác"
+    },
+    {
+     "id": "so_inr",
+     "noi_dung": "Sổ INR: 7 ngày trước lượt 1 là 2,8; lượt khám trước 3,3 (ghi tay). Mục tiêu bác sĩ tim ghi 2,5–3,5. Chưa kiểm lần nào từ lượt trước.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ chỉ đưa sổ khi bác sĩ hỏi về sổ INR hoặc kết quả INR trước đó.",
+     "k": 1,
+     "y": "Diễn tiến INR"
+    },
+    {
+     "id": "noi_chuyen",
+     "noi_dung": "Bệnh viện nhi tỉnh cách 35 km, có khoa tim mạch nhi và huyết học. Chồng chị nghỉ làm chở đi được ngay trong ngày, đi xe nhà khoảng 45 phút.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Điều kiện chuyển tuyến"
+    },
+    {
+     "id": "lo_con",
+     "noi_dung": "Mẹ vẫn canh cánh chuyện con có sinh con được không; hôm nay thấy chảy máu càng sợ thuốc hại thêm. Lần trước bác sĩ đã hẹn bác sĩ tim sẽ trao đổi riêng.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nỗi lo sinh sản (nhắc lại)"
+    }
+   ],
+   "kham": {
+    "da": {
+     "a": "Mặt ngoài đùi phải: vùng khoảng 10 × 12 cm có nhiều chấm xuất huyết li ti đỏ tím, rải rác vài mảng tím nhỏ 5–8 mm, ấn không mất màu, không nổi gờ, không đau. Cẳng chân hai bên vài chấm tương tự. Thân mình, mặt, lòng bàn tay, bàn chân, dưới móng không có tổn thương, không có nốt đau ở đầu ngón.",
+     "k": 1,
+     "hien": "Vùng chấm và mảng nhỏ đỏ tím ở mặt ngoài đùi phải, kích thước vài mm, không ấn mất màu.",
+     "media": [
+      {
+       "vi_tri": "Đùi phải",
+       "id": "HA-DA-0527",
+       "chu": "Vùng nhiều chấm và vài mảng xuất huyết nhỏ đỏ tím ở mặt trước–ngoài đùi, nền da sáng."
+      }
+     ]
+    },
+    "hong_tai_mui": {
+     "a": "Nướu răng hàm dưới rỉ máu khi chạm, vài cục máu nhỏ ở kẽ răng. Niêm mạc miệng không có bọng máu. Vết máu khô ở lỗ mũi phải, không chảy tiếp. Họng không đỏ.",
+     "k": 1,
+     "hien": "Nướu rỉ máu khi chạm nhẹ; vết máu khô ở lỗ mũi phải."
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không đau, không khối; nhu động ruột hơi tăng. Gan lách không to. Không bầm vùng hông, không đau lưng.",
+     "k": 1,
+     "hien": "Bụng mềm, không đau."
+    },
+    "tim": {
+     "a": "Tim đều 92 l/p. Tiếng van cơ học đóng–mở rõ như lượt trước, không âm thổi mới, không tiếng ngựa phi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 92 l/p."
+    },
+    "than_kinh": {
+     "a": "Tỉnh, trả lời đúng, đồng tử đều phản xạ tốt, cổ mềm, không yếu liệt, không dấu thần kinh khu trú.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, đỡ mệt. Cân nặng 38,6 kg (38,0 kg lượt trước). Môi ẩm, mắt không trũng, nếp véo da trở lại nhanh. Niêm mạc hồng, không tái, không vàng.",
+     "k": 0,
+     "hien": "Tỉnh, môi ẩm. Cân nặng 38,6 kg."
+    }
+   },
+   "cls": {
+    "inr": {
+     "v": "e",
+     "r": "INR 5,4 (lượt trước 3,3; mục tiêu ghi trong sổ 2,5–3,5).",
+     "n": "Bắt buộc ở trẻ có van cơ học dùng warfarin chảy máu: INR 4,5–8 cùng xuất huyết mức trung bình/nhẹ (QĐ 3908/2023 Bảng 1, tr. 56; QĐ 3610/2015 Bảng 14.1, tr. 77: hàng 5 < INR < 9). Nguyên nhân gợi ý: tương tác ciprofloxacin–warfarin (QĐ 4815/2020 Phụ lục 3 mục 2) cộng ăn uống kém trong tiêu chảy kéo dài; cơ chế ăn kém và tiêu chảy làm tăng INR: không có trong tài liệu đã tải."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "BC 7,4 G/L · Hb 125 g/L · TC 262 G/L",
+     "bang": {
+      "wbc": 7.4,
+      "neu_pct": 58.0,
+      "neu": 4.29,
+      "lym_pct": 32.0,
+      "lym": 2.37,
+      "mono_pct": 7.0,
+      "mono": 0.52,
+      "eos_pct": 2.5,
+      "eos": 0.19,
+      "baso_pct": 0.5,
+      "baso": 0.04,
+      "rbc": 4.35,
+      "hgb": 125,
+      "hct": 0.37,
+      "mcv": 86.0,
+      "mch": 28.7,
+      "mchc": 338,
+      "rdw": 13.1,
+      "plt": 262
+     },
+     "n": "Cần làm: loại giảm tiểu cầu gây chấm xuất huyết (TC 262 G/L) và đánh giá mất máu. Hb 125 g/L (lượt trước 127), giảm không quá 2 g/dL nên chưa phải xuất huyết nặng (QĐ 3908/2023 Bước 1, tr. 55)."
+    },
+    "crp": {
+     "v": "a",
+     "r": "CRP 4 mg/L",
+     "bang": {
+      "crp": 4
+     },
+     "n": "Chấp nhận, không bắt buộc: hết sốt, chỉ để loại nhiễm khuẩn huyết ở bé có van cơ học (IDSA 2017 khuyến cáo 9)."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 139 · K 3,9 · Cl 102 mmol/L",
+     "bang": {
+      "na": 139,
+      "k": 3.9,
+      "cl": 102
+     },
+     "n": "Chấp nhận, không bắt buộc: bé đã hết mất nước, uống tốt (QĐ 3312 mục 3.2)."
+    },
+    "ct_nao": {
+     "n": "Không có CT ở phòng khám và không cần: tỉnh táo, không đau đầu, không dấu thần kinh khu trú (lập luận của ca)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tiêu chảy cấp nhiễm trùng ngày thứ 9 đang hồi phục chậm, đã bù nước đủ; kèm INR tăng quá mức 5,4 với xuất huyết niêm mạc và da mức nhẹ–trung bình ở bé thay van hai lá cơ học dùng warfarin (sau ciprofloxacin, ăn uống kém)",
+     "ok": 1,
+     "n": "Chân răng, cam, chấm và mảng xuất huyết da; INR 5,4; Hb 125 g/L, tiểu cầu 262 G/L, huyết động ổn, không dấu thần kinh; hết sốt, phân hết nhầy, bụng mềm."
+    },
+    {
+     "t": "Giảm tiểu cầu hoặc bệnh máu gây ban xuất huyết",
+     "n": "Không phải: tiểu cầu 262 G/L bình thường, INR cao giải thích chảy máu; bé đang dùng thuốc kháng đông (QĐ 3908/2023 tr. 55–56)."
+    },
+    {
+     "t": "Xuất huyết nặng hoặc xuất huyết nội sọ, tiêu hóa",
+     "n": "Không phải: huyết động ổn, Hb giảm 2 g/L, không đau đầu, không dấu thần kinh, phân không đen; xuất huyết nặng gồm huyết động không ổn, mất > 2 g/dL Hb, vị trí quan trọng (QĐ 3908/2023 Bước 1, tr. 55)."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết hoặc viêm nội tâm mạc trên van cơ học",
+     "n": "Chưa nghĩ: hết sốt, CRP 4 mg/L, không âm thổi mới, không nốt ngoại biên; cấy máu khi có dấu nhiễm khuẩn huyết (IDSA 2017 khuyến cáo 9)."
+    },
+    {
+     "t": "Viêm ruột thừa",
+     "n": "Đã loại ở lượt 1; lượt này bụng mềm, hết đau, không sốt, tiêu chảy đỡ (WSES 2020 Topic 1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển tuyến ngay hôm nay (xe nhà, bố chở) lên bệnh viện nhi tỉnh có tim mạch nhi và huyết học để quyết định nghỉ warfarin, vitamin K, theo dõi INR hằng ngày và khi cần chuyển kháng đông tiêm liều thấp; gọi điện báo trước và gửi giấy chuyển",
+     "v": "c",
+     "n": "INR 4,5–8 kèm xuất huyết trung bình: ngừng thuốc, cầm máu tại chỗ, vitamin K, theo dõi sát, có thể chuyển kháng đông tiêm liều thấp (QĐ 3908/2023 Bảng 1, tr. 56); van cơ học: ngừng không quá 14 ngày, dựa trên INR (tr. 65). Đích INR và liều vitamin K cho trẻ: không có trong tài liệu đã tải nên cần chuyên khoa; chọn chuyển tuyến là quyết định của ca."
+    },
+    {
+     "t": "Nghỉ liều warfarin tối nay cho đến khi INR được kiểm lại và bác sĩ tuyến trên quyết định; không ngừng quá 14 ngày",
+     "v": "c",
+     "n": "QĐ 3908/2023 Bảng 1 (ngừng thuốc) và tr. 65; QĐ 3610/2015 Bảng 14.1, tr. 77: 5 < INR < 9 nghỉ 1–2 liều rồi dùng lại liều thấp hơn. Liều dùng lại cho trẻ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Cầm máu tại chỗ: ép nướu bằng gạc sạch 10 phút, bóp cánh mũi nếu chảy cam; chườm lạnh",
+     "v": "c",
+     "n": "Xuất huyết nhẹ–trung bình: cầm máu tại chỗ (QĐ 3908/2023 Bảng 1, tr. 56). Cách làm cụ thể: lập luận của ca."
+    },
+    {
+     "t": "Giấy chuyển ghi đủ: INR 3,3 → 5,4, Hb, tiểu cầu, giờ uống liều warfarin cuối, đổi acenocoumarol sang warfarin 3 mg, ciprofloxacin 5 liều, loperamid, tiêu chảy 9 ngày, mục tiêu INR trong sổ",
+     "v": "c",
+     "n": "Xác định giờ liều kháng đông cuối và xét nghiệm đông máu trước xử trí (QĐ 3908/2023 Bước 2, tr. 55)."
+    },
+    {
+     "t": "Dặn gia đình gọi 115 hoặc đến cấp cứu gần nhất nếu trên đường đi hoặc ở nhà có đau đầu dữ dội, nôn, li bì, yếu liệt, phân đen, nôn máu, chảy máu không cầm sau 10 phút",
+     "v": "c",
+     "n": "Xuất huyết ở vị trí quan trọng hoặc huyết động không ổn định là xuất huyết nặng (QĐ 3908/2023 Bước 1, tr. 55). Danh sách dấu cho trẻ: lập luận của ca."
+    },
+    {
+     "t": "Tiếp tục ORS Phác đồ A, ăn thường ngày; không kháng sinh, không loperamid; nhắc mẹ cho ăn đủ bữa",
+     "v": "c",
+     "n": "QĐ 3312/2015 mục 4.1, 4.2, 4.4, 4.5; IDSA 2017 khuyến cáo 36, 45, 47. Ảnh hưởng chế độ ăn lên INR: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Nhắc lại lời hứa: bác sĩ tim mạch sẽ trao đổi riêng về sinh sản và thuốc loãng máu; chưa trả lời chắc chắn ở phòng khám",
+     "v": "c",
+     "n": "Không có nguồn trong tài liệu đã tải về sinh sản ở trẻ dùng warfarin (sổ mâu thuẫn, NH-0365: không có trong tài liệu đã tải)."
+    },
+    {
+     "t": "Vitamin K1 uống 1–2,5 mg (QĐ 3610/2015) hoặc 2,5 mg uống/tiêm tĩnh mạch (QĐ 3908/2023) tại phòng khám trước khi chuyển",
+     "v": "a",
+     "n": "QĐ 3610/2015 Bảng 14.1, tr. 77 (5 < INR < 9: uống 1–2,5 mg); QĐ 3908/2023 Bảng 1, tr. 56 (INR 4,5–8: uống hoặc tĩnh mạch 2,5 mg). Chấp nhận, không bắt buộc vì tuyến trên cân nhắc kháng đông tiêm; liều cho trẻ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dùng xe cấp cứu có nhân viên y tế chuyển lên bệnh viện nhi tỉnh",
+     "v": "a",
+     "n": "Chấp nhận: không bắt buộc vì huyết động ổn, không xuất huyết nặng (QĐ 3908/2023 Bước 1, tr. 55)."
+    },
+    {
+     "t": "Cho về, tiếp tục warfarin liều cũ vì sợ tắc van, hẹn kiểm INR vài ngày sau",
+     "v": "w",
+     "n": "INR 5,4 kèm chảy máu: bước đầu là ngừng thuốc (QĐ 3908/2023 Bảng 1; QĐ 3610/2015 Bảng 14.1: 5 < INR < 9 nghỉ 1–2 liều). Sợ tắc van là lý do không ngừng quá 14 ngày, chứ không phải không ngừng (tr. 65)."
+    },
+    {
+     "t": "Ngừng warfarin nhiều ngày và đổi sang thuốc kháng đông thế hệ mới (NOAC) cho đỡ chảy máu",
+     "v": "w",
+     "n": "Không dùng NOAC cho van cơ học; nếu ngừng kháng đông không quá 14 ngày (QĐ 3908/2023 tr. 65)."
+    },
+    {
+     "t": "Truyền huyết tương tươi hoặc phức hợp prothrombin (PCC) tại phòng khám",
+     "v": "w",
+     "n": "PCC, huyết tương dành cho xuất huyết đe dọa tính mạng hoặc nặng (QĐ 3908/2023 Bước 2, tr. 55; QĐ 3610/2015 Bảng 14.1, hàng chảy máu nghiêm trọng); bé chảy máu mức nhẹ–trung bình."
+    },
+    {
+     "t": "Cho tiếp ciprofloxacin hoặc kháng sinh khác vì tiêu chảy chưa dứt",
+     "v": "w",
+     "n": "Không có chỉ định kháng sinh (QĐ 3312/2015 mục 4.2; IDSA 2017 khuyến cáo 36); ciprofloxacin tương tác warfarin (QĐ 4815/2020 Phụ lục 3 mục 2)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tiêu chảy cấp nhiễm trùng ngày thứ 9, đã hết mất nước, hồi phục chậm (còn 3–4 lần/ngày)",
+     "INR tăng quá mức 5,4 (lượt trước 3,3) ở bé thay van hai lá cơ học dùng warfarin",
+     "Xuất huyết niêm mạc và da mức nhẹ–trung bình (chảy máu chân răng, cam, chấm và mảng xuất huyết ở đùi)",
+     "Chưa có xuất huyết nặng: huyết động ổn, Hb 125 g/L, tiểu cầu bình thường, không dấu thần kinh",
+     "Yếu tố góp phần: ciprofloxacin–warfarin, ăn uống kém, mới đổi thuốc kháng đông",
+     "Cần chuyển tuyến tim mạch nhi và huyết học"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hợp lý: hỏi diễn tiến tiêu chảy, chảy máu, tuân thủ thuốc, sổ INR → khám da, miệng mũi, bụng, tim, thần kinh → INR, công thức máu → chẩn đoán → xử trí.",
+     "Chảy máu là triệu chứng mới do INR tăng từ 3,3 lên 5,4, không phải tác dụng phụ thuốc cầm tiêu. Ciprofloxacin–warfarin tăng nguy cơ xuất huyết (QĐ 4815/2020 Phụ lục 3 mục 2); bé ăn kém, còn tiêu chảy. Cơ chế ăn kém làm tăng INR: không có trong tài liệu đã tải.",
+     "Tiểu cầu 262 G/L và INR cao giải thích chảy máu; chưa cần tìm bệnh máu. Không xuất huyết nặng: huyết động ổn, Hb giảm 2 g/L, không vị trí trọng yếu (QĐ 3908/2023 Bước 1, tr. 55).",
+     "Tiêu chảy: hết sốt, phân hết nhầy, bụng mềm, tăng 0,6 kg: hồi phục chậm, vẫn dưới 14 ngày (ESPGHAN/ESPID 2014 mục 9.4; QĐ 3312 mục 1).",
+     "Không cần CT: tỉnh, không dấu thần kinh, bụng mềm; nếu còn nghi xuất huyết trong thì tuyến trên quyết định."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển tuyến cùng ngày đến nơi có tim mạch nhi và huyết học: van cơ học, INR cao kèm chảy máu, cần quyết định nghỉ thuốc, vitamin K, kháng đông tiêm (QĐ 3908/2023 Bảng 1, tr. 56; tr. 65). Đích INR và liều vitamin K cho trẻ: không có trong tài liệu đã tải.",
+     "Nghỉ warfarin tối nay là ngừng ngắn có kiểm soát (QĐ 3908/2023 Bảng 1; QĐ 3610/2015 Bảng 14.1: nghỉ 1–2 liều), không quá 14 ngày, dựa vào INR.",
+     "Cầm máu tại chỗ, giấy chuyển đủ, dặn dấu nặng, đi xe nhà vì huyết động ổn.",
+     "Tiêu chảy: tiếp tục ORS và ăn thường ngày, không kháng sinh, không cầm tiêu (QĐ 3312 mục 4).",
+     "Vitamin K tại phòng khám chấm a: hai nguồn khác liều và đường dùng (1–2,5 mg uống: QĐ 3610/2015; 2,5 mg uống hoặc tĩnh mạch: QĐ 3908/2023) đều chấp nhận."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Warfarin 3 mg (đang dùng)",
+      "ham_luong": "3 mg",
+      "lieu": "Nghỉ liều tối nay; dùng lại liều và thời điểm do bác sĩ tuyến trên quyết định theo INR",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối",
+      "so_ngay": "Nghỉ 1–2 liều, không quá 14 ngày",
+      "ghi_chu": "QĐ 3908/2023 Bảng 1, tr. 56 và tr. 65; QĐ 3610/2015 Bảng 14.1, tr. 77. Liều dùng lại cho trẻ: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Vitamin K1 (tuyến trên quyết định)",
+      "ham_luong": "Theo chế phẩm của bệnh viện",
+      "lieu": "1–2,5 mg uống (QĐ 3610/2015) hoặc 2,5 mg uống/tĩnh mạch (QĐ 3908/2023); liều trẻ em: không có trong tài liệu đã tải",
+      "duong": "Uống hoặc tĩnh mạch",
+      "thoi_diem": "Theo chỉ định của bác sĩ tim mạch nhi hoặc huyết học",
+      "so_ngay": "Theo INR",
+      "ghi_chu": "QĐ 3610/2015 Bảng 14.1, tr. 77; QĐ 3908/2023 Bảng 1, tr. 56. Có thể chuyển kháng đông tiêm liều thấp nếu nguy cơ huyết khối cao (QĐ 3908/2023 Bảng 1)."
+     },
+     {
+      "thuoc": "Oresol (ORS áp lực thẩm thấu thấp)",
+      "ham_luong": "1 gói pha đúng thể tích ghi trên gói",
+      "lieu": "Phác đồ A: uống đến hết khát, chuẩn bị 2.000 ml/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau mỗi lần đi ngoài, từng ngụm",
+      "so_ngay": "Đến khi hết tiêu chảy",
+      "ghi_chu": "QĐ 3312/2015 mục 4.1 (tr. 320–321)."
+     },
+     {
+      "thuoc": "Kháng sinh, loperamid",
+      "ham_luong": "—",
+      "lieu": "Không dùng",
+      "duong": "—",
+      "thoi_diem": "—",
+      "so_ngay": "—",
+      "ghi_chu": "QĐ 3312/2015 mục 4.2, 4.5; IDSA 2017 khuyến cáo 36, 47; ciprofloxacin tương tác warfarin (QĐ 4815/2020 Phụ lục 3 mục 2)."
+     }
+    ],
+    "dan_do": [
+     "Đi ngay hôm nay lên bệnh viện nhi tỉnh, mang sổ INR, vỏ thuốc warfarin, giấy chuyển; chưa uống warfarin tối nay cho đến khi bác sĩ ở đó quyết định.",
+     "Chảy máu chân răng: ép gạc sạch 10 phút. Chảy máu cam: ngồi cúi nhẹ, bóp cánh mũi 10 phút.",
+     "Gọi 115 hoặc vào cấp cứu gần nhất nếu đau đầu dữ dội, nôn, li bì, yếu liệt, phân đen, nôn ra máu hoặc chảy máu không cầm.",
+     "Tiếp tục ORS và ăn uống đủ bữa; không tự mua kháng sinh, thuốc cầm tiêu, thuốc giảm đau; hỏi bác sĩ tim mạch về chế độ ăn khi uống warfarin.",
+     "Chuyện lo về sinh con: hẹn trao đổi riêng với bác sĩ tim mạch; tài liệu không nói thuốc làm giảm khả năng sinh sản."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chiều hôm đó bố chở Châu lên bệnh viện nhi tỉnh. Bác sĩ tim mạch nhi và huyết học kiểm lại INR, cho nghỉ warfarin hai đêm, theo dõi INR mỗi ngày và dùng lại warfarin khi INR về mục tiêu trong sổ; không phải truyền máu. Chân răng ngừng chảy máu sau hai ngày, các chấm bầm mờ dần trong một tuần. Tiêu chảy hết hẳn vào ngày thứ 12, chậm hơn hai bạn cùng lớp (3–4 ngày); hai tuần sau bé ăn uống bình thường, nặng 39,8 kg, kịp đi thi cuối kỳ. Cấy phân không mọc vi khuẩn gây bệnh (đã dùng ciprofloxacin trước đó). Bác sĩ tim mạch hẹn gặp riêng mẹ về thuốc loãng máu và sinh sản, và dặn mỗi lần dùng thuốc mới đều báo bé đang uống warfarin.",
+ "nhieu": [
+  "Ba nơi khám trước chỉ hỏi dị ứng, không hỏi thuốc hằng ngày; mẹ cầm sẵn túi giấy tờ nhưng chỉ đưa khi được hỏi, và chỉ kể thuốc tim khi được hỏi bệnh nền: nếu không hỏi thì dễ bỏ sót tương tác ciprofloxacin–warfarin.",
+  "Mẹ cho rằng 'thuốc tim mới nóng' gây tiêu chảy, trong khi bé có ổ dịch ở trường (hai bạn cùng lớp); đổi acenocoumarol sang warfarin không phải nguyên nhân được tài liệu đã tải nêu.",
+  "Xét nghiệm máu và soi phân của bệnh viện huyện đã có; việc đáng làm hôm nay là INR.",
+  "Sốt kèm đau quặn quanh rốn ở nữ 13 tuổi gợi viêm ruột thừa, phòng khám không có CT: loại bằng khám bụng lặp, điểm lâm sàng và siêu âm (WSES 2020 Topic 1).",
+  "Đau quặn và sốt ở bé có van cơ học dễ khiến nghĩ viêm nội tâm mạc: hết sốt, không dấu ngoại biên, không âm thổi mới nên chưa cần cấy máu (IDSA 2017 khuyến cáo 9).",
+  "Chấm xuất huyết ở lượt 2 dễ nhầm với bệnh máu hoặc nhiễm khuẩn huyết: tiểu cầu bình thường, CRP thấp, INR 5,4 giải thích đủ."
+ ],
+ "bai_hoc_bien": [
+  "Đổi thuốc kháng đông là yếu tố khởi phát nhưng không gây tiêu chảy: nguyên nhân là nhiễm trùng ở trường; đổi thuốc chỉ làm INR dao động thêm.",
+  "Bệnh nền nặng đi khám nhiều nơi: luôn hỏi bệnh nền và thuốc hằng ngày; ciprofloxacin–warfarin cần theo dõi INR (QĐ 4815/2020 Phụ lục 3 mục 2).",
+  "Tiêu chảy cấp phân không máu ở trẻ: không kháng sinh, không thuốc cầm tiêu; bù ORS đúng phác đồ là điều trị chính (QĐ 3312/2015 mục 4; IDSA 2017 khuyến cáo 36, 47).",
+  "Triệu chứng mới ở lượt tái khám là dữ kiện đắt nhất: chảy máu chân răng ở bé dùng warfarin nghĩa là đo INR ngay và nghĩ tới tương tác thuốc.",
+  "Van hai lá cơ học: INR cao kèm chảy máu thì nghỉ thuốc có kiểm soát, không ngừng kéo dài, không dùng NOAC; vitamin K và kháng đông tiêm cần chuyên khoa (QĐ 3908/2023 Bảng 1, tr. 56 và tr. 65).",
+  "Câu hỏi 'sau này con có sinh con được không' là nỗi lo thật: nghe ra, không hứa chắc, chuyển đúng người trả lời."
+ ],
+ "diem_nho": [
+  "Tiêu chảy cấp kéo dài không quá 14 ngày; mất nước 5–10% dùng Phác đồ B 75 ml/kg trong 4 giờ (QĐ 3312/2015 mục 1, 3.1b, 4.1).",
+  "Không kháng sinh cho tiêu chảy phân nước (QĐ 3312 mục 4.2; IDSA 2017 khuyến cáo 36; ESPGHAN/ESPID 2014 mục 9.4); QĐ 5642/2015 mục 4.2.1 cho phép cân nhắc khi có sốt: ghi cả hai.",
+  "Không loperamid cho trẻ dưới 18 tuổi (IDSA 2017 khuyến cáo 47; QĐ 3312 mục 4.5; ESPGHAN/ESPID 2014 mục 9.3.2).",
+  "Ciprofloxacin–warfarin/acenocoumarol: tăng nguy cơ xuất huyết, theo dõi chặt INR (QĐ 4815/2020 Phụ lục 3 mục 2, tr. 57).",
+  "INR 4,5–8 kèm xuất huyết trung bình: ngừng thuốc, vitamin K 2,5 mg uống/tĩnh mạch (QĐ 3908/2023 Bảng 1); 5 < INR < 9: nghỉ 1–2 liều, vitamin K uống 1–2,5 mg (QĐ 3610/2015 Bảng 14.1). Van cơ học: không NOAC, ngừng không quá 14 ngày (QĐ 3908/2023 tr. 65)."
+ ],
+ "nguon": [
+  "BYT QĐ 3312/2015 – TL-0037 – Tiêu chảy cấp: mục 1, 2, 3.1b, 3.2, 4.1 (Phác đồ A, B, C, tr. 320–322), 4.2 (tr. 322), 4.3–4.5 (tr. 323), 5.1–5.2 (tr. 323–324), 6 (tr. 324)",
+  "BYT QĐ 5642/2015 – TL-0038 – Bệnh tiêu chảy do vi khuẩn (mục 3.2, 3.3, 4.2.1–4.2.3); Bệnh lỵ trực khuẩn (mục 3.1–3.3, tr. 44–46)",
+  "BYT QĐ 4178/2007 – TL-0176 – Bệnh tả: mục II.1a, II.1c, II.2b",
+  "BYT QĐ 3908/2023 – TL-0126 – Hướng dẫn điều trị dự phòng thuyên tắc huyết khối tĩnh mạch: xử trí xuất huyết ở người dùng kháng đông (Bước 1–2, tr. 55; Bảng 1, tr. 56), dùng lại kháng đông ở van tim cơ học (tr. 65)",
+  "BYT QĐ 3610/2015 – TL-0035 – Hướng dẫn xử trí ngộ độc: ngộ độc warfarin mục 1 (tr. 74), mục 4.3.2 và Bảng 14.1 (tr. 77)",
+  "BYT QĐ 4815/2020 – TL-0128 – Viêm phổi mắc phải cộng đồng ở người lớn: Phụ lục 3 mục 2 (ciprofloxacin–warfarin/acenocoumarol, tr. 57)",
+  "IDSA 2017 – TL-0230 – khuyến cáo 8, 9, 11, 16, 20, 26, 36, 41, 42, 45, 47, 52",
+  "ESPGHAN/ESPID 2014 – TL-0268 – mục 6.1, 7.1, 7.2, 8.1, 9.1.1, 9.2.1, 9.3.2, 9.4",
+  "WSES 2020 – TL-0263 – Topic 1 Diagnosis: Statement 1.5, câu hỏi 1.4",
+  "WHO 2024 – TL-0245 – khuyến cáo 1a, 3a, 4a (theo sổ mâu thuẫn); WHO 2013 Pocket book – TL-0250 – mục 5.2.3 (tr. 137); QĐ 4068 ô [8] (kho cũ, theo sổ mâu thuẫn)",
+  "Không có trong tài liệu đã tải: đích INR và lịch kiểm INR ở trẻ van hai lá cơ học; liều vitamin K và warfarin dùng lại cho trẻ; liều kháng sinh cho trẻ 13 tuổi; dấu chảy máu cần dặn cho trẻ dùng warfarin; cơ chế ăn kém, tiêu chảy làm tăng INR; ảnh hưởng của ciprofloxacin, warfarin lên sinh sản; thời gian nghỉ học; đổi acenocoumarol sang warfarin."
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-07 (bản 1): tài liệu đã đọc: QĐ 3312/2015 (TL-0037); QĐ 5642/2015 (TL-0038); QĐ 4178/2007 (TL-0176); IDSA 2017 (TL-0230); ESPGHAN/ESPID 2014 (TL-0268); WSES 2020 (TL-0263); QĐ 3908/2023 (TL-0126); QĐ 3610/2015 (TL-0035); QĐ 4815/2020 (TL-0128, phụ lục tương tác).",
+  "Biến sổ cái: kháng đông = warfarin vì van hai lá cơ học sau thấp tim; đổi thuốc = acenocoumarol sang warfarin 12 ngày trước; lo sinh sản = mẹ hỏi con sinh con được không; triệu chứng mới lượt 2 = chảy máu do INR 5,4; khỏi chậm = tiêu chảy hết ngày thứ 12; không CT = khoa_cls nhom ct.",
+  "Mâu thuẫn đã có trong sổ (TH-0715): kháng sinh khi sốt không máu, loperamid, kẽm trên 10 tuổi, probiotic, mốc tái khám, berberin. Mục mới: vitamin K ở INR 5–9 có chảy máu nhẹ ở trẻ van cơ học (TH-0627_mau_thuan.md).",
+  "Ảnh da HA-DA-0527 (SCIN, Purpura, chân) khai báo trong TH-0627_media.json; không có âm thanh tim (van cơ học có tiếng click).",
+  "Chỗ nghi ngờ: số liệu INR, mục tiêu INR 2,5–3,5 và đổi acenocoumarol sang warfarin là thiết kế của ca; xử trí cho trẻ dùng nguồn người lớn."
+ ]
+}
