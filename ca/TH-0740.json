@@ -1,0 +1,511 @@
+{
+ "ma_ca": "TH-0740",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết mới (2026-12-09)",
+ "benh": "TH_ngo_doc_thuc_pham",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Ngộ độc thực phẩm",
+  "chan_doan_phai_loai_tru": [
+   "Tả",
+   "Viêm ruột thừa",
+   "Nhiễm khuẩn huyết"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Mang chẩn đoán tự tra trên mạng",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "nghe_nghiep": "Thợ điện",
+  "yeu_to_khoi_phat": "Sau dùng thực phẩm chức năng",
+  "thuoc_dang_dung": "Kháng sinh đã dùng 3 ngày",
+  "ly_do_that_su_den_kham": "Giấu triệu chứng thật vì ngại ngùng",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến"
+ },
+ "benh_nhan": {
+  "ten": "Phạm Quốc Dũng",
+  "tuoi": 47,
+  "gioi": "Nam",
+  "nghe": "Thợ điện (lắp đặt điện dân dụng, tủ điện, leo thang và cột điện)",
+  "can_nang": 66,
+  "chieu_cao": 168,
+  "xung_ho": "Anh xưng 'tôi', gọi bác sĩ là 'bác sĩ'. Bác sĩ gọi anh là 'anh Dũng'.",
+  "tinh_cach": "Kiệm lời, tự ái nghề, quen tự xoay xở. Hay đọc diễn đàn và bài báo sức khỏe trên điện thoại, tin những gì mình đã đọc. Ngại nói chuyện đi vệ sinh, nhất là trước mặt nữ điều dưỡng; nói vòng vo, đổi chủ đề khi bị hỏi thẳng.",
+  "kieu_nhieu": "Mang chẩn đoán tự tra trên mạng: tin chắc mình bị viêm ruột thừa, đã đọc rằng uống kháng sinh là khỏi nên tự mua ciprofloxacin, xin siêu âm 'xem ruột thừa' ngay. Không phản đối bác sĩ nhưng hỏi lại 'trên mạng ghi khác'; chịu nghe khi được giải thích bằng chính dữ kiện của anh (đồng nghiệp cùng bị, bụng mềm). Ngại ngùng: ban đầu chỉ nói đau bụng và mệt, chỉ kể chuyện đi ngoài và són phân khi bác sĩ hỏi kín đáo, nói rõ hỏi để chữa.",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#b98660",
+   "toc": "#2d2724",
+   "kieuToc": "ngan",
+   "ao": "#3d5a73",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Đau bụng dưới bên phải và mệt 4 ngày, sợ viêm ruột thừa",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Ngoài giờ, không có kỹ thuật viên: tối nay không làm được xét nghiệm máu, soi cấy phân, X-quang, siêu âm (mẫu lấy tối nay chỉ có kết quả sau 7 giờ sáng mai). Còn nhiệt kế, ống nghe, máy đo SpO₂, máy điện tim (điều dưỡng Linh chạy được), máy đo đường huyết mao mạch, que thử nước tiểu, gói oresol. Bệnh viện huyện cách 12 km có cấp cứu 24/24."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 – thứ Tư 9/12/2026, 19 giờ 40",
+   "tiep_don": "Anh Phạm Quốc Dũng, 47 tuổi, thợ điện, đến phòng khám lúc 19 giờ 40 tối thứ Tư (ngoài giờ) vì đau bụng dưới bên phải và mệt 4 ngày, đã tự uống kháng sinh 3 ngày. Sinh hiệu: mạch 88 l/p, HA 118/74 mmHg, nhiệt độ 37,9 °C, nhịp thở 18 l/p, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Anh Dũng tỉnh, uống được, mạch 88 l/p, HA 118/74 mmHg, chỉ mất nước độ 1, nên oresol đường uống là đủ (QĐ 5642/2015 mục 3.1, 4.2.3a); truyền dịch dành cho mất nước nặng, sốc hoặc thất bại ORS (IDSA 2017 khuyến cáo 41). Nhập viện đêm nay khiến anh mất thêm ngày công, nằm viện không cần thiết khi ngày mai còn hẹn khách. Những việc cốt lõi như bỏ kháng sinh tự mua, ngưng bột 'thải độc', báo chùm ca cùng bữa cơm hộp (IDSA 2017 khuyến cáo 11, 16) dễ bị bỏ sót giữa thủ tục nhập viện.",
+    "chuyen_tuyen": "Anh đau lan tỏa quanh rốn và hố chậu phải, bụng mềm, không phản ứng dội, Rovsing âm tính, sinh hiệu ổn: chưa có chỉ định hình ảnh ngay trong đêm, hướng dẫn dùng điểm lâm sàng kèm xét nghiệm để xếp nguy cơ rồi mới quyết định chụp hình hay theo dõi chủ động (WSES 2025 khuyến cáo 1, 2). Chạy 12 km lúc tối để siêu âm hoặc CT khi đang sốt nhẹ, choáng nhẹ vì mất nước làm anh tốn tiền, chờ ở cấp cứu mà xử trí cốt lõi vẫn là bù dịch, ngưng kháng sinh và tái khám sớm. Anh còn dễ yên tâm là 'đã chụp' rồi bỏ buổi tái khám sáng mai, là lúc mới có công thức máu, CRP và cấy phân."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi đau bụng dưới bên phải, mệt rã, hơi sốt bốn hôm nay. Tôi tra mạng thấy giống viêm ruột thừa nên tự uống ciprofloxacin ba hôm rồi mà chưa hết. Bác sĩ cho tôi siêu âm xem ruột thừa giúp.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "118/74",
+    "nhiet": "37,9",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": [
+     "Sốt nhẹ 37,9 °C"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đau bụng dưới bên phải, mệt rã, ăn không ngon, hơi sốt, 4 ngày nay. Tối qua đọc trên mạng thấy giống viêm ruột thừa nên đến xin siêu âm. Đã tự uống kháng sinh 3 ngày.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "dien_bien_dau",
+     "noi_dung": "Đêm thứ Bảy rạng Chủ nhật (khoảng 1 giờ sáng) bụng đau quặn quanh rốn, kèm buồn nôn. Hai ngày nay đau âm ỉ từng cơn, rõ nhất ở bụng dưới bên phải, không dữ dội, không lan ra lưng hay háng, không đau tăng dần liên tục. Đi xe máy qua ổ gà hơi nhói. Đau hơi giảm khi đi vệ sinh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến đau: khởi đầu quanh rốn cùng lúc với triệu chứng tiêu hóa"
+    },
+    {
+     "id": "bua_an",
+     "noi_dung": "Trưa thứ Bảy (12 giờ trưa, bốn hôm trước) ăn cơm hộp đặt ở quán gần công trình: thịt kho trứng, rau luộc, canh. Hộp để ngoài trời từ khoảng 10 giờ sáng, ăn khi đã nguội. Từ đó đến khi bụng đau quặn là khoảng 13 giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bữa ăn nghi ngờ và thời gian ủ bệnh"
+    },
+    {
+     "id": "dong_nghiep",
+     "noi_dung": "Đội 11 người cùng ăn bữa cơm hộp đó. Anh Hải và cậu Tín cũng đau bụng, đi ngoài một đến hai ngày rồi tự hết; chín người còn lại không sao. Không ai đi nước ngoài, không ai ăn hải sản sống hay mắm tôm trong tuần. Quán cơm vẫn bán bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chùm ca cùng bữa ăn (dịch tễ)"
+    },
+    {
+     "id": "phan",
+     "noi_dung": "Đêm đầu đi ngoài 8–9 lần, phân lỏng màu vàng nâu, mùi hôi, có một lần không kịp, són ra quần khi đang đứng trên thang. Hai ngày nay còn 4–5 lần/ngày, phân nhão sệt lẫn ít nhầy, không máu, không đen, không giống nước vo gạo, không mót rặn. Nôn hai lần đêm đầu, nay chỉ buồn nôn.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Ban đầu anh nói 'đi cầu hơi nhão thôi'. Chỉ kể đầy đủ khi bác sĩ hỏi riêng, nhẹ nhàng về số lần đi ngoài, màu phân, máu, chuyện không kịp đi, và nói rõ hỏi để chữa, ai cũng có thể bị.",
+     "k": 1,
+     "y": "Tính chất đi ngoài (loại tả, kiểu xâm nhập)"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Chiều Chủ nhật ớn lạnh, đo ở nhà 38,2 °C. Hai hôm nay lúc nóng lúc không, sáng nay 37,8 °C. Không co giật, không lú lẫn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Tối Chủ nhật lên mạng tìm 'đau hố chậu phải, sốt', đọc bài nói viêm ruột thừa nhẹ uống kháng sinh cũng khỏi, nên ra hiệu thuốc mua ciprofloxacin 500 mg, ngày uống 2 viên sáng và tối. Sáng nay uống viên thứ sáu, đủ 3 ngày. Bụng đỡ đau chút, sốt giảm, nhưng còn đi ngoài và mệt nên lo kháng sinh không đủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kháng sinh tự mua 3 ngày (thuốc đang dùng; chẩn đoán tự tra mạng)"
+    },
+    {
+     "id": "mat_nuoc",
+     "noi_dung": "Khát nước nhiều, miệng khô. Nước tiểu ít và vàng sậm, lần tiểu gần nhất khoảng 4 giờ trước (khoảng 15 giờ). Chiều nay leo thang bị choáng, phải ngồi nghỉ. Uống được nước, không nôn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mất nước (nước tiểu, choáng)"
+    },
+    {
+     "id": "tpcn",
+     "noi_dung": "Thứ Năm tuần trước mua trên mạng hộp bột 'thải độc gan, làm sạch đường ruột', pha uống mỗi sáng, uống tới tận bây giờ. Anh tin 'thải độc nên đi ngoài là tốt' và nghĩ bột này làm mình bệnh. Chưa từng đau bụng, tiêu chảy với bột này trước ngày thứ Bảy.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Thực phẩm chức năng (yếu tố khởi phát gây nhầm)"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Anh không dám kể chuyện đi ngoài vì sợ đồng nghiệp biết anh 'són trên thang' sẽ bị đùa, sợ chủ thầu cho nghỉ việc, và sợ bác sĩ hay điều dưỡng cười. Anh chọn nói 'đau bụng ruột thừa' vì thấy đàng hoàng hơn.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi vì sao anh chưa kể chuyện đi ngoài, hoặc nói rõ chuyện này rất thường gặp, hỏi để chữa và sẽ không nói cho ai.",
+     "k": 1,
+     "y": "Lý do thật: giấu triệu chứng vì ngại ngùng"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Khỏe, không bệnh mạn tính, không thuốc dùng thường xuyên, không dị ứng thuốc. Chưa mổ bụng. Bia vài lon cuối tuần, tuần này không uống. Hút thuốc lá 5–7 điếu mỗi ngày.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "nghe",
+     "noi_dung": "Làm điện dân dụng và lắp tủ điện: leo thang, leo cột, làm trên cao và gần điện cả ngày. Ngày mai có hẹn làm trần nhà cho khách, sợ bỏ khách. Có bảo hiểm y tế, đủ tiền khám và xét nghiệm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nghề: làm việc trên cao, giấy nghỉ, khả năng tái khám"
+    },
+    {
+     "id": "than_kinh_am",
+     "noi_dung": "Không nhìn đôi, không sụp mi, nuốt bình thường, giọng không đổi, tay chân không yếu. Không ăn đồ hộp, đồ lên men tự làm.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Sàng lọc ngộ độc botulinum"
+    },
+    {
+     "id": "tra_mang",
+     "noi_dung": "Anh đọc: đau hố chậu phải, sốt, chán ăn là ruột thừa; có bài nói dùng kháng sinh khỏi mà không cần mổ. Anh hỏi lại bác sĩ: 'Nếu không phải ruột thừa sao tôi đau đúng chỗ đó? Không siêu âm làm sao biết?'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chẩn đoán tự tra mạng (nhiễu)"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, nói rõ, hơi mệt, môi khô nhẹ, lưỡi hơi khô, niêm hồng, mắt không trũng, nếp véo da trở lại nhanh. Không vàng da, không hạch. Cân nặng 66 kg (anh nói thường 68 kg).",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm: 118/74 mmHg, mạch 86 l/p. Đứng 3 phút: 112/70 mmHg, mạch 98 l/p, hơi choáng nhẹ rồi hết.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, hơi chướng nhẹ, nhu động ruột tăng. Ấn đau nhẹ quanh rốn và hố chậu phải, đau lan tỏa, không có điểm đau khu trú rõ ở McBurney. Không phản ứng thành bụng, không phản ứng dội, Rovsing và dấu cơ thắt lưng chậu âm tính, Murphy âm tính. Gan lách không to, không khối.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 88 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số khoảng 88 l/p."
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm, phổi không ran. Nhịp thở 18 l/p.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, thở đều, nhịp thở 18 l/p."
+    },
+    "truc_trang": {
+     "a": "Cơ thắt hậu môn bình thường, không đau thành phải trực tràng, không khối. Găng dính phân nhão vàng nâu, không máu, không đen.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh, không sụp mi, đồng tử hai bên đều phản xạ tốt, nhìn không đôi, nuốt bình thường, sức cơ tay chân 5/5, phản xạ gân xương bình thường.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "n",
+     "r": "Nhịp xoang 86 l/p, không biến đổi ST–T.",
+     "n": "Không có đau ngực, khó thở, không chỉ định; không đổi xử trí."
+    },
+    "glu_mm": {
+     "v": "n",
+     "r": "5,6 mmol/L",
+     "n": "Không có tiền sử đái tháo đường; không đổi xử trí. Không có trong tài liệu đã tải về chỉ định đường huyết mao mạch ở tiêu chảy cấp người lớn."
+    },
+    "que_nt": {
+     "v": "u",
+     "r": "Tỷ trọng 1,025 · ceton + · bạch cầu, nitrit, protein, glucose, hồng cầu âm tính.",
+     "n": "Gợi ý cô đặc và nhịn ăn, phù hợp mất nước nhẹ; không đổi xử trí. Không có trong tài liệu đã tải về que thử nước tiểu trong tiêu chảy cấp."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "BC 10,4 G/L · Neutrophil 74% · Hb 152 g/L · TC 248 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 10.4,
+      "neu_pct": 74.0,
+      "neu": 7.7,
+      "lym_pct": 17.0,
+      "lym": 1.77,
+      "mono_pct": 7.0,
+      "mono": 0.73,
+      "eos_pct": 1.5,
+      "eos": 0.16,
+      "baso_pct": 0.5,
+      "baso": 0.05,
+      "rbc": 5.1,
+      "hgb": 152,
+      "hct": 0.45,
+      "mcv": 88.0,
+      "mch": 29.8,
+      "mchc": 338,
+      "rdw": 13.2,
+      "plt": 248
+     },
+     "n": "Tối nay không có kỹ thuật viên nên không làm được; mẫu sáng mai là một phần của tái khám. Cần cho điểm nguy cơ ruột thừa (AIR, AAS: dùng triệu chứng kèm xét nghiệm, WSES 2025 khuyến cáo 1, 2) và soát nhiễm khuẩn (IDSA 2017 khuyến cáo 22 không dùng công thức máu để xác định căn nguyên). Quyết định đêm nay phải dựa lâm sàng."
+    },
+    "crp": {
+     "v": "u",
+     "r": "CRP 38 mg/L",
+     "n": "Hữu ích khi tính điểm ruột thừa (WSES 2025 khuyến cáo 1, 2); không có trong tài liệu đã tải mức CRP đổi xử trí tiêu chảy nhiễm khuẩn. Tối nay không làm được."
+    },
+    "soi_phan": {
+     "v": "u",
+     "r": "Bạch cầu 5–10/vi trường, hồng cầu 0–2/vi trường, không thấy ký sinh trùng",
+     "n": "QĐ 5642/2015 mục 3.3, 4.2.1 dùng soi phân; IDSA 2017 khuyến cáo 20 không dùng bạch cầu phân để xác định căn nguyên. Làm hay không đều chấp nhận."
+    },
+    "cay_phan": {
+     "v": "u",
+     "r": "Chưa có kết quả (mẫu lấy sáng mai); nếu cấy được: Salmonella enterica (không Typhi/Paratyphi).",
+     "n": "Có sốt, đau quặn bụng và chùm ca cùng bữa ăn: nên cấy phân và báo y tế dự phòng (IDSA 2017 khuyến cáo 8, 11, 16; ACG 2016 khuyến cáo 1). Anh đã uống kháng sinh 3 ngày nên cấy có thể âm tính; tỉ lệ dương tính sau kháng sinh không có trong tài liệu đã tải."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 137 · K 3,6 · Cl 100 mmol/L",
+     "n": "Mất nước độ 1, uống được: không cần điện giải đồ để quyết định (QĐ 5642/2015 mục 3.3 có nêu rối loạn điện giải ở thể nặng). Tối nay không làm được."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 6,2 · Creatinin 88 µmol/L · eGFR 88 mL/ph/1,73m²",
+     "n": "Mất nước nhẹ: không đổi xử trí. Tối nay không làm được."
+    },
+    "abdus": {
+     "v": "u",
+     "r": "Quai ruột chứa dịch, không thấy ruột thừa viêm, không dịch tự do ổ bụng.",
+     "n": "Siêu âm là hình ảnh bước đầu khi cần (WSES 2025 khuyến cáo 3.1, 3.2); tối nay không có. Đau lan tỏa, không phản ứng thành bụng: dùng điểm lâm sàng và theo dõi, không bắt buộc siêu âm trong đêm."
+    },
+    "ct_bung": {
+     "n": "CT là chuẩn chẩn đoán khi trình bày không rõ (WSES 2025 khuyến cáo 1); với đau lan tỏa, không phản ứng thành bụng thì dùng điểm, siêu âm hoặc theo dõi chủ động trước. Tối nay không có CT và chưa cần chuyển để chụp."
+    },
+    "cdiff": {
+     "n": "Tiêu chảy có trước khi uống kháng sinh; xét nghiệm C. difficile chỉ khi tiêu chảy nặng lên sau kháng sinh (IDSA 2017 khuyến cáo 18)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Ngộ độc thực phẩm: viêm dạ dày–ruột cấp nhiễm khuẩn sau bữa cơm hộp chung (chùm 3 ca), nghi Salmonella (chưa cấy phân), mất nước độ 1; hồi phục chậm sau 3 ngày ciprofloxacin tự mua",
+     "ok": 1,
+     "n": "Ủ bệnh khoảng 13 giờ sau bữa ăn, sốt, đau quặn bụng, tiêu chảy, nôn: kiểu nhiễm khuẩn thức ăn do Salmonella (QĐ 4178/2007 mục II.2a: sau ăn 12–14 giờ). Ba người cùng bữa ăn mắc bệnh là bối cảnh ổ dịch (IDSA 2017 khuyến cáo 11). Chưa cấy phân nên ghi chẩn đoán lâm sàng và dịch tễ, không khẳng định tên vi khuẩn."
+    },
+    {
+     "t": "Tả",
+     "n": "Phân nhão có ít nhầy, không phải nước vo gạo, ≤ 9 lần/ngày; có sốt và đau quặn bụng, trong khi tả thường không sốt, ít đau bụng (QĐ 4178/2007 mục II.1a; QĐ 5642/2015 mục 3.2). Không ăn hải sản sống hay mắm tôm, không ở vùng dịch (QĐ 4178/2007 mục II.1c; IDSA 2017 khuyến cáo 10b)."
+    },
+    {
+     "t": "Viêm ruột thừa",
+     "n": "Chưa loại trừ hoàn toàn trong đêm nhưng ít nghĩ: đau khởi đầu quanh rốn cùng lúc với nôn, tiêu chảy; bụng mềm, không phản ứng dội, Rovsing và cơ thắt lưng chậu âm tính; hai đồng nghiệp cùng bữa ăn có triệu chứng tương tự. Đau kéo dài kèm sốt có thể do Yersinia, giống viêm ruột thừa (IDSA 2017 Bảng 3). Điểm AIR, AAS cần bạch cầu và CRP nên chưa tính được tối nay (WSES 2025 khuyến cáo 1, 2): theo dõi chủ động, khám lại sáng mai."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết",
+     "n": "Tỉnh, nhịp thở 18, HA 118/74, mạch 88, đã tiểu 4 giờ trước: không đạt tiêu chí nguy cơ cao hay trung bình (NICE NG253 mục 1.5.2, Bảng 1: nhịp thở ≥ 25, HA tâm thu ≤ 90, mạch > 130, không tiểu 18 giờ là nguy cơ cao; mạch 91–130 là trung bình). QĐ 5642/2015 bài Nhiễm khuẩn huyết mục 2.1: sốt, mạch nhanh, thở nhanh, rối loạn ý thức."
+    },
+    {
+     "t": "Viêm đại tràng do Clostridioides difficile sau kháng sinh",
+     "n": "Tiêu chảy bắt đầu trước khi uống ciprofloxacin; chỉ làm xét nghiệm khi tiêu chảy nặng lên hoặc xuất hiện sau kháng sinh (IDSA 2017 khuyến cáo 18). Nguy cơ C. difficile và bệnh gân khớp khi dùng fluoroquinolon (ACG 2016, phần giải thích khuyến cáo 9–10) là lý do ngưng kháng sinh không cần thiết."
+    },
+    {
+     "t": "Ngộ độc botulinum",
+     "n": "Không sụp mi, nhìn đôi, khó nuốt hay yếu tay chân; không ăn đồ hộp, đồ lên men tự làm. Bệnh cảnh chính là liệt ngoại biên đối xứng hai bên, người bệnh vẫn tỉnh (QĐ 3875/2020 mục 1 Đại cương; bản chữ chỉ đọc được qua OCR)."
+    },
+    {
+     "t": "Do thực phẩm chức năng 'thải độc' tự mua",
+     "n": "Sốt, tiêu chảy, đau quặn cùng lúc với hai đồng nghiệp ăn chung cơm hộp không dùng bột này; thành phần hộp bột và khả năng gây tiêu chảy: không có trong tài liệu đã tải. Ngưng bột trong lúc bệnh là hợp lý nhưng không phải nguyên nhân chính."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Bù dịch đường uống bằng oresol: pha 1 gói với 1 lít nước đun sôi để nguội; mất nước nhẹ uống 2–4 lít, rồi uống thêm theo lượng mất qua mỗi lần đi ngoài hoặc nôn (khoảng 2 lít/ngày), uống từng ngụm nhỏ nếu buồn nôn; chưa cần truyền dịch",
+     "v": "c",
+     "n": "Mất nước độ 1, uống được: oresol (QĐ 5642/2015 mục 3.1, 4.2.3a; IDSA 2017 khuyến cáo 39, 43). Thể tích người lớn ≥ 30 kg: ORS 2–4 L, duy trì tự do tới khoảng 2 L/ngày (IDSA 2017 Bảng 7); thời gian uống 2–4 L không có trong tài liệu đã tải. Cách pha: NaCl 3,5 g, NaHCO₃ 2,5 g, KCl 1,5 g, glucose 20 g trong 1 lít (QĐ 4178/2007 mục III.2a). Ca chọn oresol hoặc nước cháo muối, súp (ACG 2016 khuyến cáo 5; QĐ 4178/2007 mục III.2a)."
+    },
+    {
+     "t": "Kháng sinh tự mua: ngưng ciprofloxacin vì đã đủ 3 ngày và đang đỡ, không kê thêm kháng sinh khác (IDSA 2017 khuyến cáo 36; ACG 2016 khuyến cáo 9, 10 và Bảng 4: ciprofloxacin 500 mg 3 ngày là đủ khi có sốt, nêu cho tiêu chảy du lịch); hoặc uống thêm 2 ngày cho đủ 5 ngày ciprofloxacin 500 mg × 2 lần/ngày (QĐ 5642/2015 mục 4.2.2a, vì có sốt)",
+     "v": "c",
+     "n": "Hai nguồn cùng đúng, ghi cả hai theo mục sổ mâu thuẫn 'Kháng sinh kinh nghiệm cho tiêu chảy cấp nhiễm khuẩn có sốt ở người lớn' (TH-0717). Khác nhau: QĐ 5642/2015 (văn bản chung 2015) cho cân nhắc kháng sinh khi có sốt; IDSA 2017 và ACG 2016 khuyến cáo tránh ở tiêu chảy cộng đồng và nêu nguy cơ C. difficile, gân khớp với fluoroquinolon. Anh Dũng đã uống 3 ngày, hết sốt cao, đỡ đau: số ngày kê còn lại là suy ra từ mốc 3 và 5 ngày của hai nguồn, không phải số ghi nguyên văn."
+    },
+    {
+     "t": "Báo y tế dự phòng chùm 3 ca cùng bữa cơm hộp, hỏi rõ tên quán và người cùng ăn",
+     "v": "c",
+     "n": "Ổ dịch: xét nghiệm nhiều tác nhân và phối hợp y tế dự phòng (IDSA 2017 khuyến cáo 11, 16; ACG 2016 khuyến cáo 1). Anh không làm nghề chế biến thực phẩm nên không bị buộc nghỉ theo khuyến cáo 2 (IDSA 2017)."
+    },
+    {
+     "t": "Hẹn tái khám 7 giờ 30 sáng mai (khoảng 12 giờ sau): khám lại bụng, làm công thức máu, CRP, soi và cấy phân để tính điểm ruột thừa và tìm căn nguyên; chuyển bệnh viện huyện ngay nếu đau bụng tăng, khu trú hố chậu phải hoặc sốt cao trở lại",
+     "v": "c",
+     "n": "Theo dõi chủ động khi điểm nguy cơ chưa tính được (WSES 2025 khuyến cáo 1, 2; xét nghiệm cần cho điểm AIR, AAS). Cấy phân khi sốt, ổ dịch (IDSA 2017 khuyến cáo 8, 11). Mốc 12 giờ là lựa chọn của ca vì kỹ thuật viên có mặt 7 giờ sáng; khoảng cách tái khám và thời gian theo dõi cho nghi viêm ruột thừa không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn dấu hiệu quay lại ngay hoặc đến bệnh viện huyện: đau bụng tăng hoặc khu trú cố định hố chậu phải, sốt cao lại, đi ngoài ra máu, nôn nhiều không uống được, không đi tiểu quá 12 giờ, chóng mặt ngất, lơ mơ",
+     "v": "c",
+     "n": "Tiêu chí tiểu ít và nguy cơ nhiễm khuẩn huyết: không đi tiểu 12–18 giờ là nguy cơ trung bình, ≥ 18 giờ là nguy cơ cao (NICE NG253 mục 1.5.2, Bảng 1). Phân máu hướng tới tiêu chảy xâm nhập (IDSA 2017 Bảng 3); đau khu trú thay đổi cần khám lại (WSES 2025 khuyến cáo 1)."
+    },
+    {
+     "t": "Cho ăn lại sớm thức ăn thường dễ tiêu (cháo, cơm mềm, súp, bánh quy mặn), không kiêng khem quá mức",
+     "v": "c",
+     "n": "Ăn lại ngay trong hoặc sau bù dịch (IDSA 2017 khuyến cáo 45); đa số người lớn bù đủ bằng nước, súp, bánh quy mặn (ACG 2016 khuyến cáo 5)."
+    },
+    {
+     "t": "Rửa tay xà phòng sau đi vệ sinh và trước khi ăn; tách bát đũa, khăn; ngưng uống bột 'thải độc' trong lúc còn tiêu chảy và mang hộp bột đến khi tái khám",
+     "v": "c",
+     "n": "Vệ sinh tay (IDSA 2017 khuyến cáo 52, 53). Thành phần hộp bột: không có trong tài liệu đã tải, mang hộp để xem nhãn. Dặn ngưng bột là lựa chọn của ca."
+    },
+    {
+     "t": "Paracetamol khi sốt hoặc đau: 500–1.000 mg/lần, cách 6–8 giờ (QĐ 361/2014 Phụ lục thuốc giảm đau mục 3.1), tổng không quá 4 viên 0,5 g mỗi ngày (QĐ 4235/2012 Viêm phổi bệnh viện mục 3.4) hoặc 4 g/24 giờ (QĐ 361/2014)",
+     "v": "a",
+     "n": "Hai nguồn khác nhau (4 viên 0,5 g = 2 g/ngày thận trọng hơn; 4 g/24 giờ) theo mục sổ mâu thuẫn 'Paracetamol tối đa mỗi ngày ở người lớn không thuộc nhóm nguy cơ' (HH-1269). Anh uống bia cuối tuần, men gan chưa đo: chọn mức 2 g/ngày. Dùng hay không đều chấp nhận."
+    },
+    {
+     "t": "Men vi sinh; hoặc không dùng",
+     "v": "a",
+     "n": "ACG 2016 khuyến cáo 6: không khuyến cáo trừ bệnh sau kháng sinh; IDSA 2017 khuyến cáo 49: có thể dùng (yếu). Ca vừa dùng kháng sinh nên hai nguồn gần nhau; chủng và liều không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Diosmectit (Smecta) hoặc thuốc giảm co thắt (spasmaverin)",
+     "v": "a",
+     "n": "QĐ 5642/2015 mục 4.2.3b nêu tên thuốc hỗ trợ; liều không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Cấp giấy nghỉ làm, không leo thang, cột điện và làm việc gần điện cho đến khi hết choáng và ăn uống bình thường",
+     "v": "a",
+     "n": "Anh đã choáng trên thang chiều nay; số ngày nghỉ không có trong tài liệu đã tải (lựa chọn của ca theo an toàn lao động)."
+    },
+    {
+     "t": "Loperamid để cầm tiêu chảy",
+     "v": "w",
+     "n": "Có sốt và nghi tiêu chảy xâm nhập: tránh (IDSA 2017 khuyến cáo 47: tránh khi tiêu chảy có sốt; QĐ 5642/2015 mục 4.2.3b: không lạm dụng). ACG 2016 cho dùng khi bệnh nhẹ, không sốt: khác đối tượng."
+    },
+    {
+     "t": "Truyền dịch tĩnh mạch hoặc tiêm ceftriaxon",
+     "v": "w",
+     "n": "Mất nước độ 1, uống được, không nhiễm khuẩn toàn thân: truyền dịch dành cho mất nước nặng, sốc, thất bại ORS (IDSA 2017 khuyến cáo 34, 41; QĐ 5642/2015 mục 4.2.3a); ceftriaxon là thuốc thay thế cho thể nặng (QĐ 5642/2015 mục 4.2.2a)."
+    },
+    {
+     "t": "Chuyển bệnh viện huyện chụp CT bụng trong đêm",
+     "v": "w",
+     "n": "Đau lan tỏa, không phản ứng thành bụng, sinh hiệu ổn: chưa có chỉ định hình ảnh ngay; điểm nguy cơ và theo dõi chủ động trước (WSES 2025 khuyến cáo 1, 2)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Ngộ độc thực phẩm: viêm dạ dày–ruột cấp nhiễm khuẩn sau bữa cơm hộp chung (chùm 3 ca), nghi Salmonella, chưa cấy phân",
+     "Mất nước độ 1 (uống được, huyết động ổn)",
+     "Đã dùng ciprofloxacin tự mua 3 ngày vì tự chẩn đoán viêm ruột thừa; kháng sinh có thể làm mờ và kéo dài bệnh cảnh",
+     "Chưa loại trừ hẳn viêm ruột thừa trong đêm: cần khám lại và xét nghiệm sáng mai",
+     "Không có dấu nhiễm khuẩn huyết, không nghĩ tả, không có dấu botulinum"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: sinh hiệu, mất nước, tri giác; hỏi đau (khởi đầu, vị trí, diễn tiến), bữa ăn nghi ngờ và ai cùng ăn, đi ngoài, thuốc đã uống kể cả thực phẩm chức năng, rồi khám bụng, trực tràng; xét nghiệm tối nay bị giới hạn nên quyết định bằng lâm sàng.",
+     "Dịch tễ là chìa khóa: cơm hộp trưa thứ Bảy, đau quặn bụng sau khoảng 13 giờ, hai đồng nghiệp cùng bị (IDSA 2017 khuyến cáo 1, 11; QĐ 4178/2007 mục II.2a: Salmonella thường sau ăn 12–14 giờ với sốt, đau bụng, tiêu chảy, nôn). Chưa cấy phân nên không khẳng định tên vi khuẩn.",
+     "Vì sao 'không điển hình': anh khai đau hố chậu phải và mệt nhiều hơn là đi ngoài, vì ngại nói chuyện són phân. Hỏi kín đáo mới biết 8–9 lần đêm đầu, nay 4–5 lần phân nhão có nhầy, không máu. Kháng sinh 3 ngày làm sốt và tiêu chảy nhẹ đi, còn đau hố chậu phải dễ làm người khám lệch về ruột thừa (IDSA 2017 Bảng 3: đau kéo dài kèm sốt do Yersinia có thể giống viêm ruột thừa).",
+     "Tự chẩn đoán trên mạng 'viêm ruột thừa' không sai hoàn toàn: ruột thừa là chẩn đoán phải loại trừ. Cách nói: ghi nhận anh lo đúng chỗ, dùng dữ kiện của chính anh (đau bắt đầu quanh rốn cùng lúc nôn, tiêu chảy; đồng nghiệp cùng bị; bụng mềm, không phản ứng dội) để giải thích vì sao ít nghĩ tới, nhưng nói rõ chưa loại hẳn và sẽ khám lại.",
+     "Mất nước độ 1: khát ít, da bình thường, mạch dưới 100, HA bình thường, nước tiểu ít (QĐ 5642/2015 mục 3.1; QĐ 4178/2007 Bảng 1). Mọi người tiêu chảy cấp đều đánh giá mất nước (IDSA 2017 khuyến cáo 5). Nghiệm pháp tư thế: mạch tăng từ 86 lên 98, hơi choáng, vẫn dưới 100.",
+     "Loại tả: phân không nước vo gạo, không phải nhiều chục lần/ngày, có sốt và đau quặn (QĐ 5642/2015 mục 3.2; QĐ 4178/2007 mục II.1a). Loại nhiễm khuẩn huyết: sinh hiệu và ý thức bình thường (NICE NG253 mục 1.5.2, Bảng 1; QĐ 5642/2015 bài Nhiễm khuẩn huyết mục 2.1). Sàng lọc botulinum: không dấu thần kinh (QĐ 3875/2020 mục 1).",
+     "Xét nghiệm: đường huyết mao mạch, que nước tiểu làm được, không đổi xử trí. Công thức máu, CRP, soi cấy phân, điện giải, siêu âm tối nay không làm được; ghi rõ việc cần làm sáng mai và vì sao (WSES 2025 khuyến cáo 1, 2; IDSA 2017 khuyến cáo 8, 11). Không CT trong đêm."
+    ],
+    "phan_tich_xu_tri": [
+     "Bù dịch là điều quan trọng nhất: oresol đường uống cho mất nước độ 1 (QĐ 5642/2015 mục 4.2.3a; IDSA 2017 khuyến cáo 39, 43; Bảng 7: người lớn 2–4 L, duy trì tối đa khoảng 2 L/ngày). Lượng giờ uống 2–4 L không có trong tài liệu đã tải; đa số người lớn chỉ cần nước, súp, bánh quy mặn (ACG 2016 khuyến cáo 5).",
+     "Kháng sinh: hai cách cùng đúng, ngưng ciprofloxacin vì đã đủ 3 ngày và tiêu chảy cộng đồng thường không cần kháng sinh (IDSA 2017 khuyến cáo 36; ACG 2016 khuyến cáo 9, 10), hoặc uống thêm 2 ngày cho đủ 5 ngày vì có sốt (QĐ 5642/2015 mục 4.2.2a); ACG 2016 Bảng 4 ghi ciprofloxacin 500 mg 3 ngày. Khác nhau do năm, bối cảnh và mức lo kháng thuốc, C. difficile, gân khớp (ACG 2016 phần giải thích khuyến cáo 9–10). Không thêm kháng sinh thứ hai.",
+     "Theo dõi chủ động và tái khám 12 giờ: chưa tính được điểm ruột thừa, nên hẹn xét nghiệm sáng mai và khám lại bụng; chuyển bệnh viện huyện sớm nếu đau tăng hoặc khu trú (WSES 2025 khuyến cáo 1, 2). Mốc 12 giờ là lựa chọn của ca, không có trong tài liệu đã tải.",
+     "Không dùng loperamid khi còn sốt và nghi tiêu chảy xâm nhập (IDSA 2017 khuyến cáo 47; QĐ 5642/2015 mục 4.2.3b). Không truyền dịch hay ceftriaxon khi uống được (IDSA 2017 khuyến cáo 41; QĐ 5642/2015 mục 4.2.3a, 4.2.2a). Men vi sinh và diosmectit là tùy chọn: ACG 2016 khuyến cáo 6 và IDSA 2017 khuyến cáo 49 khác nhau, ghi cả hai.",
+     "Y tế dự phòng: báo chùm ca, lấy mẫu theo hướng dẫn địa phương (IDSA 2017 khuyến cáo 11, 16). Anh không chế biến thực phẩm nên không bị buộc nghỉ theo khuyến cáo 2 (IDSA 2017), nhưng cần rửa tay (khuyến cáo 52, 53). Giấy nghỉ làm việc trên cao vài ngày là nhận định an toàn của ca; số ngày không có trong tài liệu đã tải.",
+     "Với người ngại ngùng: nói rõ 'ai cũng có thể bị và tôi hỏi để chữa'. Với người đã tự chẩn đoán: tôn trọng, giải thích, tránh gạt bỏ."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oresol",
+      "ham_luong": "Gói pha 1 lít (mỗi lít: NaCl 3,5 g, NaHCO₃ 2,5 g, KCl 1,5 g, glucose 20 g)",
+      "lieu": "2–4 lít cho mất nước nhẹ, sau đó uống thêm theo lượng mất qua mỗi lần đi ngoài (tối đa khoảng 2 lít/ngày)",
+      "duong": "Uống",
+      "thoi_diem": "Từng ngụm nhỏ, suốt ngày",
+      "so_ngay": "Đến khi hết tiêu chảy",
+      "ghi_chu": "QĐ 5642/2015 mục 4.2.3a; QĐ 4178/2007 mục III.2a; IDSA 2017 khuyến cáo 39, 43 và Bảng 7. Thời gian uống hết 2–4 L: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Ciprofloxacin (chỉ nếu chọn hướng uống thêm cho đủ 5 ngày)",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng và tối",
+      "so_ngay": "Thêm 2 ngày (tổng 5 ngày); hướng ngưng thì không kê",
+      "ghi_chu": "QĐ 5642/2015 mục 4.2.2a (ciprofloxacin 0,5 g × 2 lần/ngày × 5 ngày). Hướng ngưng: IDSA 2017 khuyến cáo 36; ACG 2016 khuyến cáo 9, 10. Cả hai cách chấp nhận; số 2 ngày còn lại tính từ mốc 5 ngày trừ 3 ngày đã uống."
+     },
+     {
+      "thuoc": "Paracetamol (khi cần)",
+      "ham_luong": "500 mg",
+      "lieu": "1–2 viên/lần, cách 6–8 giờ; tối đa 4 viên/ngày (QĐ 4235/2012) hoặc 4 g/24 giờ (QĐ 361/2014), chọn 4 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt hoặc đau",
+      "so_ngay": "Vài ngày, khi cần",
+      "ghi_chu": "QĐ 361/2014 Phụ lục thuốc giảm đau mục 3.1 (liều mỗi lần, không quá 4 g/24 giờ); QĐ 4235/2012 Viêm phổi bệnh viện mục 3.4 (không quá 4 viên/ngày)."
+     },
+     {
+      "thuoc": "Men vi sinh (tùy chọn)",
+      "ham_luong": "Chủng và liều không có trong tài liệu đã tải",
+      "lieu": "Theo hướng dẫn của sản phẩm",
+      "duong": "Uống",
+      "thoi_diem": "Khi còn tiêu chảy",
+      "so_ngay": "Ngắn ngày",
+      "ghi_chu": "IDSA 2017 khuyến cáo 49 (có thể dùng); ACG 2016 khuyến cáo 6 (không khuyến cáo trừ bệnh sau kháng sinh). Dùng hay không đều chấp nhận."
+     }
+    ],
+    "dan_do": [
+     "Uống oresol từng ngụm, uống thêm sau mỗi lần đi ngoài; ăn lại cháo, cơm mềm, súp, bánh quy mặn (IDSA 2017 khuyến cáo 43, 45; ACG 2016 khuyến cáo 5).",
+     "Kháng sinh: ngưng ciprofloxacin hoặc uống thêm 2 ngày theo lựa chọn của bác sĩ, không tự mua thêm thuốc; không dùng thuốc cầm tiêu chảy (IDSA 2017 khuyến cáo 47; QĐ 5642/2015 mục 4.2.3b). Ngưng bột 'thải độc', mang hộp bột khi tái khám.",
+     "Tái khám 7 giờ 30 sáng mai để khám lại bụng, làm công thức máu, CRP, soi và cấy phân; mẫu phân cũng gửi y tế dự phòng (WSES 2025 khuyến cáo 1, 2; IDSA 2017 khuyến cáo 8, 11, 16).",
+     "Đến ngay bệnh viện huyện (12 km) nếu đau bụng tăng hoặc khu trú hố chậu phải, sốt cao lại, đi ngoài ra máu, nôn nhiều không uống được, không đi tiểu quá 12 giờ, ngất hoặc lơ mơ (NICE NG253 mục 1.5.2, Bảng 1; IDSA 2017 Bảng 3).",
+     "Rửa tay xà phòng sau đi vệ sinh và trước ăn (IDSA 2017 khuyến cáo 52). Nghỉ leo thang, cột điện đến khi hết choáng (số ngày không có trong tài liệu đã tải).",
+     "Nói riêng với anh: tiêu chảy, thậm chí không kịp đi, là chuyện thường gặp khi ngộ độc thức ăn, chỉ gặp bác sĩ, không ai khác biết; hai đồng nghiệp cùng bị chứng tỏ không phải lỗi của anh."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Anh Dũng uống oresol suốt đêm, sáng hôm sau đến lúc 7 giờ 30: đã tiểu nhiều hơn, không còn choáng. Bụng vẫn mềm, đau nhẹ quanh rốn, không khu trú; công thức máu bạch cầu 10,4 G/L, CRP 38 mg/L; trạm y tế dự phòng đến lấy phân của anh và hai đồng nghiệp. Anh chọn ngưng ciprofloxacin. Sốt hết sau 2 ngày, nhưng phân nhão 3–4 lần/ngày kéo tới ngày thứ 9, mệt và chán ăn đến ngày thứ 10, chậm hơn anh Hải và cậu Tín (hai người hết sau 1–2 ngày); anh nghỉ làm 5 ngày. Cấy phân của hai đồng nghiệp mọc Salmonella enterica (không Typhi/Paratyphi); phân của anh lấy sau 3 ngày kháng sinh không mọc. Hồi phục chậm vẫn nằm trong quỹ đạo bình thường (triệu chứng kéo dài tới 10–14 ngày vẫn có thể gặp, IDSA 2017 phần giải thích khuyến cáo 26–29); mốc phải đánh giá lại là tiêu chảy không đáp ứng hoặc kéo dài từ 14 ngày (IDSA 2017 khuyến cáo 27–29); sốt trở lại, phân máu, mất nước là dấu hiệu quay lại sớm theo lời dặn của ca.",
+ "nhieu": [
+  "Chẩn đoán tự tra trên mạng ('viêm ruột thừa'): không gạt bỏ, vì ruột thừa là chẩn đoán phải loại trừ; dùng dữ kiện của chính anh để giải thích và hẹn khám lại. Điểm AIR, AAS cần xét nghiệm nên tối nay chưa tính được (WSES 2025 khuyến cáo 1, 2).",
+  "Kháng sinh tự mua 3 ngày làm sốt và tiêu chảy nhẹ đi, còn đau hố chậu phải; làm cấy phân có thể âm tính. Ngưng hay uống thêm 2 ngày đều chấp nhận (IDSA 2017 khuyến cáo 36; QĐ 5642/2015 mục 4.2.2a).",
+  "Thực phẩm chức năng 'thải độc' làm anh quy lỗi cho bột, trong khi hai đồng nghiệp không uống bột vẫn bệnh: hỏi bữa ăn và người cùng ăn mới thấy.",
+  "Ngoài giờ, không có xét nghiệm, siêu âm: quyết định trước khi có kết quả, hẹn lại sáng mai; không CT trong đêm vì đau lan tỏa, không phản ứng thành bụng (WSES 2025 khuyến cáo 1).",
+  "Ngại ngùng chuyện đi ngoài và són phân: chỉ kể khi được hỏi kín đáo, trấn an."
+ ],
+ "bai_hoc_bien": [
+  "Dịch tễ trước: cùng một bữa ăn nhiều người bệnh, ủ bệnh vài giờ, sốt, đau quặn, tiêu chảy, nôn là ngộ độc thực phẩm cho tới khi có bằng chứng khác (IDSA 2017 khuyến cáo 1, 11).",
+  "Đau hố chậu phải ở người tiêu chảy: Yersinia và viêm ruột thừa có thể giống nhau (IDSA 2017 Bảng 3). Không có xét nghiệm và hình ảnh thì khám lặp, hẹn tái khám có mốc, dặn dấu hiệu quay lại (WSES 2025 khuyến cáo 1, 2).",
+  "Người bệnh ngại nói chuyện đi ngoài: hỏi kín đáo, nói rõ hỏi để chữa; thiếu thông tin này thì bệnh cảnh nghiêng về ngoại khoa.",
+  "Kháng sinh tự mua không chứng minh bệnh do vi khuẩn hay ruột thừa: đa số tiêu chảy cấp tự giới hạn, kháng sinh không rút ngắn tiêu chảy cộng đồng (ACG 2016 khuyến cáo 10) và mang nguy cơ C. difficile, gân khớp.",
+  "Khỏi chậm không phải thất bại: tiêu chảy kéo dài tới 10–14 ngày vẫn có thể gặp; cần đánh giá lại khi không đáp ứng hoặc kéo dài từ 14 ngày (IDSA 2017 khuyến cáo 27–29); sốt, phân máu, mất nước là dấu hiệu quay lại sớm theo lời dặn của ca.",
+  "Nghề thợ điện làm trên cao: mất nước và choáng là nguy cơ tai nạn lao động, cần giấy nghỉ rõ ràng (số ngày không có trong tài liệu đã tải)."
+ ],
+ "diem_nho": [
+  "Mức mất nước độ 1: mạch dưới 100, HA bình thường, nước tiểu ít; oresol đường uống (QĐ 5642/2015 mục 3.1, 4.2.3a).",
+  "Người lớn ≥ 30 kg mất nước nhẹ đến vừa: ORS 2–4 L; duy trì tối đa khoảng 2 L/ngày (IDSA 2017 Bảng 7).",
+  "Tiêu chảy cấp có sốt: IDSA 2017 và ACG 2016 không khuyến cáo kháng sinh kinh nghiệm; QĐ 5642/2015 cho cân nhắc ciprofloxacin 0,5 g × 2 lần/ngày × 5 ngày; ACG nêu 3 ngày là đủ khi sốt hoặc lỵ.",
+  "Tránh loperamid khi còn sốt hoặc nghi tiêu chảy xâm nhập (IDSA 2017 khuyến cáo 47).",
+  "Ổ dịch cùng bữa ăn: báo y tế dự phòng, xét nghiệm phân (IDSA 2017 khuyến cáo 11, 16).",
+  "Nguy cơ nhiễm khuẩn huyết ở cộng đồng: nhịp thở ≥ 25, HA tâm thu ≤ 90, mạch > 130, không tiểu 18 giờ (NICE NG253 mục 1.5.2, Bảng 1)."
+ ],
+ "nguon": [
+  "BYT QĐ 5642/2015 – TL-0038 – Bệnh tiêu chảy do vi khuẩn (mục 3.1, 3.2, 3.3, 4.2.1, 4.2.2a, 4.2.3a, 4.2.3b), Nhiễm khuẩn huyết (mục 2.1)",
+  "BYT QĐ 4178/2007 – TL-0176 – Bệnh tả (mục II.1a, II.1c, II.2a, III.2a, Bảng 1)",
+  "IDSA 2017 – TL-0230 – Infectious diarrhea (khuyến cáo 1, 2, 5, 8, 10b, 11, 16, 18, 20, 22, 26–29, 34, 36, 39, 41, 43, 45, 47, 49, 52, 53; Bảng 3, 7)",
+  "ACG 2016 – TL-0233 – Acute diarrheal infections in adults (khuyến cáo 1, 5, 6, 9, 10; phần giải thích khuyến cáo 9–10)",
+  "WSES 2025 – TL-0053 – Acute appendicitis (khuyến cáo 1, 2, 3.1, 3.2; Bảng 2)",
+  "NICE NG253 2025 – TL-0057 – Suspected sepsis ≥ 16 tuổi (mục 1.5.2, Bảng 1)",
+  "BYT QĐ 3875/2020 – TL-0171 – Ngộ độc botulinum (mục 1; bản chữ OCR)",
+  "BYT QĐ 361/2014 – TL-0286 – Phụ lục thuốc giảm đau (mục 3.1); BYT QĐ 4235/2012 – TL-0131 – Viêm phổi bệnh viện (mục 3.4)"
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-09: viết mới (Sonnet). Đã đọc: TL-0038 Bệnh tiêu chảy do vi khuẩn (mục 3.1–4.2.3) và Nhiễm khuẩn huyết (mục 2.1); TL-0176 mục II–III; TL-0230 khuyến cáo 1–60, Bảng 3, 7; TL-0233 khuyến cáo 1–18 và phần Treatment; TL-0053 Bảng 2; TL-0057 Bảng 1; TL-0171 mục 1; TL-0286 Phụ lục thuốc giảm đau mục 3.1; TL-0131 mục 3.4.",
+  "Mâu thuẫn dùng lại mục có sẵn trong sổ (không tạo mục mới): kháng sinh kinh nghiệm tiêu chảy có sốt (TH-0717); loperamid (TH-0624); men vi sinh (TH-0624); dạng/lượng ORS (TH-0728); paracetamol tối đa (HH-1269).",
+  "Chỗ không có trong tài liệu đã tải: thời gian uống hết 2–4 L ORS; mốc tái khám 12 giờ cho nghi viêm ruột thừa; chủng và liều men vi sinh; liều smecta; số ngày nghỉ làm; tỉ lệ cấy phân dương tính sau kháng sinh; thành phần thực phẩm chức năng. TL-0171 chỉ có bản chữ OCR kém, chỉ trích mục 1.",
+  "Thiết kế: ca 1 lượt, ngoài giờ (xn, xquang, siêu âm bị khóa; CT, nội soi tự khóa theo). ket_luan ve_hen kèm tái khám sáng mai; neu_sai nhap_vien và chuyen_tuyen. Điều dưỡng Linh do app tự lo."
+ ]
+}
