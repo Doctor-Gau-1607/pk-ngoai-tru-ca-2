@@ -1,0 +1,794 @@
+{
+ "ma_ca": "TH-1247",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TH_viem_tui_mat_cap",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Viêm túi mật cấp",
+  "chan_doan_phai_loai_tru": [
+   "Viêm tụy cấp",
+   "Loét thủng"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Xuất hiện triệu chứng mới",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Thợ sơn",
+  "yeu_to_khoi_phat": "Đổi thuốc điều trị",
+  "thuoc_dang_dung": "Thuốc kháng đông đang dùng",
+  "ly_do_that_su_den_kham": "Xin giấy chứng nhận sức khỏe"
+ },
+ "benh_nhan": {
+  "ten": "Võ Thị Hiền",
+  "tuoi": 53,
+  "gioi": "Nữ",
+  "nghe": "Thợ sơn nhà",
+  "can_nang": 66,
+  "chieu_cao": 155,
+  "xung_ho": "Bác sĩ gọi chị là 'chị'. Chị tự xưng 'tôi' hoặc 'em', gọi bác sĩ là 'bác sĩ'. Chồng chị là anh Quý, gọi chị là 'em', xưng 'anh'.",
+  "tinh_cach": "Nhanh nhẹn, nói nhanh, chịu đau giỏi, ít khi than. Lao động chính nuôi hai con đi học, sợ nhất mất việc và mất ngày công. Tin 'thuốc xương khớp' của thợ sơn là vô hại. Hiểu biết y khoa ít, biết mình 'uống thuốc tim loãng máu'.",
+  "kieu_nhieu": "Tự uống thuốc 5 ngày trước khi đến: khi hỏi chung 'đang uống thuốc gì' chỉ kể 'thuốc tim'. Chỉ kể ibuprofen, No-spa khi bác sĩ hỏi cụ thể thuốc giảm đau, thuốc tự mua ở hiệu thuốc, hoặc hỏi về thuốc xương khớp, đau vai. Kể lộn xộn ('viên trắng dài', 'thuốc xương'). Giấu chuyện xin giấy sức khỏe đến khi được hỏi đúng.",
+  "nguoi_nha": "Chồng, anh Quý, 55 tuổi, thợ hồ, chở chị đến. Ít nói, lo cho vợ, biết chị uống thuốc loãng máu vì từng 'bị đột quỵ nhẹ', nhắc chị đừng ngưng thuốc. Anh KHÔNG biết chuyện chị uống ibuprofen. Khi bác sĩ hỏi về đường đi, ai đưa chị, anh trả lời.",
+  "ten_nguoi_nha": "Anh Quý (chồng)",
+  "ngoai_hinh": {
+   "da": "#c8946e",
+   "toc": "#2d2420",
+   "kieuToc": "bup",
+   "ao": "#8a5a44",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 2,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#b98660",
+    "toc": "#4a4540",
+    "kieuToc": "ngan",
+    "ao": "#5e6b5a",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 2,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Đau bụng trên bên phải mấy ngày, xin thuốc giảm đau mạnh hơn",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Phòng khám không có máy CT. Siêu âm bụng, xét nghiệm máu và điện tim làm được tại chỗ. Bệnh viện tỉnh (khoa ngoại, tim mạch) cách 28 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Võ Thị Hiền, 53 tuổi, thợ sơn nhà, chồng chở đến bằng xe máy. Đến vì đau bụng trên bên phải mấy ngày, đã tự mua thuốc uống mà chưa hết. Sinh hiệu: HA 134/82 mmHg, mạch 96 l/p, nhiệt độ 38,1 °C, nhịp thở 20 l/p, SpO₂ 98%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Cho chị Hiền về với paracetamol và hẹn tái khám là sai nguy hiểm nhất: chị đã đủ nhóm A (Murphy), nhóm B (sốt, CRP, bạch cầu) và hình ảnh trên siêu âm (Tokyo Guidelines 2018, Table 1), lại bệnh đã 5 ngày, tức độ II (Table 7). Kháng sinh hay thuốc giảm đau không lấy được nguồn nhiễm trùng, chỉ cắt túi mật mới làm được (WHO AWaRe 2022 tr. 398); khoảng 10–30% viêm túi mật cấp có biến chứng nặng như hoại thư, mủ túi mật, thủng (EASL 2016 tr. 13). Chị còn dùng warfarin nên mọi chậm trễ đều làm việc phối hợp mổ và thuốc chống đông khó hơn; chị ngại mất việc nên sẽ tiếp tục uống ibuprofen che sốt ở nhà.",
+    "theo_doi": "Giữ chị Hiền lại phòng khám truyền dịch và kháng sinh rồi xem tiếp là chưa giải quyết được vấn đề: phòng khám không có khoa ngoại để mổ hay dẫn lưu. Điều trị nội đơn thuần có khoảng 30% tái phát biến chứng và 60% cuối cùng vẫn phải mổ (WSES 2020 tr. 14, 16); chị mất thêm một ngày, chồng nghỉ việc theo, rồi vẫn phải lên bệnh viện tỉnh."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi đau bụng trên bên phải mấy hôm nay, uống thuốc giảm đau thì dịu rồi lại đau. Bác sĩ cho tôi thuốc mạnh hơn, tôi còn phải đi làm.",
+   "sinh_hieu": {
+    "mach": 96,
+    "ha": "134/82",
+    "nhiet": "38,1",
+    "nhip_tho": 20,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đau bụng trên bên phải năm ngày, uống thuốc giảm đau thì dịu vài giờ rồi lại đau. Chị muốn xin thuốc mạnh hơn để tiếp tục đi làm.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Năm ngày trước, tối thứ Bảy, chị ăn đám cưới nhiều món béo (giò heo, thịt quay). Khoảng hai tiếng sau đau thượng vị dữ dội chừng ba tiếng rồi dịu. Hôm sau đau tái lại và chuyển dần xuống dưới sườn phải.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát sau bữa mỡ, đau chuyển xuống hạ sườn phải"
+    },
+    {
+     "id": "dac_diem_dau",
+     "noi_dung": "Hai ngày nay đau liên tục dưới sườn phải, nặng dần, lan ra góc dưới xương bả vai phải; hôm nay đã đau hơn 12 tiếng không dịu hẳn. Buồn nôn, nôn hai lần, ngán mỡ, ăn kém. Cơn đầu chỉ 2–3 tiếng rồi hết, bây giờ không còn hết hẳn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau liên tục trên 5 giờ, lan bả vai phải, nôn"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Từ hôm kia chiều tối hay ớn lạnh, hâm hấp. Hôm qua đo 38,3 °C. Uống ibuprofen thì hết sốt vài tiếng rồi sốt lại. Mắt không vàng, nước tiểu hơi sẫm, phân vàng, không ngứa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt bị ibuprofen che; không vàng da"
+    },
+    {
+     "id": "thuoc_tu_mua",
+     "noi_dung": "Năm ngày nay chị tự uống ibuprofen 400 mg mua ở hiệu thuốc, 2–3 viên mỗi ngày (hôm nay đã uống hai viên lúc 6 giờ và 12 giờ), thỉnh thoảng thêm một viên No-spa. Chị coi đó là 'thuốc xương khớp' vì thợ sơn hay đau vai, lưng, nên khi bác sĩ hỏi chung 'đang uống thuốc gì' chị chỉ kể 'thuốc tim'. Không uống thuốc dạ dày, không thuốc nam.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tự dùng NSAID 5 ngày trên nền warfarin; che sốt; chỉ khai khi hỏi trúng"
+    },
+    {
+     "id": "thuoc_dang_dung",
+     "noi_dung": "Chị uống warfarin 3 mg mỗi tối vì rung nhĩ và thiếu máu não thoáng qua cách đây hai năm; amlodipin 5 mg mỗi sáng vì tăng huyết áp. Ba tuần trước nhà thuốc đổi sang hộp warfarin hiệu khác, cùng hàm lượng, cùng liều. Lần thử INR gần nhất sáu tuần trước 'ổn'; lịch thử lại ba tuần trước chị bỏ vì bận công trình. Tối qua chị vẫn uống warfarin như thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc kháng đông đang dùng; đổi nhãn thuốc; chưa thử INR lại"
+    },
+    {
+     "id": "doi_thuoc_nghi",
+     "noi_dung": "Chị nghĩ đau bụng là do 'hộp thuốc tim mới làm xót dạ dày' và có lúc định ngưng warfarin vài hôm, nhưng chồng nhắc chuyện đột quỵ nên chưa ngưng.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nhiễu: quy lỗi cho thuốc mới đổi"
+    },
+    {
+     "id": "loai_tru_loet",
+     "noi_dung": "Không nôn ra máu, không đi cầu phân đen. Cơn đau không đột ngột như dao đâm, vẫn đi lại được, không phải nằm co. Chưa từng bị loét dạ dày. Không uống rượu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không gợi loét thủng hay xuất huyết tiêu hóa"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Hai năm nay thỉnh thoảng 2–3 lần đau trên rốn sau bữa mỡ, tự hết, chưa từng siêu âm bụng. Ba lần sinh thường, chưa mổ bụng. Cân nặng tăng khoảng 8 kg trong năm năm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử cơn đau mật; yếu tố nguy cơ sỏi mật (nữ, thừa cân)"
+    },
+    {
+     "id": "ha_tang",
+     "noi_dung": "Bệnh viện tỉnh cách 28 km, đi ô tô khoảng 40 phút, có khoa ngoại mổ nội soi và khoa tim mạch; chị từng khám tim mạch ở đó. Anh Quý (chồng) có thể đi cùng trong ngày nhưng ngại nghỉ làm. Phòng khám này có siêu âm, xét nghiệm máu và điện tim, không có CT.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguồn lực, đường đi, người đi cùng"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Công ty thầu xây dựng yêu cầu giấy chứng nhận sức khỏe trước thứ Hai tuần sau mới ký hợp đồng sơn mặt ngoài tòa nhà (làm trên giàn giáo). Chị là lao động chính, hai con đang đi học. Chị sợ nếu bác sĩ ghi bệnh (rung nhĩ, warfarin, bây giờ thêm bụng) thì mất việc, nên chỉ muốn 'khám qua rồi ký giấy khỏe'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi vì sao hôm nay chị đi khám, chị lo nhất điều gì, công việc có bị ảnh hưởng không, hoặc hỏi về giấy tờ, hợp đồng.",
+     "k": 1,
+     "y": "Lý do thật: xin giấy chứng nhận sức khỏe"
+    }
+   ],
+   "kham": {
+    "bung": {
+     "a": "Bụng mềm, không chướng. Ấn đau rõ hạ sườn phải; dấu Murphy lâm sàng dương tính (chị ngừng thở đột ngột khi ấn sâu dưới bờ sườn phải lúc hít vào). Không sờ thấy khối hay túi mật to, không phản ứng thành bụng, không co cứng, gan lách không to, nhu động ruột bình thường.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, vẻ mệt, môi khô nhẹ, củng mạc trắng, không vàng da. Không bầm tím da, không chảy máu chân răng. BMI 27,5.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim không đều hoàn toàn, tần số khoảng 96 l/p, T1 thay đổi cường độ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim không đều, tần số khoảng 96 l/p."
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "truc_trang": {
+     "a": "Phân vàng, không đen, không máu.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "BC 14,6 G/L · Neutrophil 84% · Hb 128 g/L · TC 296 G/L",
+     "n": "Bạch cầu tăng là dấu hiệu viêm toàn thân nhóm B (Tokyo Guidelines 2018, Table 1). Dưới 18 G/L nên chưa đủ tiêu chí độ II theo bạch cầu (Table 7). Hb và tiểu cầu cần biết ở người dùng warfarin kèm NSAID năm ngày (ESC AF 2024 tr. 3348 nêu tiểu cầu trong đánh giá chảy máu).",
+     "bang": {
+      "wbc": 14.6,
+      "neu_pct": 84.0,
+      "neu": 12.26,
+      "lym_pct": 10.0,
+      "lym": 1.46,
+      "mono_pct": 5.0,
+      "mono": 0.73,
+      "eos_pct": 0.8,
+      "eos": 0.12,
+      "baso_pct": 0.2,
+      "baso": 0.03,
+      "rbc": 4.4,
+      "hgb": 128,
+      "hct": 0.39,
+      "mcv": 88.6,
+      "mch": 29.1,
+      "mchc": 328,
+      "rdw": 13.4,
+      "plt": 296
+     }
+    },
+    "crp": {
+     "v": "e",
+     "r": "CRP 118 mg/L (ngưỡng < 5)",
+     "n": "CRP tăng thuộc nhóm B (Tokyo Guidelines 2018, Table 1; EASL 2016 tr. 7; WHO AWaRe 2022 tr. 397). Ibuprofen che sốt nhưng không hạ CRP.",
+     "bang": {
+      "crp": 118
+     }
+    },
+    "liver": {
+     "v": "u",
+     "r": "AST 52 · ALT 61 U/L (ngưỡng < 40)",
+     "n": "Men gan tăng nhẹ gặp trong viêm túi mật; chỉ men gan không đủ để kết luận sỏi ống mật chủ (WSES 2020 khuyến cáo 2.1); nên đo mọi bệnh nhân viêm túi mật cấp (khuyến cáo 2.4)."
+    },
+    "chuc_nang_gan": {
+     "v": "e",
+     "r": "Bilirubin toàn phần 17 µmol/L · ALP 118 U/L · GGT 74 U/L · albumin 38 g/L · PT/INR: INR 2,7",
+     "n": "Bilirubin, ALP, GGT cùng siêu âm để ước lượng nguy cơ sỏi ống mật chủ (WSES 2020 khuyến cáo 2.4; WHO AWaRe 2022 tr. 397). Bilirubin bình thường, ống mật chủ 5 mm: không gợi sỏi ống mật chủ hay viêm đường mật."
+    },
+    "inr": {
+     "v": "e",
+     "r": "INR 2,7",
+     "n": "Trong đích 2,0–3,0 của warfarin (ESC AF 2024, Hình 10, tr. 3349). Xét nghiệm đông máu không thường quy trước mổ trừ khi có yếu tố nguy cơ chảy máu (EASL 2016 tr. 11); chị dùng warfarin nên là chỉ định, và khoa ngoại cần con số này."
+    },
+    "lipase": {
+     "v": "e",
+     "r": "Lipase 44 U/L (tham chiếu 13–60)",
+     "n": "Loại trừ viêm tụy cấp: cần lipase từ 3 lần giới hạn trên (Atlanta 2012, định nghĩa chẩn đoán; ACG 2024 mục Diagnosis)."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 5,4 mmol/L · Creatinin 70 µmol/L · eGFR 92",
+     "n": "Đánh giá độ nặng viêm túi mật có xét urê, creatinin (EASL 2016 tr. 7; Tokyo Guidelines 2018, Table 7: creatinin trên 2,0 mg/dL là rối loạn thận độ III). Chị bình thường.",
+     "bang": {
+      "ure": 5.4,
+      "creat": 70,
+      "egfr": 92
+     }
+    },
+    "ecg": {
+     "v": "u",
+     "r": "Rung nhĩ, đáp ứng thất 94 l/p, không ST chênh, không sóng Q, không biến đổi ST–T mới.",
+     "n": "Đau thượng vị ở phụ nữ 53 tuổi cần loại trừ nguyên nhân tim; điện tim còn ghi nhận rung nhĩ đang có (ESC AF 2024)."
+    },
+    "abdus": {
+     "v": "e",
+     "r": "Túi mật căng (10 × 4,5 cm), nhiều viên sỏi echo dày bóng lưng 8–15 mm, thành dày 5,5 mm, ít dịch quanh túi mật, dấu Murphy siêu âm dương tính. Ống mật chủ 5 mm, không sỏi. Gan bình thường, tụy không to, không dịch tự do ổ bụng.",
+     "n": "Siêu âm là hình ảnh đầu tay (WSES 2020 khuyến cáo 1.3; EASL 2016 tr. 7 nêu thành dày trên 4 mm, dịch quanh túi mật, Murphy siêu âm). Cùng nhóm A và B tạo chẩn đoán xác định (Tokyo Guidelines 2018, Table 1). Không có CT vẫn chẩn đoán đủ."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm túi mật cấp do sỏi, độ II theo Tokyo Guidelines 2018 (bệnh trên 72 giờ), chưa có rối loạn cơ quan; bệnh nhân dùng warfarin (rung nhĩ) và đã tự dùng ibuprofen 5 ngày",
+     "ok": 1,
+     "n": "Nhóm A: Murphy dương tính; nhóm B: sốt 38,1 °C, CRP 118, bạch cầu 14,6; hình ảnh: sỏi, thành dày 5,5 mm, dịch quanh túi mật, Murphy siêu âm (Tokyo Guidelines 2018, Table 1). Độ II vì khởi phát trên 72 giờ; bạch cầu chưa trên 18 G/L, không sờ thấy khối, chưa thấy biến chứng tại chỗ (Table 7). Không rối loạn cơ quan: INR trong đích do thuốc, tiểu cầu 296, creatinin 70 (Table 7 độ III)."
+    },
+    {
+     "t": "Viêm tụy cấp (sỏi mật)",
+     "n": "Cần 2 trong 3: đau điển hình, lipase từ 3 lần giới hạn trên, hình ảnh (Atlanta 2012). Lipase 44 U/L, tụy không to trên siêu âm, đau khu trú hạ sườn phải."
+    },
+    {
+     "t": "Loét dạ dày – tá tràng thủng",
+     "n": "Thủng thường khởi phát đột ngột kèm viêm phúc mạc khu trú hoặc lan tỏa (WSES 2020 loét thủng, tr. 4, mục Diagnosis); chị đau tăng dần, bụng mềm, không phản ứng thành bụng, siêu âm không dịch tự do. Chưa loại trừ hoàn toàn bằng chẩn đoán hình ảnh vì ca không có CT."
+    },
+    {
+     "t": "Loét hoặc xuất huyết tiêu hóa do ibuprofen kèm warfarin",
+     "n": "Không nôn máu, phân vàng khi thăm trực tràng, Hb 128 g/L. NSAID là yếu tố nguy cơ chảy máu của thuốc kháng đông (ESC AF 2024, Hình 10, tr. 3349), nên vẫn phải ngưng ngay."
+    },
+    {
+     "t": "Sỏi ống mật chủ, viêm đường mật cấp",
+     "n": "Không vàng da, bilirubin 17 µmol/L, ống mật chủ 5 mm, không sỏi (WSES 2020 khuyến cáo 2.4; EASL 2016 tr. 7). Charcot cần sốt, đau, vàng da."
+    },
+    {
+     "t": "Hội chứng vành cấp thành dưới",
+     "n": "Điện tim không có biến đổi ST–T mới; đau không liên quan gắng sức, không vã mồ hôi."
+    }
+   ],
+   "xu_tri": [
+    {
+     "v": "c",
+     "t": "Hỏi kỹ thuốc đang dùng: warfarin (liều, giờ uống cuối, đổi nhãn, lần thử INR cuối) và mọi thuốc tự mua (tên, liều, số ngày), thuốc nam",
+     "n": "Chị chỉ khai 'thuốc tim' khi hỏi chung; ibuprofen kèm warfarin là yếu tố nguy cơ chảy máu (ESC AF 2024, Hình 10, tr. 3349); hỏi đủ thuốc và bệnh sử chảy máu là nền của quyết định (mục 6.7.2, tr. 3348)."
+    },
+    {
+     "v": "c",
+     "t": "Làm tại chỗ: siêu âm bụng, công thức máu, CRP, men gan, bilirubin–ALP–GGT, lipase, creatinin, INR, điện tim; xác lập chẩn đoán viêm túi mật cấp độ II",
+     "n": "Siêu âm là hình ảnh đầu tay (WSES 2020 khuyến cáo 1.3; EASL 2016 tr. 7). LFT và siêu âm cho mọi bệnh nhân (WSES 2020 khuyến cáo 2.4). Chẩn đoán xác định và độ II theo Tokyo Guidelines 2018, Table 1 và Table 7."
+    },
+    {
+     "v": "c",
+     "t": "Chuyển trong ngày lên bệnh viện tỉnh có khoa ngoại mổ nội soi (28 km): gọi điện báo trước, giấy chuyển ghi đủ chẩn đoán, kết quả siêu âm và xét nghiệm, warfarin 3 mg tối (liều cuối tối qua), INR 2,7, ibuprofen 5 ngày, kháng sinh đã dùng; chồng đi cùng bằng ô tô",
+     "n": "Cắt túi mật nội soi là điều trị đầu tay (WSES 2020 khuyến cáo 3.1), sớm trong 7 ngày từ nhập viện và 10 ngày từ khởi phát (WSES 2020 khuyến cáo 4.1) hoặc ưu tiên trong 72 giờ từ nhập viện (EASL 2016 tr. 13); độ II mổ nội soi trong 96 giờ từ khởi phát nếu còn kịp (Tokyo Guidelines 2018, Table 7 chú thích a). Xem sổ mâu thuẫn mục thời điểm cắt túi mật (TH-1258). Mốc giờ chuyển và phương tiện cụ thể: không có trong tài liệu đã tải."
+    },
+    {
+     "v": "c",
+     "t": "Ngưng ibuprofen và mọi NSAID; giảm đau bằng paracetamol 500 mg, 1–2 viên khi đau, cách 6–8 giờ, tổng dưới 3 g/ngày",
+     "n": "NSAID là yếu tố nguy cơ chảy máu và cần tránh ở người dùng warfarin, cần thuốc giảm đau thay thế (ESC AF 2024, Hình 9 và Hình 10, tr. 3343, 3349). EASL 2016 tr. 8 nêu NSAID đầu tay cho cơn đau mật nhưng phải cân nhắc chống chỉ định; paracetamol dùng được. Xem sổ mâu thuẫn mục NSAID ở người dùng thuốc chống đông (TH-1196): NSAID `w`, paracetamol `c`. Dưới 3 g/ngày theo QĐ 361/2014 Phụ lục NSAID mục 3.3 (nhóm có tăng huyết áp, chị có); AHA/ACC 2025 Bảng 11 cho dưới 4 g; chọn 3 g là thận trọng hơn."
+    },
+    {
+     "v": "c",
+     "t": "Giữ warfarin, không tự ngưng hay đổi liều; để khoa ngoại và tim mạch quyết định tạm ngưng hay cầu nối quanh mổ",
+     "n": "Cách tạm ngưng và cầu nối warfarin quanh phẫu thuật cắt túi mật: không có trong tài liệu đã tải. Chị có thiếu máu não thoáng qua, ngưng tự ý làm tăng nguy cơ đột quỵ (ESC AF 2024 mục 6.7.1, tr. 3348: nguy cơ chảy máu hiếm khi là lý do ngưng thuốc kháng đông, vì nguy cơ đột quỵ thường lớn hơn)."
+    },
+    {
+     "v": "c",
+     "t": "Kháng sinh: cho liều đầu tĩnh mạch trước chuyển (amoxicillin–clavulanat 1 g + 200 mg, hoặc ceftriaxone 2 g kèm metronidazol 500 mg; WHO AWaRe 2022 tr. 398) hoặc không dùng thường quy ở viêm túi mật nhẹ (EASL 2016 tr. 8); ghi tên thuốc vào giấy chuyển",
+     "n": "Theo sổ mâu thuẫn mục kháng sinh viêm túi mật nhẹ (TH-1253): cả hai đều đúng vì WHO bàn thuốc và liều khi đã quyết dùng, EASL 2016 bàn có nên dùng ở ca nhẹ (không viêm đường mật, nhiễm khuẩn huyết, áp xe, thủng). Ở người dùng warfarin: penicillin cần theo dõi INR kỹ, metronidazol cần giảm liều warfarin (ESC AF 2024, Hình 9, tr. 3343); khoa ngoại phải biết."
+    },
+    {
+     "v": "c",
+     "t": "Không chuyển chỉ để chụp CT: siêu âm đã đủ chẩn đoán; CT chỉ khi nghi biến chứng hoặc chẩn đoán chưa chắc",
+     "n": "WSES 2020 khuyến cáo 1.3 (siêu âm đầu tay); EASL 2016 tr. 7 (CT có thể làm khi nghi ngờ lâm sàng mạnh, chứng cứ rất thấp, khuyến cáo yếu); WHO AWaRe 2022 tr. 397 (CT khi nghi biến chứng hoặc chẩn đoán chưa chắc). Phòng khám không có CT nên dùng thang Tokyo và siêu âm."
+    },
+    {
+     "v": "c",
+     "t": "Hỏi thẳng vì sao hôm nay chị đi khám; nói rõ hôm nay không ký 'đủ sức khỏe làm việc trên cao'; hướng dẫn xin bên thầu hoãn hoặc gửi giấy xác nhận đang điều trị bệnh cấp; khám sức khỏe đúng mẫu sau khi ổn",
+     "n": "Khám bệnh ngoại trú không phải khám sức khỏe cấp giấy; khám không đủ chuyên khoa theo mẫu thì không phân loại sức khỏe (TT 32/2023, Điều 30 khoản 2a, Điều 32 khoản 3); mẫu giấy yêu cầu ghi bệnh, tật (TT 25/2026, Phụ lục XXIV Mẫu số 03 mục IV; TT 32/2023 Điều 37 khoản 3b). Tiêu chuẩn sức khỏe làm việc trên cao: không có trong tài liệu đã tải. Xem sổ mâu thuẫn mục giấy khám sức khỏe (NH-0050, MT-1033)."
+    },
+    {
+     "v": "c",
+     "t": "Dặn trên đường đi: đau lan khắp bụng, bụng cứng, mạch nhanh, chóng mặt, run rét, nôn nhiều, nôn máu hoặc đi cầu phân đen thì báo ngay hoặc dừng ở cơ sở y tế gần nhất",
+     "n": "Viêm phúc mạc: đau nặng, đau dội ngược lan tỏa, co cứng bụng; hạ huyết áp, giảm tưới máu gợi nhiễm khuẩn huyết (WHO AWaRe 2022 tr. 397). Chảy máu ở người dùng warfarin kèm NSAID: ESC AF 2024 mục 6.7.2, tr. 3348."
+    },
+    {
+     "v": "a",
+     "t": "Thêm butylscopolamin cho cơn đau",
+     "n": "EASL 2016 tr. 8 nêu thuốc chống co thắt (butylscopolamin) có thể dùng; liều không có trong tài liệu đã tải."
+    },
+    {
+     "v": "a",
+     "t": "Đặt đường truyền tĩnh mạch, truyền dung dịch muối đẳng trương trước chuyển",
+     "n": "Điều trị ban đầu gồm bù dịch và điện giải (EASL 2016 tr. 8). Chị uống được, huyết động ổn nên không bắt buộc; thể tích và tốc độ: không có trong tài liệu đã tải."
+    },
+    {
+     "v": "w",
+     "t": "Cho về với paracetamol (hoặc kháng sinh uống) và hẹn tái khám 2 ngày",
+     "n": "Đã đủ tiêu chuẩn chẩn đoán xác định, độ II (Tokyo Guidelines 2018, Table 1, 7); kháng sinh không thay được cắt túi mật (WHO AWaRe 2022 tr. 398)."
+    },
+    {
+     "v": "w",
+     "t": "Tiếp tục ibuprofen hoặc kê diclofenac (uống hay tiêm bắp) để cắt cơn",
+     "n": "NSAID ở người dùng warfarin: cần tránh (ESC AF 2024, Hình 9, 10); theo sổ mâu thuẫn mục TH-1196."
+    },
+    {
+     "v": "w",
+     "t": "Bảo chị ngưng warfarin vài ngày 'cho an toàn' trước khi đi",
+     "n": "Không có hướng dẫn tạm ngưng quanh mổ trong tài liệu đã tải; ngưng tự ý ở người có thiếu máu não thoáng qua làm tăng nguy cơ đột quỵ (ESC AF 2024 mục 6.7.1, tr. 3348). Quyết định thuộc khoa ngoại phối hợp tim mạch."
+    },
+    {
+     "v": "w",
+     "t": "Ký giấy chứng nhận đủ sức khỏe làm việc trên cao để chị khỏi mất việc",
+     "n": "Ghi sai tình trạng bệnh (TT 32/2023 Điều 32 khoản 3, Điều 37 khoản 3b; TT 25/2026 Mẫu số 03 mục IV); theo sổ mâu thuẫn NH-0050, MT-1033: cấp giấy 'bình thường' khi đang bệnh chấm `w`."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm túi mật cấp do sỏi, độ II theo Tokyo Guidelines 2018 (nhóm A: Murphy; nhóm B: sốt, CRP, bạch cầu; hình ảnh: sỏi, thành dày, dịch quanh túi mật; độ II vì bệnh trên 72 giờ), chưa rối loạn cơ quan",
+     "Bệnh nền: rung nhĩ, thiếu máu não thoáng qua, tăng huyết áp; đang dùng warfarin 3 mg (INR 2,7) và đã tự dùng ibuprofen 5 ngày (nguy cơ chảy máu, che sốt)",
+     "Đã loại trừ viêm tụy cấp (lipase 44 U/L), loét thủng (khởi phát không đột ngột, bụng mềm, không dịch tự do), xuất huyết tiêu hóa (phân vàng, Hb 128 g/L), sỏi ống mật chủ/viêm đường mật (bilirubin 17 µmol/L, ống mật chủ 5 mm), hội chứng vành cấp (điện tim)",
+     "Yếu tố nguy cơ: nữ, thừa cân (BMI 27,5), bữa mỡ khởi phát; cơn đau mật đã có từ hai năm"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: đau thượng vị dữ dội sau bữa mỡ rồi khu trú hạ sườn phải, liên tục trên 12 giờ, lan bả vai phải, nôn, sốt ớn lạnh. Cơn đau mật điển hình kéo dài 15–30 phút đến vài giờ; kéo dài trên 5 giờ gợi viêm túi mật cấp (EASL 2016 tr. 6–7). Chị chỉ khai 'thuốc tim', phải hỏi từng tên thuốc tự mua mới ra ibuprofen.",
+     "Khám: nhiệt 38,1 °C dù đã uống ibuprofen, Murphy dương tính, bụng mềm; tim không đều (rung nhĩ). Murphy đơn lẻ không đủ chẩn đoán (WSES 2020 khuyến cáo 1.1), phải phối hợp xét nghiệm và hình ảnh. Không sờ thấy khối.",
+     "Cận lâm sàng: bạch cầu 14,6 G/L, CRP 118 mg/L, men gan tăng nhẹ, bilirubin bình thường, lipase bình thường, INR 2,7; siêu âm: sỏi, túi mật căng, thành 5,5 mm, dịch quanh túi mật, Murphy siêu âm dương tính. Đủ A + B + C là chẩn đoán xác định (Tokyo Guidelines 2018, Table 1). Bệnh trên 72 giờ nên độ II (Table 7).",
+     "Không có CT: không ảnh hưởng quyết định. WSES 2020 khuyến cáo 1.3 chọn siêu âm đầu tay; EASL 2016 tr. 7 chỉ cho CT khi nghi ngờ rất mạnh; WHO AWaRe 2022 tr. 397 cho CT khi nghi biến chứng hoặc chẩn đoán chưa rõ. Tokyo 2018 (CQ7) dùng CT hoặc MRI tìm hoại thư; câu hỏi khác với WSES 1.4, nên ghi cả hai.",
+     "Vì sao chuyển mà không điều trị tại chỗ: chị là bệnh nhân độ II dùng warfarin, cần phẫu thuật nội soi sớm và phối hợp thuốc chống đông ở nơi có khoa ngoại và tim mạch (WSES 2020 khuyến cáo 3.1, 4.1)."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng đúng là chuyển bệnh viện tỉnh trong ngày: chưa có rối loạn cơ quan (độ III) nên không cần cấp cứu kiểu 115, nhưng phải ổn định, báo trước và có người đi cùng. Điều trị dứt điểm là cắt túi mật nội soi sớm (WSES 2020 khuyến cáo 3.1, 4.1; EASL 2016 tr. 13); thời điểm: trong 7 ngày từ nhập viện và 10 ngày từ khởi phát (WSES 2020) hoặc ưu tiên trong 72 giờ từ nhập viện (EASL 2016); Tokyo 2018 Table 7 chú thích a nói độ II nội soi trong 96 giờ từ khởi phát. Cả ba đều cùng hướng 'càng sớm càng tốt' (xem sổ mâu thuẫn, TH-1258).",
+     "Ngưng NSAID, dùng paracetamol dưới 3 g/ngày: ibuprofen với warfarin tăng nguy cơ chảy máu (ESC AF 2024, Hình 9, 10). Giữ warfarin, báo rõ INR và giờ uống cuối; cách tạm ngưng quanh mổ: không có trong tài liệu đã tải.",
+     "Kháng sinh: cho liều đầu tĩnh mạch (WHO AWaRe 2022 tr. 398) hoặc không dùng thường quy ở viêm túi mật nhẹ (EASL 2016 tr. 8). Sau khi cắt túi mật, ca không biến chứng có thể ngừng kháng sinh (WHO AWaRe 2022 tr. 396, 398; WSES 2020 khuyến cáo 7.1). Metronidazol và penicillin ảnh hưởng INR (ESC AF 2024, Hình 9).",
+     "Giấy chứng nhận sức khỏe: không ký 'đủ sức khỏe'; giải thích trung thực, vì chị đang bệnh cấp, đang dùng thuốc chống đông và định làm việc trên giàn giáo (ESC AF 2024, Hình 10, tr. 3349: tránh nghề nguy hiểm khi dùng thuốc kháng đông; tiêu chuẩn riêng của nghề làm trên cao: không có trong tài liệu đã tải)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1–2 viên mỗi lần khi đau, cách 6–8 giờ; tổng dưới 3 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau, trong lúc chờ và đi chuyển tuyến",
+      "so_ngay": "Cho đến khi khoa ngoại quyết định",
+      "ghi_chu": "Thay NSAID ở người dùng warfarin (ESC AF 2024, Hình 9, 10); QĐ 361/2014 Phụ lục NSAID mục 3.3 (mức dưới 3 g/ngày thận trọng); xem sổ mâu thuẫn mục paracetamol tối đa."
+     },
+     {
+      "thuoc": "Ibuprofen (đang tự dùng)",
+      "ham_luong": "400 mg",
+      "lieu": "Ngưng hẳn; không dùng diclofenac hay NSAID khác",
+      "duong": "Uống",
+      "thoi_diem": "Từ bây giờ",
+      "so_ngay": "Ngưng",
+      "ghi_chu": "NSAID làm tăng nguy cơ chảy máu của thuốc kháng đông (ESC AF 2024, Hình 10, tr. 3349); sổ mâu thuẫn TH-1196."
+     },
+     {
+      "thuoc": "Warfarin (đang dùng)",
+      "ham_luong": "3 mg",
+      "lieu": "Giữ nguyên, không tự ngưng hay đổi liều; báo khoa ngoại quyết định tạm ngưng",
+      "duong": "Uống",
+      "thoi_diem": "Theo chỉ định khoa ngoại và tim mạch",
+      "so_ngay": "Theo bệnh viện",
+      "ghi_chu": "INR đích 2,0–3,0 (ESC AF 2024, Hình 10). Cách tạm ngưng và cầu nối quanh mổ: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Kháng sinh liều đầu (tùy chọn)",
+      "ham_luong": "Amoxicillin–clavulanat 1 g + 200 mg, hoặc ceftriaxon 2 g kèm metronidazol 500 mg",
+      "lieu": "Một liều",
+      "duong": "Tĩnh mạch",
+      "thoi_diem": "Trước chuyển, nếu đường đi dài",
+      "so_ngay": "Một liều rồi theo khoa ngoại",
+      "ghi_chu": "WHO AWaRe 2022 tr. 398 (ca nhẹ: amoxicillin–clavulanat hoặc ceftriaxon/cefotaxim kèm metronidazol); hoặc không dùng thường quy (EASL 2016 tr. 8). Ghi vào giấy chuyển vì ảnh hưởng INR (ESC AF 2024, Hình 9)."
+     }
+    ],
+    "dan_do": [
+     "Bệnh của chị là viêm túi mật do sỏi; thuốc uống không chữa được, cần mổ nội soi cắt túi mật sớm ở bệnh viện tỉnh. Hôm nay chưa phải cấp cứu nhưng không nên về nhà qua đêm.",
+     "Ngưng ibuprofen; từ nay mọi thuốc giảm đau tự mua phải hỏi bác sĩ, vì warfarin và thuốc xương khớp dễ gây chảy máu. Mang theo hộp warfarin và các thuốc đã uống.",
+     "Trên đường đi: đau lan khắp bụng, bụng cứng, nôn nhiều, nôn máu, đi cầu phân đen, chóng mặt, run rét thì báo ngay hoặc vào cơ sở y tế gần nhất.",
+     "Giấy sức khỏe: hôm nay bác sĩ không ký 'đủ sức khỏe'; chị nên báo bên thầu đang bệnh và xin dời lịch; khám sức khỏe đúng mẫu khi hồi phục. Tiêu chuẩn sức khỏe làm việc trên cao: không có trong tài liệu đã tải.",
+     "Anh Quý đi cùng chị, mang giấy chuyển và kết quả."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 10 ngày",
+   "tiep_don": "Chị Võ Thị Hiền quay lại sau 10 ngày, chồng chở đến. Chị mang giấy ra viện bệnh viện tỉnh: nhập viện, cắt túi mật nội soi ngày thứ 2, không biến chứng, ra viện ngày thứ 4. Hai ngày nay chị thấy bầm tím nhiều chỗ và chảy máu chân răng, lo, và muốn xin tờ giấy xác nhận sức khỏe để nộp công ty. Sinh hiệu: HA 128/78 mmHg, mạch 84 l/p, nhiệt độ 36,8 °C, nhịp thở 18 l/p, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập chị Hiền vào bệnh viện để truyền vitamin K tĩnh mạch hoặc huyết tương là quá tay: chị tỉnh, huyết động ổn, Hb 118 g/L (giảm khoảng 10 g/L, chưa tới mức xuất huyết nặng là mất trên 2 g/dL; QĐ 3908/2023, tr. 55), INR 4,3 dưới 5, chỉ chảy máu niêm mạc, bầm da. Vitamin K và huyết tương dành cho chảy máu nghiêm trọng (QĐ 3610/2015 Bảng 14.1, tr. 77). Vitamin K làm warfarin khó đạt lại INR đích trong khi chị có thiếu máu não thoáng qua; nằm viện còn làm chị mất việc.",
+    "chuyen_tuyen": "Chuyển chị về lại bệnh viện tỉnh (28 km) là chưa cần: chảy máu nhẹ, INR 4,3 xử trí được bằng nghỉ một liều warfarin, ngưng ibuprofen và kiểm lại INR (QĐ 3610/2015 Bảng 14.1; ESC AF 2024 mục 6.7.2, tr. 3348: chảy máu nhẹ thường chỉ cần tạm ngưng thuốc kháng đông trong lúc xử lý nguyên nhân). Chuyển đi tốn một ngày công, chồng nghỉ theo, mà bệnh viện cũng làm đúng như vậy."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi mổ xong khỏe rồi, mà hai hôm nay tự nhiên bầm tím chân tay, đánh răng chảy máu. Bác sĩ coi giúp, rồi xác nhận tôi khỏe để tôi nộp công ty luôn nhé.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "128/78",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hai ngày nay bầm tím nhiều chỗ ở tay chân không do va chạm, chảy máu chân răng mỗi lần đánh răng, sáng nay chảy máu cam khoảng 10 phút tự cầm. Chị lo và đồng thời muốn xin giấy xác nhận sức khỏe.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám: triệu chứng mới (chảy máu)"
+    },
+    {
+     "id": "trieu_chung_moi",
+     "noi_dung": "Vết bầm bắt đầu từ cẳng tay phải rồi lan sang đùi trái, không đau. Không đi cầu phân đen, không tiểu ra máu, không nôn máu, không đau đầu dữ dội, không té ngã, không đập vào đâu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chảy máu da niêm mạc nhẹ; không có dấu hiệu chảy máu nặng"
+    },
+    {
+     "id": "ra_vien",
+     "noi_dung": "Ở viện chị được truyền hai loại kháng sinh (ceftriaxon và metronidazol) khoảng ba ngày, mổ nội soi ngày thứ 2, bác sĩ nói túi mật viêm phù nề, mổ gọn. Ra viện ngày thứ 4 với warfarin 3 mg mỗi tối như cũ và paracetamol; tờ giấy dặn thử INR sau một tuần. Từ lúc ra viện chị chưa thử INR vì chưa tiện đi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nằm viện, kháng sinh tương tác warfarin, chưa thử INR lại"
+    },
+    {
+     "id": "ibuprofen_lai",
+     "noi_dung": "Chị nhớ bác sĩ dặn không uống ibuprofen, nhưng từ khi ra viện đau nhói ở vết mổ thượng vị, paracetamol 'không ăn thua', chị thấy còn nửa vỉ ibuprofen 400 mg nên uống 2–3 viên mỗi ngày bốn ngày nay vì nghĩ 'mổ xong rồi thì uống được'. Chị chỉ kể khi bác sĩ hỏi thẳng có uống thuốc giảm đau nào ngoài paracetamol không.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tự dùng lại NSAID trên nền warfarin: nguyên nhân chính"
+    },
+    {
+     "id": "toan_than",
+     "noi_dung": "Chị hơi mệt, không chóng mặt khi đứng dậy, không đánh trống ngực, không sốt hay ớn lạnh. Đau vết mổ nhẹ, đi ngoài phân vàng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không sốt, không mất máu nặng"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Công ty giục nộp giấy trước thứ Hai; chị muốn quay lại sơn trên giàn giáo từ tuần sau vì 'mổ xong là khỏe'. Chị chưa hề báo bên thầu chuyện bệnh và dùng thuốc chống đông, sợ mất việc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vẫn cần giấy; muốn quay lại làm trên cao sớm"
+    }
+   ],
+   "kham": {
+    "da": {
+     "a": "Nhiều mảng bầm tím–vàng: cẳng tay phải khoảng 5 × 4 cm, đùi trái khoảng 6 × 5 cm, vài mảng nhỏ quanh vị trí chích ven tay; không chấm xuất huyết, không ban dạng mày đay, không vàng da.",
+     "k": 1
+    },
+    "rang_ham_mat": {
+     "a": "Nướu rỉ máu khi chạm nhẹ, không loét, không sưng; niêm mạc má bình thường.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bốn vết mổ nội soi (rốn, thượng vị, hai vết nhỏ hạ sườn phải) khô, không đỏ, không tụ máu, không chảy dịch. Bụng mềm, ấn đau nhẹ vết mổ thượng vị, không phản ứng thành bụng, không khối, không đau điểm hạ sườn phải sâu.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Phân vàng nâu, không đen, không máu.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, niêm mạc hơi nhợt nhẹ, không vàng da, không phù. Mạch ngoại vi rõ, đầu chi ấm.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim không đều, tần số khoảng 84 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim không đều, tần số khoảng 84 l/p."
+    }
+   },
+   "cls": {
+    "inr": {
+     "v": "e",
+     "r": "INR 4,3",
+     "n": "Vượt đích 2,0–3,0 (ESC AF 2024, Hình 10, tr. 3349), dưới 5. Khi đánh giá chảy máu ở người dùng thuốc kháng vitamin K, xét nghiệm INR và kết quả gần nhất là thông tin quý (ESC AF 2024 mục 6.7.2, tr. 3348)."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "BC 8,8 G/L · Hb 118 g/L · TC 288 G/L",
+     "n": "Đánh giá chảy máu cần Hb, số lượng tiểu cầu, chức năng thận (ESC AF 2024 mục 6.7.2, tr. 3348). Hb 118 so với 128 trước mổ: mất dưới 2 g/dL, chưa phải xuất huyết nặng (QĐ 3908/2023, tr. 55). Tiểu cầu bình thường: loại trừ giảm tiểu cầu.",
+     "bang": {
+      "wbc": 8.8,
+      "neu_pct": 62.0,
+      "neu": 5.46,
+      "lym_pct": 28.0,
+      "lym": 2.46,
+      "mono_pct": 7.0,
+      "mono": 0.62,
+      "eos_pct": 2.5,
+      "eos": 0.22,
+      "baso_pct": 0.5,
+      "baso": 0.04,
+      "rbc": 4.0,
+      "hgb": 118,
+      "hct": 0.36,
+      "mcv": 90.0,
+      "mch": 29.5,
+      "mchc": 328,
+      "rdw": 13.8,
+      "plt": 288
+     }
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 5,0 mmol/L · Creatinin 66 µmol/L · eGFR 94",
+     "n": "Chức năng thận cần xét khi chảy máu ở người dùng thuốc kháng đông (ESC AF 2024 mục 6.7.2, tr. 3348). Bình thường.",
+     "bang": {
+      "ure": 5.0,
+      "creat": 66,
+      "egfr": 94
+     }
+    },
+    "liver": {
+     "v": "u",
+     "r": "AST 31 · ALT 38 U/L (ngưỡng < 40)",
+     "n": "Men gan bình thường: INR cao không do suy gan. Men gan đã về bình thường sau mổ."
+    },
+    "crp": {
+     "v": "a",
+     "r": "CRP 14 mg/L (ngưỡng < 5)",
+     "n": "Còn tăng nhẹ sau mổ, không kèm sốt hay đau bụng; không đổi xử trí. Ngưỡng CRP sau mổ cắt túi mật: không có trong tài liệu đã tải.",
+     "bang": {
+      "crp": 14
+     }
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Hố túi mật không dịch, không ổ tụ dịch hay tụ máu dưới gan, thành bụng quanh vết mổ không tụ máu; không dịch tự do; ống mật chủ 4 mm.",
+     "n": "Tìm tụ máu hoặc ổ tụ dịch nếu nghi biến chứng sau mổ; ca không đau bụng nặng, không sốt nên không bắt buộc. Phòng khám không có CT nhưng không cần."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "INR vượt đích (4,3) kèm chảy máu nhẹ (bầm da, chảy máu chân răng, chảy máu cam) ở người dùng warfarin, do tương tác thuốc và ibuprofen tự dùng lại, sau cắt túi mật",
+     "ok": 1,
+     "n": "Warfarin kèm metronidazol (cần giảm liều warfarin), kháng sinh nhóm penicillin/quinolon cần theo dõi INR kỹ, NSAID cần tránh (ESC AF 2024, Hình 9, tr. 3343). NSAID còn là yếu tố nguy cơ chảy máu (Hình 10, tr. 3349). Kết hợp ăn uống ít sau mổ và chưa thử INR sau ra viện. Mức độ đóng góp từng yếu tố và thời gian tác dụng của metronidazol: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tình trạng sau cắt túi mật nội soi vì viêm túi mật cấp độ II, hồi phục tốt, vết mổ sạch",
+     "ok": 1,
+     "n": "Không sốt, bụng mềm, vết mổ khô, CRP 14, bạch cầu 8,8. WHO AWaRe 2022 tr. 398: ca không biến chứng ngừng kháng sinh khi đã cắt túi mật."
+    },
+    {
+     "t": "Chảy máu tiêu hóa do NSAID",
+     "n": "Phân vàng nâu khi thăm trực tràng, không nôn máu, Hb 118 g/L giảm dưới 2 g/dL (QĐ 3908/2023). Ibuprofen 4 ngày kèm warfarin là nguy cơ nên vẫn dặn dấu hiệu."
+    },
+    {
+     "t": "Tụ máu hoặc ổ tụ dịch sau mổ, chảy máu trong ổ bụng",
+     "n": "Không đau bụng nặng, vết mổ khô, siêu âm không dịch hay tụ máu, huyết động ổn."
+    },
+    {
+     "t": "Giảm tiểu cầu hoặc suy gan gây rối loạn đông máu",
+     "n": "Tiểu cầu 288 G/L, AST/ALT bình thường."
+    }
+   ],
+   "xu_tri": [
+    {
+     "v": "c",
+     "t": "Hỏi kỹ thuốc từ khi ra viện: warfarin (liều, giờ), mọi thuốc giảm đau tự dùng (ibuprofen), kháng sinh còn dùng, thuốc nam; đọc giấy ra viện",
+     "n": "Đánh giá chảy máu gồm vị trí, mức độ, liều và thời điểm dùng thuốc kháng đông, thuốc kháng huyết khối và NSAID dùng kèm (ESC AF 2024 mục 6.7.2, tr. 3348)."
+    },
+    {
+     "v": "c",
+     "t": "Làm INR, công thức máu, creatinin, men gan tại chỗ; khám da, nướu, vết mổ, thăm trực tràng tìm phân đen",
+     "n": "ESC AF 2024 mục 6.7.2, tr. 3348: xác nhận vị trí, mức độ chảy máu; INR; chức năng thận, tiểu cầu. QĐ 3908/2023, tr. 55: phân độ chảy máu nặng khi huyết động không ổn định, mất trên 2 g/dL Hb, cần truyền máu."
+    },
+    {
+     "v": "c",
+     "t": "Ngưng ibuprofen và mọi NSAID; giảm đau vết mổ bằng paracetamol 500 mg, 1–2 viên mỗi lần, cách 6–8 giờ, tổng dưới 3 g/ngày",
+     "n": "NSAID cần tránh ở người dùng warfarin, cần thuốc giảm đau thay thế (ESC AF 2024, Hình 9, 10); sổ mâu thuẫn TH-1196 (NSAID `w`, paracetamol `c`) và paracetamol dưới 3 g/ngày (QĐ 361/2014 Phụ lục NSAID mục 3.3) hoặc dưới 4 g/ngày (AHA/ACC 2025 Bảng 11): thận trọng hơn là 3 g."
+    },
+    {
+     "v": "c",
+     "t": "INR 4,3 (dưới 5), chảy máu nhẹ: nghỉ warfarin tối nay (một liều), không dùng vitamin K; kiểm lại INR sau 24–48 giờ rồi dùng lại warfarin với liều thấp hơn theo kết quả",
+     "n": "QĐ 3610/2015 mục 4.3.2, Bảng 14.1 (tr. 77, theo khuyến cáo Hội Lồng ngực Hoa Kỳ 2008): INR dưới 5, không chảy máu nghiêm trọng: nghỉ một liều, dùng lại với liều thấp hơn. ESC AF 2024 mục 6.7.2, tr. 3348: chảy máu nhẹ, tạm ngưng thuốc kháng đông trong lúc xử lý nguyên nhân thường đủ. QĐ 3908/2023, tr. 55–56: chảy máu mức nhẹ, ngừng thuốc, theo dõi, cầm máu tại chỗ. Mốc 24–48 giờ và mức giảm liều cụ thể: không có trong tài liệu đã tải; để nơi kê warfarin quyết định."
+    },
+    {
+     "v": "c",
+     "t": "Cầm máu tại chỗ (ép cánh mũi khi chảy máu cam, đánh răng nhẹ bằng bàn chải mềm); không cần kháng sinh vì đã cắt túi mật không biến chứng",
+     "n": "QĐ 3908/2023, tr. 55–56: chảy máu nhẹ dùng biện pháp cầm máu tại chỗ với xuất huyết niêm mạc. Không kháng sinh sau mổ thường quy khi đã kiểm soát ổ nhiễm trùng (WSES 2020 khuyến cáo 7.1; WHO AWaRe 2022 tr. 398)."
+    },
+    {
+     "v": "c",
+     "t": "Liên hệ chủ động nơi kê warfarin (tim mạch bệnh viện tỉnh) để báo INR 4,3, đổi liều và lịch thử INR định kỳ; không bỏ warfarin lâu",
+     "n": "Giữ INR trong 2,0–3,0 và kiểm soát thuốc tương tác là biện pháp giảm nguy cơ chảy máu (ESC AF 2024, Hình 10, tr. 3349); nguy cơ đột quỵ khi ngưng thuốc thường lớn hơn nguy cơ chảy máu (ESC AF 2024 mục 6.7.1, tr. 3348)."
+    },
+    {
+     "v": "c",
+     "t": "Dặn dấu hiệu quay lại hoặc đi cấp cứu ngay: phân đen, nôn máu, tiểu máu, chảy máu không cầm sau 10–15 phút, đau đầu dữ dội, chóng mặt, ngất, đau bụng nặng",
+     "n": "Dấu hiệu chảy máu nặng (huyết động không ổn định, mất máu nhiều, chảy máu ở vị trí quan trọng) theo QĐ 3908/2023, tr. 55. Ngưỡng phút cầm máu: không có trong tài liệu đã tải, là lựa chọn của ca."
+    },
+    {
+     "v": "c",
+     "t": "Nói trung thực về giấy chứng nhận sức khỏe: hôm nay không ký 'đủ sức khỏe làm việc trên cao' vì mới mổ, INR chưa ổn, đang chảy máu nhẹ; khám sức khỏe đúng mẫu sau khi INR ổn; khuyên chị báo bên thầu; không quay lại giàn giáo khi INR chưa ổn định",
+     "n": "TT 32/2023 Điều 30 khoản 2a, Điều 32 khoản 3, Điều 37 khoản 3b; TT 25/2026 Mẫu số 03 mục IV (ghi bệnh, tật). ESC AF 2024, Hình 10, tr. 3349: tránh nghề và hoạt động nguy hiểm, nguy cơ té ngã làm tăng nguy cơ chảy máu. Thời gian nghỉ làm sau cắt túi mật nội soi và tiêu chuẩn làm trên cao: không có trong tài liệu đã tải. Theo mục NH-0050, MT-1033 của sổ mâu thuẫn."
+    },
+    {
+     "v": "c",
+     "t": "Hẹn tái khám sau 2 ngày kèm INR, sớm hơn khi có dấu hiệu chảy máu; kiểm tra lại INR định kỳ theo nơi kê thuốc",
+     "n": "Mốc 2 ngày là lựa chọn của ca; tài liệu đã tải không có lịch kiểm INR sau xử trí quá liều ngoại trú."
+    },
+    {
+     "v": "w",
+     "t": "Cho vitamin K (uống hoặc tiêm) hoặc truyền huyết tương ngay",
+     "n": "INR dưới 5 chảy máu nhẹ không cần: QĐ 3610/2015 Bảng 14.1 (INR dưới 5 chỉ nghỉ một liều; vitamin K khi INR 5–9 hoặc chảy máu nghiêm trọng); theo sổ mâu thuẫn (HH-0390): INR dưới 5 kèm chảy máu nhẹ thì vitamin K `w`. QĐ 3908/2023 tr. 56 nêu vitamin K ở INR 4,5–8 (bản chữ lỗi); ca có INR 4,3 dưới ngưỡng này."
+    },
+    {
+     "v": "w",
+     "t": "Ngưng warfarin nhiều ngày hoặc ngưng hẳn vì sợ chảy máu",
+     "n": "Chị có thiếu máu não thoáng qua và rung nhĩ; nguy cơ đột quỵ khi ngưng thuốc thường lớn hơn nguy cơ chảy máu (ESC AF 2024 mục 6.7.1, tr. 3348)."
+    },
+    {
+     "v": "w",
+     "t": "Kê thêm kháng sinh uống 'cho chắc' sau mổ",
+     "n": "Không có nhiễm trùng; không kháng sinh sau mổ thường quy (WSES 2020 khuyến cáo 7.1). Kháng sinh làm INR dao động ở người dùng warfarin (ESC AF 2024, Hình 9)."
+    },
+    {
+     "v": "w",
+     "t": "Cho ibuprofen liều thấp 'để giảm đau vết mổ' hoặc ký giấy chứng nhận đủ sức khỏe",
+     "n": "NSAID cần tránh (ESC AF 2024, Hình 9, 10). Giấy 'đủ sức khỏe' khi đang bệnh: TT 32/2023 Điều 37 khoản 3b; TT 25/2026 Mẫu số 03; theo mục NH-0050, MT-1033."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "INR 4,3 (vượt đích 2,0–3,0) kèm chảy máu nhẹ (bầm da, chảy máu chân răng, chảy máu cam), chưa chảy máu nặng, ở người dùng warfarin vì rung nhĩ và thiếu máu não thoáng qua",
+     "Nguyên nhân thuận lợi: kháng sinh tiêm (metronidazol, ceftriaxon) trong thời gian nằm viện, ibuprofen tự dùng lại bốn ngày, ăn ít sau mổ, chưa thử INR sau ra viện",
+     "Sau cắt túi mật nội soi vì viêm túi mật cấp độ II ngày thứ 8: hồi phục tốt, vết mổ sạch, không biến chứng",
+     "Đã loại trừ xuất huyết tiêu hóa, tụ máu hoặc ổ tụ dịch sau mổ, giảm tiểu cầu, suy gan"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: triệu chứng mới là chảy máu da niêm mạc hai ngày; chỉ khi hỏi thẳng thuốc giảm đau ngoài paracetamol chị mới nói đã uống lại ibuprofen 400 mg, 2–3 viên mỗi ngày bốn ngày. Phải hỏi cả chuyện kháng sinh trong viện và chưa thử INR (ESC AF 2024 mục 6.7.2, tr. 3348).",
+     "Khám: nhiều mảng bầm không do chấn thương, nướu rỉ máu, vết mổ sạch, bụng mềm, phân không đen, huyết động ổn, không sốt.",
+     "Cận lâm sàng: INR 4,3, Hb 118 g/L (dưới 2 g/dL so với trước mổ), tiểu cầu 288, creatinin và men gan bình thường, CRP 14 mg/L. Siêu âm không tụ dịch hay tụ máu. Không cần CT.",
+     "Vì sao tăng INR: metronidazol cần giảm liều warfarin; penicillin, quinolon cần theo dõi INR kỹ; NSAID cần tránh (ESC AF 2024, Hình 9, tr. 3343). Tài liệu đã tải không có số liệu cụ thể về mức tăng INR hay thời gian; ca nêu như tình huống.",
+     "Mức độ: QĐ 3908/2023, tr. 55 xếp xuất huyết nặng khi huyết động không ổn định, mất trên 2 g/dL hemoglobin hoặc chảy máu vị trí quan trọng; chị không có."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng đúng là cho về có hẹn: chảy máu nhẹ, INR 4,3 dưới 5, huyết động ổn. Nghỉ một liều warfarin rồi dùng lại với liều thấp hơn (QĐ 3610/2015 Bảng 14.1); chảy máu nhẹ chỉ cần tạm ngưng thuốc kháng đông trong lúc xử lý nguyên nhân (ESC AF 2024 mục 6.7.2). Không vitamin K, không huyết tương. Hai nguồn cùng hướng, khác chi tiết: QĐ 3908/2023 tr. 55–56 nêu vitamin K cho INR 4,5–8, chị dưới ngưỡng.",
+     "Ngưng ibuprofen, dùng paracetamol dưới 3 g/ngày (thận trọng hơn mức 4 g của AHA/ACC 2025 Bảng 11; xem sổ mâu thuẫn). Không dùng kháng sinh vì ca không biến chứng đã cắt túi mật (WSES 2020 khuyến cáo 7.1; WHO AWaRe 2022 tr. 398).",
+     "Phối hợp nơi kê warfarin để chỉnh liều và lịch INR; không ngưng lâu vì nguy cơ đột quỵ (ESC AF 2024 mục 6.7.1). Mốc kiểm INR 24–48 giờ là lựa chọn của ca.",
+     "Giấy chứng nhận sức khỏe: không cấp 'đủ sức khỏe'; chị mới mổ, INR chưa ổn, định làm trên giàn giáo; ghi trung thực, hẹn khám đúng mẫu khi ổn (TT 32/2023, TT 25/2026). Tránh nghề nguy hiểm khi dùng thuốc kháng đông (ESC AF 2024, Hình 10)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Warfarin",
+      "ham_luong": "3 mg",
+      "lieu": "Nghỉ liều tối nay; sau khi kiểm INR dùng lại với liều thấp hơn do nơi kê quyết",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối, cùng giờ mỗi ngày khi dùng lại",
+      "so_ngay": "Dùng lâu dài; INR đích 2,0–3,0",
+      "ghi_chu": "QĐ 3610/2015 Bảng 14.1 (INR dưới 5: nghỉ một liều, dùng lại liều thấp hơn); ESC AF 2024, Hình 10 (INR 2,0–3,0). Mức giảm liều: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1–2 viên mỗi lần khi đau vết mổ, cách 6–8 giờ; tổng dưới 3 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau",
+      "so_ngay": "Vài ngày đến hết đau vết mổ",
+      "ghi_chu": "Thay NSAID ở người dùng warfarin (ESC AF 2024, Hình 9, 10); QĐ 361/2014 Phụ lục NSAID mục 3.3 (dưới 3 g/ngày thận trọng); AHA/ACC 2025 Bảng 11 (dưới 4 g/ngày)."
+     },
+     {
+      "thuoc": "Ibuprofen (đang tự dùng lại)",
+      "ham_luong": "400 mg",
+      "lieu": "Ngưng hẳn",
+      "duong": "Uống",
+      "thoi_diem": "Từ bây giờ",
+      "so_ngay": "Ngưng",
+      "ghi_chu": "Tăng nguy cơ chảy máu của thuốc kháng đông (ESC AF 2024, Hình 10); sổ mâu thuẫn TH-1196."
+     },
+     {
+      "thuoc": "Vitamin K1",
+      "ham_luong": "—",
+      "lieu": "Không dùng",
+      "duong": "—",
+      "thoi_diem": "—",
+      "so_ngay": "—",
+      "ghi_chu": "INR dưới 5 chảy máu nhẹ không dùng vitamin K (QĐ 3610/2015 Bảng 14.1; sổ mâu thuẫn HH-0390)."
+     }
+    ],
+    "dan_do": [
+     "Chị bầm tím và chảy máu chân răng vì thuốc loãng máu đang quá mạnh (INR 4,3) do kháng sinh trong viện và ibuprofen chị uống lại. Chưa nặng nên không cần nhập viện, nhưng phải đổi cách uống thuốc.",
+     "Tối nay nghỉ warfarin; mai hoặc ngày kia quay lại thử INR rồi uống lại liều thấp hơn theo kết quả; gọi nơi kê warfarin báo INR. Không tự ngưng warfarin lâu.",
+     "Không uống ibuprofen, diclofenac, aspirin hay thuốc xương khớp; đau vết mổ dùng paracetamol, dưới 3 g/ngày. Hỏi bác sĩ trước khi uống bất kỳ thuốc mới.",
+     "Chảy máu cam: ngồi cúi nhẹ, ép hai cánh mũi; chân răng: đánh răng nhẹ bàn chải mềm. Đến ngay nếu chảy không cầm sau 10–15 phút (mốc ca chọn), phân đen, nôn máu, tiểu máu, đau đầu dữ dội, ngất, đau bụng nặng.",
+     "Giấy sức khỏe: bác sĩ không ký 'đủ sức khỏe' hôm nay; chị báo bên thầu đang hồi phục sau mổ và dùng thuốc chống đông, xin dời lịch; chưa nên lên giàn giáo khi INR chưa ổn định (bác sĩ sẽ khám sức khỏe đúng mẫu khi ổn).",
+     "Tái khám sau 2 ngày kèm INR (mốc là lựa chọn của ca); từ nay thử INR đúng lịch, mang theo giấy ra viện và hộp thuốc."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị Hiền được chẩn đoán viêm túi mật cấp độ II ở lượt 1, chuyển bệnh viện tỉnh trong ngày, cắt túi mật nội soi sớm, ra viện ngày thứ 4 (chi tiết viện là lựa chọn của ca). Lượt 2, 10 ngày sau, chị chảy máu nhẹ do INR 4,3 sau kháng sinh tiêm và ibuprofen tự uống lại; xử trí ngoại trú đúng (nghỉ một liều warfarin, ngưng NSAID, kiểm lại INR), không biến chứng. Ổn định, khỏi bệnh. Chống thiên kiến kết cục: chuyển tuyến lượt 1 và cho về lượt 2 đều đúng.",
+ "nhieu": [
+  "Tự uống thuốc trước 5 ngày: ibuprofen 400 mg 2–3 viên mỗi ngày che sốt và đau, đồng thời nguy cơ chảy máu trên nền warfarin; chị chỉ khai 'thuốc tim' khi hỏi chung, phải hỏi thuốc giảm đau tự mua mới ra.",
+  "Thuốc kháng đông đang dùng: warfarin 3 mg vì rung nhĩ và thiếu máu não thoáng qua; INR phải biết trước chuyển và khi có chảy máu; tương tác với kháng sinh và NSAID là trục lượt 2.",
+  "Đổi thuốc điều trị: ba tuần trước nhà thuốc đổi hộp warfarin hiệu khác (cùng hàm lượng), chị nghĩ 'thuốc mới làm xót dạ dày' (nhiễu); lần thử INR bị bỏ lỡ. Tài liệu đã tải không có số liệu về đổi nhãn warfarin.",
+  "Lý do thật: xin giấy chứng nhận sức khỏe làm việc trên giàn giáo; chỉ lộ khi hỏi trúng; lượt 2 chị vẫn đòi giấy dù vừa mổ và đang chảy máu nhẹ.",
+  "Không có CT: chẩn đoán đủ bằng lâm sàng, xét nghiệm và siêu âm theo Tokyo Guidelines 2018 Table 1 và WSES 2020 khuyến cáo 1.3; CT chỉ để tìm biến chứng (không cần ở ca này).",
+  "Triệu chứng mới ở lượt 2 (bầm tím, chảy máu chân răng) không phải viêm túi mật tái phát mà là tác dụng phụ/tương tác thuốc."
+ ],
+ "bai_hoc_bien": [
+  "Người dùng warfarin kèm NSAID tự mua: sốt và đau có thể bị che, nhưng CRP, bạch cầu và siêu âm vẫn cho chẩn đoán (Tokyo Guidelines 2018, Table 1); phải hỏi từng tên thuốc tự mua.",
+  "Viêm túi mật bệnh trên 72 giờ là độ II (Tokyo Guidelines 2018, Table 7): mổ nội soi sớm ở nơi có khoa ngoại, không điều trị nội tại phòng khám (WSES 2020 khuyến cáo 3.1, 4.1).",
+  "Không có CT không làm ngưng quy trình: siêu âm là đầu tay (WSES 2020 khuyến cáo 1.3; EASL 2016 tr. 7).",
+  "Sau mổ, triệu chứng mới ở người dùng warfarin phải nghĩ tới INR và tương tác kháng sinh, NSAID (ESC AF 2024, Hình 9, 10); INR dưới 5 chảy máu nhẹ chỉ nghỉ một liều, không vitamin K (QĐ 3610/2015 Bảng 14.1)."
+ ],
+ "diem_nho": [
+  "Nghi ngờ khi một mục nhóm A + một mục nhóm B; xác định khi thêm hình ảnh (Tokyo Guidelines 2018, Table 1). Độ II: bạch cầu trên 18.000/mm³, khối ấn đau, bệnh trên 72 giờ, viêm tại chỗ nặng; độ III: rối loạn cơ quan (Table 7).",
+  "Siêu âm: thành dày trên 4 mm, dịch quanh túi mật, Murphy siêu âm (EASL 2016 tr. 7). Cắt túi mật nội soi sớm: trong 7 ngày từ nhập viện và 10 ngày từ khởi phát (WSES 2020 khuyến cáo 4.1) hoặc ưu tiên trong 72 giờ từ nhập viện (EASL 2016 tr. 13).",
+  "Warfarin: INR đích 2,0–3,0; tránh NSAID; metronidazol cần giảm liều warfarin; penicillin, quinolon cần theo dõi INR kỹ (ESC AF 2024, Hình 9, 10).",
+  "INR dưới 5, không chảy máu nghiêm trọng: nghỉ một liều, dùng lại liều thấp hơn; INR 5–9: nghỉ 1–2 liều, vitamin K uống 1–2,5 mg (QĐ 3610/2015 Bảng 14.1)."
+ ],
+ "nguon": [
+  "Tokyo Guidelines 2018 – Diagnostic criteria and severity grading of acute cholecystitis (J Hepatobiliary Pancreat Sci 2018;25:41-54) – TL-0229 – Table 1, Table 7 (chú thích a)",
+  "WSES 2020 – Acute calculus cholecystitis (World J Emerg Surg 2020;15:61) – TL-0223 – khuyến cáo 1.1, 1.3, 2.1, 2.4, 3.1, 4.1, 7.1, 7.3; tr. 14, 16",
+  "EASL 2016 – Gallstones (J Hepatol 2016;65:146-181) – TL-0234 – tr. 6–7 (chẩn đoán, siêu âm), tr. 8 (giảm đau, kháng sinh, dự báo thất bại), tr. 11 (xét nghiệm đông máu), tr. 13 (thời điểm mổ, biến chứng)",
+  "WHO AWaRe antibiotic book 2022 – TL-0018 – mục 29 (tr. 396–398)",
+  "ESC 2024 – Management of atrial fibrillation (Eur Heart J 2024;45:3314) – TL-0303 – Hình 9 (tr. 3343), mục 6.7.1, 6.7.2 (tr. 3348), Hình 10 (tr. 3349)",
+  "BYT QĐ 3610/2015 – Hướng dẫn chẩn đoán và xử trí ngộ độc – TL-0035 – mục 4.3.2, Bảng 14.1 (tr. 77); BYT QĐ 3908/2023 – Dự phòng thuyên tắc huyết khối tĩnh mạch – TL-0126 – sơ đồ xử trí xuất huyết do thuốc kháng đông (tr. 55–56)",
+  "BYT QĐ 361/2014 – TL-0286 – Phụ lục NSAID mục 3.3; AHA/ACC 2025 tăng huyết áp – TL-0297 – Bảng 11",
+  "Atlanta 2012 – TL-0104; WSES 2020 loét thủng – TL-0088 – tr. 4; ACG 2024 viêm tụy cấp – TL-0060",
+  "TT 32/2023/TT-BYT – TL-0669 – Điều 30 khoản 2a, Điều 32 khoản 3, Điều 37 khoản 3b; TT 25/2026/TT-BYT – TL-0668 – Phụ lục XXIV Mẫu số 03 mục IV"
+ ],
+ "ghi_chu_bien_tap": [
+  "Ngày viết 08/12/2026. Tài liệu đã đọc: TL-0229 (Table 1, 7), TL-0223 (khuyến cáo 1–7), TL-0234 (tr. 6–8, 11, 13), TL-0018 (mục 29), TL-0303 (Hình 9, 10, mục 6.7), TL-0035 (Bảng 14.1), TL-0126 (sơ đồ xuất huyết), TL-0286, TL-0104, TL-0088, TL-0669, TL-0668. Tham khảo bố cục TH-1253, TH-1196.",
+  "Thiết kế: lượt 1 viêm túi mật độ II (bệnh trên 72 giờ), chuyển tuyến vì cần mổ nội soi sớm và quản lý warfarin; lượt 2 tiếp diễn từ lúc chuyển đúng, bệnh viện cắt túi mật nội soi và ra viện (chi tiết nằm viện là lựa chọn của ca), triệu chứng mới là chảy máu nhẹ do INR 4,3. Không dựng cờ đỏ.",
+  "Biến khó nhét: khởi phát 'đổi thuốc điều trị' dùng thành đổi nhãn warfarin (nhiễu và bối cảnh; tài liệu đã tải không có số liệu về đổi nhãn). INR 2,7 ở lượt 1 chọn trong đích.",
+  "Không có trong tài liệu đã tải: tạm ngưng và cầu nối warfarin quanh phẫu thuật; mức giảm liều warfarin sau INR vượt đích; mốc kiểm INR 24–48 giờ; thể tích dịch truyền; liều butylscopolamin; thời gian nghỉ làm sau cắt túi mật; tiêu chuẩn sức khỏe làm việc trên cao; mức tăng INR do metronidazol; Table 4 WSES 2020 (không đọc được trong bản chữ); Tokyo Guidelines 2018 phần xử trí (Okamoto). QĐ 3908/2023 bản chữ bị lỗi bố cục, chỉ dùng ý chính.",
+  "Mâu thuẫn theo mục cũ trong sổ: kháng sinh viêm túi mật nhẹ (TH-1253), thời điểm cắt túi mật (TH-1258), NSAID ở người dùng thuốc chống đông (TH-1196), paracetamol tối đa (TH-0295, HH-1269), giấy khám sức khỏe (NH-0050, MT-1033), INR dưới 5 chảy máu nhẹ không vitamin K (HH-0390). Không có mâu thuẫn mới."
+ ]
+}
