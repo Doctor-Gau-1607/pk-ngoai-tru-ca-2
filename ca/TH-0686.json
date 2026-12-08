@@ -1,0 +1,593 @@
+{
+ "ma_ca": "TH-0686",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TH_tieu_chay_cap_nhiem_trung",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Tiêu chảy cấp nhiễm trùng",
+  "chan_doan_phai_loai_tru": [
+   "Tả",
+   "Lỵ trực trùng",
+   "Viêm ruột thừa"
+  ],
+  "nhom_tuoi": "Nhũ nhi (1–12 tháng)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Ở xa, khó tái khám",
+  "rang_buoc_nguon_luc": "Không có X-quang",
+  "loai_ket_cuc": "Xử trí ẩu nhưng may mắn không sao",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Trẻ nhũ nhi",
+  "yeu_to_khoi_phat": "Sau khi ngồi máy tính lâu (người trông bé mải làm việc trên máy tính)",
+  "thuoc_dang_dung": "Insulin đang dùng (của ông ngoại, người trông bé)",
+  "ly_do_that_su_den_kham": "Sợ nhồi máu cơ tim (nỗi lo của ông ngoại cho chính mình)"
+ },
+ "benh_nhan": {
+  "ten": "Phạm Minh Khang",
+  "tuoi": 0.75,
+  "gioi": "Nam",
+  "nghe": "Trẻ nhũ nhi",
+  "can_nang": 8.4,
+  "chieu_cao": 71,
+  "xung_ho": "Bé 9 tháng, chưa nói được, quấy khóc khi bị khám. Ông ngoại bế bé đến và kể bệnh: bác sĩ gọi ông là 'bác', ông xưng 'tôi' và gọi bé là 'cháu Khang'.",
+  "tinh_cach": "Ông ngoại tên Lê Văn Hải, 63 tuổi, kế toán hợp tác xã đã nghỉ hưu, nay nhận làm sổ sách thuê trên máy tính; đái tháo đường típ 2 tiêm insulin hai lần mỗi ngày. Nói nhanh, hay nhìn đồng hồ vì sợ lỡ chuyến xe khách, tay thỉnh thoảng xoa ngực trái. Nhẹ nhàng, chịu khó, nhưng gạt đi chuyện của bản thân.",
+  "kieu_nhieu": "Ở xa, khó tái khám: nhà cách phòng khám khoảng 38 km, mỗi ngày chỉ một chuyến xe khách về lúc 14 giờ; bố mẹ bé làm công nhân ở tỉnh khác, ông là người trông bé duy nhất ban ngày. Ông nói thẳng 'tái khám thì khó lắm, bác sĩ làm sao cho xong một lần'. Ông sẽ làm theo nếu được dặn rõ bằng chữ và có số điện thoại để gọi; nếu chỉ bị dặn miệng 'hai ngày nữa quay lại' thì ông gật đầu rồi không quay lại.",
+  "nguoi_nha": "Ông ngoại (ông Hải) bế bé đi khám; mọi câu hỏi do ông trả lời (nguoi_noi = nguoi_nha), bé chỉ khóc quấy.",
+  "ten_nguoi_nha": "Ông ngoại (ông Hải)",
+  "ngoai_hinh": {
+   "da": "#f0c4a0",
+   "toc": "#1f1610",
+   "kieuToc": "tre",
+   "ao": "#a9d0e8",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d4a073",
+    "toc": "#b8b8b8",
+    "kieuToc": "ngan",
+    "ao": "#7c8f6a",
+    "aoKieu": "so_mi",
+    "kinh": true,
+    "nep": 3,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé nôn, bú kém, đi ngoài ít nhưng nát, ông ngoại lo bé bị bệnh nặng",
+ "khoa_cls": {
+  "nhom": [
+   "xquang"
+  ],
+  "loi_bao": "Phòng khám không có máy X-quang (kéo theo không có CT, nội soi); có xét nghiệm máu, phân, đường huyết mao mạch và siêu âm bụng. Quyết định chủ yếu bằng hỏi bệnh, khám mất nước và theo dõi có mốc."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé trai 9 tháng, 8,4 kg (Linh vừa cân), ông ngoại bế đến vì bé nôn từ hôm qua, bú kém, đi ngoài vài lần phân nát. Nhiệt độ 38,2 °C, mạch 120 l/p, nhịp thở 36 l/p, SpO₂ 98%. Bé quấy khóc, ông nhìn đồng hồ liên tục và nói phải kịp chuyến xe khách 14 giờ để về nhà.",
+   "ket_luan": "theo_doi",
+   "neu_sai": {
+    "ve_hen": "Bé Khang, 9 tháng, đã có mất nước: sụt khoảng 5,6% cân (8,9 xuống 8,4 kg), quấy khóc, mắt trũng nhẹ, uống háo hức, nếp véo da trở lại chậm. Cho về ngay với vài gói ORS là bỏ bước cốt lõi của Phác đồ B: cho uống ORS 75 ml/kg trong 4 giờ ngay tại phòng khám, vừa theo dõi vừa dạy người nhà (QĐ 3312/2015, Tiêu chảy cấp, mục 4.1; WHO 2013, mục 5.2.2, tr. 132). Ở nhà chỉ có một mình ông, vừa nấu nước, vừa pha ORS, vừa lo cơn tức ngực của bản thân; bé uống được vài thìa rồi nôn, ông dễ bỏ cuộc, và đêm đó mất nước nặng thêm khi nhà cách xa 38 km, không còn chuyến xe nào (dấu hiệu nặng: QĐ 3312, mục 3.1c).",
+    "nhap_vien": "Nhập viện ngay là chưa cần: bé còn uống được, tỉnh, nôn chưa ra mật, chưa thất bại ORS nên chưa đủ tiêu chí nhập viện (QĐ 3312/2015, mục 5.1); truyền tĩnh mạch dành cho mất nước nặng (mục 4.1). Bé nằm viện thì ông phải ở lại không ai thay, bỏ giờ ăn và giờ tiêm insulin của chính ông, cơn tức ngực dễ nặng thêm vì mệt và lo; tiền xe, viện phí và ngày công của bố mẹ bé bị kéo theo, bé có thể bị chọc kim truyền dịch không cần.",
+    "chuyen_tuyen": "Chuyển bé lên tuyến trên khi mới mất nước nhẹ-vừa, còn uống được, chưa sốc, chưa thất bại ORS là quá tay (QĐ 3312/2015, mục 4.1, 5.1). Đường 38 km chỉ có một chuyến xe khách mỗi ngày, ông đang đau ngực không tự đi được; việc cần làm, 4 giờ ORS có theo dõi, phòng khám làm được ngay. Chuyển tuyến chỉ đặt ra nếu sau 4 giờ bé nặng lên, không uống được hoặc nôn tái diễn (mục 4.1, 5.1)."
+   },
+   "loi_mo": "Chào bác sĩ. Cháu nhà tôi nôn từ hôm qua, bú ít, sốt nhẹ. Nó đi ngoài có mấy lần nhưng không ra nước gì mấy, chắc không phải tiêu chảy đâu, tôi nghĩ nó đầy bụng thôi. Bác sĩ khám nhanh giúp, tôi còn phải kịp chuyến xe hai giờ chiều về nhà.",
+   "sinh_hieu": {
+    "mach": 120,
+    "ha": "Không đo",
+    "nhiet": "38,2",
+    "nhip_tho": 36,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Cháu nôn từ hôm qua, bú ít, sốt nhẹ, đi ngoài vài lần. Ông nghĩ cháu đầy bụng hoặc sắp mọc răng, nhưng thấy cháu lả đi nên đưa đến khám.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Hai ngày nay ông nhận làm sổ sách cuối năm cho hợp tác xã, ngồi trước máy tính gần như cả ngày, đứng dậy rất ít. Ông pha sẵn một bình sữa công thức 240 ml từ sáng để trên bàn cạnh máy tính (trời nồm khoảng 28 °C), lúc nào cháu đòi thì cho bú lại phần đó, đến chiều mới đổ bỏ. Cháu bò chơi dưới chân bàn, ngậm dây sạc, dép và đồ chơi; ông ít khi kịp rửa tay cho cháu.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi chung 'cháu ăn uống gì lạ không' thì ông nói 'không, vẫn sữa với cháo như thường'. Chỉ kể ra khi bác sĩ hỏi cụ thể sữa pha lúc nào, để bao lâu, pha bằng nước gì, hoặc ai trông cháu ban ngày và cháu chơi ở đâu.",
+     "k": 1,
+     "y": "Khởi phát sau khi người trông bé ngồi máy tính lâu: sữa pha sẵn để lâu, tay và đồ chơi bẩn"
+    },
+    {
+     "id": "phan",
+     "noi_dung": "Từ chiều hôm kia cháu đi ngoài 4 lần trong một ngày, phân sệt lỏng, vàng xanh, ít, tanh, thỉnh thoảng có sợi nhầy trong; không có máu, không giống nước vo gạo. Ông thấy 'không ra nước gì mấy' nên không nghĩ là tiêu chảy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tính chất phân: đủ ≥ 3 lần/24 giờ nhưng thể không điển hình; loại trừ tả, lỵ"
+    },
+    {
+     "id": "non",
+     "noi_dung": "Chiều hôm kia cháu nôn 2 lần, hôm qua nôn 4 lần ra sữa và cháo, sáng nay nôn 2 lần sau khi bú. Không nôn vàng xanh, không nôn vọt, không nôn ra máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nôn nhiều là biểu hiện nổi bật; không nôn mật (loại trừ ngoại khoa)"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Cháu hơi nóng từ hôm qua. Hôm nay đo ở đây 38,2 °C. Không ho, không sổ mũi, không chảy mủ tai, không co giật, nước tiểu không hôi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt nhẹ, không ổ nhiễm khuẩn ngoài ruột"
+    },
+    {
+     "id": "tieu",
+     "noi_dung": "Từ chiều hôm qua đến giờ cháu mới ướt hai tã, nước tiểu vàng sậm. Bình thường một ngày ướt bốn đến năm tã.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lượng nước tiểu giảm: dấu mất nước dễ bị bỏ sót"
+    },
+    {
+     "id": "bu_uong",
+     "noi_dung": "Cháu đòi bú nhưng bú vài ngụm lại nôn, quấy khóc. Đưa thìa nước thì giật lấy uống. Cháu không li bì, gọi vẫn quay lại nhìn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khát, uống háo hức; chưa li bì"
+    },
+    {
+     "id": "can_truoc",
+     "noi_dung": "Sổ theo dõi ở trạm y tế xã tuần trước ghi cháu nặng 8,9 kg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cân nặng trước bệnh để tính % sụt"
+    },
+    {
+     "id": "ngoai_khoa",
+     "noi_dung": "Cháu quấy khóc liên tục từ sáng, không có những cơn khóc ré từng cơn rồi tái đi, bụng không chướng, ông sờ bụng cháu không khóc thêm. Phân không có máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu ngoại khoa (lồng ruột, viêm ruột thừa)"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Cháu uống sữa công thức pha bằng nước đun sôi để trong phích, ăn cháo xay nấu buổi sáng hâm lại buổi trưa; chưa ăn gì lạ, không ăn hải sản. Nước nhà dùng là nước giếng khoan. Cả nhà không ai tiêu chảy, không ai đi vùng có dịch.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dịch tễ: loại trừ tả; nguồn lây có thể từ sữa để lâu"
+    },
+    {
+     "id": "thuoc_be",
+     "noi_dung": "Ông chưa cho cháu uống thuốc gì, không kháng sinh, không thuốc cầm tiêu, không thuốc nam; cháu chỉ uống vitamin D nhỏ giọt như thường lệ.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "insulin",
+     "noi_dung": "Ông bị đái tháo đường 8 năm, tiêm insulin hỗn hợp hai lần mỗi ngày. Bút insulin, kim và hộp que thử đường huyết để trên bàn máy tính, gần chỗ cháu bò. Hôm qua cháu với tới cầm bút gặm cái nắp vài giây, ông giật lại ngay; ông không thấy kim lộ ra, không thấy cháu nuốt gì. Từ đó ông lo cháu 'dính insulin' nên không dám nói lý do nôn là gì.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi nhà có ai dùng thuốc gì, có thuốc gì để trong tầm với của cháu không, hoặc cháu có nghịch gì nguy hiểm không.",
+     "k": 1,
+     "y": "Thuốc của ông (insulin) để gần bé: nỗi lo bé uống nhầm; cần loại trừ hạ đường huyết"
+    },
+    {
+     "id": "khong_ha_duong",
+     "noi_dung": "Cháu không vã mồ hôi, không run, không co giật, không tím tái. Cháu quấy vì nôn và khát, bú vài ngụm là nôn, không phải vì lả đột ngột.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu hạ đường huyết"
+    },
+    {
+     "id": "suc_khoe_ong",
+     "noi_dung": "Hai đêm nay, mỗi lần ngồi làm máy tính quá một hai tiếng, ông tức nặng sau xương ức, lan lên vai trái, vã mồ hôi khoảng 10 phút rồi hết. Hôm nay ở trên xe khách ông cũng bị một lần. Ông sợ mình bị nhồi máu cơ tim, mà nếu ông gục xuống thì không ai trông cháu: bố mẹ cháu đi làm xa, bà ngoại mất từ năm ngoái. Ông không dám nói với ai.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi ông có đang lo điều gì cho bản thân không, sức khỏe ông thế nào, ai thay ông trông cháu nếu ông ốm, hoặc khi bác sĩ nhận ra ông xoa ngực và hỏi nhẹ nhàng, không giọng trách.",
+     "k": 1,
+     "y": "Lý do thật: ông sợ nhồi máu cơ tim cho chính mình; muốn nhân dịp đưa cháu đi để hỏi bác sĩ"
+    },
+    {
+     "id": "xa",
+     "noi_dung": "Nhà ông cách phòng khám khoảng 38 km, mỗi ngày chỉ một chuyến xe khách về lúc 14 giờ; trạm y tế xã cách nhà khoảng 5 km, có cô y tá nhưng ông không biết số điện thoại. Mùa mưa đường ngập nên ít xe ôm dám chở trẻ nhỏ. Bố mẹ cháu đến cuối tuần mới về.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Kể rõ khi bác sĩ hỏi nhà ở đâu, đi bằng gì, mai mốt có quay lại được không; còn không thì ông chỉ nói 'tôi ở xa'.",
+     "k": 1,
+     "y": "Ràng buộc ở xa, khó tái khám: phải xử trí trọn gói, dặn bằng chữ, có số điện thoại"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Cân 8,4 kg (trước bệnh 8,9 kg theo sổ ở trạm y tế: sụt khoảng 5,6%). Bé quấy khóc, kích thích, ôm vào thì nín một lúc rồi lại quấy. Gọi và chạm đều phản ứng, không li bì. Đưa thìa nước: giật lấy uống háo hức. Môi hơi khô, khóc ít nước mắt.",
+     "k": 1,
+     "hien": "Cân 8,4 kg. Quấy khóc, kích thích. Đưa thìa nước thì giật lấy uống háo hức."
+    },
+    "dau_mat_co": {
+     "a": "Mắt trũng nhẹ (ông xác nhận mắt cháu sâu hơn mọi ngày), thóp trước hơi lõm, lưỡi hơi khô. Cổ mềm, không hạch.",
+     "k": 1,
+     "hien": "Mắt trũng nhẹ, thóp trước hơi lõm, lưỡi hơi khô."
+    },
+    "da": {
+     "a": "Nếp véo da ở bụng trở lại chậm (dưới 2 giây, chưa tới mức rất chậm). Không ban, không chấm xuất huyết, không vàng da.",
+     "k": 1,
+     "hien": "Nếp véo da ở bụng: trở lại chậm."
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay rõ, nhanh, đều. Đầu chi hơi mát, mao mạch hồi sắc khoảng 2 giây. Không nổi vân tím.",
+     "k": 1,
+     "hien": "Mạch quay rõ. Đầu chi hơi mát, mao mạch hồi sắc khoảng 2 giây."
+    },
+    "tim": {
+     "a": "Tim nhanh đều 120 l/p, T1 T2 rõ, không âm thổi; nhanh do sốt và mất nước.",
+     "k": 0,
+     "hien": "Tim đều, tần số 120 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 36 l/p, thở êm, không co lõm lồng ngực, không thở sâu kiểu toan. Rì rào phế nang rõ hai bên, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 36 l/p, không co lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng. Sờ khắp bụng bé quấy như cũ, không khóc thêm, không đề kháng, không đau khu trú hố chậu phải, không sờ thấy khối. Nhu động ruột tăng nhẹ. Gan lách không to.",
+     "k": 1,
+     "hien": "Bụng mềm, không chướng. Sờ bụng bé không khóc thêm."
+    },
+    "truc_trang": {
+     "a": "Hăm đỏ nhẹ quanh hậu môn, không nứt, không sa trực tràng. Găng sạch, không máu. Phân trong tã mới thay: sệt lỏng, vàng xanh, vài sợi nhầy trong, không máu, không có nước tách riêng.",
+     "k": 1,
+     "hien": "Hăm đỏ nhẹ quanh hậu môn. Găng sạch, không máu."
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ, màng nhĩ hai bên xám hồng, không phồng, không chảy mủ; mũi khô.",
+     "k": 0,
+     "hien": "Họng đỏ nhẹ; màng nhĩ không phồng."
+    },
+    "tiet_nieu": {
+     "a": "Không có bàng quang căng, bìu bình thường, hai tinh hoàn trong bìu, không đỏ, không sưng. Tã khô từ lúc đến phòng khám.",
+     "k": 0,
+     "hien": "Bụng dưới không căng. Bìu bình thường."
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "n",
+     "r": "BC 11,2 G/L · Neutrophil 46% · Lymphocyte 44% · Hb 118 g/L · TC 360 G/L",
+     "bang": {
+      "wbc": 11.2,
+      "neu_pct": 46.0,
+      "neu": 5.15,
+      "lym_pct": 44.0,
+      "lym": 4.93,
+      "mono_pct": 8.0,
+      "mono": 0.9,
+      "eos_pct": 1.5,
+      "eos": 0.17,
+      "baso_pct": 0.5,
+      "baso": 0.06,
+      "rbc": 4.4,
+      "hgb": 118,
+      "hct": 0.35,
+      "mcv": 80.0,
+      "mch": 26.8,
+      "mchc": 337,
+      "rdw": 13.6,
+      "plt": 360
+     },
+     "n": "Bỏ được, 50.000 đồng: công thức máu chỉ khi nghi nhiễm khuẩn kèm theo hoặc mất nước nặng (QĐ 3312/2015, mục 3.2); bé sốt nhẹ, không ổ nhiễm khuẩn ngoài ruột. Khoảng tham chiếu nhũ nhi không có trong tài liệu đã tải."
+    },
+    "crp": {
+     "v": "n",
+     "r": "CRP 7 mg/L",
+     "bang": {
+      "crp": 7
+     },
+     "n": "Bỏ được, 80.000 đồng: cùng chỉ định với công thức máu (QĐ 3312/2015, mục 3.2). Ngưỡng phân biệt virus và vi khuẩn không có trong tài liệu đã tải."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 137 · K 3,7 · Cl 103 mmol/L",
+     "bang": {
+      "na": 137,
+      "k": 3.7,
+      "cl": 103
+     },
+     "n": "Bỏ được, 60.000 đồng: điện giải chỉ khi điều trị tại bệnh viện và có mất nước hoặc diễn biến không tương xứng (QĐ 3312/2015, mục 3.2); bé còn uống được, tỉnh."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "Đường huyết mao mạch 4,6 mmol/L",
+     "n": "Nên làm, 10.000 đồng: bé quấy, nôn, bú kém và ông lo insulin. WHO 2013 (mục 5.2.2, tr. 133) nêu kiểm tra đường huyết nếu có thể ở trẻ vật vã, kích thích kèm co giật; QĐ 3312/2015 (mục 3.1b) nêu hạ đường huyết là nguyên nhân co giật trong tiêu chảy. Ngưỡng đường huyết nhũ nhi không có trong tài liệu đã tải."
+    },
+    "soi_phan": {
+     "v": "a",
+     "r": "Phân sệt lỏng vàng xanh, có vài sợi nhầy; bạch cầu 0–2/vi trường, không hồng cầu, không thấy ký sinh trùng",
+     "n": "Làm được, 40.000 đồng, không bắt buộc: soi tươi tìm ký sinh trùng khi nghi ngờ (QĐ 3312/2015, mục 3.2) và hồng cầu, bạch cầu khi nghi lỵ (QĐ 5642/2015, Lỵ trực khuẩn, mục 3.2b). Không có hồng cầu, bạch cầu nên không đủ chỉ định kháng sinh kinh nghiệm (QĐ 5642/2015, Tiêu chảy do vi khuẩn, mục 4.2.1)."
+    },
+    "cay_phan": {
+     "v": "n",
+     "r": "Không làm được tại cơ sở. Nếu gửi nơi khác, kết quả có sau 48–72 giờ.",
+     "n": "Cấy phân chỉ khi phân máu, nghi tả, nặng kéo dài hoặc suy giảm miễn dịch (QĐ 3312/2015, mục 3.2); phân nước không dùng kháng sinh nên kết quả không đổi xử trí (WHO 2024, khuyến cáo 1a). Ở xa, chờ 2–3 ngày không khả thi."
+    },
+    "test_rota": {
+     "v": "a",
+     "r": "Dương tính với rotavirus",
+     "n": "Làm được, 150.000 đồng, không đổi xử trí: không có trong chỉ định xét nghiệm của QĐ 3312/2015, mục 3.2. Rotavirus là tác nhân chính ở trẻ < 2 tuổi (mục 2.1a), điều trị vẫn là bù nước."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Quai ruột giãn nhẹ chứa dịch, tăng nhu động; không có hình bia bắn, không dịch tự do, ruột thừa không thấy rõ",
+     "n": "Làm được, 150.000 đồng, không bắt buộc khi bụng mềm, không khối, không nôn mật: siêu âm là hình ảnh đầu tay ở trẻ em khi nghi viêm ruột thừa (WSES 2025, Recommendation 3.2). Hình bia bắn của lồng ruột: không có trong tài liệu đã tải."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tiêu chảy cấp nhiễm trùng thể không điển hình (phân sệt lỏng ít, nôn nhiều, sốt nhẹ), ngày thứ 2, CÓ mất nước (Phác đồ B), bé 9 tháng; nguồn lây nghi từ sữa pha sẵn để lâu và tay, đồ chơi bẩn; tác nhân chưa xác định",
+     "ok": 1,
+     "n": "Phân lỏng ≥ 3 lần/24 giờ, dưới 14 ngày (QĐ 3312/2015, mục 1): bé 4 lần. Rotavirus là tác nhân chính ở trẻ < 2 tuổi, ngoài ra vi khuẩn (mục 2.1a); tuổi 6–18 tháng cao nhất; thức ăn, nước ô nhiễm, không rửa tay làm tăng nguy cơ (mục 2.1). Sốt, nôn, tiêu chảy là biểu hiện chung của nhiễm khuẩn ruột (QĐ 5642/2015, Tiêu chảy do vi khuẩn, mục 1). Có mất nước: đủ 4 dấu quấy khóc, mắt trũng, uống háo hức, nếp véo chậm (chỉ cần ≥ 2: mục 3.1c; WHO 2013, Bảng 12, tr. 128); sụt 5,6% (mục 3.1b: 5–10% mất nước vừa, nhẹ)."
+    },
+    {
+     "t": "Tả",
+     "n": "Không dịch tễ, không ai trong nhà tiêu chảy, phân không phải nước vo gạo mà sệt, ít; bé có sốt, không tiêu chảy dữ dội 20–50 lần/ngày (QĐ 4178/2007, mục II.1a, II.1c; QĐ 5642/2015, Tiêu chảy do vi khuẩn, mục 3.2)."
+    },
+    {
+     "t": "Lỵ trực trùng",
+     "n": "Không phân nhầy máu, không mót rặn, không khóc quặn, sốt 38,2 °C (QĐ 5642/2015, Lỵ trực khuẩn, mục 3.1b–c: sốt 39–40 °C, đau quặn, mót rặn, phân nhầy máu); soi phân không hồng cầu; phân không máu nên không kháng sinh (WHO 2024, khuyến cáo 1a, 2; QĐ 3312/2015, mục 4.2). Thể Shigella nhẹ có thể chỉ như tiêu chảy nước (QĐ 5642, Lỵ trực khuẩn, mục 1) nên dặn quay lại ngay nếu phân có máu."
+    },
+    {
+     "t": "Viêm ruột thừa",
+     "n": "Bụng mềm, không đề kháng, không đau khu trú hố chậu phải, không nôn mật. Hiếm ở nhũ nhi nhưng tiêu chảy có thể là biểu hiện bệnh ngoại khoa (QĐ 3312/2015, mục 2.1). Không có X-quang; siêu âm là hình ảnh đầu tay ở trẻ em (WSES 2025, Recommendation 3.2), chưa cần lượt này; theo dõi 4 giờ có mốc."
+    },
+    {
+     "t": "Lồng ruột",
+     "n": "Không phân nhầy máu, không khối bụng, không cơn khóc từng cơn kèm tái nhợt (WHO 2013, Bảng 11, tr. 127)."
+    },
+    {
+     "t": "Mất nước nặng",
+     "n": "Tỉnh, uống được, không li bì, mắt trũng nhẹ, nếp véo dưới 2 giây, sụt dưới 10%: không đủ 2 dấu của nhóm mất nước nặng (QĐ 3312/2015, mục 3.1b–c; WHO 2013, Bảng 12, tr. 128)."
+    },
+    {
+     "t": "Hạ đường huyết do bé dính insulin của ông",
+     "n": "Bé không vã mồ hôi, không run, không co giật; đường huyết mao mạch 4,6 mmol/L. Tác động của insulin lên trẻ ngậm hoặc nuốt bút: không có trong tài liệu đã tải; kiểm tra bằng đường huyết (QĐ 3312/2015, mục 3.1b: hạ đường huyết là nguyên nhân co giật trong tiêu chảy)."
+    },
+    {
+     "t": "Nhiễm khuẩn ngoài ruột (hô hấp, tiết niệu, tai, màng não) gây nôn, tiêu chảy",
+     "n": "Không ho, màng nhĩ bình thường, họng đỏ nhẹ, tã khô nên chưa có mẫu nước tiểu; tỉnh, thóp chỉ hơi lõm, cổ mềm, không dấu màng não; sốt nhẹ giải thích được bằng viêm ruột (QĐ 3312/2015, mục 2.1b, 3.1b)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Phân loại CÓ mất nước (quấy khóc, mắt trũng, uống háo hức, nếp véo chậm; sụt 5,6% cân) và làm Phác đồ B ngay tại phòng khám: ORS áp lực thẩm thấu thấp 75 ml/kg × 8,4 kg = khoảng 630 ml trong 4 giờ, từng thìa nhỏ mỗi 1–2 phút, ông tự cho uống dưới hướng dẫn; bé nôn thì ngừng 10 phút rồi cho chậm hơn",
+     "v": "c",
+     "n": "Có mất nước khi có ≥ 2 dấu: vật vã/kích thích, mắt trũng, khát uống háo hức, nếp véo chậm (QĐ 3312/2015, mục 3.1c; WHO 2013, Bảng 12, tr. 128). Phác đồ B: 75 ml × cân nặng trong 4 giờ, từng thìa mỗi 1–2 phút (QĐ 3312, mục 4.1); khoảng 400–700 ml cho bé 6–< 10 kg (WHO 2013, Chart 14, tr. 135); 4 giờ đầu ở phòng khám để theo dõi và dạy người nhà (WHO 2013, mục 5.2.2, tr. 132); ORS áp lực thẩm thấu thấp (WHO 2024, khuyến cáo 5)."
+    },
+    {
+     "t": "Đánh giá lại sau 4 giờ (sớm hơn nếu bé không uống hoặc nặng lên): hết mất nước thì chuyển Phác đồ A; còn mất nước thì lặp Phác đồ B thêm 4 giờ; nặng lên thì Phác đồ C hoặc chuyển tuyến",
+     "v": "c",
+     "n": "QĐ 3312/2015, mục 4.1 (Phác đồ B); WHO 2013, mục 5.2.2, tr. 133."
+    },
+    {
+     "t": "Dạy ông pha và cho uống ORS ngay tại phòng khám, thấy ông làm đúng và nhắc lại được mới cho về",
+     "v": "c",
+     "n": "Dạy người nhà pha và cho uống ORS trong lúc theo dõi là mục đích của 4 giờ tại phòng khám (WHO 2013, mục 5.2.2, tr. 132); tiêu chuẩn điều trị ngoại trú gồm thân nhân được hướng dẫn Phác đồ A (QĐ 4068, ô [8]; không ghi năm ban hành)."
+    },
+    {
+     "t": "Sau 4 giờ nếu hết mất nước: Phác đồ A mang về nhà: ORS 50–100 ml sau mỗi lần đi ngoài (khoảng 500 ml/ngày), cho từng thìa; cho ăn lại sau bù nước 4–6 giờ, sữa công thức đang dùng pha đúng, không pha loãng, ăn dặm lại bình thường",
+     "v": "c",
+     "n": "Phác đồ A cho trẻ < 24 tháng: 50–100 ml sau mỗi lần đi ngoài, 500 ml/ngày (QĐ 3312/2015, mục 4.1). Cho ăn sớm 4–6 giờ sau bù nước, không pha loãng sữa (mục 4.4)."
+    },
+    {
+     "t": "Kẽm đường uống 5 mg/ngày hoặc 20 mg/ngày (bé 9 tháng), 1 lần/ngày, 10–14 ngày; hòa vào ít nước hoặc ORS; mang về đủ 14 ngày",
+     "v": "c",
+     "n": "5 mg/ngày (WHO 2024, khuyến cáo 3a, 3c) hoặc 20 mg/ngày cho trẻ ≥ 6 tháng (QĐ 3312/2015, mục 4.3; WHO 2013, tr. 134); 20 mg gây nôn nhiều hơn (RR 2,20) nên 5 mg thận trọng hơn. Chế phẩm ở Việt Nam không có trong tài liệu đã tải. (Sổ mâu thuẫn: TH-0630.)"
+    },
+    {
+     "t": "Không dùng kháng sinh",
+     "v": "c",
+     "n": "Phân nước, không máu: không kháng sinh (WHO 2024, khuyến cáo 1a; QĐ 3312/2015, mục 4.2; IDSA 2017, khuyến cáo 36). QĐ 5642/2015 (Tiêu chảy do vi khuẩn, mục 4.2.1) cho cân nhắc kháng sinh kinh nghiệm ở trẻ nhỏ có sốt, phân nhầy máu hoặc soi phân có hồng cầu, bạch cầu: bé sốt nhẹ, phân không máu, soi phân không hồng cầu; liều trẻ em của mục đó không có trong tài liệu đã tải. (Sổ mâu thuẫn: TH-0715, TH-0624.)"
+    },
+    {
+     "t": "Không dùng thuốc cầm nôn, cầm đi ngoài; nói rõ với ông vì sao",
+     "v": "c",
+     "n": "QĐ 3312/2015, mục 4.5; WHO 2013, tr. 126: không làm giảm mất nước, một số có tác dụng phụ nguy hiểm, có khi tử vong."
+    },
+    {
+     "t": "Đo đường huyết mao mạch cho bé để loại trừ hạ đường huyết và trấn an ông về bút insulin",
+     "v": "a",
+     "n": "Không bắt buộc; WHO 2013 (mục 5.2.2, tr. 133) nêu kiểm tra đường huyết nếu có thể ở trẻ vật vã, kích thích kèm co giật, bé chưa co giật. Làm là hợp lý vì ông lo insulin và bé quấy, nôn."
+    },
+    {
+     "t": "Hỏi kỹ nhà có thuốc gì trong tầm tay bé; dặn ông cất bút insulin, kim, que thử vào hộp có khóa, để xa tầm với của bé; nói rõ bé không bị tiêm hay nuốt gì nguy hiểm theo khám và đường huyết",
+     "v": "c",
+     "n": "Tác động của insulin lên trẻ ngậm hoặc nuốt bút: không có trong tài liệu đã tải; dựa vào khám (bé tỉnh, không vã mồ hôi, không run) và đường huyết. Cất thuốc có khóa là xử trí an toàn thông thường."
+    },
+    {
+     "t": "Hỏi nhẹ nhàng nỗi lo của ông: nhận ra ông tức ngực, hỏi ai trông bé nếu ông ốm, nói ông không có lỗi; khuyên ông đi khám tim ngay hôm nay (điện tim trong 10 phút sau khi đến cơ sở y tế), gọi 115 nếu đau ngực tăng hoặc kéo dài; gọi bố mẹ bé hoặc người thân về phụ trông bé",
+     "v": "c",
+     "n": "Lý do thật đến khám là nỗi lo của ông cho chính mình. Điện tim và đọc trong 10 phút khi nghi hội chứng vành cấp (ACC/AHA 2025, mục 3.1.2, khuyến cáo 1); xử trí đau ngực của ông ngoài phạm vi ca. Số 115 và việc gọi người thân do ca đặt."
+    },
+    {
+     "t": "Đo điện tim cho ông ngay tại phòng khám nếu phòng khám có máy, trong lúc bé uống ORS",
+     "v": "a",
+     "n": "Hợp lý nếu có máy (ACC/AHA 2025, mục 3.1.2, khuyến cáo 1); không bắt buộc vì ông không phải người bệnh đăng ký khám."
+    },
+    {
+     "t": "Xử trí trọn gói vì ở xa: giao đủ ORS cho ít nhất 2–3 ngày, kẽm đủ 14 ngày, tờ dặn bằng chữ lớn (dấu hiệu quay lại ngay, cách pha ORS, giờ cho bú, liều kẽm) kèm số điện thoại phòng khám và số trạm y tế xã; nhờ trạm y tế xã (cách nhà 5 km) kiểm tra bé nếu không đi xa được",
+     "v": "c",
+     "n": "Người nhà không ở lại đủ 4 giờ thì cho đủ ORS hoàn tất bù nước tại nhà cộng 2 ngày (WHO 2013, mục 5.2.2, tr. 133); ca ở xa lấy mốc này, số ngày cụ thể do ca đặt. Tiêu chuẩn điều trị ngoại trú có điều kiện tái khám khi có dấu hiệu nặng (QĐ 4068, ô [8]): ở xa đạt bằng điện thoại và trạm y tế xã (do ca đặt); không đạt thì ở lại theo dõi."
+    },
+    {
+     "t": "Dặn dấu hiệu phải quay lại hoặc gọi ngay (bú kém hoặc không uống được, nôn mọi thứ, đi ngoài nhiều hơn hay nhiều nước hơn, khát nhiều, li bì, sốt cao hơn, phân nhầy máu, tã khô trên 6 giờ), và nói rõ với ông ngưỡng này sớm hơn bình thường vì nhà xa",
+     "v": "c",
+     "n": "QĐ 3312/2015, mục 5.1, 5.2; WHO 2013, Bảng 12 và tr. 133. Mốc 'tã khô trên 6 giờ' do ca đặt, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hẹn: gọi điện thăm sau 24 giờ, tái khám trực tiếp sau 2 ngày hoặc sau 5 ngày nếu không đỡ (đến trạm y tế xã nếu không tới được phòng khám)",
+     "v": "c",
+     "n": "Tái khám mỗi 1–2 ngày (QĐ 4068, ô [8]) hoặc sau 5 ngày nếu không đỡ (WHO 2013, Bảng 12, tr. 128): hai mốc đều chấp nhận (sổ mâu thuẫn, NH-0466). Cuộc gọi 24 giờ do ca đặt thay tái khám khó thực hiện."
+    },
+    {
+     "t": "Dạy ông pha sữa từng cữ bằng nước đun sôi, không pha sẵn để trên bàn; rửa tay xà phòng sau thay tã và trước khi pha sữa; để bé chơi chỗ sạch, xa dây sạc, dép",
+     "v": "c",
+     "n": "Nước không đun chín, thức ăn ô nhiễm, không rửa tay làm tăng nguy cơ tiêu chảy (QĐ 3312/2015, mục 2.1); dự phòng bằng vệ sinh thực phẩm, rửa tay (mục 6); rửa tay xà phòng sau thay tã (IDSA 2017, khuyến cáo 52). Thời gian tối đa giữ sữa pha: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Men vi sinh, diosmectit hoặc racecadotril kèm bù dịch",
+     "v": "a",
+     "n": "Không bắt buộc: WHO 2024 (khuyến cáo 4a) đề nghị không dùng probiotic ở phân nước; QĐ 3312/2015 (mục 4.5) và ESPGHAN 2023 cho phép chọn lọc."
+    },
+    {
+     "t": "Dùng ondansetron khi bé nôn nhiều cản trở ORS",
+     "v": "a",
+     "n": "QĐ 3312/2015 (mục 4.5) và WHO 2013 (tr. 126) không dùng thuốc cầm nôn; ESPGHAN/ESPID 2014 (mục 9.3.1) cho phép. Liều cho nhũ nhi không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Nhập viện ngay để theo dõi",
+     "v": "a",
+     "n": "Chưa đủ tiêu chí (QĐ 3312/2015, mục 5.1); chấp nhận nếu sau 4 giờ bé thất bại với ORS hoặc người nhà không đảm bảo cho uống đủ tại nhà (mục 5.1)."
+    },
+    {
+     "t": "Truyền tĩnh mạch ngay",
+     "v": "w",
+     "n": "Bé còn uống được, mất nước nhẹ-vừa, chưa sốc; truyền chỉ khi mất nước nặng hoặc thất bại ORS (QĐ 3312/2015, mục 4.1, Phác đồ C)."
+    },
+    {
+     "t": "Cho về ngay với vài gói ORS, không theo dõi 4 giờ tại phòng khám, để kịp xe 14 giờ",
+     "v": "w",
+     "n": "Bé có mất nước, cần Phác đồ B tại phòng khám 4 giờ (QĐ 3312/2015, mục 4.1; WHO 2013, tr. 132); chỉ khi người nhà không ở lại được mới giao ORS về nhà (tr. 133), không đúng ở đây."
+    },
+    {
+     "t": "Kê kháng sinh hoặc làm cấy phân 'cho chắc'",
+     "v": "w",
+     "n": "Phân không máu: không dùng kháng sinh (WHO 2024, khuyến cáo 1a; QĐ 3312/2015, mục 4.2); cấy phân không đổi xử trí (mục 3.2)."
+    },
+    {
+     "t": "Pha loãng sữa công thức hoặc ngưng sữa của bé cho 'đỡ nặng bụng'",
+     "v": "w",
+     "n": "Không pha loãng sữa, cho ăn lại sớm (QĐ 3312/2015, mục 4.4)."
+    },
+    {
+     "t": "Loperamid hoặc thuốc cầm đi ngoài cho bé",
+     "v": "h",
+     "n": "QĐ 3312/2015, mục 4.5. Không dùng chống nhu động cho trẻ < 18 tuổi (IDSA 2017, khuyến cáo 47); tử vong ở 0,54% trẻ dùng loperamid, đều < 3 tuổi (phần chứng cứ khuyến cáo 47). WHO 2013, tr. 126."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tiêu chảy cấp nhiễm trùng thể không điển hình (phân sệt lỏng ít, nôn nhiều, sốt nhẹ), ngày thứ 2; tác nhân chưa xác định (rotavirus hoặc vi khuẩn), phân không máu",
+     "Có mất nước (Phác đồ B): sụt 5,6% cân (8,9 xuống 8,4 kg), quấy khóc, mắt trũng nhẹ, uống háo hức, nếp véo chậm; chưa mất nước nặng",
+     "Đã loại trừ: tả, lỵ trực trùng, viêm ruột thừa, lồng ruột; không dấu nhiễm khuẩn ngoài ruột; không hạ đường huyết",
+     "Yếu tố liên quan: sữa công thức pha sẵn để trên bàn nhiều giờ, tay và đồ chơi bẩn khi bé bò chơi, người trông bé là ông ngoại mải làm việc trên máy tính",
+     "Hoàn cảnh: nhà cách phòng khám 38 km, một chuyến xe mỗi ngày, ông ngoại đái tháo đường dùng insulin và đang lo bị nhồi máu cơ tim"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự đúng: hỏi bệnh (từ bao giờ, số lần và tính chất phân, máu, nôn, sốt, chế độ nuôi dưỡng, thuốc đã dùng); cân so với trước bệnh và khám dấu mất nước, bụng, hậu môn; không cần cận lâm sàng thường quy; phân loại mất nước; chọn phác đồ (QĐ 3312/2015, mục 3.1a–c, 3.2).",
+     "Vì sao khó nhận: phân sệt, ít nên ông không nghĩ là tiêu chảy, nôn mới nổi bật. Định nghĩa chỉ cần phân lỏng ≥ 3 lần/24 giờ (QĐ 3312, mục 1), bé 4 lần. Hỏi 'có tiêu chảy không' ông sẽ nói không; phải hỏi số lần, màu, hình dạng phân và đếm tã ướt. Thể Shigella nhẹ cũng có thể chỉ phân nước (QĐ 5642/2015, Lỵ trực khuẩn, mục 1), nên phải hỏi máu, mót rặn, quặn bụng.",
+     "Có mất nước khi ≥ 2 dấu trong vật vã/kích thích, mắt trũng, khát uống háo hức, nếp véo chậm; nặng khi ≥ 2 dấu trong li bì, mắt trũng, uống kém, nếp véo rất chậm (QĐ 3312, mục 3.1c; WHO 2013, Bảng 12, tr. 128). Bé đủ 4 dấu nhóm 'có mất nước', không dấu nhóm nặng; sụt 5,6% khớp mức 5–10% (mục 3.1b).",
+     "Loại trừ tả: không dịch tễ, phân không nước vo gạo, có sốt (QĐ 4178/2007, mục II.1a, II.1c). Loại trừ lỵ: không máu, không mót rặn, sốt 38,2 °C (QĐ 5642/2015, Lỵ trực khuẩn, mục 3.1b–c). Loại trừ viêm ruột thừa, lồng ruột: bụng mềm, không khối, không cơn khóc kèm tái nhợt (WHO 2013, Bảng 11; WSES 2025, Recommendation 3.2).",
+     "Nỗi lo insulin được kiểm tra bằng khám và đường huyết mao mạch 4,6 mmol/L; tài liệu đã tải không có nội dung về trẻ ngậm bút insulin. Lý do thật là nỗi sợ nhồi máu của ông, lộ qua câu hỏi mở về sức khỏe ông và ai trông bé nếu ông ốm."
+    ],
+    "phan_tich_xu_tri": [
+     "Phác đồ B tại phòng khám: ORS áp lực thẩm thấu thấp 75 ml/kg × 8,4 kg = khoảng 630 ml trong 4 giờ, từng thìa mỗi 1–2 phút; nôn thì nghỉ 10 phút rồi cho chậm hơn; sau 4 giờ đánh giá lại để chọn phác đồ tiếp (QĐ 3312/2015, mục 4.1; WHO 2013, mục 5.2.2, tr. 132–133, Chart 14; WHO 2024, khuyến cáo 5).",
+     "Vì ở xa, ngưỡng an toàn thấp hơn: chỉ cho về khi bé hết mất nước, uống tốt, ông làm đúng ORS và có cách liên lạc khi nặng (ô [8], QĐ 4068). Còn mất nước, nôn tái diễn, thất bại ORS hoặc ông không bảo đảm cho uống đủ thì ở lại theo dõi hoặc chuyển tuyến (QĐ 3312, mục 5.1). Giao đủ ORS, kẽm, tờ dặn chữ, số điện thoại; ngưỡng quay lại nêu bằng dấu hiệu cụ thể (mục 5.1, 5.2).",
+     "Dinh dưỡng: cho ăn lại sau bù nước 4–6 giờ, không pha loãng sữa (QĐ 3312, mục 4.4); sau khi khỏi thêm một bữa mỗi ngày trong 2 tuần (WHO 2013, tr. 134) hoặc 2–4 tuần (QĐ 3312, mục 4.4): hai cách đều đúng (sổ mâu thuẫn, TH-0665). Kẽm 5 mg/ngày (WHO 2024, khuyến cáo 3c) hoặc 20 mg/ngày (QĐ 3312, mục 4.3), 10–14 ngày; 5 mg thận trọng hơn khi bé nôn.",
+     "Không kháng sinh (WHO 2024, khuyến cáo 1a; QĐ 3312, mục 4.2; IDSA 2017, khuyến cáo 36); không cầm nôn, cầm đi ngoài (QĐ 3312, mục 4.5). Men vi sinh, diosmectit, racecadotril không bắt buộc (WHO 2024, khuyến cáo 4a so với QĐ 3312, mục 4.5). Không cần xét nghiệm: chỉ định rất hẹp (QĐ 3312, mục 3.2); cấy phân kết quả sau 48–72 giờ, ở xa vô ích.",
+     "Phần của ông: đi khám tim ngay, điện tim trong 10 phút khi nghi hội chứng vành cấp (ACC/AHA 2025, mục 3.1.2, khuyến cáo 1); gọi người thân về trông bé. Phòng bệnh: pha sữa từng cữ, rửa tay xà phòng (QĐ 3312, mục 2.1, 6; IDSA 2017, khuyến cáo 52). Tái khám: gọi điện sau 24 giờ, trực tiếp sau 2 ngày (QĐ 4068, ô [8]) hoặc 5 ngày nếu không đỡ (WHO 2013, Bảng 12)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oresol áp lực thẩm thấu thấp (ORS)",
+      "ham_luong": "Gói bột pha theo hướng dẫn nhà sản xuất",
+      "lieu": "Tại phòng khám 75 ml/kg × 8,4 kg ≈ 630 ml trong 4 giờ; sau đó 50–100 ml sau mỗi lần đi ngoài (khoảng 500 ml/ngày)",
+      "duong": "Uống từng thìa nhỏ",
+      "thoi_diem": "4 giờ đầu liên tục (mỗi 1–2 phút một thìa); về nhà thì sau mỗi lần đi ngoài; nôn thì nghỉ 10 phút rồi cho chậm hơn",
+      "so_ngay": "Đến khi hết tiêu chảy; mang về đủ 3 ngày",
+      "ghi_chu": "QĐ 3312/2015, mục 4.1 (Phác đồ B, A); WHO 2013, mục 5.2.2, Chart 14; WHO 2024, khuyến cáo 5. Số ngày mang về do ca đặt vì ở xa (WHO 2013, tr. 133 nêu 2 ngày khi người nhà không ở lại đủ 4 giờ). Thời gian giữ dung dịch đã pha không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Kẽm đường uống (kẽm gluconat, quy ra kẽm nguyên tố)",
+      "ham_luong": "Theo chế phẩm",
+      "lieu": "5 mg × 1 lần/ngày (WHO 2024) hoặc 20 mg × 1 lần/ngày (QĐ 3312, WHO 2013)",
+      "duong": "Uống, hòa vào ít nước hoặc ORS",
+      "thoi_diem": "Mỗi ngày một lần, cùng giờ",
+      "so_ngay": "10–14 ngày, uống đủ dù đã hết tiêu chảy; mang về đủ 14 ngày",
+      "ghi_chu": "WHO 2024, khuyến cáo 3a, 3c; QĐ 3312/2015, mục 4.3; WHO 2013, tr. 134. Con số 5 mg thận trọng hơn khi bé còn nôn. Chế phẩm cụ thể ở Việt Nam không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Cho bé uống ORS từng thìa trong 4 giờ tại phòng khám, ông tập pha và cho uống tại chỗ; xong 4 giờ sẽ khám lại mới quyết định về (QĐ 3312/2015, mục 4.1; WHO 2013, tr. 132–133).",
+     "Ở nhà: ORS 50–100 ml sau mỗi lần đi ngoài, sữa công thức như cũ không pha loãng, ăn cháo lại; kẽm đủ 10–14 ngày, không bỏ khi đã hết tiêu chảy (QĐ 3312, mục 4.1, 4.3, 4.4).",
+     "Không tự cho bé uống kháng sinh, thuốc cầm tiêu hay thuốc 'đầy bụng', kể cả loperamid ông có sẵn trong nhà (QĐ 3312, mục 4.5; IDSA 2017, khuyến cáo 47).",
+     "Gọi điện hoặc đưa bé đến trạm y tế xã ngay khi: không bú hoặc không uống được, nôn mọi thứ, đi ngoài nhiều hơn hay nhiều nước hơn, khát nhiều, li bì, sốt cao hơn, phân nhầy máu, tã khô quá 6 giờ (QĐ 3312, mục 5.1, 5.2). Số điện thoại ghi trên tờ dặn.",
+     "Pha sữa từng cữ bằng nước đun sôi, không pha sẵn để trên bàn; rửa tay xà phòng sau thay tã và trước khi pha sữa (QĐ 3312, mục 2.1, 6; IDSA 2017, khuyến cáo 52). Cất bút insulin, kim, que thử vào hộp có khóa, để cao ngoài tầm với của bé.",
+     "Ông đi khám tim ngay hôm nay hoặc sáng mai ở bệnh viện huyện (điện tim); gọi 115 nếu đau ngực tăng, kéo dài hoặc kèm khó thở, vã mồ hôi (ACC/AHA 2025, mục 3.1.2, khuyến cáo 1); nhờ bố mẹ bé hoặc người thân về trông bé.",
+     "Gọi điện thăm sau 24 giờ; tái khám sau 2 ngày hoặc sau 5 ngày nếu chưa đỡ (QĐ 4068, ô [8]; WHO 2013, Bảng 12); bé còn đi ngoài lỏng vài ngày là bình thường, dưới 14 ngày vẫn là tiêu chảy cấp (QĐ 3312, mục 1)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bé uống khoảng 600 ml ORS trong 4 giờ, nôn 1 lần ở phút thứ 25 rồi hết, tiểu ướt tã một lần; sau 4 giờ mắt hết trũng, nếp véo trở lại nhanh, bé hết quấy, cân 8,6 kg nên chuyển Phác đồ A. Đường huyết mao mạch 4,6 mmol/L. Ông nhận ORS 3 ngày, kẽm 14 ngày, tờ dặn chữ lớn có số điện thoại, khai thật chuyện tức ngực và nhận lời đi khám tim, về kịp chuyến xe 14 giờ. Đêm thứ hai ở nhà, bé còn đi ngoài và quấy; ông mệt, lo cho tim, ngồi làm sổ sách đến khuya, bỏ mất mấy cữ ORS và cho bé uống 1/4 viên loperamid ông vẫn để sẵn 'cho nhanh hết'. Bé ngủ lịm tới sáng, bụng hơi chướng, nhưng thở đều, gọi dậy được; ông hoảng gọi số trên tờ dặn, được dặn bế bé xuống trạm y tế xã, may mắn bé khỏe dần, không biến chứng và khỏi sau 6 ngày. Ông chỉ đi khám tim sau 5 ngày; điện tim bình thường nhưng bác sĩ ở trạm nói đó là may, không phải lý do để bỏ khám. Trọng tâm dạy: xử trí đúng là quy trình chặt chẽ, trọn gói cho người nhà ở xa; kết cục tốt ở nhà (dùng loperamid cho nhũ nhi, bỏ cữ ORS, hoãn khám tim) KHÔNG làm cho cách làm ấy thành đúng (WHO 2013, tr. 126; IDSA 2017, khuyến cáo 47: tử vong ở trẻ < 3 tuổi dùng loperamid).",
+ "nhieu": [
+  "Ở xa, khó tái khám: không dựa vào hẹn lại; xử trí trọn gói (Phác đồ B đủ 4 giờ, ORS và kẽm đủ ngày, tờ dặn chữ, số điện thoại, trạm y tế xã), ngưỡng quay lại cụ thể và sớm hơn.",
+  "Không có X-quang: không đổi quyết định; viêm ruột thừa, lồng ruột loại trừ bằng khám bụng, theo dõi 4 giờ, siêu âm khi nghi (WSES 2025, Recommendation 3.2).",
+  "Không điển hình: phân sệt, ít, nôn nổi bật; ông không nghĩ là tiêu chảy; mất nước dễ bị bỏ sót vì tã ít ướt.",
+  "Người trông bé mải ngồi máy tính: sữa pha sẵn để lâu, bé bò chơi chỗ bẩn; khởi phát hợp lý, không đổ lỗi.",
+  "Insulin của ông để gần bé: kiểm tra bằng khám và đường huyết; lý do thật là ông sợ nhồi máu cơ tim và sợ không ai trông bé, chỉ lộ khi hỏi ông."
+ ],
+ "bai_hoc_bien": [
+  "Tiêu chảy cấp nhũ nhi có thể không giống tiêu chảy: phân sệt ít, nôn nhiều, sốt nhẹ; hỏi số lần, tính chất phân, đếm tã (QĐ 3312 mục 1, 3.1a).",
+  "Có mất nước khi ≥ 2 dấu; Phác đồ B 75 ml/kg trong 4 giờ tại phòng khám (QĐ 3312 mục 3.1b–c, 4.1; WHO 2013 Bảng 12, Chart 14).",
+  "Người nhà ở xa: giữ bé đủ 4 giờ, giao đủ ORS, kẽm, tờ dặn chữ, số điện thoại; ô [8] QĐ 4068 đòi 'đủ điều kiện tái khám khi có dấu hiệu nặng'.",
+  "Không kháng sinh, không cầm tiêu cho phân không máu; loperamid ở trẻ < 3 tuổi có thể gây tử vong (WHO 2024 KC 1a; QĐ 3312 mục 4.2, 4.5; IDSA 2017 KC 47).",
+  "Hỏi người nhà lo gì cho chính mình: ông sợ nhồi máu cơ tim; điện tim trong 10 phút khi nghi hội chứng vành cấp (ACC/AHA 2025 mục 3.1.2 KC 1).",
+  "Near miss: kết cục tốt không hợp thức hóa quy trình sai (loperamid cho bé, bỏ cữ ORS, hoãn khám tim).",
+  "Mâu thuẫn ghi cả hai: kẽm 5 mg hoặc 20 mg; tái khám 2 hoặc 5 ngày; thêm bữa 2 tuần hoặc 2–4 tuần; men vi sinh, ondansetron chấm a."
+ ],
+ "diem_nho": [
+  "Có mất nước: ≥ 2 dấu quấy khóc, mắt trũng, khát háo hức, nếp véo chậm; Phác đồ B 75 ml/kg/4 giờ (QĐ 3312 mục 3.1c, 4.1).",
+  "Phác đồ A dưới 24 tháng: 50–100 ml ORS sau mỗi lần đi ngoài, 500 ml/ngày (QĐ 3312 mục 4.1).",
+  "Không kháng sinh cho phân nước (WHO 2024 KC 1a); kẽm 5 mg (WHO 2024 KC 3c) hoặc 20 mg (QĐ 3312 mục 4.3) × 10–14 ngày.",
+  "Nhập viện: mất nước nặng, li bì, nôn tái diễn hoặc ra mật, thất bại ORS, người nhà không bảo đảm cho uống đủ (QĐ 3312 mục 5.1)."
+ ],
+ "nguon": [
+  "QĐ 3312 – Bộ Y tế, QĐ 3312/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị một số bệnh thường gặp ở trẻ em – TL-0037 – ĐÃ ĐỌC: Tiêu chảy cấp (mục 1, 2.1, 3.1a–d, 3.2, 4.1 Phác đồ A/B/C, 4.2, 4.3, 4.4, 4.5, 5.1, 5.2, 6); Tiêu chảy kéo dài (mục 1)",
+  "WHO 2013 – Pocket book of hospital care for children, ấn bản 2 – TL-0250 – ĐÃ ĐỌC: Chương 5 Diarrhoea: tr. 125–126, Bảng 11 (tr. 127), Bảng 12 (tr. 128), mục 5.2.2 (tr. 132–134), Chart 14 (tr. 135)",
+  "WHO 2024 – Guideline on management of pneumonia and diarrhoea in children up to 10 years of age – TL-0245 – ĐÃ ĐỌC: khuyến cáo 1a, 2, 3a, 3c, 4a, 5",
+  "IDSA 2017 – Infectious Diarrhea. Clin Infect Dis 2017;65(12):e45-e80 – TL-0230 – ĐÃ ĐỌC: khuyến cáo 36, 47 (kèm phần chứng cứ về loperamid), 52",
+  "ESPGHAN/ESPID 2014 – Guarino A, et al. J Pediatr Gastroenterol Nutr 2014;59(1):132-52 – TL-0268 – mục 9.3.1 (ondansetron) theo sổ mâu thuẫn",
+  "ESPGHAN 2023 – Probiotics for the management of pediatric gastrointestinal disorders – TL-0258 – theo sổ mâu thuẫn (probiotic chọn lọc)",
+  "QĐ 4068 – Bộ Y tế, QĐ 4068/QĐ-BYT, Quy trình chuyên môn tiêu chảy cấp ở trẻ em (kho cũ tltk-10000-ca, 03 Nhi ngoại trú/BYT, năm chưa xác định) – ĐÃ ĐỌC: ô [8] Tiêu chuẩn ra viện – điều trị ngoại trú",
+  "QĐ 5642 – Bộ Y tế, QĐ 5642/QĐ-BYT 2015 – TL-0038 – ĐÃ ĐỌC: Bệnh lỵ trực khuẩn (mục 1, 3.1b–c, 3.2b); Bệnh tiêu chảy do vi khuẩn (mục 1, 3.1, 3.2, 4.2.1, 4.2.2)",
+  "QĐ 4178 – Bộ Y tế, QĐ 4178/QĐ-BYT 2007, Hướng dẫn chẩn đoán và điều trị bệnh tả – TL-0176 – ĐÃ ĐỌC: mục II.1a, II.1c",
+  "WSES 2025 – Diagnosis and Treatment of Acute Appendicitis, JAMA Surg 2026;161(3):283-295 – TL-0053 – Recommendation 3.2",
+  "ACC/AHA 2025 – Guideline for the Management of Patients With Acute Coronary Syndromes, Circulation 2025;151:e771–e862 – TL-0050 – ĐÃ ĐỌC: mục 3.1.2, khuyến cáo 1 (điện tim trong 10 phút)",
+  "Không có trong tài liệu đã tải (không dùng nguồn web): tác động của insulin lên trẻ ngậm hoặc nuốt bút; thời gian giữ sữa công thức và ORS đã pha; chế phẩm kẽm ở Việt Nam; liều ondansetron cho nhũ nhi; khoảng tham chiếu công thức máu nhũ nhi."
+ ],
+ "ghi_chu_bien_tap": [
+  "Ngày viết: 2026-12-08. Bản 1 (tác tử Sonnet soạn TH-0686).",
+  "Tài liệu đã đọc: TL-0037 (Tiêu chảy cấp trọn bài), TL-0250 (mục 5.1–5.2.3, Bảng 11–12, Chart 14), TL-0245 (khuyến cáo 1a, 3a, 3c, 4a, 5), TL-0230 (khuyến cáo 36, 47 và phần chứng cứ, 52), TL-0038 (Lỵ trực khuẩn mục 1–3; Tiêu chảy do vi khuẩn mục 1–4.2.2), TL-0176 (mục II.1), TL-0053 (Recommendation 3.2), TL-0050 (mục 3.1.2 khuyến cáo 1), QĐ 4068 ô [8] (kho cũ); ESPGHAN theo sổ mâu thuẫn và ca TH-0623, TH-0665.",
+  "Chuyển hóa biến cho nhũ nhi: 'sau ngồi máy tính lâu' = ông ngoại mải làm sổ sách trên máy tính, pha sữa sẵn để trên bàn, bé bò chơi chỗ bẩn; 'insulin đang dùng' = insulin của ông, bút để trong tầm với của bé (k:1, bé không bị gì); 'sợ nhồi máu cơ tim' = lý do thật là nỗi sợ của ông cho chính mình (su_that suc_khoe_ong, giấu). Chăm sóc ông chỉ ở mức khuyến cáo điện tim 10 phút (ACC/AHA 2025).",
+  "Không điển hình: phân sệt ít, nôn nổi bật, sốt nhẹ; vẫn đủ ≥ 3 lần/24 giờ (QĐ 3312 mục 1). Có mất nước, ket_luan theo_doi (Phác đồ B 4 giờ rồi đánh giá lại). Ở xa: tiêu chuẩn 4 ô [8] QĐ 4068 'đủ điều kiện tái khám' đạt bằng điện thoại, trạm y tế xã (do ca đặt, ghi trong n). khoa_cls: xquang (kéo theo ct, nội soi).",
+  "Lỵ: lưu ý QĐ 5642 mục 1 (Shigella nhẹ) và mục 4.2.1 (kháng sinh kinh nghiệm); soi phân không hồng cầu nên không đủ chỉ định.",
+  "Kết cục 'ẩu nhưng may mắn': đáp án vẫn là xử trí chuẩn; phần ẩu ở nhà (loperamid, bỏ cữ ORS, hoãn khám tim) ghi ở ket_cuc. Chi tiết hư cấu có chủ đích: số km, giờ xe, trạm y tế xã, tờ dặn, tên nhân vật; không phải khẳng định y khoa.",
+  "Mâu thuẫn: dùng mục sổ có sẵn (kẽm, probiotic, ondansetron, kháng sinh kinh nghiệm, tái khám 2/5 ngày, thêm bữa), không có mục mới.",
+  "Âm thanh: AT-TIM-NHANH-01 (mạch 120), AT-PHOI-BT-NL-01. Không ảnh da, không mục danh mục mới."
+ ]
+}
