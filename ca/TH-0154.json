@@ -1,0 +1,725 @@
+{
+ "ma_ca": "TH-0154",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1.0,
+ "benh": "TH_kho_tieu_chuc_nang",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Khó tiêu chức năng",
+  "chan_doan_phai_loai_tru": [
+   "Loét dạ dày-tá tràng",
+   "Ung thư dạ dày"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Sợ hãi quá mức",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "nghe_nghiep": "Nông dân đã nghỉ hưu",
+  "yeu_to_khoi_phat": "Sau đi du lịch vùng dịch",
+  "thuoc_dang_dung": "Thuốc ho long đờm",
+  "ly_do_that_su_den_kham": "Sợ đột quỵ",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Đoàn Thị Sửu",
+  "tuoi": 77,
+  "gioi": "Nữ",
+  "nghe": "Nông dân đã nghỉ hưu (hết làm ruộng, nay chỉ trông vườn rau và đàn gà)",
+  "can_nang": 50,
+  "chieu_cao": 148,
+  "xung_ho": "Bác sĩ gọi bà là 'bà'. Bà tự xưng 'tôi' hoặc 'bà', gọi bác sĩ là 'bác sĩ' hoặc 'cậu/cô bác sĩ'.",
+  "tinh_cach": "Nhanh nhảu, nói to, hay lo xa và kể chuyện người khác để so mình; gặp việc gì cũng nghĩ đến điều tệ nhất, chưa nghe hết đã hỏi 'có chết không'. Không hút thuốc, không rượu, uống trà xanh. Tin con gái nhưng hay cãi 'con còn trẻ biết gì'.",
+  "kieu_nhieu": "Sợ hãi quá mức: phóng đại mọi triệu chứng ('tức muốn chết', 'như có cục đá'), liên tục hỏi 'có chết không', đòi 'làm hết xét nghiệm, chụp luôn cái đầu', khóc khi nghe nhắc nội soi. Hỏi chức năng (ăn mấy muỗng, làm vườn được không) và hỏi chị Thu thì mức nặng thật thấp hơn lời bà. Chuyện ông Tư đột quỵ chỉ nói ra khi được hỏi riêng về điều bà sợ nhất.",
+  "nguoi_nha": "con gái",
+  "ten_nguoi_nha": "Chị Thu (con gái, 50 tuổi, sống cùng bà, đưa bà đi khám)",
+  "ngoai_hinh": {
+   "da": "#d4a27e",
+   "toc": "#d9d9d9",
+   "kieuToc": "bui",
+   "ao": "#7a8f6e",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 4,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#d4a27e",
+    "toc": "#2f2a26",
+    "kieuToc": "dai",
+    "ao": "#6a7f9a",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "binh"
+   }
+  }
+ },
+ "ly_do_kham": "Ăn không tiêu, bụng tức sau chuyến du lịch về, hỏi dồn 'có phải bệnh dịch không'; con gái đưa đi khám",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám không có máy siêu âm, nên cũng không làm được nội soi hay CT tại chỗ. Xét nghiệm máu, phân, test thở urê, điện tim làm được ngay buổi sáng. Nội soi dạ dày – tá tràng và siêu âm bụng làm theo lịch hẹn ngoại trú ở bệnh viện tỉnh cách 28 km (khoa cấp cứu chỉ nội soi cho xuất huyết tiêu hóa)."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bà Đoàn Thị Sửu, 77 tuổi, nông dân đã nghỉ hưu, được con gái là chị Thu đưa đến khám lúc 8 giờ 30 sáng thứ Ba. Bà nói ăn không tiêu, bụng tức từ chuyến du lịch về và liên tục hỏi có phải bệnh dịch không. Sinh hiệu: HA 134/78 mmHg, mạch 78 l/p đều, nhiệt 36,7 °C, nhịp thở 18 l/p, SpO₂ 97%. Cân nặng 50 kg, cao 148 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện bà Sửu hôm nay 'cho làm hết xét nghiệm' là quá tay: không dấu báo động (VNAGE 2024 KC 2), không sốt nên không hợp sốt xuất huyết (QĐ 2760/2023 mục II.1.1), ăn được cháo; nội soi hẹn ngoại trú là đủ (KC 1). Ở bệnh viện bà mất ngủ nhiều hơn, thấy người bệnh nặng càng tin mình 'sắp như ông Tư', đo huyết áp suốt đêm; chị Thu nghỉ làm cả tuần. Ra viện vẫn phải hẹn nội soi riêng, nỗi sợ thật chưa ai hỏi.",
+    "chuyen_tuyen": "Chuyển bà lên bệnh viện tỉnh chụp CT não ngay vì bà đòi 'xem cái đầu' là không cần: khám thần kinh bình thường, không chóng mặt hay yếu liệt; GRACE-3 2023 (Recommendation 5, 9, 12) khuyến cáo mạnh không dùng CT thường quy khi nguy cơ TIA thấp. Chuyến xe 28 km, gần một triệu đồng tiền chụp; phim 'bình thường' nhưng bà không tin ('sao còn tức bụng?'), nội soi chưa làm, bà càng nghĩ mình bệnh nặng mới phải chụp đầu."
+   },
+   "loi_mo": "Bác sĩ ơi cứu tôi với! Tôi đi du lịch ngoài miền Trung về là ăn không tiêu, bụng tức như có cục đá, người ta nói ngoài đó đang có dịch. Bác sĩ làm hết các xét nghiệm cho tôi, chụp luôn cái đầu cho chắc, tôi sợ lắm!",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "134/78",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bà nói liến thoắng: 'Bác sĩ ơi cứu tôi với! Tôi đi du lịch ngoài miền Trung về là ăn không tiêu, bụng tức, người ta nói ngoài đó đang có dịch. Bác sĩ làm hết các xét nghiệm cho tôi, tôi sợ lắm!'. Hỏi dồn 'có phải dịch không, có chết không', chưa nghe trả lời đã kể sang chuyện khác.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám (bà phóng đại, nỗi sợ nêu ra là 'dịch')"
+    },
+    {
+     "id": "trieu_chung",
+     "noi_dung": "Ăn vào là đầy tức bụng trên 'như có cục đá' trong 1–2 giờ sau bữa; ăn nửa chén cơm là no, cố ăn thêm thì tức lên tận cổ. Thỉnh thoảng (1–2 lần/tuần) nóng rát giữa thượng vị, ợ hơi nhiều. Không đau thành cơn, không lan lưng hay lên ngực, không đỡ sau đi cầu, không nôn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng: đầy sau ăn, mau no (PDS) chồng nóng rát thượng vị thưa (EPS)"
+    },
+    {
+     "id": "thoi_gian",
+     "noi_dung": "Ăn kém dần khoảng 8 tháng nay, ba tháng gần đây tức sau ăn gần như mỗi ngày (4–5 ngày/tuần). Mười ngày nay nặng hơn rõ, từ sau chuyến đi. Bà nghĩ 'già thì vậy' nên chưa đi khám bao giờ, chưa từng nội soi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thời gian: ≥ 6 tháng, 3 tháng gần nhất ≥ 4 ngày/tuần, mới nặng lên 10 ngày"
+    },
+    {
+     "id": "chuyen_di",
+     "noi_dung": "Bà đi 5 ngày cùng hội người cao tuổi của xã ra Đà Nẵng – Huế, đúng lúc báo đài đưa tin thành phố có dịch sốt xuất huyết. Ăn hải sản, uống nước đá ven đường. Ngày thứ ba đi phân lỏng 3 lần, không máu, không sốt, hết trong một ngày sau 2 gói oresol. Không dùng kháng sinh hay thuốc cầm tiêu chảy nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố khởi phát: chuyến đi vùng dịch; tiêu chảy 1 ngày; không dùng kháng sinh (test H. pylori còn hợp lệ)"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Từ lúc về không sốt (có đo vì sợ, 36,5–36,8 °C), không đau cơ khớp, không nhức hai hố mắt, không chấm đỏ dưới da, không chảy máu chân răng hay máu mũi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ sốt xuất huyết: không sốt, không dấu xuất huyết"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Không nôn ra máu, không phân đen, không nuốt nghẹn hay nuốt đau, không nôn dai dẳng. Cân ở trạm y tế xã tháng trước 51 kg, nay 50 kg. Gia đình không ai ung thư dạ dày hay thực quản; mẹ bà mất vì đột quỵ lúc 80 tuổi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc dấu báo động, cân nặng, tiền sử gia đình"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Viên ambroxol 30 mg mua ở hiệu thuốc, ngày 2 viên 'cho sạch đờm' hơn 2 tháng, dù ho đờm buổi sáng do khói bếp đã hết một tháng nay, bà uống theo thói quen. Không dùng thuốc giảm đau xương khớp, aspirin, corticoid, thuốc nam, sắt, canxi. Chưa dùng thuốc huyết áp (chưa ai bảo bà cao huyết áp).",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng (ho long đờm, không còn lý do dùng); không NSAID"
+    },
+    {
+     "id": "than_kinh_hoi",
+     "noi_dung": "Không chóng mặt quay, không méo miệng, không yếu hay tê tay chân, không nói khó, không nhìn đôi, không đau đầu dữ dội, không ngất. Chỉ 'nặng nặng đầu' sau những đêm mất ngủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có triệu chứng thần kinh khu trú: nền tảng để trấn an nỗi sợ đột quỵ"
+    },
+    {
+     "id": "noi_lo",
+     "noi_dung": "Ngày thứ tư chuyến đi, ông Tư (72 tuổi, cùng hội) đang ăn trưa thì méo miệng, rơi đũa, liệt nửa người; bà ngồi cạnh, thấy xe cứu thương đưa ông vào bệnh viện Huế. Từ đó bà mất ngủ (thức 3–4 giờ sáng, hồi hộp), thấy tức bụng là nghĩ 'máu xông lên đầu', đo huyết áp 5–6 lần/ngày bằng máy con rể mua (118–152 mmHg, không ghi sổ), sợ mình là người kế tiếp vì mẹ chết vì đột quỵ. Bà vào khám để 'chụp cái đầu cho chắc'. Không buồn chán, không ý nghĩ tự hại.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi riêng điều bà sợ nhất, chuyến đi có chuyện gì, vì sao bà muốn chụp đầu, hoặc hỏi chị Thu. Hỏi 'bà có lo gì không' chung chung thì bà quay lại nói về 'dịch' và ung thư.",
+     "k": 1,
+     "y": "Lý do thật đến khám: sợ đột quỵ sau khi chứng kiến ông Tư; mẹ chết vì đột quỵ"
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "Bà nói 'tức muốn chết', nhưng hỏi theo chức năng thì vẫn ăn được nửa chén cơm hoặc chén cháo mỗi bữa, hai ngày nay bỏ bữa tối bữa được bữa không; vẫn đi chợ, cho gà ăn, tưới rau. Chị Thu nếu được hỏi: 'Mẹ nói nặng lắm nhưng vẫn ăn cháo, làm vườn.'",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chức năng thật thấp hơn lời kể (điều chỉnh sự phóng đại); người nhà kể thêm"
+    },
+    {
+     "id": "nguon_luc",
+     "noi_dung": "Nhà cách bệnh viện tỉnh 28 km, chị Thu chở bằng xe máy, nghỉ làm được cuối tuần. Bà 'sợ cái ống nội soi to, sợ ngủ mê không tỉnh lại'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khả năng đi nội soi và nỗi sợ nội soi"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, nói nhanh và to, vẻ lo lắng; đi lại vững. Cao 148 cm, nặng 50 kg, BMI 22,8. Niêm mạc mắt hồng, không vàng da, không hạch thượng đòn, không dấu mất nước, không chấm xuất huyết dưới da.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, âm ruột bình thường. Ấn khó chịu nhẹ vùng thượng vị, không phản ứng thành bụng, không sờ thấy khối, gan lách không to, không dấu Murphy, không điểm đau mạn sườn – lưng.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đầy đủ, nói rõ, nếp mũi má cân, lè lưỡi giữa. Sức cơ 5/5 bốn chi, nâng hai tay không rơi, cảm giác nông đều hai bên, phản xạ gân xương đều, Babinski âm tính hai bên, nghiệm pháp ngón – mũi và gót – gối bình thường, đi thẳng một hàng không loạng choạng. Không dấu thần kinh khu trú.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 136/80 mmHg, mạch 76 l/p. Đứng 3 phút: 130/78 mmHg, mạch 82 l/p, không choáng. Không hạ huyết áp tư thế.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 78 l/p, không âm thổi, không tiếng ngựa phi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 78 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tam_than": {
+     "a": "Lo âu rõ, nói nhiều, hay hỏi lại cùng một câu; chịu nghe khi được nói chậm. Không ý tưởng tự hại, trí nhớ và định hướng bình thường.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 78 l/p, đều. Trục bình thường. Không ST chênh, không sóng Q bệnh lý, không rung nhĩ.",
+     "n": "Không thuộc xét nghiệm khuyến cáo của khó tiêu (VNAGE 2024 KC 4); hợp lý ở nữ 77 tuổi vì đau thượng vị có thể tương đương đau ngực (ESC 2023 mục 3.1.1), không làm không bị trừ điểm."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Hb 128 g/L · MCV 90 fL · BC 6,9 G/L · TC 242 G/L",
+     "bang": {
+      "wbc": 6.9,
+      "neu_pct": 60.0,
+      "neu": 4.14,
+      "lym_pct": 30.0,
+      "lym": 2.07,
+      "mono_pct": 6.0,
+      "mono": 0.41,
+      "eos_pct": 3.0,
+      "eos": 0.21,
+      "baso_pct": 1.0,
+      "baso": 0.07,
+      "rbc": 4.25,
+      "hgb": 128,
+      "hct": 0.39,
+      "mcv": 90.0,
+      "mch": 30.1,
+      "mchc": 328,
+      "rdw": 13.3,
+      "plt": 242
+     },
+     "n": "VNAGE 2024 KC 4; BSG 2022 Summary: công thức máu cho ≥ 55 tuổi khó tiêu. Không thiếu máu (dấu báo động, VNAGE 2024 KC 2). Tiểu cầu bình thường, không hợp sốt xuất huyết (QĐ 2760/2023 mục II.1.2) khi đã không sốt."
+    },
+    "ns1": {
+     "n": "Không có chỉ định: không sốt, không dấu xuất huyết (QĐ 2760/2023 mục II.1.1: khởi phát bằng sốt cao đột ngột, liên tục). Làm theo yêu cầu chỉ để chiều lòng."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Ure 5,4 mmol/L · Creatinin 68 µmol/L · eGFR 78 mL/ph/1,73m²",
+     "n": "VNAGE 2024 KC 4 (creatinin, điện giải, men gan, đường huyết, TSH): ca chỉ ghi creatinin, cần biết chức năng thận trước khi kê thuốc cho người 77 tuổi."
+    },
+    "soi_phan": {
+     "v": "a",
+     "r": "Không thấy trứng giun, không thấy Giardia, không hồng cầu, không bạch cầu.",
+     "n": "VNAGE 2024 KC 4 và Bảng 2: soi phân tìm ký sinh trùng (Giardia, Strongyloides) vì có chuyến đi vùng dịch và 1 ngày tiêu chảy."
+    },
+    "hp_ubt": {
+     "v": "a",
+     "r": "Test thở urê: âm tính (bà chưa dùng PPI, kháng sinh, bismuth).",
+     "n": "Mọi người khó tiêu cần xác định H. pylori (VNAGE 2024 KC 3; Rome V Clinical Evaluation). Test thở urê ưu tiên (VNAGE 2023 Statement 5) khi không kháng sinh, bismuth 4 tuần, không PPI 2 tuần (Statement 6). Có chỉ định nội soi nên urease nhanh lúc nội soi cũng chấp nhận (Statement 3, 4); kháng nguyên phân là test thay thế, không ưu tiên bằng."
+    },
+    "abdus": {
+     "v": "u",
+     "r": "Gan, mật, tụy bình thường, không sỏi túi mật, không giãn đường mật, không dịch ổ bụng.",
+     "thay_the": "bung",
+     "n": "VNAGE 2024 KC 4 khuyên siêu âm bụng; ACG-CAG 2017 (bàn luận Statement 2): > 60 tuổi nên cân nhắc hình ảnh tụy; Rome V Clinical Evaluation: không ủng hộ hình ảnh thường quy. Phòng khám không có siêu âm; hẹn cùng đợt nội soi hoặc bỏ qua đều chấp nhận."
+    },
+    "ct_nao": {
+     "n": "Không có chỉ định: không triệu chứng hay dấu thần kinh khu trú, khám thần kinh bình thường; chụp 'cho chắc' chỉ để chiều nỗi sợ (cũng áp cho siêu âm Doppler mạch cảnh). GRACE-3 2023 Recommendation 5, 9, 12 khuyến cáo mạnh không dùng CT thường quy khi nguy cơ TIA thấp, nhưng đó là chóng mặt ở khoa cấp cứu, khác ca này, chỉ dùng làm nguyên tắc chung. Khuyến cáo riêng cho người không triệu chứng: không có trong tài liệu đã tải."
+    },
+    "noi_soi": {
+     "v": "e",
+     "r": "(Phòng khám không có nội soi; làm ở bệnh viện tỉnh theo lịch hẹn ngoại trú.)",
+     "n": "Có chỉ định: 77 tuổi, chưa thăm dò (VNAGE 2024 KC 1; VNAGE 2023 Statement 3; ACG-CAG 2017 Statement 1; Maastricht VI WG2 Statement 2; BSG 2022 Summary). Không cấp cứu vì không dấu báo động (VNAGE 2024 KC 2). Rome V cho phép không nội soi khi không dấu báo động: khác bối cảnh dịch tễ."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Khó tiêu chưa thăm dò ở nữ 77 tuổi, nghĩ nhiều khó tiêu chức năng thể khó chịu sau ăn (PDS) chồng nóng rát thượng vị thưa (EPS), mạn tính 8 tháng, nặng lên 10 ngày sau chuyến đi; chưa có dấu báo động; cần nội soi theo hẹn",
+     "ok": 1,
+     "n": "Đầy sau ăn, mau no gây phiền ≥ 2 ngày/tuần (Rome V B1a; VNAGE 2024 dùng ≥ 3 ngày), nóng rát thượng vị ≥ 1 ngày/tuần (B1b), 3 tháng gần nhất, khởi phát ≥ 6 tháng. Chỉ xác nhận sau khi loại trừ thực tổn (VNAGE 2024 KC 5)."
+    },
+    {
+     "t": "Loét dạ dày – tá tràng",
+     "n": "Không NSAID, aspirin, corticoid; không nôn máu, phân đen, thiếu máu. Hỏi bệnh không phân biệt được; chỉ nội soi loại trừ (VNAGE 2024 KC 1)."
+    },
+    {
+     "t": "Ung thư dạ dày hoặc thực quản",
+     "n": "Không dấu báo động: cân 51 → 50 kg (~2%, ngưỡng > 10%), không nuốt nghẹn, nôn kéo dài, thiếu máu, khối, gia đình không ung thư tiêu hóa (VNAGE 2024 KC 2). Tuổi cao vẫn phải nội soi (KC 1). Không dấu báo động cũng không cho phép hứa 'chắc chắn không ung thư'."
+    },
+    {
+     "t": "Sốt xuất huyết Dengue (nỗi sợ 'dịch' của bà)",
+     "n": "Không sốt, không nhức hố mắt, đau cơ, xuất huyết; tiểu cầu 242 G/L; bệnh khởi phát bằng sốt cao liên tục (QĐ 2760/2023 mục II.1)."
+    },
+    {
+     "t": "Nhiễm H. pylori / viêm dạ dày do H. pylori",
+     "n": "Chưa dùng kháng sinh, PPI nên test hợp lệ (VNAGE 2023 Statement 6); test thở urê âm tính."
+    },
+    {
+     "t": "Nhiễm ký sinh trùng hoặc viêm dạ dày – ruột sau du lịch (Giardia, giun lươn)",
+     "n": "Soi phân âm tính; tiêu chảy 1 ngày đã tự hết (VNAGE 2024 Bảng 2, KC 4). Tiêu chảy cấp làm tăng nguy cơ khó tiêu sau nhiễm trùng (Châu Á 2026 Statement 9) nhưng bà có triệu chứng từ 8 tháng trước chuyến đi."
+    },
+    {
+     "t": "Đột quỵ hoặc cơn thiếu máu não thoáng qua (nỗi sợ thật của bà)",
+     "n": "Không méo miệng, yếu liệt, nói khó, chóng mặt; khám thần kinh bình thường, HA 134/78, mạch đều, không hạ huyết áp tư thế. Triệu chứng tiêu hóa không phải biểu hiện đột quỵ. Dặn dấu hiệu cảnh báo (AHA/ASA 2026 mục 2.1 khuyến cáo 1)."
+    },
+    {
+     "t": "Khó tiêu do thuốc (ambroxol, thuốc nhỏ)",
+     "n": "Ambroxol không có trong VNAGE 2024 Bảng 3; tác dụng phụ tiêu hóa của ambroxol: không có trong tài liệu đã tải. Hết ho, không còn lý do dùng: ngưng (Rome V Clinical Evaluation)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hẹn nội soi dạ dày – tá tràng ở bệnh viện tỉnh theo lịch ngoại trú sớm nhất (không cấp cứu); giấy giới thiệu ghi rõ tuổi 77, chưa từng nội soi, chưa dùng PPI hay kháng sinh",
+     "v": "c",
+     "n": "Khó tiêu từ 40 tuổi: nội soi (VNAGE 2024 KC 1; ≥ 50 tuổi ở vùng nguy cơ thấp); VNAGE 2023 Statement 3 (nữ ≥ 35); ACG-CAG 2017 Statement 1 (≥ 60); Maastricht VI WG2 Statement 2 (> 50); BSG 2022 Summary (≥ 55 tuổi). Ở 77 tuổi mọi ngưỡng đều vượt. Không cấp cứu vì không dấu báo động (KC 2). Thời hạn nội soi: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Xác định H. pylori: test thở urê (hoặc kháng nguyên phân) hôm nay khi chưa dùng kháng sinh, bismuth, PPI, HOẶC urease nhanh lúc nội soi (khi đó chưa cho PPI hoặc ngưng ≥ 2 tuần); dương tính thì diệt",
+     "v": "c",
+     "n": "Có nội soi thì urease nhanh (VNAGE 2024 bàn luận KC 3; VNAGE 2023 Statement 3, 4); test thở urê ưu tiên hơn kháng nguyên phân, cần không kháng sinh/bismuth 4 tuần, PPI 2 tuần (Statement 5, 6). BSG 2022 và ACG-CAG 2017 Statement 3, 7 ưu tiên test không xâm lấn rồi diệt nếu dương tính (bối cảnh nguy cơ ung thư thấp hơn). Diệt H. pylori lợi ích nhỏ (VNAGE 2024 KC 6); phác đồ ngoài phạm vi lượt này."
+    },
+    {
+     "t": "Điều trị triệu chứng trong lúc chờ nội soi theo thể khó chịu sau ăn: itopride 50 mg × 3 lần/ngày; dặn bà đứng dậy từ từ vì có thể chóng mặt",
+     "v": "c",
+     "n": "Thuốc vận động đầu tay cho thể sau ăn (VNAGE 2024 KC 9, 10; Rome V Treatment); itopride 50 mg × 3 lần/ngày (VNAGE 2024 Bảng 5). Châu Á 2026 Statement 26: itopride không hơn giả dược ở pha 3, tác dụng phụ có chóng mặt. Liều ở ≥ 75 tuổi, suy thận, giờ uống, chống chỉ định: không có trong tài liệu đã tải. Itopride không có trong Beers 2023 Bảng 2."
+    },
+    {
+     "t": "Ngưng ambroxol vì ho đã hết một tháng, không còn lý do dùng",
+     "v": "c",
+     "n": "Rome V Clinical Evaluation: ngưng thuốc không cần thiết trước khi làm thêm xét nghiệm. Ambroxol có gây khó tiêu không: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Trấn an có cấu trúc: hỏi riêng điều bà sợ nhất, khám thần kinh cho bà thấy, giải thích đau bụng không báo hiệu đột quỵ; nói thật chưa thể hứa 'chắc chắn không ung thư' trước nội soi; không chiều lòng chụp CT não, siêu âm mạch cảnh, NS1",
+     "v": "c",
+     "n": "Trấn an từ lần khám đầu giúp tuân thủ (VNAGE 2024 Treatment of FD); Châu Á 2026 Statement 20 và bàn luận: trấn an sau khi đã loại trừ bệnh nặng làm bớt lo. Lo âu đi kèm khó tiêu chức năng (Statement 7). Từ chối xét nghiệm chiều lòng: xem cls ct_nao, ns1."
+    },
+    {
+     "t": "Hướng dẫn đo huyết áp tại nhà đúng cách thay vì đo liên tục: 7 ngày, sáng và tối, mỗi lần 2 lần cách 1 phút, ghi sổ, bỏ ngày đầu; bình thường tại nhà dưới 135/85 mmHg",
+     "v": "c",
+     "n": "ESH 2023 mục 4.7: 7 ngày (không dưới 3), 2 lần cách 1 phút sáng và tối, bỏ ngày đầu; ngưỡng tại nhà 135/85 mmHg (tương ứng 140/90 tại phòng khám); đo tại nhà có thể gây lo âu và đo quá thường xuyên. HA hôm nay 134/78 chưa đủ chẩn đoán tăng huyết áp."
+    },
+    {
+     "t": "Dặn gọi cấp cứu ngay nếu méo miệng, yếu liệt một bên, nói khó, chóng mặt mất thăng bằng; và đến ngay nếu nôn ra máu, phân đen, nôn nhiều, nuốt nghẹn, sụt cân, xanh xao",
+     "v": "c",
+     "n": "AHA/ASA 2026 mục 2.1 khuyến cáo 1: giáo dục nhận biết dấu hiệu cảnh báo đột quỵ và gọi cấp cứu; danh sách dấu hiệu chi tiết và số cấp cứu tại Việt Nam: không có trong đoạn đã đọc. Dấu báo động tiêu hóa: VNAGE 2024 KC 2."
+    },
+    {
+     "t": "Tư vấn ăn uống: 5–6 bữa nhỏ, giảm đồ béo chiên, không bỏ bữa tối (cháo đặc, trứng, cá); cân mỗi tuần",
+     "v": "c",
+     "n": "Bữa nhỏ, tránh nhiều mỡ (Rome V Treatment; VNAGE 2024 KC 13; Châu Á 2026 Statement 21). Thực đơn cho ≥ 75 tuổi: không có trong tài liệu đã tải. Sụt > 10% là dấu báo động (KC 2)."
+    },
+    {
+     "t": "Hẹn tái khám sau nội soi, mang kết quả và sổ huyết áp; đánh giá đáp ứng thuốc sau 8 tuần; sụt cân hoặc ăn kém hơn thì tái khám sớm hơn",
+     "v": "c",
+     "n": "Đánh giá đáp ứng sau 8 tuần; không đáp ứng thì đánh giá lại, cân nhắc thuốc chống trầm cảm ba vòng (VNAGE 2024 KC 11). Mốc tái khám sớm hơn: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hẹn siêu âm bụng cùng đợt nội soi ở bệnh viện tỉnh (phòng khám không có siêu âm)",
+     "v": "a",
+     "n": "VNAGE 2024 KC 4 khuyên siêu âm bụng; Rome V không ủng hộ hình ảnh thường quy; hai cách đều chấp nhận, không hẹn không trừ điểm."
+    },
+    {
+     "t": "PPI liều chuẩn 1 lần/ngày (omeprazol 20 mg) tối đa 8 tuần thay cho itopride",
+     "v": "a",
+     "n": "PPI liều chuẩn 1 lần/ngày, không tăng liều (VNAGE 2024 KC 7, Bảng 4; Rome V Treatment). Thời gian thử: 4–8 tuần (Rome V); 8 tuần, thử ngưng sau 6 tháng nếu đáp ứng (VNAGE 2024 KC 8); 12 tuần (Châu Á 2026 Statement 23). Người ≥ 65 tuổi: Beers 2023 Bảng 2 tránh PPI cố định > 8 tuần trừ nhóm nguy cơ cao. Giờ uống: 30–60 phút trước ăn sáng (ACG 2022 GERD KC 8) hoặc tối trước ngủ (QĐ 361/2014 Phụ lục NSAID mục 3.3). Ngưng ≥ 2 tuần trước test H. pylori (VNAGE 2023 Statement 6)."
+    },
+    {
+     "t": "Chỉ cho thuốc, không hẹn nội soi vì 'bà không có dấu báo động, bệnh chức năng'",
+     "v": "w",
+     "n": "Khó tiêu ≥ 40 tuổi cần nội soi (VNAGE 2024 KC 1; ACG-CAG 2017 Statement 1; Maastricht VI WG2 Statement 2; BSG 2022); không dựa riêng dấu báo động và tuổi ở vùng nguy cơ cao (Châu Á 2026 Statement 3)."
+    },
+    {
+     "t": "Chụp CT sọ não hoặc siêu âm Doppler mạch cảnh theo yêu cầu của bà 'cho chắc', kèm NS1 sốt xuất huyết",
+     "v": "w",
+     "n": "Không triệu chứng, không dấu thần kinh khu trú, không sốt; chụp để chiều nỗi sợ làm tốn kém và củng cố niềm tin 'mình có bệnh nặng'. GRACE-3 2023 Recommendation 5, 9, 12: khuyến cáo mạnh không dùng CT thường quy khi nguy cơ TIA thấp (bối cảnh khác, nguyên tắc chung)."
+    },
+    {
+     "t": "Cho amitriptylin ngay từ đầu để chữa 'lo âu, mất ngủ'",
+     "v": "w",
+     "n": "TCA chỉ dùng sau 8 tuần PPI và/hoặc thuốc vận động không đáp ứng (VNAGE 2024 KC 11; BSG 2022 Summary). Beers 2023 Bảng 2: tránh amitriptylin ở ≥ 65 tuổi. Cả hai nguồn đều chưa tới bậc hai ở lượt này."
+    },
+    {
+     "t": "Kê thuốc an thần benzodiazepin hoặc metoclopramid, thuốc chống co thắt kháng cholinergic cho bà 'bớt lo, đỡ đầy'",
+     "v": "h",
+     "n": "AGS Beers 2023 Bảng 2: tránh benzodiazepin (chứng cứ trung bình, khuyến cáo mạnh), metoclopramid (ngoại tháp) và thuốc chống co thắt kháng cholinergic mạnh ở ≥ 65 tuổi; VNAGE 2024 Bảng 5: metoclopramid tối đa 5 ngày."
+    },
+    {
+     "t": "Nhập viện hoặc chuyển cấp cứu ngay để làm hết xét nghiệm",
+     "v": "w",
+     "n": "Không dấu báo động, sinh hiệu bình thường (VNAGE 2024 KC 2); xét nghiệm hôm nay không đổi xử trí; nội soi hẹn ngoại trú là đủ."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Hội chứng khó tiêu chưa thăm dò ở nữ 77 tuổi, nghĩ nhiều khó tiêu chức năng: thể khó chịu sau ăn (đầy, mau no) chồng nóng rát thượng vị thưa; mạn tính 8 tháng, đợt nặng 10 ngày sau chuyến du lịch",
+     "Chưa có dấu báo động; chưa loại trừ loét, ung thư dạ dày – thực quản và bệnh tụy vì chưa nội soi, chưa siêu âm: có chỉ định nội soi theo hẹn do tuổi",
+     "H. pylori âm tính trên test thở urê (chưa dùng kháng sinh, PPI); soi phân âm tính; không sốt, tiểu cầu bình thường nên không nghĩ sốt xuất huyết",
+     "Lo âu và mất ngủ sau sự kiện ông Tư đột quỵ; nỗi sợ đột quỵ là lý do thật đến khám; không có dấu thần kinh khu trú",
+     "Thuốc không cần thiết: ambroxol dùng thói quen sau khi hết ho; BMI 22,8, cân 51 → 50 kg, theo dõi cân"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: nghe lời mở (bà phóng đại, nói về 'dịch'); hỏi theo chức năng (ăn mấy muỗng, làm vườn được không) và hỏi chị Thu; thời gian (8 tháng; 3 tháng gần nhất ≥ 4 ngày/tuần); chuyến đi, tiêu chảy, kháng sinh; sốt và dấu xuất huyết; dấu báo động; thuốc; rồi hỏi riêng nỗi sợ nhất (Rome V B1; VNAGE 2024 Introduction, KC 2).",
+     "Tiêu chuẩn: đầy sau ăn hoặc mau no ≥ 2 ngày/tuần (PDS, Rome V B1a) và/hoặc đau, nóng rát thượng vị ≥ 1 ngày/tuần (EPS, B1b), 3 tháng gần nhất, khởi phát ≥ 6 tháng, không bệnh thực thể giải thích; PDS và EPS có thể chồng lấp.",
+     "Chuyến đi chỉ làm nặng thêm: triệu chứng có từ 8 tháng trước. Nỗi sợ 'dịch': không sốt, tiểu cầu 242 G/L, không xuất huyết nên không nghĩ sốt xuất huyết (QĐ 2760/2023 mục II.1).",
+     "Dấu báo động chưa có (VNAGE 2024 KC 2); vẫn nội soi vì tuổi (VNAGE 2024 KC 1; VNAGE 2023 Statement 3; ACG-CAG 2017 Statement 1; Maastricht VI WG2 Statement 2; BSG 2022): mọi ngưỡng nhỏ hơn 77 tuổi nên không mâu thuẫn ở ca này; Rome V cho phép không nội soi khi không dấu báo động, khác bối cảnh dịch tễ.",
+     "Nhiễu 'sợ hãi quá mức': mức nặng bà kể cao hơn chức năng thật; đừng để lời kể quyết định chuyển tuyến hay xét nghiệm. Trấn an có cấu trúc: nghe hết, hỏi nỗi sợ nhất, khám thần kinh trước mặt bà, nêu kế hoạch và mốc, không hứa suông (VNAGE 2024 Treatment of FD; Châu Á 2026 Statement 20).",
+     "Lý do thật: sợ đột quỵ sau khi chứng kiến ông Tư, mẹ bà mất vì đột quỵ. Khám thần kinh bình thường, huyết áp 134/78, không hạ huyết áp tư thế, mạch đều: không gợi đột quỵ. Đo huyết áp liên tục là biểu hiện lo âu (ESH 2023 mục 4.7).",
+     "Applicability Note: Rome V, VNAGE, BSG, Châu Á không nêu dữ liệu riêng cho ≥ 75 tuổi; liều và an toàn thuốc ở nhóm này không có trong tài liệu đã tải, rà thuốc theo AGS Beers 2023 Bảng 2. Phòng khám không có siêu âm, nội soi, CT: dựa vào khám, xét nghiệm cơ bản, test thở urê, soi phân (VNAGE 2024 KC 4)."
+    ],
+    "phan_tich_xu_tri": [
+     "Hôm nay không cần kết quả nội soi: cho về, hẹn nội soi và siêu âm ngoại trú, điều trị triệu chứng, giải quyết nỗi sợ, dặn dấu báo động, theo dõi cân. Nhập viện hay chuyển cấp cứu không có chỉ định.",
+     "H. pylori: test thở urê hôm nay hợp lệ (VNAGE 2023 Statement 5, 6) hoặc urease nhanh lúc nội soi (Statement 3, 4); BSG 2022 và ACG-CAG 2017 ưu tiên test không xâm lấn rồi diệt nếu dương tính. Ca này test thở urê âm tính.",
+     "Thể sau ăn nên chọn thuốc vận động: itopride 50 mg × 3 lần/ngày (VNAGE 2024 KC 9, 10, Bảng 5); Châu Á 2026 Statement 26: lợi ích so với giả dược không lặp lại ở pha 3; dặn đề phòng chóng mặt, té ngã. Thay thế chấp nhận: PPI liều chuẩn 1 lần/ngày, thời gian thử 4–8 / 8 / 12 tuần (Rome V; VNAGE 2024 KC 8; Châu Á 2026 Statement 23), người ≥ 65 tuổi Beers 2023 Bảng 2 tránh PPI cố định > 8 tuần: ghi cả hai hướng.",
+     "Trấn an, huyết áp, đột quỵ: nói thật (đau bụng không báo hiệu đột quỵ; chưa nói 'chắc chắn không ung thư' khi chưa nội soi), không chiều lòng chụp CT não, siêu âm mạch cảnh, NS1; hướng dẫn đo huyết áp 7 ngày (ESH 2023 mục 4.7); dặn dấu hiệu đột quỵ (AHA/ASA 2026 mục 2.1).",
+     "Sau 8 tuần không đáp ứng: đánh giá lại, nội soi nếu chưa làm, cân nhắc thuốc điều hòa thần kinh: amitriptylin khởi 10 mg trước ngủ, không quá 75 mg (VNAGE 2024 KC 11) hoặc tối đa 30–50 mg/ngày, thận trọng hơn (BSG 2022); mirtazapin 15 mg khi mau no kèm sụt cân (BSG 2022; Rome V Treatment). Beers 2023 Bảng 2 tránh amitriptylin ở ≥ 65 tuổi, mirtazapin không có trong bản chữ đã tải; liều khởi đầu ở ≥ 75 tuổi: không có trong tài liệu đã tải. Ghi cả hai hướng, không thuộc lượt này.",
+     "Những việc sai: không hẹn nội soi; amitriptylin ngay; benzodiazepin, metoclopramid hay chống co thắt kháng cholinergic (Beers 2023 Bảng 2); CT não, siêu âm mạch cảnh để chiều lòng; nhập viện hay chuyển cấp cứu."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Itopride",
+      "ham_luong": "50 mg",
+      "lieu": "50 mg × 3 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Ngày 3 lần; thời điểm so với bữa ăn: không có trong tài liệu đã tải, theo tờ hướng dẫn",
+      "so_ngay": "Đến khi nội soi và tái khám; tổng 8 tuần rồi đánh giá lại",
+      "ghi_chu": "VNAGE 2024 Bảng 5 (liều); KC 10, 11 (đầu tay cho thể sau ăn, đánh giá sau 8 tuần). Châu Á 2026 Statement 26 và bảng tác dụng phụ: chóng mặt, phát ban, tiêu chảy. Liều ở ≥ 75 tuổi, suy thận, chống chỉ định: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Ambroxol 30 mg (đang dùng)",
+      "ham_luong": "30 mg",
+      "lieu": "Ngưng",
+      "duong": "Uống",
+      "thoi_diem": "—",
+      "so_ngay": "Ngưng từ hôm nay",
+      "ghi_chu": "Hết ho một tháng, không còn chỉ định (Rome V Clinical Evaluation). Tác dụng phụ tiêu hóa của ambroxol: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Mang giấy giới thiệu đi nội soi dạ dày ở bệnh viện tỉnh vào ngày làm việc sớm nhất, kèm siêu âm bụng nếu được; báo bác sĩ nội soi bà chưa dùng PPI hay kháng sinh (VNAGE 2023 Statement 4, 6). Rủi ro gây mê của thủ thuật: không có trong tài liệu đã tải.",
+     "Uống itopride 50 mg × 3 lần/ngày (VNAGE 2024 Bảng 5), theo tờ hướng dẫn; ngưng ambroxol; không tự mua thuốc dạ dày hay thuốc an thần; đứng dậy từ từ, báo ngay nếu chóng mặt hoặc ngã (Châu Á 2026 bảng tác dụng phụ).",
+     "Đo huyết áp tại nhà 7 ngày, sáng và tối, mỗi lần 2 lần cách 1 phút, ghi sổ, bỏ ngày đầu; không đo mỗi khi sợ; mang sổ khi tái khám (ESH 2023 mục 4.7).",
+     "Ăn 5–6 bữa nhỏ, đừng bỏ bữa tối (cháo đặc, trứng, cá), giảm đồ chiên béo (Rome V Treatment; VNAGE 2024 KC 13). Cân mỗi tuần, ghi sổ; sụt thêm thì tái khám sớm (báo động khi > 10%, KC 2).",
+     "Nói với chị Thu về nỗi sợ ông Tư: tức bụng của bà không phải báo hiệu đột quỵ; nội soi để biết chắc, đa số người có triệu chứng như bà là khó tiêu chức năng (BSG 2022 Summary).",
+     "Gọi cấp cứu ngay nếu méo miệng, yếu liệt một bên, nói khó, chóng mặt mất thăng bằng, mất thị lực đột ngột (AHA/ASA 2026 mục 2.1). Đến ngay nếu nôn ra máu hoặc phân đen, nôn nhiều, nuốt nghẹn, sụt cân nhanh, xanh xao (VNAGE 2024 KC 2). Đau ngực kéo dài, vã mồ hôi, khó thở: cấp cứu (ESC 2023 mục 3.1.1).",
+     "Tái khám sau nội soi, mang kết quả và sổ huyết áp; đánh giá đáp ứng thuốc sau 8 tuần (VNAGE 2024 KC 11). Mốc tái khám sớm hơn: không có trong tài liệu đã tải."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 8 tuần",
+   "tiep_don": "Bà Sửu tái khám sau 8 tuần theo hẹn, chị Thu đưa đến, mang theo tờ kết quả nội soi bệnh viện tỉnh. Bà tươi, nói ngay là hết đầy tức, ăn lại bình thường và chỉ lo bỏ thuốc có bị lại không. Sinh hiệu: HA 128/74 mmHg, mạch 74 l/p, nhiệt 36,6 °C, nhịp thở 16 l/p, SpO₂ 98%. Cân nặng 52 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển bà đi nội soi lại hoặc chụp CT não 'cho chắc' vì bà đòi là quá tay: bà hết triệu chứng, nội soi, siêu âm và khám thần kinh bình thường, không dấu báo động. Nội soi lại hay hình ảnh học chỉ khi có dấu báo động hoặc điều trị thất bại (Rome V Clinical Evaluation; VNAGE 2024 KC 2, 11). Bà mất thêm một ngày, thêm khoảng 2,5 triệu đồng, và phim 'bình thường' không làm bà hết sợ, lần sau lại muốn 'chắc ăn'.",
+    "nhap_vien": "Nhập viện theo dõi để xem 'bỏ thuốc có tái phát không' là không cần: bà khỏe, ăn ngủ bình thường, không dấu báo động. Thử ngưng thuốc làm ngoại trú, tái phát xử lý bằng tái khám (BSG 2022 General overview: bệnh dao động, tái phát là tự nhiên). Nằm viện làm bà tin mình 'còn bệnh nặng', mất cái ăn ngủ vừa phục hồi, chị Thu nghỉ làm nhiều ngày."
+   },
+   "loi_mo": "Bác sĩ ơi tôi hết tức rồi, ăn được như xưa, ngủ cũng được. Nhưng cho tôi hỏi, bỏ thuốc là bệnh có quay lại không? Tôi nghĩ hay là nội soi lại, hoặc chụp cái đầu một lần cho chắc ăn.",
+   "sinh_hieu": {
+    "mach": 74,
+    "ha": "128/74",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Tái khám theo hẹn, 8 tuần sau lượt 1. Bà cười nói: 'Bác sĩ ơi tôi hết tức rồi, ăn được như xưa. Nhưng mà bác sĩ cho tôi hỏi, bỏ thuốc thì có bị lại không?'. Chị Thu đứng cạnh, mang tờ kết quả nội soi.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám: tái khám, đã hết triệu chứng, lo bỏ thuốc"
+    },
+    {
+     "id": "dap_ung",
+     "noi_dung": "Khoảng tuần thứ 3 uống thuốc bà bớt đầy; từ tuần thứ 5 đến nay (gần 4 tuần) không còn đầy tức sau ăn, không mau no, không nóng rát. Ăn một chén cơm đầy mỗi bữa, ăn lại bữa tối, ngồi ăn chung với cả nhà. Vẫn đi chợ, tưới vườn. Cân nặng ở trạm y tế 52 kg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mức đáp ứng thật: hết hoàn toàn triệu chứng ≥ 4 tuần, ăn và cân hồi phục"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Uống itopride đều 3 lần mỗi ngày, quên liều trưa khoảng 5–6 lần trong 8 tuần. Không chóng mặt, không phát ban, không tiêu chảy. Ngưng ambroxol từ lượt trước, không ho lại. Không mua thêm thuốc dạ dày, thuốc an thần hay thuốc nam nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ và tác dụng phụ; ngưng thuốc không cần thiết"
+    },
+    {
+     "id": "ket_qua_nso",
+     "noi_dung": "Tờ kết quả bệnh viện tỉnh (làm tuần thứ 2): thực quản bình thường; dạ dày niêm mạc hồng, không loét, không trợt, không u; hành tá tràng bình thường; urease nhanh âm tính. Siêu âm bụng cùng đợt: gan, mật, tụy bình thường, không sỏi túi mật. Chi phí gần 1,6 triệu đồng; bà khóc lúc vào nhưng 'ngủ một giấc là xong'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Kết quả nội soi và siêu âm bụng ở tuyến tỉnh"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Không nôn ra máu, không phân đen, không nuốt nghẹn hay nuốt đau, không nôn, không sốt. Cân tăng 2 kg so với lượt trước. Đi cầu bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc lại dấu báo động; cân nặng"
+    },
+    {
+     "id": "huyet_ap_nha",
+     "noi_dung": "Bà làm theo hướng dẫn: đo 7 ngày, sáng và tối, mỗi lần 2 lần cách 1 phút, có ghi sổ, bỏ ngày đầu. Chị Thu tính trung bình các ngày còn lại: khoảng 126/74 mmHg, số cao nhất 138/82. Sau khi có sổ, bà ngưng đo mỗi ngày, hiện chỉ đo vào chủ nhật.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sổ huyết áp tại nhà: trung bình dưới ngưỡng 135/85 mmHg"
+    },
+    {
+     "id": "noi_lo_moi",
+     "noi_dung": "Bà đỡ sợ đột quỵ vì khám thần kinh bình thường và nội soi sạch; ông Tư đã về nhà tập đi. Nhưng bà sợ 'bỏ thuốc là bệnh quay lại', và đòi 'nội soi lại hoặc chụp cái đầu một lần cho chắc ăn, cô con dâu nhà bên nói ai cũng nên chụp'. Chị Thu: 'Mẹ đỡ nhiều nhưng cứ hỏi lại chuyện chụp đầu'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nỗi lo còn lại: sợ tái phát, đòi xét nghiệm 'cho chắc'"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tươi, vui vẻ, nói chuyện bình thường. Cân 52 kg (lần trước 50 kg), BMI 23,7. Niêm mạc mắt hồng, không vàng da, không hạch thượng đòn, không dấu mất nước.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, ấn thượng vị không đau, không phản ứng thành bụng, không khối, gan lách không to.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, nói rõ, mặt cân, sức cơ 5/5 bốn chi, phản xạ đều, đi thẳng không loạng choạng. Không dấu thần kinh khu trú.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 74 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 74 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "tam_than": {
+     "a": "Tỉnh, vui, hết nét lo âu của lần trước; định hướng và trí nhớ bình thường; không ý tưởng tự hại.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "noi_soi": {
+     "v": "e",
+     "r": "Đã làm ở bệnh viện tỉnh (tờ kết quả bà mang theo): thực quản bình thường; dạ dày niêm mạc hồng, không loét, không u; hành tá tràng bình thường; urease nhanh âm tính.",
+     "n": "Chỉ định đúng từ lượt 1 (VNAGE 2024 KC 1; ACG-CAG 2017 Statement 1); đã làm nên không lặp lại. Nội soi định kỳ khi đã bình thường và hết triệu chứng: không có trong tài liệu đã tải."
+    },
+    "abdus": {
+     "v": "u",
+     "r": "Đã làm ở bệnh viện tỉnh cùng đợt (tờ kết quả): gan, mật, tụy bình thường, không sỏi túi mật, không giãn đường mật.",
+     "thay_the": "bung",
+     "n": "VNAGE 2024 KC 4. Làm ở tuyến tỉnh cùng đợt nội soi; hôm nay không cần lặp lại."
+    },
+    "ct_nao": {
+     "n": "Không có chỉ định: không triệu chứng hay dấu thần kinh khu trú, đã hết lo âu liên quan đột quỵ (cũng áp cho siêu âm Doppler mạch cảnh). Khuyến cáo riêng cho người không triệu chứng: không có trong tài liệu đã tải; GRACE-3 2023 Recommendation 5, 9, 12 chỉ là nguyên tắc chung."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Khó tiêu chức năng (thể khó chịu sau ăn chồng nóng rát thượng vị thưa) ở nữ 77 tuổi, đã loại trừ loét và ung thư bằng nội soi, H. pylori âm tính, đáp ứng hoàn toàn sau 8 tuần thuốc vận động; lo âu liên quan đột quỵ đã giảm",
+     "ok": 1,
+     "n": "Triệu chứng ≥ 6 tháng đạt Rome V B1; nội soi, siêu âm bụng không thấy thực tổn (VNAGE 2024 KC 5); đánh giá sau 8 tuần (KC 11). Khó tiêu chức năng dao động, tái phát (BSG 2022 General overview)."
+    },
+    {
+     "t": "Loét dạ dày – tá tràng",
+     "n": "Nội soi không loét, không trợt."
+    },
+    {
+     "t": "Ung thư dạ dày hoặc thực quản",
+     "n": "Nội soi không u, không tổn thương nghi ác tính; cân tăng 2 kg; không dấu báo động (VNAGE 2024 KC 2)."
+    },
+    {
+     "t": "Nhiễm H. pylori",
+     "n": "Test thở urê (trước thuốc) và urease nhanh lúc nội soi đều âm tính."
+    },
+    {
+     "t": "Bệnh đường mật – tụy",
+     "n": "Siêu âm gan mật tụy bình thường, không đau hạ sườn phải hay lan lưng."
+    },
+    {
+     "t": "Đột quỵ hoặc tăng huyết áp (nỗi sợ ban đầu)",
+     "n": "Khám thần kinh bình thường lần hai; HA trung bình tại nhà khoảng 126/74, dưới ngưỡng 135/85 (ESH 2023 mục 4.7)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xác nhận đáp ứng bằng chức năng chứ không chỉ lời 'hết rồi': hỏi từng triệu chứng (đầy, mau no, nóng rát), ăn mấy chén, ăn lại bữa tối, cân, giấc ngủ, tuân thủ thuốc và tác dụng phụ",
+     "v": "c",
+     "n": "Triệu chứng gây phiền dưới 2 ngày/tuần là không còn đạt ngưỡng PDS (Rome V B1a); đánh giá đáp ứng sau 8 tuần (VNAGE 2024 KC 11). Mốc thời gian để gọi là 'khỏi': không có trong tài liệu đã tải; 'hết ≥ 4 tuần' là tiêu chí của ca."
+    },
+    {
+     "t": "Đọc và giải thích kết quả nội soi, siêu âm bụng, test H. pylori: không loét, không ung thư, không H. pylori; chẩn đoán khó tiêu chức năng đã được xác lập; nói thật là bệnh hay dao động và có thể tái phát, mục tiêu là kiểm soát triệu chứng, không hứa 'khỏi hẳn'",
+     "v": "c",
+     "n": "Chẩn đoán dựa trên tiêu chuẩn Rome sau khi loại trừ thực tổn (VNAGE 2024 KC 5); trấn an sau loại trừ làm bớt lo (Châu Á 2026 bàn luận Statement 20); BSG 2022 General overview: khỏi hẳn khó, bệnh dao động, cần giải thích tái phát và thuyên giảm."
+    },
+    {
+     "t": "Kế hoạch thuốc: tiếp tục itopride 50 mg × 3 lần/ngày thêm một thời gian ngắn rồi thử ngưng, HOẶC thử giảm dần rồi ngưng ngay vì đã đáp ứng hoàn toàn; không tự mua thuốc khác; tái phát thì tái khám, dùng lại thuốc",
+     "v": "c",
+     "n": "Hai cách chấp nhận: tiếp tục khi đang đỡ (VNAGE 2024 bàn luận KC 8, trích Rome IV: PPI và/hoặc thuốc vận động dùng liên tục khi triệu chứng cải thiện) hoặc thử ngưng. Thời gian dùng thuốc vận động và cách ngưng: không có trong tài liệu đã tải (VNAGE chỉ nêu thử ngưng PPI sau 6 tháng; ACG-CAG 2017: thử ngưng PPI mỗi 6–12 tháng). Giảm dần 2 tuần là lựa chọn của ca. Bà không dùng PPI nên không áp mốc PPI."
+    },
+    {
+     "t": "Giải thích vì sao không nội soi lại, không chụp CT não hay siêu âm mạch cảnh: nội soi đã bình thường, đã hết triệu chứng, không dấu thần kinh; nêu rõ khi nào mới cần làm thêm (dấu báo động mới hoặc triệu chứng tái phát kháng điều trị)",
+     "v": "c",
+     "n": "Rome V Clinical Evaluation: làm thêm khi khám bất thường hoặc điều trị thất bại; VNAGE 2024 KC 2 (dấu báo động: nội soi bất kể tuổi), KC 11 (không đáp ứng 8 tuần: đánh giá lại, nội soi nếu chưa làm). Nội soi định kỳ khi đã bình thường, chụp não ở người không triệu chứng: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Xem sổ huyết áp 7 ngày: trung bình dưới 135/85 mmHg, không chẩn đoán tăng huyết áp; dừng đo hằng ngày, đo lại khi có lý do (đau đầu dữ dội, khám bệnh khác, lần kiểm tra định kỳ); khuyên không đo khi đang lo",
+     "v": "c",
+     "n": "ESH 2023 mục 4.7: ngưỡng tại nhà 135/85 mmHg; đo tại nhà có thể gây lo âu, đo quá thường xuyên. Tần suất kiểm tra huyết áp định kỳ ở ≥ 75 tuổi: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn kế hoạch xử trí tái phát và dấu hiệu cần đến ngay: đầy tức quay lại 2 tuần trở lên thì tái khám, không tự mua thuốc; nôn ra máu, phân đen, nuốt nghẹn, nôn nhiều, sụt cân, xanh xao thì đến ngay; dấu hiệu đột quỵ thì gọi cấp cứu",
+     "v": "c",
+     "n": "Dấu báo động: VNAGE 2024 KC 2. Dấu hiệu đột quỵ, gọi cấp cứu: AHA/ASA 2026 mục 2.1 khuyến cáo 1. Mốc '2 tuần' để tái khám: lựa chọn của ca, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hẹn tái khám 3 tháng để xem bà có tái phát khi đã ngưng thuốc không, mang sổ cân; sớm hơn khi triệu chứng quay lại",
+     "v": "a",
+     "n": "Mốc tái khám sau khi đáp ứng: không có trong tài liệu đã tải; 3 tháng là lựa chọn của ca, hẹn sớm hay muộn hơn đều chấp nhận."
+    },
+    {
+     "t": "Chuyển hoặc hẹn nội soi lại, chụp CT não hoặc siêu âm Doppler mạch cảnh 'cho chắc' theo yêu cầu của bà",
+     "v": "w",
+     "n": "Đã hết triệu chứng, nội soi và siêu âm bình thường, không dấu thần kinh: làm thêm không đổi xử trí (Rome V Clinical Evaluation; VNAGE 2024 KC 2, 11). GRACE-3 2023 Recommendation 5, 9, 12: không dùng CT thường quy khi nguy cơ TIA thấp (nguyên tắc chung, bối cảnh khác)."
+    },
+    {
+     "t": "Kê thuốc an thần benzodiazepin hoặc amitriptylin 'phòng tái phát, cho dễ ngủ'",
+     "v": "h",
+     "n": "AGS Beers 2023 Bảng 2: tránh benzodiazepin và amitriptylin ở ≥ 65 tuổi (chứng cứ trung bình đến cao, khuyến cáo mạnh). Bà đã đáp ứng nên không có chỉ định (VNAGE 2024 KC 11 và BSG 2022 chỉ dùng TCA khi không đáp ứng)."
+    },
+    {
+     "t": "Nhập viện theo dõi hoặc chuyển cấp cứu vì bà lo",
+     "v": "w",
+     "n": "Hết triệu chứng, sinh hiệu bình thường, không dấu báo động (VNAGE 2024 KC 2); lo âu xử trí bằng giải thích."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Khó tiêu chức năng ở nữ 77 tuổi: thể khó chịu sau ăn (đầy, mau no) chồng nóng rát thượng vị thưa, đáp ứng hoàn toàn sau 8 tuần itopride",
+     "Đã loại trừ loét và ung thư dạ dày – thực quản bằng nội soi (thực quản, dạ dày, tá tràng bình thường); H. pylori âm tính (test thở urê trước thuốc, urease nhanh lúc nội soi); siêu âm bụng bình thường",
+     "Hết triệu chứng ≥ 4 tuần, ăn lại bình thường, cân 50 → 52 kg, không dấu báo động; không tác dụng phụ của thuốc",
+     "Lo âu liên quan đột quỵ đã giảm; huyết áp tại nhà trung bình khoảng 126/74 mmHg, không chẩn đoán tăng huyết áp"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: nghe lời mở ('hết rồi'), hỏi từng tiêu chí (đầy, mau no, nóng rát, ăn mấy chén, cân); tuân thủ, tác dụng phụ; đọc kết quả nội soi, siêu âm; sàng lọc dấu báo động (VNAGE 2024 KC 2); xem sổ huyết áp; hỏi nỗi lo hiện tại; khám bụng, thần kinh.",
+     "Chẩn đoán khó tiêu chức năng được xác lập vì đủ tiêu chuẩn Rome V B1 và đã loại trừ thực tổn (nội soi, siêu âm, test H. pylori; VNAGE 2024 KC 5). Đáp ứng thuốc vận động sau 8 tuần hợp thể khó chịu sau ăn (KC 10, 11).",
+     "Tiêu chí xác nhận 'đỡ hoàn toàn': không còn triệu chứng gây phiền, ăn và cân hồi phục, sinh hoạt như trước, không dấu báo động. Tài liệu đã tải không đặt mốc để gọi là 'khỏi'; bệnh dao động, tái phát nên mục tiêu là kiểm soát triệu chứng (BSG 2022 General overview).",
+     "Khi nào cần xét nghiệm dù đã khỏi: chỉ khi có dấu báo động mới (nội soi bất kể tuổi, VNAGE 2024 KC 2) hoặc triệu chứng tái phát không đáp ứng thuốc (KC 11; Rome V Clinical Evaluation). Đòi 'chắc ăn' (nội soi lại, chụp đầu) không chiều. Huyết áp: sổ 7 ngày trung bình dưới 135/85 tại nhà, không tăng huyết áp (ESH 2023 mục 4.7).",
+     "Applicability Note: các nguồn khó tiêu không có dữ liệu riêng cho ≥ 75 tuổi; mốc ngưng thuốc vận động ở nhóm này: không có trong tài liệu đã tải."
+    ],
+    "phan_tich_xu_tri": [
+     "Hôm nay: không đổi chẩn đoán, không làm thêm xét nghiệm, thống nhất kế hoạch thuốc, giải thích kết quả, nêu khi nào cần tái khám, cho về.",
+     "Thuốc: đã đáp ứng nên không cần bậc hai. Hai cách chấp nhận: itopride thêm ngắn ngày rồi thử ngưng (VNAGE 2024 bàn luận KC 8, trích Rome IV), hoặc giảm dần rồi ngưng (lựa chọn của ca). Mốc ngưng thuốc vận động: không có trong tài liệu đã tải; mốc thử ngưng PPI: VNAGE 2024 KC 8 (6 tháng), ACG-CAG 2017 (6–12 tháng), Beers 2023 Bảng 2 (> 8 tuần, ≥ 65 tuổi); bà không dùng PPI.",
+     "Nếu không đáp ứng sau 8 tuần: mirtazapin 15 mg buổi tối (BSG 2022; Rome V Treatment) hoặc amitriptylin 10 mg trước ngủ (VNAGE 2024 KC 11; BSG 2022); Beers 2023 Bảng 2 tránh amitriptylin ở ≥ 65 tuổi, mirtazapin không có trong bản chữ đã tải; liều khởi đầu ở ≥ 75 tuổi không có trong tài liệu đã tải. Ghi cả hai, không thuộc lượt này.",
+     "Không làm: nội soi lại, CT não, Doppler mạch cảnh 'cho chắc' (Rome V Clinical Evaluation; VNAGE 2024 KC 2, 11); benzodiazepin hoặc amitriptylin phòng tái phát (Beers 2023 Bảng 2); nhập viện, chuyển cấp cứu. Hẹn tái khám 3 tháng (lựa chọn của ca), sớm hơn khi tái phát."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Itopride",
+      "ham_luong": "50 mg",
+      "lieu": "Cách A: 50 mg × 3 lần/ngày thêm ngắn ngày rồi thử ngưng; HOẶC cách B: 50 mg × 2 lần/ngày trong 2 tuần rồi ngưng (lựa chọn của ca)",
+      "duong": "Uống",
+      "thoi_diem": "Theo tờ hướng dẫn (giờ uống so với bữa ăn: không có trong tài liệu đã tải)",
+      "so_ngay": "Cách A khoảng 4 tuần; cách B 2 tuần. Mốc thời gian không có trong tài liệu đã tải",
+      "ghi_chu": "VNAGE 2024 Bảng 5 (50 mg × 3 lần/ngày); bàn luận KC 8 (dùng liên tục khi đang cải thiện). Thời gian dùng và cách ngưng thuốc vận động: không có trong tài liệu đã tải. Tái phát thì tái khám, có thể dùng lại."
+     }
+    ],
+    "dan_do": [
+     "Nội soi, siêu âm và xét nghiệm không thấy loét, ung thư hay H. pylori; bệnh của bà là khó tiêu chức năng, hay dao động, có thể tái phát, nhưng không nguy hiểm tính mạng (BSG 2022 General overview; VNAGE 2024 KC 5).",
+     "Thuốc: theo kế hoạch đã thống nhất (VNAGE 2024 Bảng 5); không tự mua thuốc dạ dày, an thần, thuốc nam; không dùng lại ambroxol khi không ho. Triệu chứng quay lại từ 2 tuần (lựa chọn của ca): tái khám, không tự chữa.",
+     "Ăn 3 bữa chính và 1–2 bữa phụ nhỏ, ít đồ chiên béo, không bỏ bữa tối; cân mỗi tuần (Rome V Treatment; VNAGE 2024 KC 13).",
+     "Không cần nội soi lại, chụp CT não hay siêu âm cổ khi đang khỏe và không dấu hiệu mới: đây không phải 'bác sĩ bỏ qua'. Chỉ làm khi có dấu báo động hoặc triệu chứng tái phát không đáp ứng thuốc (VNAGE 2024 KC 2, 11). Huyết áp tại nhà trung bình dưới 135/85: không cao huyết áp; không đo hằng ngày (ESH 2023 mục 4.7).",
+     "Gọi cấp cứu ngay nếu méo miệng, yếu liệt một bên, nói khó, chóng mặt mất thăng bằng, mất thị lực (AHA/ASA 2026 mục 2.1). Đến ngay nếu nôn ra máu hoặc phân đen, nôn nhiều, nuốt nghẹn, sụt cân nhanh, xanh xao (VNAGE 2024 KC 2).",
+     "Tái khám khoảng 3 tháng, mang sổ cân; sớm hơn khi triệu chứng quay lại. Mốc tái khám: không có trong tài liệu đã tải, lựa chọn của ca."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bà Sửu nội soi ở bệnh viện tỉnh tuần thứ 2 (không loét, không u, urease âm tính; siêu âm bụng bình thường), uống itopride đều, ngưng ambroxol, ăn bữa nhỏ, ghi sổ cân và sổ huyết áp. Sau 8 tuần bà hết đầy tức từ tuần thứ 5, cân 50 → 52 kg, ngủ lại được, không tác dụng phụ; huyết áp tại nhà trung bình khoảng 126/74. Bác sĩ giải thích kết quả, từ chối nội soi lại và chụp CT não theo lời đòi, thống nhất kế hoạch ngưng itopride dần, dặn dấu báo động và dấu hiệu đột quỵ, hẹn tái khám 3 tháng. Xử trí đúng cả hai lượt, kết cục ổn định, khỏi bệnh.",
+ "nhieu": [
+  "Sợ hãi quá mức: bà phóng đại ('tức muốn chết') và đòi 'làm hết xét nghiệm, chụp cái đầu'; chức năng thật (ăn nửa chén cơm, làm vườn) và lời chị Thu cho mức nặng đúng. Trấn an có cấu trúc, không chiều lòng xét nghiệm.",
+  "Nỗi sợ nêu ra là 'dịch' (sốt xuất huyết): không sốt, tiểu cầu bình thường. Nỗi sợ thật là đột quỵ, chỉ lộ khi hỏi riêng điều bà sợ nhất.",
+  "Chuyến vùng dịch: tiêu chảy 1 ngày, soi phân âm tính, không dùng kháng sinh nên test H. pylori hợp lệ; chuyến đi chỉ làm nặng thêm triệu chứng đã 8 tháng.",
+  "Ambroxol dùng theo thói quen khi đã hết ho: ngưng thuốc không cần thiết. Lượt 2: đỡ hoàn toàn nhưng vẫn đòi nội soi lại, chụp đầu 'cho chắc ăn'."
+ ],
+ "bai_hoc_bien": [
+  "Phóng đại không phải là nặng: hỏi theo chức năng và hỏi người nhà để chỉnh mức nặng thật; lời kể sợ hãi không quyết định xử trí.",
+  "Hỏi riêng điều bà sợ nhất: lý do thật (đột quỵ) khác lý do nói ra ('dịch'). Khám thần kinh, đo huyết áp đúng quy trình trấn an tốt hơn hình ảnh học; tránh xét nghiệm chiều lòng.",
+  "Khó tiêu chưa thăm dò ≥ 40 tuổi ở Việt Nam: nội soi (VNAGE 2024 KC 1); không hứa 'chắc chắn không ung thư' trước nội soi; test H. pylori có cửa sổ thời gian.",
+  "Khi đáp ứng hoàn toàn: xác nhận bằng tiêu chí chức năng, giải thích bệnh dao động; không nội soi lại hay hình ảnh học khi không dấu báo động; mốc ngưng thuốc vận động không có trong tài liệu, ghi là lựa chọn của ca."
+ ],
+ "diem_nho": [
+  "Rome V B1: PDS đầy sau ăn hoặc mau no ≥ 2 ngày/tuần (VNAGE/Rome IV ≥ 3); EPS ≥ 1 ngày/tuần; 3 tháng gần nhất, khởi phát ≥ 6 tháng.",
+  "Dấu báo động (VNAGE 2024 KC 2): xuất huyết tiêu hóa, thiếu máu thiếu sắt, sụt cân > 10%, nôn kéo dài, nuốt nghẹn/đau, khối/hạch, tiền sử gia đình ung thư tiêu hóa trên: nội soi bất kể tuổi."
+ ],
+ "nguon": [
+  "VNAGE 2024 – khó tiêu chức năng – TL-0178 – Introduction, KC 1–14, Bảng 1–5",
+  "VNAGE 2023 – H. pylori – TL-0179 – Statement 1, 3–6",
+  "Rome V 2026 – TL-0191 (_ban_02) – B1, B1a, B1b, Clinical Evaluation, Treatment",
+  "Đồng thuận châu Á 2026 – TL-0193 – Statement 3, 7, 9, 20, 21, 23, 26",
+  "ACG-CAG 2017 – TL-0232 – Statement 1, 2 (bàn luận), 3, 7, 8; BSG 2022 – TL-0213 – Summary, General overview; Maastricht VI/Florence 2022 – TL-0215 (_ban_02) – WG2 Statement 2",
+  "AGS Beers 2023 – TL-0022 – Bảng 2",
+  "QĐ 2760/QĐ-BYT 2023 sốt xuất huyết Dengue – TL-0029 – mục II.1",
+  "ESH 2023 – TL-0312 (_ban_02) – mục 4.7; AHA/ASA 2026 đột quỵ – TL-0046 – mục 2.1 khuyến cáo 1; GRACE-3 2023 – TL-0072 – Recommendation 5, 9, 12 (nguyên tắc chung)",
+  "ESC 2023 – TL-0069 – mục 3.1.1; ACG 2022 GERD – TL-0212 – KC 8; QĐ 361/2014 – TL-0286 – Phụ lục NSAID mục 3.3",
+  "Không có trong tài liệu đã tải: thời hạn nội soi; mốc tái khám; thời gian dùng và cách ngưng thuốc vận động; liều và chống chỉ định itopride ở ≥ 75 tuổi hoặc suy thận; tác dụng phụ tiêu hóa của ambroxol; liều thuốc điều hòa thần kinh ở ≥ 75 tuổi; khuyến cáo chụp não, siêu âm mạch cảnh ở người không triệu chứng."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 08/12/2026. Tài liệu đã đọc: TL-0178, TL-0179 (Statement 1–7), TL-0191 ban_02 (B1, Clinical Evaluation, Treatment), TL-0193 (Statement 1–9, 20–28), TL-0232 (Statement 1; bàn luận PPI), TL-0213 (Summary; General overview), TL-0215 ban_02 (WG2 Statement 2), TL-0022 (Bảng 2), TL-0029 (mục II.1), TL-0312 ban_02 (mục 4.7), TL-0046 (mục 2.1), TL-0072 (Recommendation 5, 9, 12), TL-0069 (mục 3.1.1).",
+  "Thiết kế: 2 lượt, ve_hen cả hai; cùng cách chấm với các ca khó tiêu chức năng đã xuất (itopride c, PPI a, không nội soi w). Không có siêu âm ⇒ khoa_cls khóa sieu_am; xn, ECG, test thở urê làm được. Không thêm danh mục mới.",
+  "Mâu thuẫn: không có mục mới. Áp mục cũ: tuổi nội soi (TH-0295, TH-0162); thời gian thử PPI và mốc ngưng PPI (TH-0083, TH-0061); PPI > 8 tuần và amitriptylin so với Beers (TH-0162); xét nghiệm H. pylori ≥ 60 tuổi (TH-0103); giờ uống PPI (TH-0295); thuốc điều hòa thần kinh bậc hai ≥ 75 tuổi (TH-0058).",
+  "Lựa chọn của ca, không có trong tài liệu: giảm dần itopride 2 tuần (cách B), tiêu chí 'đỡ ≥ 4 tuần', hẹn tái khám 3 tháng, mốc tái phát 2 tuần. GRACE-3 chỉ dùng làm nguyên tắc chung vì khác bối cảnh (chóng mặt ở khoa cấp cứu)."
+ ]
+}
