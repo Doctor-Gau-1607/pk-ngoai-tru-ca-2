@@ -1,0 +1,802 @@
+{
+ "ma_ca": "CX-0957",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "CX_dau_lung_co_do_nhiem_khuan_di_can",
+ "so_cai": {
+  "chuyen_khoa": "Cơ xương khớp - đau",
+  "chan_doan_dich": "Đau lưng có cờ đỏ (di căn/nhiễm trùng)",
+  "chan_doan_phai_loai_tru": [
+   "Di căn cột sống",
+   "Lao cột sống",
+   "Áp xe ngoài màng cứng"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "loai_ket_cuc": "Tái phát",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 3,
+  "nghe_nghiep": "Thợ sơn (sơn tường ngoài trời và trong nhà, leo giàn giáo, vác thùng sơn 18–20 kg, hay ngửa cổ và cúi gập)",
+  "yeu_to_khoi_phat": "Đổi thuốc điều trị (bảy tuần trước thuốc kháng đông được đổi từ acenocoumarol sang warfarin; bà gán cái đau lưng cho thuốc mới)",
+  "thuoc_dang_dung": "Thuốc kháng đông đang dùng (warfarin 3 mg mỗi tối do hẹp van hai lá kèm rung nhĩ)",
+  "ly_do_that_su_den_kham": "Xin giấy chứng nhận sức khỏe (nhà thầu đòi giấy trước khi giao công trình sơn chung cư; bà sợ khai đau lưng, bệnh tim thì bị loại, mất việc)"
+ },
+ "benh_nhan": {
+  "ten": "Đoàn Thị Hạnh",
+  "tuoi": 54,
+  "gioi": "Nữ",
+  "nghe": "Thợ sơn; sơn tường ngoài trời và trong nhà theo công trình, leo giàn giáo, vác thùng sơn 18–20 kg, hay ngửa cổ và cúi gập",
+  "can_nang": 52,
+  "chieu_cao": 155,
+  "xung_ho": "Bác sĩ gọi bà là 'cô'. Cô xưng 'tôi', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Lam lũ, cười xòa, hay nói 'chút xíu thôi bác sĩ', coi nhẹ bệnh vì mỗi ngày nghỉ là mất tiền công. Sợ bị loại khỏi công trình nên né khai bệnh tim và đau lưng. Nghe lọt khi bác sĩ nói rõ giấy ghi gì và có cách giữ thu nhập.",
+  "kieu_nhieu": "Tự uống thuốc trước 5 ngày: diclofenac mua ở tiệm, không nói đang dùng thuốc loãng máu; che bớt đau và sốt, làm bệnh trông nhẹ. Kèm: gán đau lưng cho thuốc kháng đông mới đổi, khai nhẹ đi vì cần giấy sức khỏe.",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#b98a66",
+   "toc": "#3a3028",
+   "kieuToc": "bui",
+   "ao": "#6b7a5a",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Xin giấy chứng nhận sức khỏe để nhận công trình sơn; tiện hỏi thuốc đau lưng ê ẩm hơn một tháng, tự uống thuốc tiệm 5 ngày chưa đỡ hẳn",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Phòng khám tuyến huyện không có CT, cũng không có MRI. Có xét nghiệm máu, nước tiểu, INR, X-quang, siêu âm (kể cả siêu âm tim) và điện tim. Bệnh viện tỉnh có MRI cột sống, vi sinh, phẫu thuật cột sống, cách khoảng 45 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chiều thứ Ba, phòng khám tuyến huyện (không có CT, cũng không có MRI; có xét nghiệm máu, X-quang, siêu âm, điện tim; bệnh viện tỉnh có MRI, cách khoảng 45 km). Bà Đoàn Thị Hạnh, 54 tuổi, thợ sơn, đến một mình bằng xe máy. Bà nói đến xin giấy sức khỏe để nhận công trình mới, tiện hỏi thuốc đau lưng uống mấy hôm nay chưa đỡ. Điều dưỡng Linh đã đo sinh hiệu.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Bà được cho thuốc giảm đau khác và hẹn hai tuần sau vì bà nói chỉ 'ê ẩm chút'. Đau lưng kèm sốt chiều, sụt cân, VS và CRP tăng phải nghĩ nhiễm khuẩn hoặc ung thư (QĐ 361/2014, Hội chứng đau thắt lưng mục 3.1; NICE NG59 2020 khuyến cáo 1.1.1); chờ hai tuần là để tổn thương đốt sống phá hủy tiếp, trong khi INR đang cao mà không ai đo lại.",
+    "theo_doi": "Bà được dặn nghỉ, uống paracetamol, quay lại khi đau tăng, không hẹn ngày. Bà sợ mất việc nên ít quay lại; đau lưng mới kèm CRP/VS tăng đã đủ để nghĩ viêm đốt sống và cần MRI (IDSA 2015 khuyến cáo 2, 8). Chẩn đoán trễ làm tăng nguy cơ ổ nhiễm trùng lan vào ống sống, chèn ép tủy (khuyến cáo 17).",
+    "nhap_vien": "Bà bị giữ nằm bệnh viện huyện, tiêm giảm đau và truyền kháng sinh theo kinh nghiệm ngay trong đêm. Nơi này không có MRI nên không thêm chẩn đoán; kháng sinh trước khi cấy máu làm khó tìm ra vi khuẩn, trong khi thần kinh bình thường và huyết động ổn thì nên giữ kháng sinh (IDSA 2015 khuyến cáo 24)."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi đến xin cái giấy sức khỏe, tháng sau nhận công trình sơn chung cư mà nhà thầu đòi giấy trước. Tiện bác sĩ xem giùm tôi cái lưng, ê ẩm hơn một tháng nay, tôi uống thuốc tiệm năm hôm rồi chưa đỡ hẳn. Chắc tại tháng trước người ta đổi thuốc loãng máu hộp mới cho tôi, từ đó thấy ê ẩm trong người.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "128/76",
+    "nhiet": "37,4",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bà nói đến xin giấy sức khỏe đi làm, tiện hỏi thuốc đau lưng. Bà nhấn mạnh chỉ 'ê ẩm chút', cứ khỏe là đi làm, mỗi ngày nghỉ là mất tiền công.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám: xin giấy sức khỏe, đau lưng ê ẩm"
+    },
+    {
+     "id": "dau_lung",
+     "noi_dung": "Đau ngang thắt lưng trên, chỉ được bằng một ngón tay, khoảng sáu tuần. Tuần đầu nhẹ, từ tuần thứ ba tăng dần, không còn giống đau vác nặng mọi khi. Đêm tỉnh giấc hai lần vì đau, nằm nghỉ không đỡ; ho hay đi qua ổ gà thì nhói. Không lan xuống chân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau khu trú 6 tuần tăng dần, đau đêm, đau khi nghỉ, ho tăng đau"
+    },
+    {
+     "id": "sot_sut_can",
+     "noi_dung": "Khoảng bốn tuần nay chiều nào cũng ớn lạnh, ra mồ hôi, bà tưởng do nắng nên không đo nhiệt. Ăn kém, sụt từ 56 xuống 52 kg. Hôm nay thấy trong người hơi nóng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ớn lạnh chiều, ra mồ hôi, sụt 4 kg trong 6 tuần"
+    },
+    {
+     "id": "thuoc_tu_uong",
+     "noi_dung": "Năm ngày nay bà uống diclofenac 50 mg mua ở tiệm thuốc, 2 viên mỗi ngày (ba ngày đầu 3 viên), uống buổi sáng cả hôm nay. Đỡ chút ban ngày, đêm vẫn đau. Lúc mua bà không nói mình đang uống thuốc loãng máu. Không đi cầu phân đen, không ói máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tự uống diclofenac 5 ngày trên nền warfarin, che bớt đau và sốt"
+    },
+    {
+     "id": "khang_dong",
+     "noi_dung": "Bà bị hẹp van hai lá do thấp tim và rung nhĩ, uống thuốc loãng máu nhiều năm. Bảy tuần trước trạm y tế hết acenocoumarol (Sintrom), đổi sang warfarin 3 mg, mỗi tối 1 viên. Từ đó chưa thử INR lần nào vì ngại đi xa. Bà tin thuốc mới làm mình ê ẩm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hẹp hai lá + rung nhĩ, warfarin mới đổi 7 tuần chưa kiểm INR"
+    },
+    {
+     "id": "nhot",
+     "noi_dung": "Khoảng mười tuần trước bà bị một cái nhọt ở mông phải, tự nặn, sau hai tuần tự khỏi để lại sẹo. Bà không nghĩ liên quan nên không kể.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Bác sĩ hỏi về nhọt, vết thương, nhiễm trùng da, răng hoặc thủ thuật gần đây",
+     "k": 1,
+     "y": "Nhọt tụ cầu 10 tuần trước là cửa vào"
+    },
+    {
+     "id": "than_kinh",
+     "noi_dung": "Chân không yếu, không tê, tiểu tiện đại tiện bình thường, không tê vùng sinh dục.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu thần kinh, không rối loạn cơ tròn"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Nhà thầu bắt nộp giấy khám trong năm ngày, công trình sơn ngoài giàn giáo cao. Bà làm thợ sơn ba mươi năm, vác thùng 18–20 kg, mỗi ngày nghỉ là mất tiền công. Bà sợ bác sĩ ghi đau lưng hoặc bệnh tim thì bị loại, hai đứa con còn đi học, nên nói nhẹ cái đau.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Bác sĩ hỏi vì sao cần giấy, công việc ra sao, bà lo điều gì",
+     "k": 0,
+     "y": "Lý do thật: giấy sức khỏe để giữ việc, sợ bị loại"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, gầy, 52 kg, cao 155 cm, da niêm nhợt nhẹ. Nhiệt 37,4 °C dù sáng nay đã uống diclofenac. Vài vết bầm nhỏ ở cẳng tay hai bên.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Nhịp không đều hoàn toàn, tần số khoảng 84 l/p; T1 thay đổi cường độ; thổi tâm trương nhẹ ở mỏm. Không thổi tâm thu mới, không dấu ngoại biên của viêm nội tâm mạc (không chấm xuất huyết, không nốt Osler).",
+     "k": 0,
+     "hien": "Nhịp không đều hoàn toàn, tần số khoảng 84 l/p."
+    },
+    "vu": {
+     "a": "Hai vú không khối, không co kéo da; hạch nách không sờ thấy.",
+     "k": 0
+    },
+    "da": {
+     "a": "Sẹo lõm nhỏ, đã lành ở mông phải. Không mụn mủ mới, không dấu vết tiêm chích.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Sức cơ chi dưới 5/5 các nhóm hai bên. Phản xạ gân gối và gân gót (++) hai bên đều nhau, Babinski âm tính. Cảm giác chạm, kim châm bình thường, kể cả vùng yên ngựa. Lasègue âm tính hai bên. Đi lại bình thường, đi kiễng gót và đi bằng gót được.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Cột sống không gù, không vẹo. Gõ rung mỏm gai L2–L3 đau chói, bà giật mình. Cơ cạnh sống hai bên co cứng nhẹ. Cúi tối đa, ngón tay cách sàn 30 cm vì đau; nằm nghiêng không bớt đau. Khớp cùng chậu và khớp háng bình thường.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "BC 11,8 G/L · Neutrophil 76% · Hb 108 g/L · TC 390 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 11.8,
+      "neu_pct": 76.0,
+      "neu": 8.97,
+      "lym_pct": 15.0,
+      "lym": 1.77,
+      "mono_pct": 7.0,
+      "mono": 0.83,
+      "eos_pct": 1.5,
+      "eos": 0.18,
+      "baso_pct": 0.5,
+      "baso": 0.06,
+      "rbc": 3.9,
+      "hgb": 108,
+      "hct": 0.33,
+      "mcv": 85,
+      "plt": 390
+     },
+     "n": "Rẻ (50.000 đồng). Bạch cầu tăng gặp trong viêm xương tủy cấp (QĐ 361/2014, Viêm xương tủy mục 3.2); thiếu máu cũng gặp trong di căn xương (Ung thư di căn xương mục 2.1). Hb 108 g/L còn gợi ý theo dõi chảy máu do diclofenac."
+    },
+    "crp": {
+     "v": "e",
+     "r": "CRP 96 mg/L",
+     "ab": 1,
+     "bang": {
+      "crp": 96
+     },
+     "n": "IDSA 2015 khuyến cáo 7: ESR và CRP nền cho mọi người nghi viêm đốt sống; khuyến cáo 2: đau lưng mới kèm ESR/CRP tăng thì nghĩ viêm đốt sống. CRP còn cao dù đang dùng diclofenac."
+    },
+    "mau_lang": {
+     "v": "e",
+     "r": "VS giờ đầu 78 mm/giờ",
+     "ab": 1,
+     "n": "Rẻ (30.000 đồng), cùng bộ với CRP (IDSA 2015 khuyến cáo 7). VS và CRP tăng cũng gặp trong di căn xương (QĐ 361/2014, Ung thư di căn xương mục 2.1)."
+    },
+    "inr": {
+     "v": "e",
+     "r": "INR 3,6",
+     "ab": 1,
+     "n": "Bắt buộc ở người dùng warfarin vừa đổi thuốc và uống NSAID: ESC AF 2024 Hình 9 (tránh NSAID với thuốc kháng vitamin K); mục tiêu INR 2,0–3,0 (Bảng khuyến cáo 7). INR < 5 không chảy máu: nghỉ một liều, dùng lại liều thấp hơn (QĐ 3610/2015, Bảng 14.1)."
+    },
+    "xq_cot_song": {
+     "v": "a",
+     "r": "X-quang cột sống thắt lưng thẳng nghiêng: hẹp khe đĩa đệm L2–L3, bờ mâm đốt sống L2 và L3 mờ, không đều; chưa xẹp thân đốt, không thấy khối cạnh sống rõ; các đốt khác bình thường.",
+     "ab": 1,
+     "n": "Làm tại chỗ được (150.000 đồng), không bắt buộc. QĐ 361/2014: tổn thương rõ sau 10–14 ngày, bình thường không loại trừ (Viêm xương tủy mục 3.2); QĐ 162/2024 dùng khi nghi lao (danh mục kỹ thuật mục 2.4); NICE NG234 2023 khuyến cáo 1.5.9 không dùng cho di căn. Dù kết quả thế nào vẫn phải MRI."
+    },
+    "echo": {
+     "v": "a",
+     "r": "Siêu âm tim qua thành ngực: hẹp van hai lá mức vừa, nhĩ trái giãn, không thấy sùi rõ trên các van, không tràn dịch màng tim.",
+     "ab": 0,
+     "n": "IDSA 2015 khuyến cáo 3: đau lưng mới kèm nhiễm khuẩn huyết hoặc viêm nội tâm mạc thì nghĩ viêm đốt sống. Siêu âm qua thành ngực không loại trừ sùi; tiêu chuẩn chẩn đoán viêm nội tâm mạc: không có trong tài liệu đã tải."
+    },
+    "cay": {
+     "v": "u",
+     "r": "Đã lấy hai bộ cấy máu (hiếu khí, kỵ khí) trước khi dùng kháng sinh; kết quả hẹn sau 48 giờ, phòng khám sẽ gọi điện cho bà.",
+     "ab": 0,
+     "n": "IDSA 2015 khuyến cáo 7; QĐ 361/2014 (Viêm xương tủy mục 4.1): cấy máu trước kháng sinh; bà chưa dùng kháng sinh nên giá trị cao. 350.000 đồng, chờ 48 giờ; tuyến trên lấy lại cũng chấp nhận."
+    },
+    "mri_cot_song": {
+     "v": "e",
+     "r": "MRI cột sống (nếu ở nơi có): viêm đĩa đệm – đốt sống L2–L3, tín hiệu bất thường hai mâm đốt, ổ tụ dịch cạnh sống bên phải khoảng 1,5 cm; không có ổ tụ dịch ngoài màng cứng, không chèn ép túi cùng màng cứng hay rễ; các tầng khác bình thường.",
+     "ab": 1,
+     "thay_the": "crp",
+     "n": "Cơ sở không có MRI (cùng nhóm CT), thay bằng chuyển tuyến; tại chỗ là CRP/VS. MRI chọn lựa khi nghi viêm đốt sống (IDSA 2015 khuyến cáo 8), có giá trị nhất khi nghi di căn (QĐ 361/2014, Ung thư di căn xương mục 2.1). Mốc thời gian MRI cho nghi nhiễm khuẩn: không có trong tài liệu đã tải."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đau lưng có cờ đỏ, nghi viêm đĩa đệm – đốt sống L2–L3 do nhiễm khuẩn (tụ cầu vàng hoặc vi khuẩn sinh mủ khác; nhóm lao, di căn chưa loại trừ); chưa dấu hiệu chèn ép tủy hay rễ",
+     "ok": 1,
+     "n": "Đau thắt lưng 6 tuần tăng dần, đau đêm, ho tăng đau, gõ đau L2–L3; sốt chiều, sụt 4 kg, thiếu máu nhẹ, VS 78, CRP 96, BC 11,8; nhọt tự nặn 10 tuần trước. Đau lưng kèm sốt, dấu hiệu viêm gợi nhiễm khuẩn (QĐ 361/2014, Hội chứng đau thắt lưng mục 3.1; IDSA 2015 khuyến cáo 1, 2)."
+    },
+    {
+     "t": "INR vượt mục tiêu (3,6) do tương tác diclofenac với warfarin, chưa kiểm INR sau khi đổi thuốc",
+     "ok": 1,
+     "n": "Warfarin vừa đổi 7 tuần không kiểm INR, thêm NSAID tự mua (ESC AF 2024 Hình 9). Vết bầm cẳng tay, Hb 108 g/L; chưa chảy máu tiêu hóa."
+    },
+    {
+     "t": "Di căn cột sống",
+     "n": "Chưa loại trừ: đau tiến triển, đau đêm, đau khu trú, ho tăng đau (NICE NG234 2023, hộp 1); sụt cân, thiếu máu, VS/CRP tăng cũng gặp ở di căn (QĐ 361/2014, Ung thư di căn xương mục 2.1)."
+    },
+    {
+     "t": "Lao cột sống (bệnh Pott)",
+     "n": "Chưa loại trừ: đau lưng, sốt chiều, sụt cân, hẹp khe đĩa, hủy mâm đốt (QĐ 162/2024, Phụ lục 1 mục 4). Không ho, X-quang ngực bình thường nhưng không loại trừ. Nhọt trước đó và bạch cầu tăng nghiêng về tụ cầu."
+    },
+    {
+     "t": "Áp xe ngoài màng cứng",
+     "n": "Chưa loại trừ ở mọi người nghi viêm đốt sống: ổ nhiễm trùng có thể lan vào ống sống. Hiện thần kinh bình thường nên chưa nghi chèn ép; phát hiện bằng MRI (IDSA 2015 khuyến cáo 8)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển tuyến trong ngày đến bệnh viện tỉnh có MRI và chuyên khoa nhiễm khuẩn, phẫu thuật cột sống; giấy chuyển ghi nghi viêm đốt sống nhiễm khuẩn, di căn chưa loại trừ, chưa dấu thần kinh, INR 3,6, diclofenac tự dùng",
+     "v": "c",
+     "n": "MRI cho mọi người nghi viêm đốt sống (IDSA 2015 khuyến cáo 8), mời bác sĩ nhiễm khuẩn và phẫu thuật cột sống (khuyến cáo 13); QĐ 361/2014 (Hội chứng đau thắt lưng mục 3.1) dặn đưa đến cơ sở chuyên khoa. MRI trong 1 tuần: NICE NG234 2023 khuyến cáo 1.5.3 (viết cho nghi di căn); mốc cho nhiễm khuẩn: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Làm tại chỗ bộ nền rẻ có giá trị: công thức máu, CRP, VS, INR, creatinin; ghi kết quả vào giấy chuyển",
+     "v": "c",
+     "n": "ESR và CRP nền (IDSA 2015 khuyến cáo 7); INR vì đang dùng warfarin và NSAID (ESC AF 2024 Hình 9). CT không có tại chỗ, không cần."
+    },
+    {
+     "t": "Không kê kháng sinh tại phòng khám, giữ đến khi tuyến trên có chẩn đoán vi sinh",
+     "v": "c",
+     "n": "Thần kinh bình thường, huyết động ổn: giữ kháng sinh đến khi có vi sinh (IDSA 2015 khuyến cáo 24; QĐ 361/2014, Viêm xương tủy mục 4.1). Kháng sinh ngay chỉ khi sốc hoặc thiếu sót thần kinh tiến triển (khuyến cáo 25)."
+    },
+    {
+     "t": "Ngưng diclofenac và mọi NSAID khác; giảm đau ngắn ngày bằng paracetamol",
+     "v": "c",
+     "n": "ESC AF 2024 Hình 9: tránh NSAID với thuốc kháng vitamin K. Paracetamol dưới 3 g/ngày (QĐ 361/2014, Phụ lục NSAID mục 3.3) hoặc không quá 4 g (Hội chứng đau thắt lưng mục 4.2.1: tối đa 4000 mg/ngày); ca chọn dưới 3 g. Ảnh hưởng paracetamol lên INR: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giữ nguyên warfarin, không tự ngưng hay chỉnh liều tại phòng khám; gọi bác sĩ tim mạch hoặc khoa tuyến trên báo INR 3,6 để điều chỉnh ngay trong ngày",
+     "v": "c",
+     "n": "Hẹp hai lá mức vừa–nặng không thay được bằng thuốc chống đông đường uống mới; kháng vitamin K giảm đột quỵ (ESC AF 2024 Bảng khuyến cáo 7, mục 6.2.2). INR 3,6 (< 5, không chảy máu): nghỉ một liều rồi dùng lại liều thấp hơn (QĐ 3610/2015, Bảng 14.1), do tuyến trên quyết định."
+    },
+    {
+     "t": "Không cấp giấy 'đủ sức khỏe/bình thường' hôm nay; giải thích bà đang bệnh, ghi trung thực tình trạng, hẹn hoàn thiện giấy khi điều trị xong",
+     "v": "c",
+     "n": "Khám ngoại trú không phải khám sức khỏe cấp giấy (TT 32/2023, Điều 30 khoản 2a); không khám đủ chuyên khoa thì không phân loại (Điều 32 khoản 3); TT 25/2026 Mẫu 03 mục IV ghi bệnh mắc phải. Tiêu chuẩn làm việc trên giàn giáo cho người dùng thuốc chống đông: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Cấp giấy sức khỏe 'bình thường' để bà đi làm",
+     "v": "w",
+     "n": "Sai sự thật và nguy hiểm (TT 32/2023 Điều 30 khoản 2a, Điều 32 khoản 3; TT 25/2026 Mẫu 03 mục IV)."
+    },
+    {
+     "t": "Tiếp tục hoặc tăng diclofenac, cho thêm NSAID khác hoặc thuốc giãn cơ rồi cho về hẹn sau",
+     "v": "h",
+     "n": "NSAID với warfarin khi INR 3,6 dễ chảy máu (ESC AF 2024 Hình 9); đau lưng cờ đỏ không điều trị như đau cơ học (QĐ 361/2014 mục 3.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đau lưng có cờ đỏ, nghi viêm đĩa đệm – đốt sống L2–L3 nhiễm khuẩn (đau 6 tuần tăng dần, đau đêm, ho tăng đau, gõ đau L2–L3, sốt chiều, sụt 4 kg, VS 78, CRP 96, BC 11,8); di căn, lao cột sống, áp xe ngoài màng cứng chưa loại trừ, cần MRI",
+     "Chưa chèn ép tủy hay rễ (sức cơ 5/5, phản xạ đều, cảm giác và cơ tròn bình thường); cửa vào có thể: nhọt mông 10 tuần trước tự nặn; có bệnh van hai lá",
+     "INR 3,6 (mục tiêu 2,0–3,0) sau 7 tuần đổi thuốc chưa kiểm INR và 5 ngày diclofenac tự mua; Hb 108 g/L, chưa chảy máu tiêu hóa",
+     "Động cơ thật của buổi khám: xin giấy sức khỏe để giữ việc nên bà nói nhẹ cái đau"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi bệnh: đặc điểm đau (đêm, nghỉ, ho), sốt, sụt cân, thuốc đã tự uống và đang dùng, nhọt, tiền sử ung thư/lao/đái tháo đường, dấu thần kinh và cơ tròn; rồi khám cột sống, thần kinh, vú, hạch, tim; xét nghiệm nền; cuối cùng hỏi vì sao cần giấy.",
+     "Không phải đau cơ học: đau cơ học đỡ khi nghỉ, không sốt, bilan viêm âm tính (QĐ 361/2014, Hội chứng đau thắt lưng mục 3.3); phải loại ung thư, nhiễm trùng trước (NICE NG59 2020 khuyến cáo 1.1.1). 'Do thuốc đổi' là bà tự gán."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển tuyến vì phòng khám không có CT, MRI, sinh thiết, mổ: MRI là chọn lựa (IDSA 2015 khuyến cáo 8), tuyến trên lấy mẫu vi khuẩn khi cấy máu không đủ (khuyến cáo 14–15). Không kháng sinh tại chỗ khi thần kinh và huyết động ổn (khuyến cáo 24; QĐ 361/2014, Viêm xương tủy mục 4.1). Kháng sinh về sau do tuyến trên chọn, tổng 6 tuần (khuyến cáo 26; QĐ 361/2014 mục 4.1); lao cột sống người lớn: phác đồ không có trong tài liệu đã tải.",
+     "INR 3,6: ghi vào giấy chuyển, không tự ngưng warfarin vì hẹp hai lá kèm rung nhĩ (ESC AF 2024 mục 6.2.2, Bảng khuyến cáo 7); ngưng NSAID (Hình 9). INR < 5 không chảy máu: nghỉ một liều, dùng lại liều thấp hơn (QĐ 3610/2015, Bảng 14.1)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên mỗi 6 giờ khi đau, tối đa 4 viên/ngày (2 g)",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn, khi đau",
+      "so_ngay": "Đến khi gặp bác sĩ tuyến trên (1–2 ngày)",
+      "ghi_chu": "QĐ 361/2014: nguy cơ cao dưới 3 g/ngày (Phụ lục NSAID mục 3.3), người lớn không quá 4 g/24 giờ (Hội chứng đau thắt lưng mục 4.2.1: tối đa 4000 mg/ngày); ca kê 2 g. Tương tác với warfarin: không có trong tài liệu đã tải. Ghi giờ uống để đọc sốt."
+     },
+     {
+      "thuoc": "Diclofenac (bà tự mua)",
+      "ham_luong": "50 mg",
+      "lieu": "Ngưng hoàn toàn, không dùng NSAID nào khác",
+      "duong": "Uống",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Không dùng khi đang dùng warfarin",
+      "ghi_chu": "ESC AF 2024 Hình 9 (tránh NSAID với thuốc kháng vitamin K)."
+     },
+     {
+      "thuoc": "Warfarin",
+      "ham_luong": "3 mg",
+      "lieu": "Giữ 1 viên mỗi tối cho đến khi tuyến trên hoặc bác sĩ tim mạch chỉnh theo INR",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối",
+      "so_ngay": "Không đổi tại phòng khám",
+      "ghi_chu": "Đang dùng, giữ nguyên (ESC AF 2024 Bảng khuyến cáo 7). INR 3,6 < 5 không chảy máu: nghỉ một liều, dùng lại liều thấp hơn (QĐ 3610/2015, Bảng 14.1); tuyến trên chỉnh."
+     }
+    ],
+    "dan_do": [
+     "Đi thẳng đến bệnh viện tỉnh có MRI trong ngày hoặc sáng mai, có người nhà đi cùng; mang giấy chuyển, thẻ bảo hiểm, kết quả hôm nay, hộp warfarin và diclofenac. Mốc MRI trong 1 tuần (NICE NG234 2023 khuyến cáo 1.5.3) viết cho nghi di căn; mốc cho nhiễm khuẩn: không có trong tài liệu đã tải.",
+     "Giấy chuyển ghi: đau lưng, sốt chiều, sụt cân, VS 78, CRP 96, BC 11,8 (kết quả hôm nay; nguồn xét nghiệm nền IDSA 2015 khuyến cáo 7), chưa dùng kháng sinh, thần kinh bình thường, INR 3,6, diclofenac 5 ngày, nhọt mông, bệnh van hai lá, warfarin.",
+     "Đi cấp cứu ngay khi yếu hoặc tê chân, đi loạng choạng, tê vùng sinh dục hoặc hậu môn, bí tiểu hoặc tiểu không tự chủ, sốt cao rét run (NICE NG234 2023 hộp 1; GIRFT 2023, Symptoms, Safety netting; IDSA 2015 khuyến cáo 17); phân đen, ói máu, chảy máu khó cầm cũng đi cấp cứu vì dùng warfarin. Không uống thuốc chống viêm, không leo giàn giáo, không vác nặng; giấy 'bình thường' lúc này nguy hiểm cho bà (TT 32/2023, Điều 32 khoản 3)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2",
+   "tiep_don": "Ba tuần sau lượt 1, buổi sáng. Bà Hạnh quay lại một mình, mang tờ ra viện của bệnh viện tỉnh. Bà nằm viện mười ngày rồi về uống thuốc tiếp, nói đã đỡ nhiều và đến để xin lại cái giấy sức khỏe. Sinh hiệu do điều dưỡng Linh đo.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bà bị giữ nằm bệnh viện huyện vì CRP còn cao, truyền dịch và kháng sinh tiêm lặp lại thuốc tuyến tỉnh đã chọn. CRP giảm từ 96 xuống 41 là đang đáp ứng; đau, CRP còn cao đơn độc chưa phải thất bại (IDSA 2015 khuyến cáo 31). Bà mất thêm ngày công, chi phí tăng, và INR 1,4 vẫn không ai chỉnh.",
+    "chuyen_tuyen": "Bà bị chuyển lại bệnh viện tỉnh chụp MRI kiểm tra vì còn đau đêm. IDSA 2015 khuyến cáo không MRI lại thường quy khi đáp ứng thuận lợi (khuyến cáo 33); chỉ MRI khi đáp ứng kém (khuyến cáo 34). Bà tốn tiền xe, mất ngày công."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi đỡ nhiều rồi, còn ê ê ban đêm thôi. Ở tỉnh người ta nói tôi bị nhiễm trùng ở xương sống, nằm mười ngày. Giờ tôi uống thuốc tiếp ở nhà. Bác sĩ cấp giúp tôi cái giấy sức khỏe được chưa, nhà thầu giục tôi lắm, tôi còn phải đi làm nữa.",
+   "sinh_hieu": {
+    "mach": 80,
+    "ha": "122/74",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bà đỡ nhiều, xin cấp lại giấy sức khỏe để nhà thầu nhận. Bà nói bệnh viện không cho làm giấy.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám: xin giấy sức khỏe, đã đỡ"
+    },
+    {
+     "id": "ra_vien",
+     "noi_dung": "Tờ ra viện ghi: viêm đĩa đệm – đốt sống L2–L3 do tụ cầu vàng nhạy methicillin (cấy máu hai bộ cùng mọc), MRI có ổ tụ dịch cạnh sống phải khoảng 1,5 cm, không chèn ép tủy. Siêu âm tim qua thành ngực không thấy sùi. Truyền cefazolin 10 ngày rồi chuyển sang uống levofloxacin 750 mg mỗi sáng và rifampicin 300 mg hai lần mỗi ngày từ bảy ngày nay, tổng 6 tuần, hẹn tái khám nhiễm khuẩn khi hết đợt. Giấy dặn tái khám tim mạch sau một tháng, không ghi lịch INR.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "MSSA, ổ tụ dịch nhỏ, cefazolin rồi levofloxacin + rifampicin tổng 6 tuần"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Đau từ 8/10 xuống khoảng 4/10; đêm còn đau nhẹ hai đêm mỗi tuần. Hết ớn lạnh sau ngày thứ năm ở viện, ăn được, cân nặng 52 kg. Cúi được nhiều hơn nhưng vẫn không vác nặng được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau giảm một nửa, hết sốt, còn đau đêm nhẹ"
+    },
+    {
+     "id": "thuoc_hien_nay",
+     "noi_dung": "Hiện uống levofloxacin 750 mg buổi sáng, rifampicin 300 mg sáng và tối, warfarin 3 mg buổi tối (liều không đổi sau ra viện). Nước tiểu đỏ cam từ khi uống rifampicin, bà lo nhưng không bỏ thuốc. Không tự mua thêm thuốc giảm đau. Chưa thử INR từ lúc ra viện.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đang dùng levofloxacin + rifampicin cùng warfarin, chưa kiểm INR"
+    },
+    {
+     "id": "di_lam",
+     "noi_dung": "Tuần trước bà phụ sơn trong nhà bạn hai buổi, không leo giàn giáo, không vác thùng. Bà định nhận công trình chung cư ngay khi có giấy; nếu mất việc này bà không có nguồn thu khác.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Bác sĩ hỏi bà đã đi làm lại chưa, công việc cụ thể và vì sao gấp",
+     "k": 0,
+     "y": "Lý do thật: cần giấy để nhận việc, đã đi làm nhẹ"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tươi hơn, 52 kg, da niêm hồng hơn. Nhiệt 36,8 °C, không dùng thuốc hạ sốt. Vết bầm cẳng tay mờ dần.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Nhịp không đều hoàn toàn, tần số khoảng 80 l/p; thổi tâm trương nhẹ ở mỏm như lần trước. Không thổi mới.",
+     "k": 0,
+     "hien": "Nhịp không đều hoàn toàn, tần số khoảng 80 l/p."
+    },
+    "than_kinh": {
+     "a": "Sức cơ chi dưới 5/5, phản xạ gân gối và gân gót (++) hai bên, Babinski âm tính, cảm giác bình thường, Lasègue âm tính.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Gõ rung mỏm gai L2–L3 còn đau mức nhẹ (lần trước đau chói), cơ cạnh sống bớt co cứng. Cúi tối đa, ngón tay cách sàn khoảng 18 cm. Không có điểm đau mới ở các tầng khác.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "inr": {
+     "v": "e",
+     "r": "INR 1,4",
+     "ab": 1,
+     "n": "Bắt buộc hôm nay: ESC AF 2024 Hình 9 xếp rifampicin và quinolon (levofloxacin) vào nhóm phải theo dõi INR kỹ khi dùng với thuốc kháng vitamin K; QĐ 162/2024, Phụ lục 7 liệt kê warfarin trong nhóm thuốc bị rifampicin làm giảm nồng độ. INR 1,4 thấp hơn mục tiêu 2,0–3,0 (ESC AF 2024 Bảng khuyến cáo 7, I B). Nhịp INR kế tiếp: không có trong tài liệu đã tải."
+    },
+    "crp": {
+     "v": "e",
+     "r": "CRP 41 mg/L",
+     "ab": 1,
+     "bang": {
+      "crp": 41
+     },
+     "n": "CRP giảm từ 96 xuống 41 sau 3 tuần là đáp ứng; theo dõi CRP/VS sau khoảng 4 tuần điều trị (IDSA 2015 khuyến cáo 32); CRP còn cao đơn độc không có nghĩa thất bại (khuyến cáo 31)."
+    },
+    "mau_lang": {
+     "v": "u",
+     "r": "VS giờ đầu 62 mm/giờ",
+     "ab": 1,
+     "n": "Cùng bộ với CRP (IDSA 2015 khuyến cáo 32); VS giảm chậm hơn CRP, giảm từ 78 xuống 62 là phù hợp."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm đĩa đệm – đốt sống L2–L3 do tụ cầu vàng nhạy methicillin, đang điều trị khoảng tuần thứ 3, đáp ứng một phần (đau 8→4/10, hết sốt, CRP 96→41), chưa thất bại điều trị",
+     "ok": 1,
+     "n": "Đau và CRP còn cao đơn độc chưa phải thất bại (IDSA 2015 khuyến cáo 31); nghi thất bại khi CRP/VS không đổi hoặc tăng sau 4 tuần (khuyến cáo 35). Hiện CRP giảm. MRI lại không thường quy (khuyến cáo 33)."
+    },
+    {
+     "t": "INR dưới mục tiêu (1,4) do tương tác rifampicin (± levofloxacin) với warfarin, nguy cơ huyết khối ở người hẹp hai lá kèm rung nhĩ",
+     "ok": 1,
+     "n": "INR 1,4, mục tiêu 2,0–3,0 (ESC AF 2024 Bảng khuyến cáo 7). Rifampicin giảm nồng độ warfarin (QĐ 162/2024, Phụ lục 7; ESC AF 2024 Hình 9). Cơ chế levofloxacin tăng hay giảm INR: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Thất bại điều trị hoặc áp xe lan vào ngoài màng cứng",
+     "n": "Chưa có: hết sốt, thần kinh bình thường, CRP giảm. Nếu CRP/VS không đổi hoặc tăng sau 4 tuần, đau tăng hoặc có thiếu sót thần kinh thì MRI lại (IDSA 2015 khuyến cáo 34–36)."
+    },
+    {
+     "t": "Di căn cột sống, lao cột sống",
+     "n": "Ít nghĩ: cấy máu mọc tụ cầu vàng, đáp ứng kháng sinh; nếu không đáp ứng phải lấy mô (IDSA 2015 khuyến cáo 37)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Tiếp tục đúng phác đồ tuyến trên cho đủ 6 tuần, không ngưng sớm dù đã đỡ; kiểm CRP/VS lại khoảng tuần 4 và khi hết đợt, theo lịch của bác sĩ nhiễm khuẩn",
+     "v": "c",
+     "n": "Tổng 6 tuần (IDSA 2015 khuyến cáo 26; QĐ 361/2014, Viêm xương tủy mục 4.1); theo dõi ESR/CRP sau khoảng 4 tuần (khuyến cáo 32). Levofloxacin 750 mg kèm rifampicin 600 mg mỗi ngày là lựa chọn thay thế (IDSA 2015 Bảng 2); QĐ 361/2014 mục 4.2: levofloxacin 750 mg ± rifampicin 300 mg hai lần mỗi ngày, cùng liều."
+    },
+    {
+     "t": "Giải thích đau còn một ít và CRP còn cao chưa phải thất bại; không chụp MRI lại thường quy",
+     "v": "c",
+     "n": "IDSA 2015 khuyến cáo 31 (đau, CRP còn cao đơn độc chưa phải thất bại), khuyến cáo 33 (không MRI thường quy khi đáp ứng thuận lợi), khuyến cáo 34 (MRI khi đáp ứng kém)."
+    },
+    {
+     "t": "Làm INR hôm nay (1,4); gọi bác sĩ tim mạch hoặc nơi kê warfarin trong ngày để chỉnh liều; theo dõi INR liên tục trong và sau thời gian dùng rifampicin; không tự tăng liều tại nhà; hẹn tái khám sau 3–5 ngày",
+     "v": "c",
+     "n": "Rifampicin và quinolon thuộc nhóm theo dõi INR kỹ (ESC AF 2024 Hình 9); rifampicin giảm nồng độ warfarin (QĐ 162/2024, Phụ lục 7); mục tiêu 2,0–3,0 và kiểm INR đủ tần suất (Bảng khuyến cáo 7). Liều chỉnh, khoảng cách kiểm INR, bắc cầu heparin: không có trong tài liệu đã tải. Khoảng cách tái khám: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Không cấp giấy sức khỏe 'bình thường' lần này; ghi trung thực bệnh đang điều trị, cho giấy nghỉ ốm; dặn không leo giàn giáo và không vác nặng cho đến khi bác sĩ nhiễm khuẩn cho phép",
+     "v": "c",
+     "n": "TT 32/2023, Điều 30 khoản 2a, Điều 32 khoản 3; TT 25/2026 Mẫu 03 mục IV. Giấy nghỉ ốm: TT 56/2017 Điều 3 khoản 1, Điều 20 khoản 1 điểm c (nguồn bổ sung tự tìm, chưa đối chiếu bản hiện hành). Mức hạn chế vận động, thời điểm quay lại làm việc: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Cho ngưng rifampicin hoặc đổi sang amoxicillin uống để tránh tương tác với warfarin, hoặc cho bà tự ngưng kháng sinh sớm cho đỡ tốn",
+     "v": "w",
+     "n": "Beta-lactam uống không dùng cho điều trị khởi đầu vì sinh khả dụng thấp (IDSA 2015, phần bằng chứng khuyến cáo 26); ngưng sớm trước 6 tuần trái khuyến cáo 26. Đổi thuốc là quyết định của bác sĩ nhiễm khuẩn."
+    },
+    {
+     "t": "Cấp giấy sức khỏe 'bình thường' vì CRP đã giảm",
+     "v": "w",
+     "n": "TT 32/2023 Điều 30 khoản 2a, Điều 32 khoản 3; bà vẫn đang điều trị nhiễm trùng cột sống, INR chưa ổn."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm đĩa đệm – đốt sống L2–L3 do tụ cầu vàng nhạy methicillin, điều trị khoảng tuần 3, đáp ứng một phần: đau 8→4/10, hết sốt, CRP 96→41, VS 78→62, thần kinh bình thường; chưa phải thất bại điều trị",
+     "INR 1,4 dưới mục tiêu 2,0–3,0 do rifampicin (± levofloxacin) với warfarin ở người hẹp hai lá kèm rung nhĩ",
+     "Động cơ thật: cần giấy sức khỏe để nhận việc; đã đi làm nhẹ, muốn ngưng thuốc sớm vì tiền"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi bệnh: diễn tiến đau, sốt, cân nặng; đọc tờ ra viện; thuốc đang dùng và INR từ lúc ra viện; chảy máu; rồi hỏi đã đi làm lại chưa. Khám cột sống, thần kinh, tim; CRP, VS, INR."
+    ],
+    "phan_tich_xu_tri": [
+     "Giữ phác đồ tuyến trên, tổng 6 tuần (IDSA 2015 khuyến cáo 26; QĐ 361/2014, Viêm xương tủy mục 4.1). Chuyển sang uống sớm chỉ an toàn khi CRP đã giảm và ổ áp xe lớn đã dẫn lưu (IDSA 2015, phần bằng chứng khuyến cáo 26); ổ của bà nhỏ (1,5 cm) nhưng cần theo dõi tiếp.",
+     "Chỉnh warfarin do nơi kê đơn hoặc tim mạch quyết định; phòng khám phát hiện INR thấp, liên hệ trong ngày, hẹn kiểm lại. Liều chỉnh và khoảng kiểm INR: không có trong tài liệu đã tải. Giấy sức khỏe: không cấp 'bình thường' (TT 32/2023, Điều 30 khoản 2a, Điều 32 khoản 3; TT 25/2026 Mẫu 03 mục IV). Giấy nghỉ ốm giữ thu nhập hợp pháp (TT 56/2017, nguồn bổ sung tự tìm): giải quyết nỗi sợ mất việc chứ không phải từ chối."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Levofloxacin",
+      "ham_luong": "750 mg",
+      "lieu": "1 viên mỗi sáng (đơn tuyến tỉnh, giữ nguyên)",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Đến hết tổng 6 tuần theo bác sĩ nhiễm khuẩn",
+      "ghi_chu": "IDSA 2015 Bảng 2: levofloxacin 500–750 mg/ngày kèm rifampicin 600 mg/ngày; QĐ 361/2014 mục 4.2: 750 mg ± rifampicin 300 mg hai lần/ngày. Không đổi tại phòng khám."
+     },
+     {
+      "thuoc": "Rifampicin",
+      "ham_luong": "300 mg",
+      "lieu": "1 viên sáng và tối (đơn tuyến tỉnh, giữ nguyên)",
+      "duong": "Uống",
+      "thoi_diem": "Lúc đói",
+      "so_ngay": "Đến hết tổng 6 tuần",
+      "ghi_chu": "IDSA 2015 Bảng 2; QĐ 361/2014 mục 4.2. Làm giảm nồng độ warfarin (QĐ 162/2024, Phụ lục 7)."
+     },
+     {
+      "thuoc": "Warfarin",
+      "ham_luong": "3 mg",
+      "lieu": "Giữ 1 viên mỗi tối đến khi nơi kê đơn chỉnh theo INR 1,4 (liên hệ trong ngày)",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối",
+      "so_ngay": "Theo bác sĩ tim mạch",
+      "ghi_chu": "Mục tiêu INR 2,0–3,0 (ESC AF 2024 Bảng khuyến cáo 7). Liều chỉnh: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Uống đủ kháng sinh đến hết 6 tuần, không ngưng vì đã đỡ hay vì tiền (IDSA 2015 khuyến cáo 26); khó chi phí thì nói với bác sĩ.",
+     "INR 1,4 là thấp, nguy cơ cục máu đông (hẹp hai lá, rung nhĩ): liên hệ nơi kê warfarin hôm nay, kiểm INR lại sau 3–5 ngày; không tự tăng liều, không thuốc chống viêm, báo mọi thuốc mới vì nhiều thuốc làm đổi INR (ESC AF 2024 Hình 9).",
+     "Quay lại ngay khi sốt lại, đau tăng, đau lan chân hoặc mặt trước đùi, yếu hoặc tê chân, rối loạn tiểu tiện, tê vùng sinh dục, chảy máu bất thường (IDSA 2015 khuyến cáo 17, 35; NICE NG234 2023 hộp 1; GIRFT 2023, Safety netting). Chưa leo giàn giáo, chưa vác nặng; giấy sức khỏe cấp trung thực khi bác sĩ nhiễm khuẩn xác nhận xong điều trị (tiêu chuẩn làm việc trên cao cho người dùng thuốc chống đông: không có trong tài liệu đã tải)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 3",
+   "tiep_don": "Khoảng sáu tuần sau lượt 2, cuối buổi chiều. Bà Hạnh vào phòng khám chậm chạp, chồng chở bà đến và đợi ngoài xe. Bà nói bốn hôm nay sốt chiều và đau lưng quay lại, lần này không nhắc tới giấy sức khỏe. Điều dưỡng Linh đã đo sinh hiệu.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Bà được kê lại levofloxacin và rifampicin uống như đợt trước, hẹn một tuần. Sốt và đau tái phát sau đủ 6 tuần là nghi thất bại: cần CRP/VS, MRI chú ý mô mềm, lấy mô, hội chẩn nhiễm khuẩn và phẫu thuật cột sống (IDSA 2015 khuyến cáo 35–38); kháng sinh uống mù không dẫn lưu được ổ tụ dịch đang lớn, trong khi INR 3,9 vẫn chưa ai chỉnh.",
+    "theo_doi": "Bà được dặn nghỉ, uống paracetamol, quay lại nếu yếu chân hoặc rối loạn tiểu, không hẹn ngày. Chờ đến lúc có thiếu sót thần kinh là quá muộn: viêm đốt sống nhiễm khuẩn có thể chèn ép tủy cần mổ ngay (IDSA 2015 khuyến cáo 17, 28). Bà ngại tốn kém, sợ mất việc nên dễ trì hoãn.",
+    "nhap_vien": "Bà bị giữ nằm bệnh viện huyện, truyền kháng sinh tĩnh mạch theo kinh nghiệm trước khi cấy máu. Nơi này không có MRI, không có bác sĩ phẫu thuật cột sống; kháng sinh trước khi có mẫu làm giảm khả năng cấy ra vi khuẩn (IDSA 2015 khuyến cáo 24, 37)."
+   },
+   "loi_mo": "Bác sĩ ơi, mấy hôm nay tôi sốt chiều với đau lưng lại, đau còn chạy xuống mặt trước đùi bên phải. Tôi đã uống đủ thuốc ở tỉnh rồi, bác sĩ ở đó cho ngưng từ ba tuần nay. Sao nó lại đau nữa vậy bác sĩ?",
+   "sinh_hieu": {
+    "mach": 96,
+    "ha": "118/72",
+    "nhiet": "38,3",
+    "nhip_tho": 20,
+    "spo2": 97,
+    "canh_bao": [
+     "Sốt 38,3 °C"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bà đến vì sốt chiều bốn ngày, đau thắt lưng quay lại, đau lan ra mặt trước đùi phải. Bà lo bệnh tái lại nhưng chưa dám nói với ai ở công trường.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám: sốt chiều, đau lưng tái phát, đau lan đùi phải"
+    },
+    {
+     "id": "dien_bien",
+     "noi_dung": "Bà uống đủ 6 tuần levofloxacin và rifampicin, ngưng đúng hẹn của bác sĩ nhiễm khuẩn khi CRP còn khoảng 14 và đã hết đau. Hai tuần đầu sau ngưng bà khỏe, ăn được. Mười hai ngày nay đau lưng trở lại, tăng dần; bốn ngày nay sốt chiều 38–38,5 °C, đêm đau tỉnh giấc. Cân nặng 49 kg, sụt 3 kg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã đủ 6 tuần, khỏe hai tuần rồi đau và sốt trở lại"
+    },
+    {
+     "id": "cong_viec",
+     "noi_dung": "Ngưng thuốc xong bà nhận ngay công trình sơn ngoài trời vì nợ, leo giàn giáo và vác thùng sơn 18 kg từ 12 ngày nay; đau trở lại đúng từ đó. Bà không nói với chồng hay bác sĩ nhiễm khuẩn vì sợ bị cấm làm.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Bác sĩ hỏi về lao động, công việc từ lúc ngưng kháng sinh",
+     "k": 1,
+     "y": "Quay lại lao động nặng sớm, giấu"
+    },
+    {
+     "id": "than_kinh",
+     "noi_dung": "Tê nhẹ mặt trước đùi phải, đau tăng khi duỗi háng phải. Chân không yếu, đi lại được, tiểu tiện và đại tiện bình thường, không tê vùng sinh dục.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau rễ/cơ thắt lưng chậu phải, chưa yếu chi, chưa rối loạn cơ tròn"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Bà đã ngưng levofloxacin và rifampicin ba tuần. Trong lúc uống rifampicin bác sĩ tim mạch tăng warfarin lên 4,5 mg mỗi tối (INR sau đó 2,3); sau ngưng chưa ai dặn giảm liều, chưa thử INR. Không tự uống thuốc giảm đau chống viêm. Không chảy máu bất thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Warfarin 4,5 mg đã tăng khi dùng rifampicin, chưa giảm lại, chưa kiểm INR sau ngưng"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, mệt, gầy, 49 kg, da niêm nhợt nhẹ. Nhiệt 38,3 °C, không dùng thuốc hạ sốt. Không vết bầm mới.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Nhịp không đều hoàn toàn, tần số khoảng 96 l/p; thổi tâm trương nhẹ ở mỏm như trước. Không thổi mới.",
+     "k": 0,
+     "hien": "Nhịp không đều hoàn toàn, tần số khoảng 96 l/p."
+    },
+    "bung": {
+     "a": "Bụng mềm. Ấn sâu hố chậu phải hơi đau mơ hồ, không phản ứng, không khối sờ được. Gan lách không to.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Gõ rung mỏm gai L2–L3 đau chói hơn lần trước, cơ cạnh sống phải co cứng. Nghiệm pháp duỗi háng phải gây đau sâu vùng thắt lưng – hố chậu, bà co đùi phải khi nằm ngửa (gợi kích thích cơ thắt lưng chậu). Cúi tối đa, ngón tay cách sàn 35 cm.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Sức cơ chi dưới 5/5 hai bên (gập háng phải làm đau nhưng đủ lực). Phản xạ gân gối phải (+), trái (++); gân gót (++) hai bên; Babinski âm tính. Giảm cảm giác kim châm nhẹ mặt trước đùi phải, còn lại bình thường, vùng yên ngựa bình thường. Lasègue âm tính, nghiệm pháp kéo căng dây thần kinh đùi phải dương tính.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "crp": {
+     "v": "e",
+     "r": "CRP 88 mg/L",
+     "ab": 1,
+     "bang": {
+      "crp": 88
+     },
+     "n": "Tăng trở lại từ khoảng 14 lúc ngưng thuốc; CRP/VS tăng, đau và sốt tái phát là nghi thất bại điều trị (IDSA 2015 khuyến cáo 35)."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "BC 14,2 G/L · Neutrophil 82% · Hb 104 g/L · TC 410 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 14.2,
+      "neu_pct": 82.0,
+      "neu": 11.64,
+      "lym_pct": 12.0,
+      "lym": 1.7,
+      "mono_pct": 5.0,
+      "mono": 0.71,
+      "eos_pct": 0.8,
+      "eos": 0.11,
+      "baso_pct": 0.2,
+      "baso": 0.03,
+      "rbc": 3.7,
+      "hgb": 104,
+      "hct": 0.32,
+      "mcv": 86,
+      "plt": 410
+     },
+     "n": "Bạch cầu và trung tính tăng trở lại, Hb giảm (QĐ 361/2014, Viêm xương tủy mục 3.2: bạch cầu và CRP/VS tăng trong viêm xương tủy cấp)."
+    },
+    "inr": {
+     "v": "e",
+     "r": "INR 3,9",
+     "ab": 1,
+     "n": "Cao hơn mục tiêu 2,0–3,0 (ESC AF 2024 Bảng khuyến cáo 7): bà vẫn uống 4,5 mg dù đã ngưng rifampicin ba tuần (rifampicin thuộc nhóm theo dõi INR kỹ, Hình 9). Cần biết trước khi chọc hút, sinh thiết hay mổ; cách xử trí INR vượt mục tiêu: không có trong tài liệu đã tải."
+    },
+    "mri_cot_song": {
+     "v": "e",
+     "r": "MRI cột sống (nếu ở nơi có): viêm đĩa đệm – đốt sống L2–L3 nặng hơn (tín hiệu bất thường lan tới thân L2 và L3), ổ tụ dịch cạnh sống và cơ thắt lưng chậu phải khoảng 5 × 2,5 cm, ổ tụ dịch ngoài màng cứng L2–L3 dày khoảng 4 mm, túi cùng màng cứng chưa bị chèn ép rõ.",
+     "ab": 1,
+     "thay_the": "crp",
+     "n": "Cơ sở không có MRI, thay bằng chuyển tuyến; tại chỗ là CRP/VS. MRI chú ý mô mềm cạnh sống và ngoài màng cứng khi nghi thất bại (IDSA 2015 khuyến cáo 36); xử trí phẫu thuật khi tiến triển hoặc tái phát: khuyến cáo 28–29."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tái phát viêm đĩa đệm – đốt sống L2–L3 do tụ cầu vàng sau khi đủ 6 tuần kháng sinh, nghi ổ tụ dịch cạnh sống – cơ thắt lưng chậu phải lớn dần và nguy cơ ổ ngoài màng cứng; chưa thiếu sót thần kinh",
+     "ok": 1,
+     "n": "Sốt chiều, đau tăng, CRP 88, VS 92, bạch cầu 14,2, dấu cơ thắt lưng chậu và đau lan mặt trước đùi sau 12 ngày lao động nặng trở lại. Nghi thất bại điều trị khi CRP/VS không đổi hoặc tăng (IDSA 2015 khuyến cáo 35); vi khuẩn từng cấy được là tụ cầu vàng nhạy methicillin (lượt 2)."
+    },
+    {
+     "t": "INR vượt mục tiêu (3,9) vì còn uống warfarin 4,5 mg sau khi ngưng rifampicin",
+     "ok": 1,
+     "n": "Mục tiêu 2,0–3,0 (ESC AF 2024 Bảng khuyến cáo 7); rifampicin thuộc nhóm theo dõi INR kỹ (Hình 9). Cần chỉnh trước thủ thuật; liều chỉnh: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Áp xe ngoài màng cứng",
+     "n": "Chưa loại trừ và nguy cơ cao hơn lần trước: đau rễ, tê đùi, dấu kéo căng dây thần kinh đùi, chưa yếu chi hay rối loạn cơ tròn."
+    },
+    {
+     "t": "Di căn cột sống, lao cột sống",
+     "n": "Ít nghĩ: cấy máu trước mọc tụ cầu vàng, từng đáp ứng kháng sinh; nếu thất bại phải lấy mô (IDSA 2015 khuyến cáo 37)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển tuyến trong ngày, có người nhà đi cùng, đến bệnh viện tỉnh để MRI lại, lấy mẫu vi sinh (cấy máu, chọc hút hoặc sinh thiết ổ tụ dịch) và hội chẩn nhiễm khuẩn, phẫu thuật cột sống; giấy chuyển ghi tái phát sau đủ 6 tuần, CRP 88, INR 3,9",
+     "v": "c",
+     "n": "Nghi thất bại: ESR/CRP, MRI nhấn mạnh mô mềm cạnh sống và ngoài màng cứng (IDSA 2015 khuyến cáo 35–36), lấy mẫu mô vi khuẩn, nấm, lao (khuyến cáo 37), hội chẩn bác sĩ phẫu thuật cột sống và nhiễm khuẩn (khuyến cáo 38); phẫu thuật dẫn lưu khi đau tăng dù điều trị thích hợp (khuyến cáo 29). Tuyến huyện không có MRI nên chuyển."
+    },
+    {
+     "t": "Không kê kháng sinh uống tại phòng khám, giữ đến khi tuyến trên lấy được mẫu; chỉ kháng sinh ngay nếu sốc hoặc thiếu sót thần kinh tiến triển",
+     "v": "c",
+     "n": "Thần kinh bình thường, huyết động ổn: giữ kháng sinh (IDSA 2015 khuyến cáo 24); sốc, thiếu sót thần kinh: kháng sinh ngay và mổ (khuyến cáo 17, 25). Bà đã ngưng kháng sinh ba tuần nên mẫu cấy có giá trị."
+    },
+    {
+     "t": "Báo INR 3,9 vào giấy chuyển, nghỉ một liều warfarin tối nay rồi dùng lại liều thấp hơn theo chỉnh liều của tuyến trên hoặc bác sĩ tim mạch; ngưng mọi NSAID",
+     "v": "c",
+     "n": "Mục tiêu INR 2,0–3,0 và tránh NSAID (ESC AF 2024 Bảng khuyến cáo 7, Hình 9); QĐ 3610/2015 (TL-0035) Bảng 14.1: INR < 5, không chảy máu trên lâm sàng thì nghỉ một liều, dùng lại với liều thấp hơn. Liều thấp hơn cụ thể và INR cho phép chọc hút, sinh thiết: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Nói thẳng về lao động nặng sớm, dặn nghỉ hẳn leo giàn giáo và vác nặng; dặn dấu hiệu nguy hiểm bằng văn bản, gọi chồng vào cùng nghe",
+     "v": "c",
+     "n": "Dấu hiệu chèn ép tủy: NICE NG234 2023 hộp 1; GIRFT 2023 (Symptoms, Safety netting); IDSA 2015 khuyến cáo 17. Mức hạn chế vận động: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Cho levofloxacin + rifampicin uống lại một đợt rồi hẹn sau một tuần",
+     "v": "w",
+     "n": "Tái phát sau đủ 6 tuần là nghi thất bại, phải chụp lại, lấy mẫu mô và hội chẩn (IDSA 2015 khuyến cáo 35–38); kháng sinh uống mù có thể che chẩn đoán và không dẫn lưu được ổ tụ dịch."
+    },
+    {
+     "t": "Cho diclofenac hoặc NSAID khác để giảm đau rồi cho về",
+     "v": "h",
+     "n": "ESC AF 2024 Hình 9: tránh NSAID với thuốc kháng vitamin K; INR đang 3,9 nên nguy cơ chảy máu càng cao."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tái phát viêm đĩa đệm – đốt sống L2–L3 do tụ cầu vàng sau đủ 6 tuần kháng sinh: sốt chiều, đau tăng, CRP 88, VS 92, BC 14,2, dấu cơ thắt lưng chậu và đau rễ đùi phải; nghi ổ tụ dịch cạnh sống – cơ thắt lưng chậu lớn dần, nguy cơ ổ ngoài màng cứng; chưa thiếu sót thần kinh vận động hay rối loạn cơ tròn",
+     "INR 3,9 vì warfarin 4,5 mg chưa giảm lại sau khi ngưng rifampicin",
+     "Yếu tố thúc đẩy: quay lại lao động nặng 12 ngày sau ngưng kháng sinh, giấu bác sĩ; chưa đi tái khám nhiễm khuẩn"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi bệnh: diễn tiến từ lúc ngưng thuốc, sốt, đau lan, thần kinh và cơ tròn, thuốc đã ngưng và warfarin đã chỉnh, công việc từ lúc ngưng kháng sinh; rồi khám cột sống, dấu cơ thắt lưng chậu, thần kinh đùi; CRP, VS, CTM, INR."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển tuyến vì phòng khám không có MRI, vi sinh, dẫn lưu, mổ: cần MRI, mẫu mô, hội chẩn nhiễm khuẩn và phẫu thuật cột sống (IDSA 2015 khuyến cáo 35–38; dẫn lưu khuyến cáo 29). Không cần xe cứu thương vì thần kinh vận động bình thường; có thiếu sót thần kinh tiến triển thì phẫu thuật và kháng sinh ngay (khuyến cáo 17, 28).",
+     "Không kê lại kháng sinh uống tại chỗ (IDSA 2015 khuyến cáo 24): cần mẫu vi sinh trước, kháng sinh uống không thay được dẫn lưu ổ tụ dịch. INR 3,9: báo trong giấy chuyển để tuyến trên chỉnh trước thủ thuật; nghỉ một liều rồi dùng lại liều thấp hơn, không cần vitamin K khi INR < 5 không chảy máu (QĐ 3610/2015, Bảng 14.1)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên mỗi 6 giờ khi đau, tối đa 4 viên/ngày (2 g)",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn, khi đau",
+      "so_ngay": "Đến khi gặp bác sĩ tuyến trên (trong ngày)",
+      "ghi_chu": "QĐ 361/2014: nguy cơ cao dưới 3 g/ngày (Phụ lục NSAID mục 3.3), người lớn không quá 4 g/24 giờ (Hội chứng đau thắt lưng mục 4.2.1: tối đa 4000 mg/ngày); ca kê 2 g."
+     },
+     {
+      "thuoc": "Warfarin",
+      "ham_luong": "3 mg",
+      "lieu": "Nghỉ liều tối nay; sau đó dùng lại liều thấp hơn theo tuyến trên hoặc bác sĩ tim mạch chỉnh theo INR",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối",
+      "so_ngay": "Theo bác sĩ tim mạch hoặc tuyến trên",
+      "ghi_chu": "INR 3,9 so với mục tiêu 2,0–3,0 (ESC AF 2024 Bảng khuyến cáo 7); QĐ 3610/2015 (TL-0035) Bảng 14.1: INR < 5, không chảy máu trên lâm sàng thì nghỉ một liều, dùng lại với liều thấp hơn. Liều thấp hơn cụ thể: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Đi ngay đến bệnh viện tỉnh trong ngày, chồng đi cùng, mang giấy chuyển, kết quả hôm nay, tờ ra viện lần trước và hộp warfarin; không về nhà rồi đi sáng mai.",
+     "Giấy chuyển ghi: tái phát sau đủ 6 tuần (viêm đĩa đệm – đốt sống L2–L3 do tụ cầu vàng), sốt 38,3, CRP 88, VS 92, BC 14,2 (kết quả hôm nay; theo IDSA 2015 khuyến cáo 35), INR 3,9, thần kinh vận động bình thường, đau rễ đùi phải.",
+     "Gọi xe cứu thương nếu yếu hoặc tê chân, đi loạng choạng, tê vùng sinh dục hoặc hậu môn, bí tiểu, sốt cao rét run, đau dữ dội (NICE NG234 2023 hộp 1; GIRFT 2023, Symptoms, Safety netting; IDSA 2015 khuyến cáo 17). Ngưng leo giàn giáo, vác nặng; nói thật với bác sĩ tuyến trên việc đã quay lại lao động nặng; có giấy nghỉ ốm giữ thu nhập (TT 56/2017, nguồn bổ sung tự tìm)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bà Hạnh được chồng chở đến bệnh viện tỉnh ngay chiều hôm đó. MRI lại cho thấy viêm đĩa đệm – đốt sống L2–L3 nặng hơn, ổ tụ dịch cơ thắt lưng chậu phải khoảng 5 cm và ổ ngoài màng cứng mỏng, chưa chèn ép tủy. Ổ tụ dịch được dẫn lưu qua da, cấy mủ mọc lại tụ cầu vàng nhạy methicillin; bà dùng kháng sinh kéo dài hơn lần đầu theo hội chẩn, không phải mổ cố định. Nguyên nhân tái phát: ổ tụ dịch nhỏ ban đầu không dẫn lưu, quay lại lao động nặng sớm và không đi tái khám sau ngưng thuốc. Số liệu là thiết kế; điều trị lần hai cụ thể không có trong tài liệu đã tải (IDSA 2015 khuyến cáo 29).",
+ "nhieu": [
+  "Tự uống thuốc trước 5 ngày: diclofenac mua ở tiệm trên nền warfarin, che bớt đau và sốt (nhiệt 37,4 °C), INR lên 3,6. Phải hỏi tên thuốc, số ngày, số viên.",
+  "Lý do thật là xin giấy sức khỏe để giữ việc: bà nói nhẹ cái đau vì sợ bị loại, chỉ lộ khi được hỏi nhẹ nhàng về công việc. Cần tách khám bệnh, giấy sức khỏe, giấy nghỉ ốm.",
+  "Gán nguyên nhân sai: bà tin thuốc kháng đông mới đổi gây ê ẩm, dễ bị dẫn về hướng đổi thuốc thay vì tìm nguyên nhân cột sống."
+ ],
+ "bai_hoc_bien": [
+  "Đau lưng kèm sốt chiều, sụt cân, đau đêm, VS/CRP cao là cờ đỏ: không xử trí như đau cơ học (QĐ 361/2014, Hội chứng đau thắt lưng mục 3.1, 3.3; NICE NG59 2020 khuyến cáo 1.1.1).",
+  "Không có CT/MRI vẫn đủ quyết định: hỏi bệnh, khám thần kinh, CRP/VS/CTM/INR, cấy máu, chuyển MRI; giữ kháng sinh đến khi có vi sinh nếu thần kinh, huyết động ổn (IDSA 2015 khuyến cáo 7, 8, 24).",
+  "Thuốc tự mua và thuốc kháng đông là nhiễu chính: diclofenac trên warfarin (ESC AF 2024 Hình 9); hỏi tên thuốc và đo INR trước."
+ ],
+ "diem_nho": [
+  "IDSA 2015: nghi khi đau lưng mới kèm sốt hoặc ESR/CRP tăng (khuyến cáo 1, 2); cấy máu 2 bộ + ESR/CRP + MRI (khuyến cáo 7, 8); giữ kháng sinh nếu thần kinh, huyết động ổn (khuyến cáo 24); tổng 6 tuần (khuyến cáo 26); CRP/VS sau khoảng 4 tuần (khuyến cáo 32); nghi thất bại thì MRI, mẫu mô, hội chẩn (khuyến cáo 35–38)."
+ ],
+ "nguon": [
+  "Bộ Y tế – QĐ 361/QĐ-BYT 2014 – TL-0286 – Hội chứng đau thắt lưng mục 3.1–3.3, Phụ lục NSAID mục 3.3, Hội chứng đau thắt lưng mục 4.2.1; Viêm xương tủy nhiễm khuẩn mục 2.1–2.2, 3.2, 4.1–4.2; Ung thư di căn xương mục 1, 2.1.",
+  "Bộ Y tế – QĐ 162/QĐ-BYT 2024, bệnh lao – TL-0123 – Phụ lục 1 mục 4 (lao xương khớp); danh mục kỹ thuật mục 2.1, 2.4; Phụ lục 7 (tương tác thuốc, warfarin).",
+  "IDSA 2015, Berbari et al., Native vertebral osteomyelitis in adults – TL-0388 – khuyến cáo 1–3, 7–8, 12–15, 17, 24–26, 28–29, 31–38; Bảng 2; phần bằng chứng khuyến cáo 26.",
+  "NICE NG234 2023 – TL-0361 – hộp 1, khuyến cáo 1.5.3, 1.5.9; NICE NG59 2020 – TL-0372 – 1.1.1; GIRFT 2023 – TL-0360 – Symptoms, Safety netting.",
+  "TT 32/2023/TT-BYT (TL-0669) Điều 30 khoản 2a, Điều 32 khoản 3; TT 25/2026/TT-BYT (TL-0668) Phụ lục XXIV Mẫu số 03 mục IV.",
+  "ESC 2024, Atrial fibrillation – TL-0303 – Hình 9, Bảng khuyến cáo 7, mục 6.2.2.",
+  "TT 56/2017/TT-BYT Điều 20 khoản 1 điểm c (giấy nghỉ ốm, nguồn bổ sung tự tìm); QĐ 3610/2015 (TL-0035) Bảng 14.1."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết: Sonnet, 2026-12-08. Tài liệu đã đọc: TL-0286 (Hội chứng đau thắt lưng, Viêm xương tủy, Ung thư di căn xương), TL-0388 (khuyến cáo 1–38, Bảng 2, bằng chứng khuyến cáo 26), TL-0361 (hộp 1, 1.5.x), TL-0372 (1.1.1), TL-0360 (Symptoms, Safety netting), TL-0303 (Hình 9, Bảng khuyến cáo 7), TL-0123 (danh mục kỹ thuật, Phụ lục 1 mục 4, Phụ lục 7), TL-0669 (Điều 30, 32), TL-0668 (Mẫu 03). TL-0035 (Bảng 14.1).",
+  "Thiếu tài liệu (đã ghi 'không có trong tài liệu đã tải'): liều thấp hơn cụ thể của warfarin, tần suất kiểm INR, ảnh hưởng levofloxacin/paracetamol lên INR, thời điểm MRI cho nghi nhiễm khuẩn, phác đồ lao cột sống người lớn, điều trị lần hai, tiêu chuẩn làm việc trên cao cho người dùng thuốc chống đông.",
+  "Số liệu CLS, nhân vật, thời điểm, kết cục là thiết kế. Dùng lại mục sổ có sẵn (X-quang cột sống CX-0963; paracetamol; NSAID ở người dùng warfarin HH-1045/TH-1196; giấy sức khỏe MT-1033); không có mâu thuẫn mới."
+ ]
+}
