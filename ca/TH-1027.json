@@ -1,0 +1,739 @@
+{
+ "ma_ca": "TH-1027",
+ "phien_ban_kho": "0.3",
+ "benh": "TH_viem_gan_b_man",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Viêm gan B mạn",
+  "chan_doan_phai_loai_tru": [
+   "Xơ gan",
+   "Ung thư gan (HCC)"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Xuất hiện triệu chứng mới",
+  "nhieu_benh_nhan": "Từng khám 3 nơi không khỏi",
+  "rang_buoc_nguon_luc": "Không có xét nghiệm nào",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Chủ quán ăn (quán cơm bình dân, đứng bếp và bán hàng 12–14 giờ mỗi ngày)",
+  "yeu_to_khoi_phat": "Sau tự uống kháng sinh (đau họng, tự mua amoxicillin 7 ngày, sau đó mệt hơn)",
+  "thuoc_dang_dung": "Thuốc bôi ngoài da không rõ (dầu nâu không nhãn bôi gáy vai)",
+  "ly_do_that_su_den_kham": "Sợ đột quỵ (chị ruột mất vì đột quỵ tháng trước)"
+ },
+ "benh_nhan": {
+  "ten": "Võ Thị Thanh Tâm",
+  "tuoi": 47,
+  "gioi": "Nữ",
+  "nghe": "Chủ quán cơm bình dân",
+  "can_nang": 54,
+  "chieu_cao": 157,
+  "xung_ho": "Bác sĩ gọi bà là ‘chị’. Chị tự xưng ‘tôi’, gọi bác sĩ là ‘bác sĩ’.",
+  "tinh_cach": "Nhanh nhảu, nói nhiều, hay ngắt lời, nóng ruột. Quán đông nên sợ nghỉ bán. Thương chồng con, lo cho gia đình hơn cho mình. Hiểu biết y khoa ít, tin ‘gan nóng, uống thuốc mát gan’.",
+  "kieu_nhieu": "Từng khám 3 nơi không khỏi: kể lể dài về ba nơi (trạm y tế, phòng khám tư, bệnh viện huyện), nơi nào cũng ‘bảo theo dõi’, tốn tiền mà vẫn mệt; mất niềm tin, muốn ‘một liều thuốc cho dứt điểm’, dễ bỏ thuốc nếu thấy không hiệu quả ngay. Chỉ nói ra nỗi sợ thật (đột quỵ) khi được hỏi chị lo nhất điều gì.",
+  "nguoi_nha": "Chồng",
+  "ten_nguoi_nha": "Anh Lâm (chồng, 50 tuổi, chở vợ bằng xe máy, ngồi ngoài đợi, vào phòng khi được gọi; ít nói, không biết rõ giấy tờ xét nghiệm của vợ)",
+  "ngoai_hinh": {
+   "da": "#d9ad86",
+   "toc": "#2b2420",
+   "kieuToc": "ngan",
+   "ao": "#8c6a8f",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#c9976d",
+    "toc": "#2a2a2a",
+    "kieuToc": "ngan",
+    "ao": "#5a6e82",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "binh"
+   }
+  }
+ },
+ "ly_do_kham": "Mệt, ăn kém, tức hạ sườn phải; đã khám 3 nơi không khỏi",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám tư tuyến xã không làm được xét nghiệm nào (không máu, nước tiểu, test nhanh, đường huyết mao mạch) và không có máy siêu âm, nên cũng không có X-quang, CT, nội soi, FibroScan. Còn dùng được: khám lâm sàng, huyết áp kế, nhiệt kế, cân, ống nghe, máy điện tim. Bệnh viện huyện cách 12 km có xét nghiệm (kể cả HBV DNA), siêu âm và FibroScan; chị có thẻ BHYT."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Võ Thị Thanh Tâm, 47 tuổi, chủ quán cơm bình dân, đi cùng chồng. Mệt, ăn kém, tức nặng dưới sườn phải khoảng 3 tuần, sau đợt tự mua kháng sinh uống. Đã khám 3 nơi chưa đỡ, mang theo xấp giấy xét nghiệm cũ. Sinh hiệu: HA 118/74 mmHg, mạch 78 l/p, nhiệt 36,8 °C, SpO₂ 98%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Chị Tâm được dặn ‘uống thuốc mát gan, theo dõi, 6 tháng làm lại men gan’ giống 3 nơi trước, trong khi ALT trên giới hạn trên 4 lần trong 9 tháng và chưa ai thử HBV DNA: đã đủ tiêu chuẩn điều trị theo ALT khi không đo được HBV DNA (QĐ 1740/2026 mục 4.2.3a; WHO 2024 Chapter 5). Chị mất thêm niềm tin, tiếp tục thuốc nam, có thể không quay lại. Mẹ chị mất vì bụng to nước, vàng da, nên nguy cơ tiến triển xơ gan, HCC nếu không điều trị kịp là có thật (mục 4.3.1).",
+    "nhap_vien": "Cho nhập viện ngay để ‘làm hết xét nghiệm’ là quá tay: chị không vàng da, không cổ trướng, không lú lẫn, sinh hiệu ổn, không có dấu xơ gan mất bù (QĐ 1740/2026 mục 4.1.2a); tiêu chí nhập viện cho viêm gan B mạn ổn định không có trong tài liệu đã tải. Chị phải bỏ quán nhiều ngày, mất thu nhập, vốn đã ngại đi viện. Các xét nghiệm cần thiết vẫn làm được ngoại trú ở bệnh viện huyện."
+   },
+   "loi_mo": "Bác sĩ ơi, tôi đi khám ba chỗ rồi mà vẫn mệt, ăn không được. Chỗ nào cũng nói theo dõi, theo dõi, tốn tiền hoài. Có thuốc nào cho dứt điểm không bác sĩ?",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "118/74",
+    "nhiet": "36,8",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mệt, ăn kém, tức nặng dưới sườn phải khoảng 3 tuần, mấy hôm nay nước tiểu hơi sẫm màu. Đã khám 3 nơi chưa đỡ, mang theo xấp giấy xét nghiệm cũ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Bốn tuần trước bị đau họng, không sốt, tự mua viên nang amoxicillin 500 mg uống 3 lần mỗi ngày trong 7 ngày. Họng khỏi sau 3 ngày. Từ sau đợt thuốc thấy mệt hơn, ăn không ngon nên nghĩ ‘kháng sinh làm hại gan’.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố khởi phát: tự uống kháng sinh (không phải nguyên nhân chính, ALT cao có từ trước)"
+    },
+    {
+     "id": "phieu_cu",
+     "noi_dung": "Xấp giấy cũ: (1) 3 năm trước hiến máu, giấy báo ‘HBsAg dương tính’; (2) 9 tháng trước, trạm y tế: AST 48, ALT 74 U/L, ‘men gan cao’; (3) 5 tháng trước, phòng khám tư: ALT 81 U/L, ‘gan nóng’; (4) 2 tháng trước, bệnh viện huyện: HBsAg dương tính, AST 41, ALT 69 U/L, siêu âm gan đồng nhất, không khối; dặn ‘theo dõi, 6 tháng làm lại’, không cho thuốc. Chưa ai cho thử tải lượng vi rút HBV, HBeAg, anti-HCV, HIV.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hồ sơ cũ: HBsAg dương > 6 tháng, ALT tăng nhiều lần; chưa có HBV DNA"
+    },
+    {
+     "id": "thuoc_nam",
+     "noi_dung": "Hai tháng nay uống ‘thuốc mát gan’ (gói cây khô do bà hàng xóm bán, nấu uống mỗi ngày) và thuốc ‘bổ gan’ hộp màu xanh mua ở tiệm thuốc, không nhớ tên hoạt chất. Mỗi tuần 2–3 lần uống thêm 1 viên paracetamol 500 mg khi nhức đầu.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung ‘đang dùng thuốc gì’ thì chỉ kể ‘mấy viên bổ gan’. Chỉ kể thuốc nam và paracetamol khi bác sĩ hỏi cụ thể thuốc nam, thuốc mát gan, thuốc giảm đau.",
+     "k": 1,
+     "y": "Thảo dược, thuốc bổ gan, paracetamol tự dùng"
+    },
+    {
+     "id": "dau_boi",
+     "noi_dung": "Hai tháng nay bôi dầu màu nâu, không nhãn, mua của người bán rong lên gáy và hai vai mỗi tối vì nhức đầu, căng cổ. Không biết thành phần. Da gáy không ngứa, không nổi mẩn.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi có bôi, xoa, dán thứ gì ngoài da không, hoặc khi khám thấy vệt dầu ở gáy.",
+     "k": 0,
+     "y": "Thuốc bôi ngoài da không rõ"
+    },
+    {
+     "id": "ruou",
+     "noi_dung": "Không uống rượu bia (bán quán nhưng không uống). Không hút thuốc. Không tiêm chích, không xăm mình.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ rượu, yếu tố nguy cơ khác"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Không sụt cân (54 kg như cũ), không vàng mắt vàng da, không ngứa, không bụng to, không phù chân, không nôn ra máu, phân vàng không đen, không lú lẫn, không sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc xơ gan mất bù, ung thư gan"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Mẹ mất năm 58 tuổi vì ‘bụng to nước, vàng da’, không rõ xơ gan hay ung thư gan. Chồng 50 tuổi và hai con (21 và 18 tuổi) chưa ai thử máu viêm gan B. Hai con đã tiêm vắc xin theo sổ tiêm chủng khi nhỏ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử gia đình xơ gan/HCC; người nhà cần sàng lọc"
+    },
+    {
+     "id": "dau_dau",
+     "noi_dung": "Nhức đầu căng hai bên thái dương từ khi chị mất, chóng mặt thoáng qua khi đứng lên nhanh. Không yếu liệt tay chân, không méo miệng, không nói khó, không mờ mắt, không nôn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc triệu chứng thần kinh (nỗi sợ đột quỵ)"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Chị ruột mất tháng trước vì đột quỵ lúc 54 tuổi, đang đứng nấu ăn thì ngã. Chị Tâm sợ mình ‘cũng đứt mạch máu não’, nhất là khi mệt và nhức đầu; đi khám gan nhưng muốn bác sĩ ‘coi giùm có bị tai biến không’.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chị lo nhất điều gì, hoặc vì sao dạo này đi khám nhiều, hoặc hỏi tiền sử gia đình về tim mạch, tai biến.",
+     "k": 1,
+     "y": "Động cơ thật: sợ đột quỵ"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Không đái tháo đường, không tăng huyết áp, không dùng corticoid uống. Đặt vòng tránh thai 10 năm, kinh đều.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử, thai kỳ"
+    },
+    {
+     "id": "nguon_luc",
+     "noi_dung": "Bệnh viện huyện cách 12 km, chồng chở được; chị có BHYT. Quán mở từ 5 giờ sáng đến 8 giờ tối, chị ngại nghỉ bán cả ngày; có thể đi buổi chiều sau giờ đông khách.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khả năng đến bệnh viện huyện"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, BMI 21,9 (54 kg, 157 cm). Da niêm hồng, củng mạc không vàng, không sao mạch, không ban đỏ lòng bàn tay, không phù, không hạch.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không tuần hoàn bàng hệ. Ấn tức nhẹ hạ sườn phải, Murphy âm tính. Bờ dưới gan sát bờ sườn, mềm, bờ sắc, không đau khi gõ. Không sờ thấy lách, không khối. Gõ đục vùng thấp âm tính (không cổ trướng).",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, nói rõ, không méo mặt. Sức cơ 5/5 bốn chi, nghiệm pháp tay duỗi không rơi, cảm giác bình thường, Romberg âm tính, đi thẳng hàng, không cứng gáy.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 78 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 78 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "co_xuong_khop": {
+     "a": "Co cứng cơ thang hai bên, ấn đau nhẹ; xoay cổ bình thường, không yếu tay.",
+     "k": 0
+    },
+    "da": {
+     "a": "Vùng gáy và hai vai có vệt dầu nâu, da hơi sẫm, không ban, không vảy, không loét.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "liver": {
+     "v": "e",
+     "r": "AST 40 · ALT 78 U/L",
+     "n": "Không làm được ở phòng khám: cần giấy giới thiệu bệnh viện huyện. ALT đã trên giới hạn trên (ULN nữ 19 U/L) ở cả 4 lần (74, 81, 69 và 78): QĐ 1740/2026 mục 4.1.2b; WHO 2024 Chapter 5 (ghi chú ULN 30 nam/19 nữ). Hồ sơ cũ đã có đủ ALT, không cần lặp lại ở tuyến xã."
+    },
+    "hbv_dna": {
+     "v": "e",
+     "r": "HBV DNA 54.000 IU/mL (4,73 log10)",
+     "n": "Chưa từng làm; không làm được tại phòng khám. Điều trị khi HBV DNA > 2.000 IU/mL và ALT > ULN (QĐ 1740/2026 mục 4.2.3a)."
+    },
+    "hbv_huyet_thanh": {
+     "v": "u",
+     "r": "HBeAg âm tính · anti-HBe dương tính · anti-HBc IgM âm tính · HBsAg định lượng 3.400 IU/mL · anti-HDV âm tính",
+     "n": "Đánh giá giai đoạn bệnh (QĐ 1740/2026 mục 4.1.2b: HBeAg/anti-HBe); sàng lọc HDV (WHO 2024 Chapter 12). Không làm được tại phòng khám."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Hb 128 g/L · BC 6,2 G/L · TC 218 G/L",
+     "n": "Tiểu cầu cần cho APRI và đánh giá xơ gan (QĐ 1740/2026 mục 4.1.2b, Phụ lục 2). Không làm được tại phòng khám."
+    },
+    "chuc_nang_gan": {
+     "v": "e",
+     "r": "Bilirubin toàn phần 14 · trực tiếp 4 µmol/L · ALP 82 · GGT 36 U/L · Albumin 41 g/L · INR 1,0",
+     "n": "Bilirubin, albumin, INR đánh giá chức năng gan (QĐ 1740/2026 mục 4.1.2b). Không làm được tại phòng khám."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 4,3 mmol/L · Creatinin 66 µmol/L · eGFR 98 mL/ph/1,73m²",
+     "n": "Phải biết chức năng thận trước khi chọn thuốc kháng vi rút (QĐ 1740/2026 mục 4.2.3b; Bảng 3: tránh TDF khi mức lọc cầu thận < 50 mL/phút). Không làm được tại phòng khám."
+    },
+    "virus_mau": {
+     "v": "e",
+     "r": "HBsAg dương tính · Anti-HCV âm tính · HIV âm tính",
+     "n": "Tìm đồng nhiễm HCV, HIV (QĐ 1740/2026 mục 4.1.2c, 4.2.3b). Không làm được tại phòng khám."
+    },
+    "afp": {
+     "v": "u",
+     "r": "AFP 3,4 ng/mL (bình thường dưới 10)",
+     "n": "Tầm soát HCC: siêu âm bụng kèm AFP (TL-0169, QĐ 3129/2020 mục 3.2). Không làm được tại phòng khám."
+    },
+    "abdus": {
+     "v": "u",
+     "r": "Gan không to, bờ đều, nhu mô đồng nhất, không nốt hay khối. Tĩnh mạch cửa không giãn, lách không to, không dịch ổ bụng, túi mật thành mỏng không sỏi.",
+     "n": "Siêu âm là một phần tầm soát HCC (QĐ 3129/2020 mục 3.2) và tìm dấu tăng áp cửa (QĐ 1740/2026 mục 4.1.2). Phòng khám không có máy siêu âm: làm ở bệnh viện huyện."
+    },
+    "fibroscan": {
+     "v": "u",
+     "r": "Độ đàn hồi gan 6,4 kPa (ALT < 5 lần ULN nên đo được)",
+     "n": "Xơ hóa đáng kể (≥F2) khi > 7 kPa; xơ gan khi > 12,5 kPa (QĐ 1740/2026 mục 4.1.2b). Chỉ nên đo khi ALT < 5 ULN (Bảng 5). Không làm được tại phòng khám."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 76 l/p, không biến đổi ST–T.",
+     "n": "Không bắt buộc cho ca này: không đau ngực, không hồi hộp. Chỉ định điện tim để loại trừ nguyên nhân đột quỵ ở người không có triệu chứng thần kinh không có trong tài liệu đã tải."
+    },
+    "test_nhanh_virus": {
+     "v": "a",
+     "r": "(Phòng khám không có test nhanh.)",
+     "n": "Không có tại phòng khám; HBsAg đã dương tính trên 3 giấy cũ, không cần làm lại."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm gan B mạn (HBsAg dương tính trên 6 tháng, ALT tăng kéo dài trên giới hạn trên 4 lần trong 9 tháng, chưa có HBV DNA), chưa rõ giai đoạn và mức xơ hóa; có tiêu chuẩn cân nhắc điều trị dựa trên ALT khi chưa đo được HBV DNA",
+     "ok": 1,
+     "n": "Nhiễm HBV mạn khi HBsAg dương tính ở người lớn (QĐ 1740/2026 mục 4.1.1); HBsAg dương từ 3 năm trước, dương lại ở bệnh viện huyện 2 tháng trước. ALT > ULN kéo dài 6–12 tháng, không đo được HBV DNA: có chỉ định điều trị (QĐ 1740/2026 mục 4.2.3a; WHO 2024 Chapter 5, khuyến cáo 4)."
+    },
+    {
+     "t": "Xơ gan",
+     "n": "Chưa có dấu lâm sàng: không sao mạch, ban đỏ lòng bàn tay, phù, cổ trướng, lách to (QĐ 1740/2026 mục 4.1.2a). Nhưng mẹ mất vì ‘bụng to nước, vàng da’ và chưa có APRI hoặc FibroScan nên chưa loại hẳn: cần bệnh viện huyện (mục 4.1.2b, Phụ lục 2)."
+    },
+    {
+     "t": "Ung thư biểu mô tế bào gan",
+     "n": "Không sụt cân, gan không to cứng, không khối, siêu âm 2 tháng trước không khối; chưa có AFP. Người HBV mạn thuộc nhóm nguy cơ cao, tầm soát siêu âm kèm AFP mỗi 6 tháng (TL-0169, QĐ 3129/2020 mục 3.1, 3.2)."
+    },
+    {
+     "t": "Tổn thương gan do thuốc (amoxicillin, thuốc nam, thuốc bổ gan, paracetamol)",
+     "n": "ALT đã tăng 9 tháng trước khi uống kháng sinh nên không giải thích được toàn bộ; vai trò của amoxicillin: không có trong tài liệu đã tải. Thảo dược, thực phẩm chức năng không rõ nguồn gốc và acetaminophen cần thận trọng ở người HBV (QĐ 1740/2026 mục 4.2.3b)."
+    },
+    {
+     "t": "Gan nhiễm mỡ, bệnh gan do rượu, đồng nhiễm HCV/HIV/HDV",
+     "n": "Không uống rượu, BMI 21,9, siêu âm cũ ghi gan đồng nhất nhưng chưa có mỡ máu, đường huyết; WHO 2024 Chapter 5 nhắc loại trừ gan nhiễm mỡ, rối loạn dung nạp glucose, rối loạn lipid khi ALT tăng kéo dài. HCV, HIV, HDV chưa ai thử (QĐ 1740/2026 mục 4.1.2c)."
+    },
+    {
+     "t": "Đột quỵ hoặc bệnh mạch máu não",
+     "n": "HA 118/74, khám thần kinh bình thường, đau đầu căng hai thái dương kèm co cứng cơ thang; không có dấu thần kinh khu trú. Dặn nhận biết đột quỵ (ERC 2025 First Aid, mục Stroke: BE-FAST/FAST)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích bằng giấy cũ của chính chị: HBsAg dương tính trên 3 năm và ALT cao 4 lần trong 9 tháng là viêm gan B mạn; không cần làm lại HBsAg, ALT; điều cần là những xét nghiệm CHƯA ai làm",
+     "v": "c",
+     "n": "Nhiễm HBV mạn khi HBsAg dương tính (QĐ 1740/2026 mục 4.1.1). Chưa làm HBV DNA, đánh giá xơ hóa, creatinin (mục 4.1.2b, 4.2.3b). Không lặp lại xét nghiệm vô ích; khai thác thời gian phát hiện nhiễm HBV và tiền sử gia đình xơ gan/HCC (mục 4.2.3b)."
+    },
+    {
+     "t": "Viết giấy giới thiệu đến bệnh viện huyện trong 1–2 tuần (không cấp cứu) để: HBV DNA, HBeAg/anti-HBe, công thức máu, AST/ALT, bilirubin, albumin, INR, creatinin, anti-HCV, HIV, anti-HDV, AFP, siêu âm bụng, APRI hoặc FibroScan, rồi bắt đầu thuốc kháng vi rút nếu đủ tiêu chuẩn",
+     "v": "c",
+     "n": "Kết nối cơ sở điều trị ‘càng sớm càng tốt’ (QĐ 1740/2026 mục 4.1.2); bộ xét nghiệm trước điều trị (mục 4.1.2b, 4.2.3b). Thời hạn 1–2 tuần là lựa chọn của ca, không có trong tài liệu đã tải. Điều kiện cơ sở được kê thuốc kháng vi rút: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ngưng thuốc nam, thuốc ‘bổ gan’, dầu bôi không nhãn và không tự mua kháng sinh; paracetamol chỉ khi cần và hỏi lại bác sĩ trước khi dùng thuốc mới",
+     "v": "c",
+     "n": "Thận trọng với thuốc gây độc gan, kể cả acetaminophen, thảo dược, thực phẩm chức năng không rõ nguồn gốc (QĐ 1740/2026 mục 4.2.3b). Đau họng thường do virus, đa số không cần kháng sinh (WHO AWaRe 2022, Table 2.1, tr. 7). Dầu bôi ngoài da lạ: không có trong tài liệu đã tải; không rõ thành phần nên ngưng."
+    },
+    {
+     "t": "Trả lời nỗi sợ đột quỵ: khám thần kinh bình thường, HA 118/74; đau đầu do căng cơ cổ vai; dặn gọi cấp cứu ngay nếu méo mặt, yếu tay chân một bên, nói khó, mất thăng bằng, mờ mắt đột ngột",
+     "v": "c",
+     "n": "Dùng thang nhận biết đột quỵ (BE-FAST, FAST, CPSS) để nhận ra sớm và gọi cấp cứu (ERC 2025 First Aid, mục Stroke). Chỉ định điện tim ở người không triệu chứng: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn dấu hiệu phải đến ngay: vàng da vàng mắt, bụng to, phù, nôn ra máu hoặc phân đen, lú lẫn; tránh rượu bia",
+     "v": "c",
+     "n": "Biểu hiện xơ gan mất bù: cổ trướng, xuất huyết tiêu hóa, bệnh não gan, vàng da (QĐ 1740/2026 mục 4.1.2a); tránh hoặc hạn chế tối đa rượu bia (mục 4.2.3b)."
+    },
+    {
+     "t": "Tư vấn người nhà: chồng và hai con đi xét nghiệm HBsAg, tiêm vắc xin nếu chưa nhiễm; không dùng chung dao cạo, bàn chải đánh răng; HBV lây qua máu, mẹ sang con, quan hệ tình dục",
+     "v": "c",
+     "n": "Xét nghiệm sàng lọc người tiếp xúc, tiêm vắc xin, không dùng chung vật dụng tiếp xúc máu (QĐ 1740/2026 mục 4.2.3b, tư vấn phòng ngừa lây nhiễm). Lây qua nấu ăn, dùng chung bát đĩa: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hẹn chị quay lại khi có kết quả hoặc sau 2 tuần để xem đã đi bệnh viện huyện chưa và nhận hướng dẫn tiếp",
+     "v": "a",
+     "n": "Mốc 2 tuần là lựa chọn của ca; không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kê ngay tenofovir (TDF) 300 mg mỗi ngày tại phòng khám, chưa có creatinin và các xét nghiệm nền",
+     "v": "a",
+     "n": "Chỉ định theo ALT được phép khi không đo được HBV DNA (QĐ 1740/2026 mục 4.2.3a), TDF 300 mg/ngày (Bảng 3); nhưng cần creatinin và đánh giá bệnh kèm trước khi chọn thuốc (mục 4.2.3b) nên không ưu tiên. Điều kiện cơ sở được kê thuốc: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Cho thuốc mát gan, thuốc bổ gan, truyền dịch ‘thải độc’ rồi hẹn xem lại 6 tháng như các nơi trước",
+     "v": "w",
+     "n": "Bỏ lỡ chỉ định điều trị theo ALT (QĐ 1740/2026 mục 4.2.3a; WHO 2024 Chapter 5); bằng chứng hiệu quả của thuốc bổ gan: không có trong tài liệu đã tải. Thảo dược không rõ nguồn gốc cần thận trọng (mục 4.2.3b)."
+    },
+    {
+     "t": "Kê kháng sinh vì chị nghĩ ‘viêm’ hoặc để ‘diệt vi rút’",
+     "v": "w",
+     "n": "Viêm gan B mạn điều trị bằng thuốc kháng vi rút nucleos(t)ide (QĐ 1740/2026 mục 4.2.2), không phải kháng sinh. Tài liệu đã tải không có mục nói thẳng ‘không dùng kháng sinh’ cho viêm gan B mạn."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm gan B mạn: HBsAg dương tính trên 3 năm, ALT trên giới hạn trên (19 U/L ở nữ) 4 lần trong 9 tháng",
+     "Chưa biết giai đoạn bệnh: chưa có HBV DNA, HBeAg, mức xơ hóa (APRI/FibroScan), AFP, creatinin",
+     "Chưa có dấu lâm sàng xơ gan hay ung thư gan; chưa loại hẳn (mẹ mất vì ‘bụng to nước, vàng da’)",
+     "Yếu tố nhiễu: kháng sinh tự mua, thuốc nam, thuốc bổ gan, dầu bôi không rõ; nỗi sợ đột quỵ, đau đầu căng cơ, đã khám 3 nơi"
+    ],
+    "phan_tich_chan_doan": [
+     "Chẩn đoán dựa vào giấy cũ: HBsAg dương tính ở người lớn là nhiễm HBV mạn (QĐ 1740/2026 mục 4.1.1); ALT 74, 81, 69 U/L đều trên ULN 19 U/L ở nữ (QĐ 1740/2026 mục 4.1.2b; WHO 2024 Chapter 5). ALT 74–81 U/L vượt cả mốc trên 40 U/L của EASL 2025.",
+     "Vì sao chưa nói đủ giai đoạn: QĐ 1740/2026 mục 4.1.2b cần HBV DNA, HBeAg/anti-HBe, xơ hóa (APRI hoặc FibroScan); phòng khám không làm được nên chuyển tuyến. Khi không đo được HBV DNA, vẫn có chỉ định điều trị nếu ALT > ULN kéo dài 6–12 tháng, không phụ thuộc xơ hóa (QĐ 1740/2026 mục 4.2.3a; WHO 2024 Chapter 5 khuyến cáo 4, chất lượng bằng chứng rất thấp, kèm lưu ý loại trừ gan nhiễm mỡ, rối loạn dung nạp glucose, rối loạn lipid). EASL 2025 đặt chỉ định theo HBV DNA nên không dùng được khi chưa đo.",
+     "Xơ gan: khám không có sao mạch, ban đỏ lòng bàn tay, phù, cổ trướng, lách to (QĐ 1740/2026 mục 4.1.2a) nhưng chưa loại hẳn; APRI > 1 hoặc FibroScan > 12,5 kPa mới xác định F4, APRI > 0,5 hoặc FibroScan > 7 kPa là xơ hóa đáng kể (mục 4.1.2b). HCC: người HBV mạn là nhóm nguy cơ cao, tầm soát siêu âm bụng kèm AFP mỗi 6 tháng (QĐ 3129/2020 mục 3.1, 3.2).",
+     "Kháng sinh không phải nguyên nhân chính: ALT đã cao từ 9 tháng trước, trước khi uống amoxicillin; ảnh hưởng của amoxicillin lên gan: không có trong tài liệu đã tải. Thảo dược, thuốc bổ gan, acetaminophen cần thận trọng ở người HBV (QĐ 1740/2026 mục 4.2.3b).",
+     "Nỗi sợ thật là đột quỵ (chị ruột mất tháng trước): khám thần kinh bình thường, HA 118/74, đau đầu căng cơ. Gỡ nỗi sợ bằng kết quả khám, rồi dặn dấu hiệu đột quỵ (ERC 2025 First Aid, mục Stroke)."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển bệnh viện huyện không cấp cứu: chị không vàng da, không cổ trướng, không rối loạn ý thức, huyết động ổn. Cần các xét nghiệm nền rồi bắt đầu thuốc kháng vi rút (QĐ 1740/2026 mục 4.1.2, 4.2.3b). Tiêu chí nhập viện cho viêm gan B mạn ổn định: không có trong tài liệu đã tải.",
+     "Thuốc đầu tay khi điều trị: TDF 300 mg hoặc ETV 0,5 mg hoặc TAF 25 mg mỗi ngày (QĐ 1740/2026 Bảng 3); WHO 2024 Chapter 6 ưu tiên TDF hoặc ETV. Chọn thuốc theo creatinin nên do bệnh viện huyện quyết, không kê tại phòng khám.",
+     "Tránh lặp lại: HBsAg và ALT đã có nhiều lần nên không gửi lại, chỉ gửi xét nghiệm còn thiếu (QĐ 1740/2026 mục 4.1.2b). Với người mất niềm tin sau 3 nơi: dùng chính giấy cũ của chị, nói rõ lần này có kế hoạch thuốc và mốc hẹn.",
+     "Những việc sai: thuốc mát gan rồi hẹn lại sau 6 tháng như nơi trước (bỏ lỡ chỉ định, QĐ 1740/2026 mục 4.2.3a), kê kháng sinh, truyền dịch thải độc, hoặc trấn an rồi không giới thiệu."
+    ],
+    "don_thuoc": [],
+    "dan_do": [
+     "Mang xấp giấy cũ và giấy giới thiệu đến bệnh viện huyện sớm (QĐ 1740/2026 mục 4.1.2); đi buổi chiều nếu ngại nghỉ bán. Nói rõ: ‘viêm gan B, men gan cao nhiều lần, chưa thử tải lượng vi rút’.",
+     "Ngưng thuốc nam, thuốc bổ gan, dầu bôi lạ; không tự mua kháng sinh; hỏi bác sĩ trước khi uống thuốc mới. Không uống rượu bia (QĐ 1740/2026 mục 4.2.3b).",
+     "Đến ngay nếu vàng da vàng mắt, bụng to, phù, nôn ra máu hoặc đi ngoài phân đen, lú lẫn, sốt. Gọi cấp cứu nếu méo miệng, yếu liệt một bên, nói khó, mất thăng bằng (ERC 2025 First Aid, mục Stroke).",
+     "Chồng và hai con đi thử HBsAg, tiêm vắc xin nếu chưa nhiễm; không dùng chung dao cạo, bàn chải (QĐ 1740/2026 mục 4.2.3b). Thuốc kháng vi rút là điều trị lâu dài, có thể suốt đời, không đỡ vài tuần mà bỏ (mục 4.2.2)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 3 tháng",
+   "tiep_don": "Chị Tâm tái khám sau 3 tháng, chồng chở đến, mang giấy bệnh viện huyện. Chị đã khám ở bệnh viện huyện và uống tenofovir mỗi ngày; mệt và ăn kém đã đỡ. Mấy tuần nay đau mỏi hai cẳng chân. Sinh hiệu: HA 122/78 mmHg, mạch 76 l/p, nhiệt 36,7 °C, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Gửi chị Tâm lên bệnh viện tỉnh khám thận, xương vì đau chân là quá tay: creatinin 68 µmol/L, nước tiểu không đạm, không đau xương, sức cơ gốc chi bình thường, bắp chân cân đối; đau cuối ngày sau đứng 12–14 giờ phù hợp nguyên nhân do nghề. QĐ 1740/2026 Bảng 5 chỉ yêu cầu theo dõi creatinin, nước tiểu 24–48 tuần/lần và mật độ xương 48 tuần/lần ở người dùng TDF. Chị tốn tiền, nghỉ bán, và nỗi sợ ‘thuốc hại xương’ nặng thêm khiến chị dễ tự ngưng thuốc.",
+    "nhap_vien": "Cho nhập viện ‘xem có tắc mạch, đột quỵ không’ là quá tay: chị không sưng nóng đỏ một chân, HA 122/78, thần kinh bình thường, ALT giảm, HBV DNA giảm 2 log10. Tiêu chí nhập viện cho viêm gan B mạn ổn định không có trong tài liệu đã tải. Chị mất vài ngày thu nhập, tin rằng bệnh nặng hơn, và dễ bỏ thuốc về nhà (ngưng sớm có nguy cơ bùng phát, QĐ 1740/2026 mục 4.2.5b)."
+   },
+   "loi_mo": "Bác sĩ ơi, tôi uống thuốc đều rồi, đỡ mệt nhiều. Nhưng mấy tuần nay hai chân đau mỏi quá, men gan cũng chưa về như bác sĩ nói. Có phải thuốc làm hại không bác sĩ?",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "122/78",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đau mỏi hai cẳng chân khoảng 3 tuần, nặng nhất cuối ngày; lo ‘thuốc kháng vi rút làm hại xương, hại thận’ hoặc ‘máu đông ở chân chạy lên não’. Mệt và ăn kém đã đỡ nhiều.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, triệu chứng mới"
+    },
+    {
+     "id": "phieu_goc",
+     "noi_dung": "Giấy bệnh viện huyện, khám 10 ngày sau lượt 1: HBeAg âm, anti-HBe dương, HBV DNA 54.000 IU/mL (4,73 log10), HBsAg định lượng 3.400 IU/mL, AST 40, ALT 78 U/L, bilirubin toàn phần 14 µmol/L, albumin 41 g/L, INR 1,0, tiểu cầu 218 G/L, creatinin 66 µmol/L (eGFR 98), anti-HCV, HIV và anti-HDV âm tính, AFP 3,4 ng/mL. Siêu âm: gan nhu mô đồng nhất, không nốt hay khối, lách không to, không dịch. FibroScan 6,4 kPa, APRI 0,46. Bác sĩ cho tenofovir disoproxil 300 mg mỗi ngày, hẹn tái khám 12 tuần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kết quả nền: HBV DNA, xơ hóa, creatinin"
+    },
+    {
+     "id": "phieu_tuan12",
+     "noi_dung": "Giấy tuần 12 (tuần trước): HBV DNA 480 IU/mL (2,68 log10), AST 30, ALT 46 U/L, creatinin 68 µmol/L (eGFR 96), tổng phân tích nước tiểu không đạm, không đường, tiểu cầu 222 G/L. Chị thấy ‘vẫn chưa hết bệnh’ vì men gan chưa về 19 như bác sĩ nói lần trước. Chưa ai cho thử phospho máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đáp ứng tuần 12: HBV DNA giảm ~2 log10, ALT giảm chưa về bình thường"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Uống 1 viên tenofovir mỗi tối sau bữa cơm, đếm viên còn lại đúng; quên 1 lần trong 3 tháng, hôm sau uống lại như thường. Đã ngưng thuốc nam, thuốc bổ gan và dầu bôi. Chị hỏi ‘uống thuốc bao lâu, đau chân thì bỏ được chưa’.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ điều trị; ý định tự ngưng thuốc"
+    },
+    {
+     "id": "dac_diem_chan",
+     "noi_dung": "Đau mỏi, căng tức bắp chân hai bên, tăng dần từ chiều, đứng bếp và bán hàng 12–14 giờ mỗi ngày; nằm gác chân thì đỡ. Không đau xương hông, xương sườn, gót chân; leo cầu thang, đứng dậy khỏi ghế thấp bình thường, không yếu cơ. Không sưng, nóng hay đỏ một chân, không đau ngực, không khó thở, không đi tiểu nhiều hay khát nhiều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phân biệt đau chân do đứng lâu với tác dụng phụ thuốc (xương, cơ, thận)"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Vài hôm nay chị nghe người ta nói ‘thuốc tây uống lâu thì máu đông, đột quỵ’; thêm đau chân nên chị sợ ‘cục máu từ chân chạy lên não’ như chị ruột. Nhức đầu đã giảm nhiều từ khi biết khám thần kinh bình thường.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chị lo nhất điều gì ở lần đau chân này, hoặc vì sao hỏi chuyện đột quỵ, hoặc hỏi dạo này còn nhức đầu, sợ gì không.",
+     "k": 1,
+     "y": "Động cơ thật: sợ đột quỵ"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Chồng thử HBsAg âm tính, đã tiêm mũi đầu tiên; con gái 21 tuổi và con trai 18 tuổi HBsAg âm tính, anti-HBs có miễn dịch theo giấy bệnh viện huyện.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Người nhà đã sàng lọc"
+    },
+    {
+     "id": "cac_thuoc",
+     "noi_dung": "Ngoài tenofovir không dùng thuốc gì; thỉnh thoảng 1 viên paracetamol 500 mg khi nhức đầu, mỗi tuần không quá 1–2 lần. Không rượu bia. Kinh nguyệt đều, vòng tránh thai vẫn còn.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Thuốc kèm, thai kỳ"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, BMI 22,3 (55 kg, tăng 1 kg), da niêm hồng, củng mạc không vàng, không sao mạch, không ban đỏ lòng bàn tay, không phù.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, ấn không đau, bờ dưới gan không quá bờ sườn, không sờ lách, không cổ trướng.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Hai bắp chân cân đối, mềm, căng nhẹ cuối ngày. Giãn tĩnh mạch nông nhẹ mặt sau cẳng chân hai bên. Không phù ấn lõm, không sưng, nóng, đỏ một bên, chu vi hai bắp chân bằng nhau, mạch mu chân bắt rõ.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Không đau điểm xương sườn, xương chậu, cổ xương đùi, mặt trước xương chày, gót. Khớp háng, gối vận động đủ, không đau. Cột sống không đau gõ.",
+     "k": 1
+    },
+    "suc_co": {
+     "a": "Sức cơ gốc chi 5/5, ngồi xổm rồi đứng dậy không cần chống tay, đi nhón gót và gót đều được, không đau cơ khi ấn ngoài bắp chân.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, nói rõ, không méo mặt, sức cơ 5/5 bốn chi, cảm giác bình thường, Romberg âm tính.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "hbv_dna": {
+     "v": "e",
+     "r": "HBV DNA 480 IU/mL (2,68 log10)",
+     "n": "Không làm được ở phòng khám: dùng giấy tuần 12 của bệnh viện huyện. Từ 54.000 xuống 480 IU/mL là giảm khoảng 2,05 log10: đáp ứng điều trị ban đầu là giảm trên 1 log10 trong 3 tháng; thất bại ban đầu khi giảm dưới 1 log10 (QĐ 1740/2026 mục 4.4.1 và bảng thuật ngữ). HBV DNA kiểm tra tuần 12, 24, 48 (Bảng 5)."
+    },
+    "liver": {
+     "v": "e",
+     "r": "AST 30 · ALT 46 U/L",
+     "n": "Không làm được ở phòng khám. ALT giảm từ 78 nhưng còn trên ULN 19 U/L ở nữ (QĐ 1740/2026 mục 4.1.2b); thời gian ALT về bình thường khi dùng thuốc: không có trong tài liệu đã tải. AST/ALT mỗi 12–24 tuần (Bảng 5)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 4,5 mmol/L · Creatinin 68 µmol/L · eGFR 96 mL/ph/1,73m²",
+     "n": "Không làm được ở phòng khám. Creatinin và nước tiểu theo dõi ở tháng đầu rồi 24–48 tuần/lần (QĐ 1740/2026 Bảng 5); TDF tránh khi mức lọc cầu thận < 50 mL/phút (Bảng 3, Phụ lục 4). Chưa có dấu hiệu độc thận."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Không đạm, không đường, không hồng cầu, bạch cầu âm tính.",
+     "n": "Không làm được ở phòng khám. Tổng phân tích nước tiểu theo dõi cùng creatinin (QĐ 1740/2026 Bảng 5)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Hb 130 g/L · BC 6,0 G/L · TC 222 G/L",
+     "n": "Không làm được ở phòng khám. Công thức máu 12–24 tuần/lần (QĐ 1740/2026 Bảng 5)."
+    },
+    "phospho_mg": {
+     "v": "a",
+     "r": "Phospho 1,1 mmol/L · Magie 0,85 mmol/L",
+     "n": "Không làm được ở phòng khám. Không bắt buộc ở tuần 12: EASL 2025 (Monitoring safety) khuyên phospho máu và protein niệu hằng năm cùng creatinin/eGFR khi dùng thuốc này; QĐ 1740/2026 Bảng 5 không yêu cầu phospho."
+    },
+    "afp": {
+     "v": "a",
+     "r": "AFP 3,1 ng/mL",
+     "n": "Chưa đến hạn: chỉ dấu ung thư gan 24 tuần/lần (QĐ 1740/2026 Bảng 5). Không làm được ở phòng khám."
+    },
+    "chuc_nang_gan": {
+     "v": "a",
+     "r": "Bilirubin toàn phần 12 µmol/L · ALP 80 · GGT 30 U/L · Albumin 42 g/L · INR 1,0",
+     "n": "Bilirubin, albumin, INR 12–24 tuần/lần ở người xơ gan hoặc nghi xơ gan (QĐ 1740/2026 Bảng 5); chị chưa có xơ gan nên không bắt buộc. Không làm được ở phòng khám."
+    },
+    "dxa": {
+     "v": "n",
+     "n": "Chưa đến hạn: mật độ xương 48 tuần/lần nếu dùng TDF hoặc khi nghi loãng xương trên lâm sàng (QĐ 1740/2026 Bảng 5); khám không gợi ý loãng xương."
+    },
+    "doppler_tm_chi": {
+     "v": "n",
+     "n": "Không có chỉ định: hai bắp chân cân đối, không sưng, nóng, đỏ một bên. Tiêu chuẩn chỉ định siêu âm Doppler tĩnh mạch: không có trong tài liệu đã tải."
+    },
+    "ecg": {
+     "v": "n",
+     "n": "Không có chỉ định: không đau ngực, không hồi hộp, khám tim bình thường."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm gan B mạn HBeAg âm đang dùng tenofovir tuần 12: đáp ứng vi rút ban đầu (HBV DNA giảm khoảng 2 log10), ALT giảm nhưng chưa về bình thường là diễn tiến chậm bình thường; chưa xơ hóa đáng kể. Đau mỏi cẳng chân do đứng lâu, chưa gợi ý tác dụng phụ của thuốc",
+     "ok": 1,
+     "n": "Giảm HBV DNA > 1 log10 trong 3 tháng là đáp ứng ban đầu (QĐ 1740/2026 mục 4.4.1). FibroScan 6,4 kPa và APRI 0,46 dưới mốc xơ hóa đáng kể (> 7 kPa, > 0,5; mục 4.1.2b); EASL 2025 dùng mốc 8 kPa, chị cũng dưới mốc này."
+    },
+    {
+     "t": "Thất bại điều trị ban đầu hoặc kháng thuốc",
+     "n": "HBV DNA giảm khoảng 2 log10 (> 1 log10) trong 3 tháng, chị uống đều: không thất bại (QĐ 1740/2026 mục 4.4.1). Chưa làm HBV DNA lại, không đổi thuốc."
+    },
+    {
+     "t": "Độc tính của tenofovir trên thận và xương (bệnh thận, hội chứng Fanconi, loãng xương)",
+     "n": "Là tác dụng phụ đã nêu của TDF (QĐ 1740/2026 Bảng 3); nhưng creatinin 68 µmol/L, nước tiểu không đạm, không đau xương, sức cơ gốc chi bình thường, chị không có yếu tố nguy cơ cao (cân nặng 55 kg > 50 kg, không THA, ĐTĐ). Tần suất độc tính ở tháng thứ 3: không có trong tài liệu đã tải; vẫn theo dõi."
+    },
+    {
+     "t": "Huyết khối tĩnh mạch sâu chi dưới",
+     "n": "Đau hai bên, tăng dần cuối ngày, đỡ khi gác chân; không sưng, nóng, đỏ một bên, chu vi hai bắp chân bằng nhau. Tiêu chuẩn chẩn đoán huyết khối tĩnh mạch sâu: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tiến triển xơ gan, ung thư gan, đợt bùng phát viêm gan B",
+     "n": "Không vàng da, không sao mạch, gan không to; AFP 3,4 và siêu âm không khối, ALT giảm. Đợt bùng phát khi ALT tăng đột ngột > 3 lần mức ban đầu hoặc > 5 lần ULN (QĐ 1740/2026 mục 4.2.6), ở đây ALT giảm."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Tiếp tục tenofovir 300 mg mỗi ngày, không tự ngưng; giải thích bằng số của chị: vi rút từ 54.000 xuống 480, men gan 78 xuống 46 nghĩa là thuốc đang tác dụng, chưa phải đã khỏi hẳn",
+     "v": "c",
+     "n": "Thuốc kháng vi rút là điều trị lâu dài, có thể suốt đời nếu chưa xơ gan (QĐ 1740/2026 mục 4.2.2, 4.2.5a). Chỉ cân nhắc ngưng khi HBeAg âm có HBV DNA dưới ngưỡng phát hiện ít nhất 3–4 năm và HBsAg định lượng dưới 100 IU/mL (mục 4.2.5b); chị còn 3.400 IU/mL nên chưa đạt. Thời gian ALT về bình thường: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Khám tìm tác dụng phụ của tenofovir: không đau xương, sức cơ gốc chi bình thường, creatinin và nước tiểu tuần 12 bình thường; kết luận đau mỏi cẳng chân nhiều khả năng do đứng bếp lâu, hướng dẫn nghỉ ngồi xen kẽ và kê cao chân buổi tối",
+     "v": "c",
+     "n": "Tác dụng phụ của TDF: bệnh thận, hội chứng Fanconi, loãng xương (QĐ 1740/2026 Bảng 3). Cách điều trị đau chân do đứng lâu và suy tĩnh mạch nông: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hẹn theo dõi an toàn ở bệnh viện huyện: creatinin và nước tiểu 24–48 tuần/lần, đo mật độ xương 48 tuần/lần vì dùng TDF; phospho máu hằng năm; báo ngay nếu đau xương, yếu cơ gốc chi, khát và tiểu nhiều; khi đó đổi sang entecavir hoặc tenofovir alafenamide",
+     "v": "c",
+     "n": "Creatinin, nước tiểu, mật độ xương (QĐ 1740/2026 Bảng 5); phospho và protein niệu hằng năm (EASL 2025, Monitoring safety); đổi thuốc khi mức lọc cầu thận < 50 mL/phút hoặc loãng xương (Bảng 3, Phụ lục 4); EASL 2025 ưu tiên TAF khi hạ phospho, loãng xương, suy thận."
+    },
+    {
+     "t": "Lịch theo dõi: tái khám và cấp thuốc 12 tuần/lần trong năm đầu; HBV DNA tuần 24 và 48; AST/ALT, công thức máu 12–24 tuần; siêu âm bụng 12–24 tuần và AFP 24 tuần, hoặc siêu âm kèm AFP mỗi 6 tháng",
+     "v": "c",
+     "n": "Lịch tái khám và xét nghiệm (QĐ 1740/2026 Bảng 5); tầm soát HCC mỗi 6 tháng ở nhóm nguy cơ cao (QĐ 3129/2020 mục 3.2; EASL 2025, HCC surveillance); WHO 2024 Chapter 18 áp dụng cho người không xơ gan từ 40 tuổi có HBV DNA > 20.000 IU/mL (chị 54.000 lúc đầu). Ghi cả hai khoảng, cả hai đúng."
+    },
+    {
+     "t": "Hỏi và đánh giá tuân thủ mỗi lần tái khám (đếm viên, giờ uống, lần quên); nhắc không tự bù gấp đôi, mang thuốc khi đi xa, giải thích vì sao bỏ thuốc nguy hiểm",
+     "v": "c",
+     "n": "Đánh giá tuân thủ ở mọi lần tái khám (QĐ 1740/2026 Bảng 5, mục 4.4.1). Cách xử trí quên liều: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Trả lời nỗi sợ đột quỵ và cục máu từ chân: khám không có sưng nóng đỏ một chân, HA 122/78, thần kinh bình thường; tác dụng phụ đã nêu của tenofovir không có đột quỵ; nhắc lại dấu hiệu gọi cấp cứu",
+     "v": "c",
+     "n": "Tác dụng phụ của TDF trong Bảng 3 (QĐ 1740/2026) không nêu đột quỵ; mối liên quan ngoài bảng: không có trong tài liệu đã tải. Nhận biết đột quỵ bằng BE-FAST/FAST (ERC 2025 First Aid, mục Stroke)."
+    },
+    {
+     "t": "Đổi sang tenofovir alafenamide 25 mg cho chị yên tâm về xương và thận",
+     "v": "a",
+     "n": "TAF không cần giảm liều khi suy thận nhưng có thể tăng cân, tăng cholesterol (QĐ 1740/2026 Bảng 3; EASL 2025: TAF làm xấu mỡ máu hơn TDF); chị không có yếu tố nguy cơ cần tránh TDF nên không bắt buộc."
+    },
+    {
+     "t": "Ngưng tenofovir vì đau chân, hoặc vì ‘men gan giảm rồi’",
+     "v": "w",
+     "n": "Ngưng sớm có nguy cơ bùng phát viêm gan B, bệnh gan mất bù, ung thư gan; chỉ ngưng khi đạt tiêu chuẩn (QĐ 1740/2026 mục 4.2.5b)."
+    },
+    {
+     "t": "Kết luận thất bại điều trị, đổi hoặc thêm thuốc kháng vi rút ngay vì HBV DNA chưa dưới ngưỡng phát hiện",
+     "v": "w",
+     "n": "Thất bại ban đầu chỉ khi HBV DNA giảm dưới 1 log10 trong 3 tháng; chỉ đổi thuốc sau khi tăng hỗ trợ tuân thủ và xác định thất bại (QĐ 1740/2026 mục 4.4.1, 4.4.2). Chị giảm khoảng 2 log10."
+    },
+    {
+     "t": "Cho thuốc mát gan, thuốc bổ gan hoặc thuốc nam ‘giúp men gan về nhanh’",
+     "v": "w",
+     "n": "Thận trọng với thảo dược, thực phẩm chức năng không rõ nguồn gốc ở người HBV (QĐ 1740/2026 mục 4.2.3b); hiệu quả thuốc bổ gan: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Gửi lên tuyến tỉnh hoặc cho nhập viện để làm hết xét nghiệm vì đau chân",
+     "v": "w",
+     "n": "Không có dấu hiệu nặng; theo dõi an toàn theo lịch (QĐ 1740/2026 Bảng 5) là đủ. Tiêu chí nhập viện cho viêm gan B mạn ổn định: không có trong tài liệu đã tải."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm gan B mạn HBeAg âm đang điều trị tenofovir 12 tuần: đáp ứng vi rút ban đầu (HBV DNA 54.000 → 480 IU/mL, giảm khoảng 2 log10), ALT 78 → 46 U/L chưa về bình thường",
+     "Chưa xơ hóa đáng kể (FibroScan 6,4 kPa, APRI 0,46), chưa có dấu xơ gan hay ung thư gan (AFP 3,4, siêu âm không khối)",
+     "Triệu chứng mới: đau mỏi hai cẳng chân do đứng lâu, chưa gợi ý tác dụng phụ của tenofovir trên thận hay xương",
+     "Yếu tố nhiễu: nỗi sợ đột quỵ, nguy cơ tự ngưng thuốc vì ‘men gan chưa về’ và vì đau chân"
+    ],
+    "phan_tich_chan_doan": [
+     "Đáp ứng điều trị: HBV DNA giảm hơn 1 log10 trong 3 tháng là đáp ứng ban đầu, thất bại khi giảm dưới 1 log10 (QĐ 1740/2026 mục 4.4.1). Chị giảm khoảng 2,05 log10 nên không thất bại và không đổi thuốc. HBV DNA chưa dưới ngưỡng phát hiện ở tuần 12 là chưa đáng ngại; mốc kiểm tra tiếp ở tuần 24 và 48 (Bảng 5). Thời gian ALT về bình thường khi dùng thuốc: không có trong tài liệu đã tải.",
+     "Quỹ đạo bình thường: HBV DNA giảm, ALT giảm theo, uống đều. Đáng lo khi HBV DNA giảm dưới 1 log10 sau 3 tháng, tăng trên 1 log10 so với mức thấp nhất, hoặc ALT tăng đột ngột (QĐ 1740/2026 mục 4.4.1, 4.2.6, Bảng 5).",
+     "Triệu chứng mới được xét như tác dụng phụ thuốc vừa dùng: TDF có thể gây bệnh thận, hội chứng Fanconi, loãng xương (QĐ 1740/2026 Bảng 3). Chống lại: creatinin 66 → 68 µmol/L, nước tiểu không đạm, không đau điểm xương, sức cơ gốc chi bình thường, chị nặng 55 kg (> 50 kg) và không THA, ĐTĐ. Ủng hộ nguyên nhân khác: đau hai bên, tăng cuối ngày, đỡ khi gác chân, đứng 12–14 giờ, giãn tĩnh mạch nông. Vẫn theo dõi theo lịch (Bảng 5; EASL 2025, Monitoring safety).",
+     "Xơ hóa: FibroScan 6,4 kPa dưới 7 kPa của QĐ 1740/2026 Phụ lục 2 và WHO 2024 Chapter 4, cũng dưới 8 kPa của EASL 2025; APRI 0,46 dưới 0,5. Chỉ định điều trị ban đầu vì HBV DNA > 2.000 IU/mL và ALT > ULN (QĐ 1740/2026 mục 4.2.3a), không phải vì xơ hóa.",
+     "Nỗi sợ đột quỵ vẫn còn: đau chân khiến chị nghĩ ‘cục máu chạy lên não’. Gỡ bằng khám (không sưng, nóng, đỏ một bên, HA 122/78, thần kinh bình thường) thay vì chỉ trấn an."
+    ],
+    "phan_tich_xu_tri": [
+     "Tiếp tục tenofovir 300 mg mỗi ngày, không ngưng: điều trị lâu dài, có thể suốt đời nếu chưa xơ gan (QĐ 1740/2026 mục 4.2.5a); điều kiện ngưng ở người HBeAg âm chưa đạt (mục 4.2.5b: HBV DNA dưới ngưỡng ≥ 3–4 năm, HBsAg định lượng < 100 IU/mL; chị 3.400).",
+     "Tuần 12, cả hai nguồn cùng hướng: giữ TDF vì chưa có yếu tố cần tránh (QĐ 1740/2026 Bảng 3; WHO 2024 Chapter 6: TDF hoặc ETV ưu tiên; EASL 2025 ưu tiên TAF khi hạ phospho, loãng xương, suy thận, yếu tố nguy cơ thận). Đổi sang ETV hoặc TAF khi mức lọc cầu thận < 50 mL/phút hoặc loãng xương (Bảng 3, Phụ lục 4).",
+     "Tầm soát HCC: siêu âm 12–24 tuần/lần và chỉ dấu ung thư gan 24 tuần/lần (QĐ 1740/2026 Bảng 5), hoặc siêu âm kèm AFP mỗi 6 tháng (QĐ 3129/2020 mục 3.2; EASL 2025; WHO 2024 Chapter 18). Cả hai đúng; mốc 6 tháng nằm trong cả hai.",
+     "Theo dõi an toàn TDF: creatinin, nước tiểu 24–48 tuần/lần, mật độ xương 48 tuần/lần (QĐ 1740/2026 Bảng 5); phospho máu hằng năm (EASL 2025). Tái khám và cấp thuốc 12 tuần/lần trong năm đầu.",
+     "Những việc sai: ngưng thuốc, đổi thuốc vì HBV DNA chưa âm tính, thêm thuốc bổ gan hoặc thuốc nam, chuyển lên tuyến trên vì đau chân."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Tenofovir disoproxil fumarate (TDF)",
+      "ham_luong": "300 mg",
+      "lieu": "1 viên (300 mg) × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Cùng một giờ mỗi tối (cách uống so với bữa ăn: không có trong tài liệu đã tải)",
+      "so_ngay": "Lâu dài, có thể suốt đời; cấp thuốc và tái khám 12 tuần/lần trong năm đầu",
+      "ghi_chu": "Đang dùng, giữ nguyên. QĐ 1740/2026 Bảng 3 (300 mg/ngày; tránh khi mức lọc cầu thận < 50 mL/phút hoặc có yếu tố nguy cơ cao: chị không có), mục 4.2.5a, Bảng 5; thay thế khi có độc tính: ETV 0,5 mg hoặc TAF 25 mg mỗi ngày (Bảng 3, Phụ lục 4); WHO 2024 Chapter 6 (TDF hoặc ETV là đầu tay)."
+     }
+    ],
+    "dan_do": [
+     "Uống tenofovir mỗi ngày, không tự ngưng dù hết đau chân hay men gan giảm; mang đủ thuốc khi đi xa; quên thuốc thì hỏi bác sĩ (cách xử trí quên liều: không có trong tài liệu đã tải).",
+     "Đau chân: ngồi nghỉ 10 phút mỗi buổi, kê cao chân khi nằm. Đến khám lại sớm nếu đau xương hông hoặc xương sườn, yếu chân khi đứng dậy hay leo cầu thang, khát và tiểu nhiều, hoặc một chân sưng đỏ đau.",
+     "Đi bệnh viện huyện đúng hẹn: xét nghiệm HBV DNA tuần 24 và 48, men gan, creatinin, nước tiểu; siêu âm gan và AFP mỗi 6 tháng (QĐ 1740/2026 Bảng 5; QĐ 3129/2020 mục 3.2).",
+     "Không dùng thuốc nam, thuốc bổ gan, dầu bôi lạ; paracetamol chỉ khi cần và hỏi lại bác sĩ; không rượu bia (QĐ 1740/2026 mục 4.2.3b). Gọi cấp cứu nếu méo miệng, yếu liệt một bên, nói khó (ERC 2025 First Aid, mục Stroke)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị Tâm lên bệnh viện huyện tuần sau lượt 1 và bắt đầu tenofovir. Sau lượt 2, chị giữ thuốc, ngồi nghỉ xen kẽ, kê cao chân buổi tối; đau cẳng chân giảm sau 3 tuần. Tuần 24 HBV DNA dưới ngưỡng phát hiện, ALT 31 U/L; tuần 48 ALT 24 U/L; ALT chỉ về 19 U/L sau khoảng 14 tháng, lâu hơn chị mong, nhưng chị không bỏ thuốc vì đã quen đọc số trên từng giấy. Siêu âm và AFP mỗi 6 tháng bình thường; chồng và con hoàn tất tiêm vắc xin; chị hết sợ đột quỵ sau khi được giải thích rõ kết quả khám. Mốc ALT về bình thường là diễn tiến minh họa của người soạn.",
+ "nhieu": [
+  "Kháng sinh tự mua 4 tuần trước: chị cho là nguyên nhân gây mệt, nhưng ALT đã cao 9 tháng trước khi uống; ảnh hưởng của amoxicillin lên gan không có trong tài liệu đã tải. Bẫy là gán hết cho thuốc rồi bỏ sót viêm gan B mạn.",
+  "Thuốc nam, thuốc bổ gan, paracetamol và dầu bôi không nhãn: nhiễu thuốc phải hỏi cụ thể mới kể; vai trò thực sự của dầu bôi ngoài da không có trong tài liệu đã tải, ngưng vì không rõ thành phần.",
+  "Ba nơi khám đều ‘theo dõi’: giấy cũ đã đủ ALT, HBsAg nên không lặp lại; điều thiếu là HBV DNA, đánh giá xơ hóa, creatinin. Ở lượt 2, đau chân dễ bị đổ cho thuốc hoặc ‘cục máu lên não’, trong khi khám và creatinin không ủng hộ."
+ ],
+ "bai_hoc_bien": [
+  "Khi không có xét nghiệm nào, dùng lại hồ sơ cũ của người bệnh: HBsAg dương tính trên 6 tháng và ALT > ULN kéo dài 6–12 tháng đủ để nghĩ viêm gan B mạn có chỉ định điều trị, rồi chuyển đến nơi làm tiếp (QĐ 1740/2026 mục 4.1.1, 4.2.3a; WHO 2024 Chapter 5).",
+  "Ba nơi khám không khỏi: khám lại bằng việc gọi tên những xét nghiệm chưa ai làm (HBV DNA, xơ hóa, creatinin), không lặp lại ALT và HBsAg; dùng đúng số liệu của chị để lấy lại niềm tin.",
+  "Động cơ ẩn: người đi khám gan nhưng sợ đột quỵ. Hỏi chị lo nhất điều gì, rồi trả lời bằng khám thần kinh và huyết áp; dặn BE-FAST (ERC 2025 First Aid).",
+  "Triệu chứng mới sau khi kê thuốc: nghĩ đến tác dụng phụ trước (TDF: thận, xương – QĐ 1740/2026 Bảng 3), rồi cân đối với khám, creatinin, nghề nghiệp; không ngưng thuốc vội.",
+  "Khỏi chậm không phải thất bại: HBV DNA giảm hơn 1 log10 sau 3 tháng là đáp ứng; thất bại khi giảm dưới 1 log10 (QĐ 1740/2026 mục 4.4.1). Giải thích bằng con số để người bệnh không tự bỏ thuốc.",
+  "Người nhà là một phần điều trị: sàng lọc HBsAg, tiêm vắc xin (QĐ 1740/2026 mục 4.2.3b)."
+ ],
+ "diem_nho": [
+  "HBsAg dương tính ở người lớn = nhiễm HBV mạn (QĐ 1740/2026 mục 4.1.1). ULN ALT 30 U/L nam, 19 U/L nữ (QĐ 1740/2026 mục 4.1.2b; WHO 2024); EASL 2025 dùng mốc trên 40 U/L.",
+  "Không đo được HBV DNA: điều trị khi ALT > ULN kéo dài 6–12 tháng (QĐ 1740/2026 mục 4.2.3a; WHO 2024 Chapter 5: hai lần ALT > ULN trong 6–12 tháng, loại trừ gan nhiễm mỡ, rối loạn lipid, dung nạp glucose).",
+  "Có HBV DNA: điều trị khi HBV DNA > 2.000 IU/mL và ALT > ULN; xơ hóa ≥ F2 (APRI > 0,5, FibroScan > 7 kPa) hoặc xơ gan thì điều trị bất kể HBV DNA, ALT (QĐ 1740/2026 mục 4.2.3a).",
+  "TDF 300 mg, ETV 0,5 mg, TAF 25 mg mỗi ngày; tránh TDF khi mức lọc cầu thận < 50 mL/phút, loãng xương, hoặc có yếu tố nguy cơ thận (QĐ 1740/2026 Bảng 3).",
+  "Theo dõi: HBV DNA tuần 12, 24, 48; creatinin, nước tiểu 24–48 tuần/lần; mật độ xương 48 tuần/lần nếu dùng TDF; siêu âm 12–24 tuần, chỉ dấu ung thư gan 24 tuần (QĐ 1740/2026 Bảng 5); tầm soát HCC 6 tháng (QĐ 3129/2020 mục 3.2).",
+  "Điều trị thuốc kháng vi rút là lâu dài; ngưng chỉ khi đạt tiêu chuẩn (QĐ 1740/2026 mục 4.2.5)."
+ ],
+ "nguon": [
+  "BYT QĐ 1740/QĐ-BYT 2026 – Hướng dẫn chẩn đoán và điều trị viêm gan vi rút B – TL-0164 – mục 4.1.1, 4.1.2, 4.2.2, 4.2.3, 4.2.5, 4.2.6, 4.4.1, 4.4.2, 5.1, Bảng 3, Bảng 5, Phụ lục 2, 4",
+  "WHO 2024 – Guidelines for chronic hepatitis B – TL-0180 – Chapter 4, 5 (khuyến cáo 4), 6, 18",
+  "EASL 2025 – Clinical Practice Guidelines on HBV infection – TL-0197 – Treatment indications, Monitoring safety, HCC surveillance",
+  "BYT QĐ 3129/QĐ-BYT 2020 – Ung thư biểu mô tế bào gan – TL-0169 – mục 3.1, 3.2",
+  "WHO AWaRe antibiotic book 2022 – TL-0018 – Table 2.1, tr. 7",
+  "ERC Guidelines 2025 First Aid – TL-0143 – mục Stroke (BE-FAST, FAST, CPSS)"
+ ],
+ "phien_ban_ca": "1 – viết 2026-12-18",
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-18. Tài liệu đã đọc: QĐ 1740/2026 (TL-0164) mục 4.1.1, 4.1.2, 4.2.2–4.2.6, 4.3.2, 4.4, Bảng 3, Bảng 5, Phụ lục 2, 4; WHO 2024 (TL-0180) Chapter 4–6, 18 và bảng thuật ngữ; EASL 2025 (TL-0197) Monitoring safety, resource-limited diagnostics; TL-0169 mục 3.1–3.2; WHO AWaRe 2022 (TL-0018) Table 2.1; ERC 2025 First Aid (TL-0143) mục Stroke.",
+  "Đã theo mục sổ mâu thuẫn: chỉ định điều trị khi không có HBV DNA (TH-1041), ULN ALT 30/19 và trên 40, ngưỡng FibroScan 7 và 8 kPa, khoảng cách tầm soát HCC 6 tháng và 12–24 tuần, thuốc đầu tay (TH-1074).",
+  "Không có trong tài liệu đã tải: tác dụng của amoxicillin, dầu bôi ngoài da và thuốc bổ gan lên gan; điều kiện cơ sở được kê thuốc kháng vi rút; cách uống TDF so với bữa ăn; xử trí quên liều; lịch mũi vắc xin; tiêu chí nhập viện cho viêm gan B mạn ổn định; tiêu chuẩn huyết khối tĩnh mạch sâu; điều trị suy tĩnh mạch nông; giới hạn trên AST dùng tính APRI; thời gian ALT về bình thường khi dùng thuốc.",
+  "Kết cục (mục ket_cuc) và các số xét nghiệm bệnh viện huyện là diễn tiến minh họa của người soạn, không trích từ tài liệu."
+ ]
+}
