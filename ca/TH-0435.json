@@ -1,0 +1,759 @@
+{
+ "ma_ca": "TH-0435",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo tài liệu kho (2026-12-18)",
+ "benh": "TH_gerd_nu_rat_cao_tuoi_tu_choi_xet_nghiem",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Trào ngược dạ dày thực quản (GERD)",
+  "chan_doan_phai_loai_tru": [
+   "Bệnh mạch vành",
+   "Loét thực quản"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Bệnh nhân hợp tác tốt",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "nghe_nghiep": "Buôn bán nhỏ",
+  "yeu_to_khoi_phat": "Sau sinh",
+  "thuoc_dang_dung": "Thuốc giảm đau khớp tự mua",
+  "ly_do_that_su_den_kham": "Muốn được cho thuốc ngủ",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời"
+ },
+ "benh_nhan": {
+  "ten": "Đoàn Thị Sen",
+  "tuoi": 78,
+  "gioi": "Nữ",
+  "nghe": "Bán tạp hóa nhỏ trước nhà (nước ngọt, bánh kẹo, đồ khô)",
+  "can_nang": 52,
+  "chieu_cao": 152,
+  "xung_ho": "Bác sĩ gọi bà là 'bà'. Bà tự xưng 'tôi' hoặc 'bà', gọi bác sĩ là 'bác sĩ'. Gọi con trai là 'thằng Dũng'.",
+  "tinh_cach": "Cởi mở, thật thà, hay kể chuyện nhà (cháu ngoại mới sinh), nói rõ ràng khi được hỏi. Buôn bán lâu năm nên tính từng đồng, tiếc buổi bán. Tin rằng già rồi rút máu là 'hao', sợ cái ống nội soi 'nuốt vô khổ lắm'. Hiểu biết y khoa ít: gọi trào ngược là 'nóng ruột', 'bao tử'. Rất muốn ngủ được, vì ban ngày ngồi bán hàng gật gà.",
+  "kieu_nhieu": "Bệnh nhân hợp tác tốt: trả lời đúng trọng tâm, kể diễn tiến mạch lạc, không giấu hay gạt bỏ triệu chứng; không có kiểu nhiễu hành vi nào khác. Điểm riêng: từ chối mọi xét nghiệm có chích và nội soi nhưng chịu khám, đo điện tim, uống thuốc đúng dặn; mong muốn thật (xin thuốc ngủ) chỉ nói khi bác sĩ hỏi về giấc ngủ hoặc hỏi bà mong gì ở buổi khám.",
+  "nguoi_nha": "Con trai, anh Dũng, 52 tuổi, tài xế xe tải, chở mẹ đi khám bằng xe máy, ngồi chờ ngoài, vào khi bác sĩ mời. Bà tự trả lời mọi câu (nguoi_noi = benh_nhan); lượt 2 anh được mời vào nghe giải thích về nội soi và chuyển tuyến.",
+  "ten_nguoi_nha": "Anh Dũng (con trai)",
+  "ngoai_hinh": {
+   "da": "#d6a782",
+   "toc": "#e6e3df",
+   "kieuToc": "bui",
+   "ao": "#8a6f8f",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 2,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#c99a74",
+    "toc": "#1f1713",
+    "kieuToc": "ngan",
+    "ao": "#5f7287",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Nóng rát sau xương ức, đêm ngủ không được",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bà Đoàn Thị Sen, 78 tuổi, bán tạp hóa nhỏ trước nhà, tăng huyết áp, đau khớp gối nhiều năm. Con trai chở đến vì mẹ nóng rát trong ngực, đêm ngủ không được khoảng 3 tuần. Sinh hiệu: HA 146/84 mmHg, mạch 76 l/p, SpO₂ 96%. Cân nặng 52 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Gửi bà Sen lên bệnh viện tỉnh nội soi ngay trong tuần là quá tay: bà không nuốt đau, không nuốt nghẹn, không sụt cân, không nôn ra máu, phân vàng, ECG bình thường. Nội soi cần cho bà vì có nhiều yếu tố nguy cơ Barrett (tuổi trên 50, triệu chứng trên 5 năm, trào ngược ban đêm) nhưng theo hẹn, không khẩn (ACG 2022, chẩn đoán KC 3, 6; VNAGE 2026, KC 3 phần thảo luận). Bà vốn sợ cái ống và tiếc buổi bán, bị đẩy đi gấp trong khi chưa nghe giải thích đủ thì dễ bỏ luôn việc tái khám và uống thuốc; chi phí xe, nhịn đói cả ngày do con trai gánh.",
+    "nhap_vien": "Nhập viện theo dõi tim vì sợ nhồi máu là không cần: rát theo tư thế nằm và bữa tối, ba tuần, không gắng sức, ECG không biến đổi ST–T (ESC 2023, mục 3.2). Bà cần đổi thuốc đau gối, PPI đúng giờ, sửa giờ ăn tối và cách nằm (ACG 2022, điều trị KC 2, 5, 8). Nằm viện làm bà mất ngày bán, thêm viện phí vốn là lý do bà từ chối xét nghiệm, nên dễ bỏ về, không dùng thuốc và mất lòng tin."
+   },
+   "loi_mo": "Chào bác sĩ. Mấy tuần nay tôi cứ nóng rát trong ngực, nhất là ban đêm, nằm xuống là rát lên tới cổ, ngủ không được.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "146/84",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 96,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Nóng rát sau xương ức khoảng 3 tuần, nhất là ban đêm; nằm xuống là rát lên tới cổ họng, mỗi đêm tỉnh 2–3 lần, ngủ lại khó.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "dac_diem",
+     "noi_dung": "Rát nóng sau xương ức lan lên cổ họng, kèm ợ chua, có lúc nước chua trào lên miệng, rõ nhất sau bữa tối và khi nằm. Ngồi dậy, ợ hơi, uống ngụm nước thì dịu sau 15–30 phút. Không liên quan gắng sức: đi chợ, bưng thùng nước ngọt, leo ba bậc thềm không làm rát hơn. Không lan tay trái hay hàm, không vã mồ hôi, không khó thở, không hồi hộp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm đau: ợ nóng, trào ngược, không theo gắng sức"
+    },
+    {
+     "id": "tien_su_o_chua",
+     "noi_dung": "Ợ chua từng đợt khoảng 6 năm nay, mỗi đợt vài ngày, tự mua thuốc 'bao tử' dạng gói ở hiệu thuốc thì đỡ. Chưa nội soi lần nào. Ba tuần nay rát nhiều hơn và đêm nào cũng bị.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng kéo dài trên 5 năm (nguy cơ Barrett)"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Năm tuần trước con gái út sinh em bé, về nhà mẹ ở cữ. Bà nấu và ăn cùng các món bồi bổ cho sản phụ: gà ác hầm, canh móng giò, cháo thịt nhiều mỡ. Vì bận ru cháu và dọn hàng, bà ăn bữa tối muộn khoảng 21–22 giờ rồi nằm ngay, gối thấp, đêm dậy bế cháu nhiều lần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố khởi phát sau sinh: ăn tối muộn, bữa nhiều mỡ, nằm ngay"
+    },
+    {
+     "id": "nsaid",
+     "noi_dung": "Đau hai gối nhiều năm, nặng hơn từ hơn một tháng nay vì đứng bán lâu và bế cháu. Bà tự mua viên giảm đau khớp ở hiệu thuốc đầu ngõ (diclofenac 50 mg), uống ngày 2 viên, thường lúc bụng đói, đã khoảng 5 tuần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dùng NSAID tự mua (thuốc đang dùng)"
+    },
+    {
+     "id": "tha",
+     "noi_dung": "Tăng huyết áp nhiều năm, uống amlodipin 5 mg mỗi sáng; ở trạm y tế huyết áp hay 140–150/80–90. Không đái tháo đường (trạm y tế thử đường huyết bình thường). Không rượu, không hút thuốc, không dùng aspirin hay thuốc chống đông.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tăng huyết áp (thuốc đang dùng)"
+    },
+    {
+     "id": "bao_dong_am",
+     "noi_dung": "Không nuốt nghẹn, không nuốt đau, ăn cơm bình thường, không nôn, không nôn ra máu, phân vàng không đen. Cân nặng như cũ (52 kg), mặc quần vẫn vừa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc dấu báo động"
+    },
+    {
+     "id": "tim_mach",
+     "noi_dung": "Chưa từng đau thắt ngực khi gắng sức, chưa nhồi máu, không khó thở khi nằm, không phù chân, không ngất.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử tim mạch"
+    },
+    {
+     "id": "giac_ngu",
+     "noi_dung": "Trước đây ngủ bình thường. Từ 3 tuần nay mỗi đêm tỉnh 2–3 lần vì rát và ợ chua, tỉnh rồi khó ngủ lại; ban ngày ngồi bán hàng gật gà, sợ tính nhầm tiền.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mất ngủ do triệu chứng về đêm"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Điều bà mong nhất hôm nay là xin viên thuốc ngủ: nghe bà hàng xóm nói 'uống viên ngủ là hết nóng ruột'. Bà không biết tên thuốc, chỉ biết 'viên nhỏ màu hồng'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi cụ thể về giấc ngủ hoặc hỏi bà mong bác sĩ giúp gì hôm nay. Hỏi chung về cơn rát thì bà chỉ kể triệu chứng.",
+     "k": 1,
+     "y": "Mong muốn thật: xin thuốc ngủ"
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "Khi bác sĩ đề nghị xét nghiệm máu hoặc nội soi bà từ chối: già rồi rút máu 'hao', nghỉ bán một buổi là mất tiền hàng; nội soi 'nuốt cái ống vô khổ lắm', lại phải nhịn đói cả ngày. Bà đồng ý khám, đo điện tim (không chích), uống thuốc đúng dặn. Nghe giải thích bà lắng nghe, nói 'để bà nghĩ, về nói với thằng Dũng' nhưng lần này vẫn không làm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Từ chối xét nghiệm (cần ghi nhận, có phương án B)"
+    },
+    {
+     "id": "o_xa",
+     "noi_dung": "Bệnh viện tỉnh cách khoảng 35 km, đi xe máy hơn một tiếng. Con trai Dũng chở được nếu báo trước một ngày; con dâu trông sạp thay. Có thẻ bảo hiểm y tế.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, gầy vừa. Cân nặng 52 kg, chiều cao 152 cm, BMI 22,5. Niêm mạc mắt hồng, lòng bàn tay hồng, không vàng da, không hạch thượng đòn.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, T1 T2 rõ, không âm thổi, không tiếng ngựa phi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn không đau vùng thượng vị, không phản ứng thành bụng, không sờ thấy khối, gan lách không to.",
+     "k": 1
+    },
+    "quan_sat_nuot": {
+     "a": "Uống từng ngụm nước và ăn miếng bánh mì mềm: nuốt trơn, không ho sặc, không vướng, không đau khi nuốt.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Hai gối to nhẹ, lạo xạo khi gập duỗi, ấn đau khe khớp trong, không nóng đỏ, không tràn dịch.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân mềm, không đau.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 76 l/p, trục bình thường, PR 0,16 s, QRS hẹp, không ST chênh lên hay chênh xuống, không sóng T đảo, không sóng Q bệnh lý.",
+     "n": "Bà đồng ý vì không chích. Rát sau xương ức ở người 78 tuổi, tăng huyết áp: ECG loại trừ bước đầu nguyên nhân tim (ESC 2023, mục 3.1.1: đau thượng vị, khó thở là triệu chứng tương đương đau ngực; mục 3.2: ECG trong 10 phút). Rát theo tư thế và bữa ăn, không gắng sức nên xác suất thấp; ESC 2023, mục 12.3.4.1: người từ 75 tuổi ít có trong thử nghiệm, nên không thể chỉ dựa vào kiểu đau."
+    },
+    "trop": {
+     "v": "u",
+     "r": "(Bà Sen không đồng ý rút máu: 'chích rồi hao người, già rồi bù đâu ra, thôi'. Đã giải thích một lần, ghi nhận từ chối xét nghiệm máu vào hồ sơ.)",
+     "n": "hs-troponin dành cho nghi hội chứng vành cấp (ESC 2023, mục 3.3.1). Bà không đau ngực cấp (rát ba tuần, theo tư thế, ECG bình thường) nên không bắt buộc hôm nay; không làm được thì loại trừ bằng hỏi bệnh, khám, ECG và dặn dấu hiệu gọi cấp cứu. Chỉ định hs-troponin cho đau ngực mạn: không có trong tài liệu đã tải."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "(Bà Sen không đồng ý rút máu: 'chích rồi hao người, già rồi bù đâu ra, thôi'. Đã giải thích một lần, ghi nhận từ chối xét nghiệm máu vào hồ sơ.)",
+     "n": "Thiếu máu là dấu báo động cần nội soi (ACG 2022, mục Endoscopy; VNAGE 2026, KC 3 thảo luận); không có Hb thì dựa niêm mạc, lòng bàn tay, hỏi phân đen (đều bình thường). Hợp lý để làm, không khẩn."
+    },
+    "creat": {
+     "v": "u",
+     "r": "(Bà Sen không đồng ý rút máu: 'chích rồi hao người, già rồi bù đâu ra, thôi'. Đã giải thích một lần, ghi nhận từ chối xét nghiệm máu vào hồ sơ.)",
+     "n": "Người 78 tuổi dùng NSAID kèm tăng huyết áp nên kiểm tra thận (QĐ 361/2014, Phụ lục NSAID mục 3.3: người cao tuổi, gầy yếu hoặc tăng huyết áp thuộc nhóm nguy cơ cao). Chưa làm được thì ngưng NSAID."
+    },
+    "noi_soi": {
+     "v": "u",
+     "r": "(Phòng khám không làm nội soi tiêu hóa, phải lên bệnh viện tỉnh cách 35 km. Bà Sen từ chối: 'cái ống nuốt vô khổ lắm, lại nhịn đói cả ngày, mất buổi bán'. Đã giải thích, ghi nhận từ chối vào hồ sơ, hẹn đề nghị lại ở lần tái khám.)",
+     "n": "Có chỉ định, không cấp cứu: bà có nhiều yếu tố nguy cơ Barrett (tuổi trên 50, triệu chứng trên 5 năm, trào ngược ban đêm) nên ACG 2022 (chẩn đoán KC 6) khuyến cáo nội soi trước; ACG 2022 (KC 1) cũng cho thử PPI 8 tuần khi chưa có dấu báo động. Cách an toàn thỏa cả hai: PPI 8 tuần, giấy giới thiệu nội soi không khẩn, làm sau khi ngưng PPI 2–4 tuần (ACG 2022, KC 3; theo mục TH-0364 trong sổ mâu thuẫn). Nội soi ngay hôm nay chấm a."
+    },
+    "xq_thuc_quan": {
+     "n": "Không dùng chụp thực quản có cản quang chỉ để chẩn đoán GERD (ACG 2022, chẩn đoán KC 5); khi cần nhìn thực quản thì nội soi."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Trào ngược dạ dày – thực quản (ợ nóng, ợ chua) ở bà 78 tuổi, có yếu tố làm nặng: bữa tối muộn nhiều mỡ rồi nằm ngay, dùng diclofenac tự mua; đã loại trừ bệnh mạch vành trên lâm sàng và ECG; mất ngủ do triệu chứng về đêm",
+     "ok": 1,
+     "n": "Ợ nóng và ợ chua là triệu chứng điển hình (VNAGE 2026, KC 1; Lyon 2.0 thêm đau ngực không do tim). Thử PPI đơn thuần chưa đủ để kết luận GERD (VNAGE 2026, KC 2), nên đây là chẩn đoán tạm, nội soi theo hẹn."
+    },
+    {
+     "t": "Bệnh mạch vành / hội chứng vành cấp",
+     "n": "Rát theo tư thế và bữa ăn, ba tuần, không gắng sức, không lan, không vã mồ hôi; ECG bình thường. hs-troponin bà từ chối nên loại trừ dựa lâm sàng và ECG, kèm dặn dấu hiệu gọi cấp cứu (ESC 2023, mục 3.1.1, 3.2)."
+    },
+    {
+     "t": "Loét thực quản (do trào ngược nặng hoặc do thuốc)",
+     "n": "Không nuốt đau, không nuốt nghẹn, không nôn máu, không phân đen, không sụt cân, nuốt thử trơn. Biến chứng nặng như loét thực quản ít gặp ở Việt Nam (VNAGE 2026, KC 4: loét 1,3–5%). Chỉ nội soi mới khẳng định hay loại trừ; tài liệu đã tải không nêu riêng loét thực quản do thuốc."
+    },
+    {
+     "t": "Bệnh dạ dày – loét dạ dày tá tràng do NSAID",
+     "n": "Rát sau xương ức hơn thượng vị, ấn bụng không đau; nhưng bà thuộc nhóm nguy cơ cao (trên 75 tuổi, NSAID không chọn lọc COX-2: AGS Beers 2023, Bảng 2). Ngưng NSAID, PPI, nội soi theo hẹn."
+    },
+    {
+     "t": "Mất ngủ nguyên phát",
+     "n": "Trước đây ngủ bình thường, tỉnh giấc vì rát và ợ chua; khi trào ngược về đêm được xử trí mà vẫn mất ngủ mới nghĩ tới nguyên nhân khác (ESRS 2023: đánh giá bệnh nội khoa kèm theo trước khi điều trị mất ngủ)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi riêng lý do bà từ chối, giải thích từng xét nghiệm (lấy gì, có đau không, để biết điều gì), nói rõ chỉ nội soi mới loại trừ loét và ung thư; tôn trọng quyết định, ghi nhận từng xét nghiệm bà từ chối vào hồ sơ, đề nghị lại ở lần tái khám",
+     "v": "c",
+     "n": "Tôn trọng quyền tự quyết và có phương án B (đặc tả sổ cái). Nội soi có chỉ định ở bà (VNAGE 2026, KC 3; ACG 2022, chẩn đoán KC 6) và giao tiếp tốt giúp tuân thủ (VNAGE 2026, KC 17 thảo luận: không tuân thủ 20–50%, liên quan giao tiếp thầy thuốc – người bệnh). Mẫu văn bản ghi nhận từ chối và mốc đề nghị lại: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ngưng diclofenac và mọi thuốc giảm đau khớp uống tự mua; đau gối dùng paracetamol (tổng dưới 3 g/ngày), gel giảm đau bôi tại gối, chườm nóng",
+     "v": "c",
+     "n": "Người cao tuổi, gầy yếu hoặc tăng huyết áp: acetaminophen dưới 3 g/ngày, tránh NSAID nếu có thể (QĐ 361/2014, Phụ lục NSAID mục 3.3; bảng liều bậc 1: 500–3.000 mg/24 giờ). Thoái hóa khớp gối: paracetamol 1–2 g/ngày, gel bôi 2–3 lần/ngày, chườm nóng (QĐ 361/2014, Thoái hóa khớp gối mục 4.2.1, 4.2.2). NSAID không chọn lọc COX-2: tránh dùng kéo dài ở người trên 75 tuổi (AGS Beers 2023, Bảng 2). Tài liệu đã tải không nêu riêng mối liên quan NSAID – viêm/loét thực quản."
+    },
+    {
+     "t": "Sửa lối sống: bữa tối sớm, cách giờ nằm ít nhất 2–3 giờ, bữa ít mỡ, không nằm ngay sau ăn, kê cao đầu giường khoảng 20 cm",
+     "v": "c",
+     "n": "Tránh ăn trong 2–3 giờ trước khi ngủ, kê cao đầu giường (ACG 2022, điều trị KC 2, 5; Bảng 3); khoảng cách giữa các bữa dưới 3 giờ làm tăng triệu chứng (ACG 2022; VNAGE 2026, KC 12 thảo luận); kê cao đầu giường 20 cm giảm phơi nhiễm acid (VNAGE 2026, KC 12). Bà không thừa cân nên không cần giảm cân (ACG 2022, điều trị KC 1: chỉ cho người thừa cân)."
+    },
+    {
+     "t": "Thuốc ức chế bơm proton liều chuẩn 1 lần/ngày (omeprazol 20 mg) uống 30–60 phút trước ăn sáng, thử 8 tuần",
+     "v": "c",
+     "n": "Triệu chứng điển hình, chưa có dấu báo động: thử PPI 1 lần/ngày trước bữa ăn 8 tuần (ACG 2022, chẩn đoán KC 1; điều trị KC 8: 30–60 phút trước bữa ăn, không uống lúc đi ngủ); VNAGE 2026 KC 15 ghi 4–8 tuần cho GERD không viêm thực quản, KC 13 ghi 8 tuần cho viêm thực quản; liều chuẩn omeprazol 20 mg (VNAGE 2024, Bảng 4). QĐ 361/2014 (Phụ lục NSAID mục 3.3) ghi uống tối trước khi ngủ cho người dùng NSAID: chấm a. Beers 2023 (Bảng 2): tránh dùng PPI trên 8 tuần trừ khi viêm thực quản, Barrett hoặc có lý do duy trì."
+    },
+    {
+     "t": "Chưa kê thuốc ngủ (benzodiazepin, nhóm Z): giải thích mất ngủ do rát về đêm, điều trị trào ngược và sửa giờ ăn, cách nằm; vệ sinh giấc ngủ",
+     "v": "c",
+     "n": "AGS Beers 2023, Bảng 2 khuyên tránh benzodiazepin và nhóm Z từ 65 tuổi (lú lẫn, té ngã, gãy xương). QĐ 2058/2020, Bài 27 mục 4.3 liệt kê diazepam, zopiclon cho mất ngủ không thực tổn; ESRS 2023: CBT-I là điều trị đầu, thuốc tối đa 4 tuần sau quyết định chung. Khác nhau vì hai tài liệu sau viết cho mất ngủ nói chung, Beers viết riêng cho người cao tuổi: ca ghi cả hai (mục TT-0161 trong sổ mâu thuẫn). Vệ sinh giấc ngủ: QĐ 2058/2020, Bài 27 mục 4.3. Mất ngủ ở bà do rát về đêm nên điều trị nguyên nhân (ESRS 2023: đánh giá chẩn đoán phân biệt trước mọi điều trị)."
+    },
+    {
+     "t": "Viết giấy giới thiệu nội soi (không khẩn) cho bà giữ, hẹn tái khám sau 3 tuần (sớm hơn nếu rát tăng hoặc có dấu báo động), đề nghị lại nội soi khi tái khám",
+     "v": "c",
+     "n": "Nội soi trước khi dùng PPI kéo dài vì nhiều yếu tố nguy cơ Barrett (ACG 2022, chẩn đoán KC 6); nội soi khi triệu chứng không đáp ứng PPI hoặc tái phát (ACG 2022, KC 3; VNAGE 2026, KC 3). Mốc tái khám 3 tuần là lựa chọn của ca (người rất cao tuổi, từ chối xét nghiệm), không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn kỹ dấu hiệu cần đến ngay: nuốt đau hoặc nghẹn, nôn ra máu, phân đen, sụt cân; đau ngực khi gắng sức hoặc kéo dài, vã mồ hôi, khó thở thì gọi cấp cứu",
+     "v": "c",
+     "n": "Dấu báo động: nuốt nghẹn, nuốt đau, nôn kéo dài, sụt cân không chủ ý, xuất huyết tiêu hóa, thiếu máu (VNAGE 2026, KC 3 thảo luận; ACG 2022, mục Endoscopy). Đau ngực tương đương: đau thượng vị, khó thở (ESC 2023, mục 3.1.1)."
+    },
+    {
+     "t": "Thêm alginat khi rát nhiều",
+     "v": "a",
+     "n": "VNAGE 2026, KC 14 và KC 17 thảo luận cho phép alginat đơn trị ở GERD nhẹ–vừa hoặc phối hợp PPI; ACG 2022 (điều trị KC 11) không khuyến cáo thêm thuốc thường quy khi PPI chưa đáp ứng. Hai nguồn khác bối cảnh (theo mục TH-0372 trong sổ mâu thuẫn); liều alginat không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Thuốc kháng H2 uống trước khi ngủ cho cơn rát ban đêm",
+     "v": "a",
+     "n": "VNAGE 2026, KC 17 thảo luận: kháng H2 có thể dùng khi rát về đêm hoặc rối loạn giấc ngủ do GERD. Liều và thời gian: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kê diazepam hoặc zolpidem uống hằng đêm vì bà mất ngủ",
+     "v": "w",
+     "n": "Nguyên nhân tỉnh giấc (trào ngược về đêm) chưa xử trí; AGS Beers 2023, Bảng 2 khuyên tránh benzodiazepin và nhóm Z từ 65 tuổi (lú lẫn, té ngã, gãy xương). Bà dậy đêm bế cháu nên nguy cơ té cao (suy luận của người soạn)."
+    },
+    {
+     "t": "Đổi diclofenac sang meloxicam hoặc celecoxib cho đỡ hại bao tử",
+     "v": "w",
+     "n": "Vẫn là NSAID: người cao tuổi, tăng huyết áp tránh NSAID nếu có thể; celecoxib thận trọng ở người cao tuổi (QĐ 361/2014, Phụ lục NSAID mục 3.3, mục 4); Beers 2023, Bảng 2 nêu nguy cơ chảy máu và loét ở người trên 75 tuổi."
+    },
+    {
+     "t": "Chuyển cấp cứu hoặc nhập viện theo dõi tim ngay vì sợ nhồi máu",
+     "v": "w",
+     "n": "ECG bình thường, đau không theo gắng sức, không có triệu chứng cấp (ESC 2023, mục 3.2); không có chỉ định nhập viện hay cấp cứu."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Trào ngược dạ dày – thực quản, triệu chứng điển hình (ợ nóng, ợ chua, rát về đêm), chẩn đoán tạm, chưa có bằng chứng khách quan",
+     "Đã loại trừ bệnh mạch vành trên lâm sàng và ECG (hs-troponin bệnh nhân từ chối)",
+     "Chưa có dấu báo động; chưa loại trừ viêm thực quản trợt, loét thực quản (cần nội soi theo hẹn)",
+     "Yếu tố làm nặng: bữa tối muộn nhiều mỡ rồi nằm ngay (sau khi con gái sinh, bà chăm cháu), diclofenac tự mua",
+     "Mất ngủ thứ phát do triệu chứng về đêm; bệnh kèm: tăng huyết áp (amlodipin), thoái hóa khớp gối"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: rát sau xương ức lan lên họng, ợ chua, trào ngược nặng khi nằm và sau bữa tối, đỡ khi ngồi dậy; đã ợ chua 6 năm. Ợ nóng và trào ngược là triệu chứng điển hình (VNAGE 2026, KC 1). Thử PPI hay bảng câu hỏi chưa đủ để kết luận GERD (VNAGE 2026, KC 2): chẩn đoán chắc chắn cần viêm thực quản LA B trở lên, Barrett hoặc đo pH có AET trên 6% (VNAGE 2026, KC 6; Lyon Consensus 2.0 2024, Bảng 2). Ca ở tuyến không có thăm dò này nên chẩn đoán lâm sàng.",
+     "Khám: tim phổi bình thường, bụng mềm không đau, nuốt thử trơn, không thiếu máu trên lâm sàng, cân 52 kg ổn định. Hỏi đủ dấu báo động (nuốt nghẹn, nuốt đau, sụt cân, nôn máu, phân đen) đều âm tính (ACG 2022, mục Endoscopy; VNAGE 2026, KC 3 thảo luận).",
+     "Loại trừ vành: ECG trong 10 phút không biến đổi ST–T (ESC 2023, mục 3.2); rát theo tư thế, không gắng sức. ESC 2023 coi đau thượng vị và khó thở là triệu chứng tương đương đau ngực (mục 3.1.1) và nêu người từ 75 tuổi ít có trong thử nghiệm (mục 12.3.4.1): vì vậy phải dặn rõ cách gọi cấp cứu. hs-troponin không bắt buộc hôm nay, bà từ chối; chỉ định hs-troponin cho đau ngực mạn không có trong tài liệu đã tải.",
+     "Loại trừ loét thực quản: không có nuốt đau, nghẹn, chảy máu; biến chứng nặng ít gặp ở Việt Nam (VNAGE 2026, KC 4). Chỉ nội soi xác định; bà có nhiều yếu tố nguy cơ Barrett (tuổi trên 50, triệu chứng trên 5 năm, trào ngược ban đêm) nên có chỉ định nội soi (ACG 2022, chẩn đoán KC 6): theo hẹn, không cấp cứu vì không có dấu báo động. Cách này thỏa cả ACG (thử PPI 8 tuần trước, KC 1; nội soi sau ngưng PPI 2–4 tuần, KC 3) lẫn VNAGE 2026 (KC 3).",
+     "Đặc tả sổ cái: bà từ chối xét nghiệm máu và nội soi nên phải ghi nhận từ chối, làm những gì bà chịu (khám, ECG), có phương án B (dặn dấu hiệu, tái khám sớm, đề nghị lại). Lý do thật là xin thuốc ngủ; mất ngủ do trào ngược về đêm nên điều trị nguyên nhân."
+    ],
+    "phan_tich_xu_tri": [
+     "Bỏ nguyên nhân và yếu tố làm nặng: ngưng diclofenac (Beers 2023, Bảng 2; QĐ 361/2014, Phụ lục NSAID mục 3.3), bữa tối sớm, cách giờ nằm 2–3 giờ, kê cao đầu giường (ACG 2022, điều trị KC 2, 5; VNAGE 2026, KC 12).",
+     "PPI liều chuẩn 1 lần/ngày 30–60 phút trước ăn sáng, 8 tuần (ACG 2022, KC 1, 8). VNAGE 2026 ghi 4–8 tuần cho GERD không viêm thực quản (KC 15) và 8 tuần cho viêm thực quản (KC 13); chưa nội soi nên chọn 8 tuần, cả hai nguồn đều chấp nhận. QĐ 361/2014 khuyên uống tối khi dùng NSAID: chấm a. Beers 2023 khuyên tránh PPI trên 8 tuần khi không có chỉ định duy trì: đánh giá lại sau 8 tuần.",
+     "Thuốc ngủ: không kê (Beers 2023, Bảng 2 tránh từ 65 tuổi; QĐ 2058/2020 Bài 27 mục 4.3 và ESRS 2023 viết cho mất ngủ nói chung: ghi cả hai). Nguyên nhân tỉnh giấc chưa xử trí nên kê hằng đêm chấm w.",
+     "Đau gối: paracetamol 1–2 g/ngày, dưới 3 g/ngày; gel bôi 2–3 lần/ngày; chườm nóng (QĐ 361/2014, Thoái hóa khớp gối mục 4.2.1–4.2.2; Phụ lục NSAID mục 3.3).",
+     "Nội soi theo hẹn, giấy giới thiệu nội soi cho bà giữ (ACG 2022, KC 3, 6). Từ chối: không ép, không lờ đi; hỏi riêng lý do (sợ ống, sợ hao, tiếc buổi bán), giải thích rồi ghi nhận và hẹn đề nghị lại. Mốc tái khám 3 tuần là lựa chọn của ca, không có trong tài liệu đã tải.",
+     "Những việc sai: thuốc ngủ hằng đêm; đổi sang NSAID khác; nhập viện hay chuyển cấp cứu khi chưa có dấu báo động. Ghi chú áp dụng: các hướng dẫn GERD đã tải không có phần riêng cho người từ 75 tuổi; ESC 2023 mục 12.3.4.1 nêu nhóm này ít có trong thử nghiệm."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Omeprazol",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "30–60 phút trước ăn sáng",
+      "so_ngay": "8 tuần; đánh giá lại khi tái khám và sau nội soi",
+      "ghi_chu": "VNAGE 2024, Bảng 4 (liều chuẩn); ACG 2022, chẩn đoán KC 1, điều trị KC 8 (8 tuần, trước bữa ăn); VNAGE 2026, KC 13, 15 (4–8 tuần); Beers 2023, Bảng 2 (trên 8 tuần cần lý do)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên mỗi lần, 2–4 lần/ngày khi đau; tối đa 2 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau gối, sau ăn",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "Thay diclofenac. QĐ 361/2014, Thoái hóa khớp gối mục 4.2.2 (1–2 g/ngày); Phụ lục NSAID mục 3.3 (dưới 3 g/ngày ở người cao tuổi, gầy, tăng huyết áp)."
+     },
+     {
+      "thuoc": "Gel giảm đau bôi ngoài da (diclofenac gel)",
+      "ham_luong": "Nồng độ không có trong tài liệu đã tải",
+      "lieu": "Bôi mỏng tại gối đau 2–3 lần/ngày",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Khi đau gối",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "QĐ 361/2014, Thoái hóa khớp gối mục 4.2.2 (bôi tại khớp 2–3 lần/ngày, ít tác dụng phụ). Không bôi lên da tổn thương."
+     },
+     {
+      "thuoc": "Amlodipin (đang dùng)",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên mỗi sáng như cũ",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "Giữ nguyên; ngưng NSAID rồi đánh giá lại huyết áp khi tái khám (QĐ 361/2014, Phụ lục NSAID mục 3.3: theo dõi và kiểm soát huyết áp chặt chẽ)."
+     }
+    ],
+    "dan_do": [
+     "Ngưng hẳn diclofenac và viên giảm đau khớp tự mua; đau gối dùng paracetamol (không quá 2 g/ngày, tức 4 viên 500 mg), gel bôi và chườm nóng (QĐ 361/2014).",
+     "Uống omeprazol mỗi sáng 30–60 phút trước ăn, đủ 8 tuần; không uống lúc đi ngủ (ACG 2022, điều trị KC 8).",
+     "Ăn tối trước khoảng 19 giờ 30, sau ăn đi lại nhẹ, đừng nằm trong 2–3 giờ; kê cao đầu giường khoảng 20 cm (kê chân giường, không chỉ chồng gối); hạn chế món nhiều mỡ (ACG 2022, điều trị KC 2, 5; VNAGE 2026, KC 12).",
+     "Không dùng thuốc ngủ lúc này vì dễ té, lú lẫn ở tuổi bà; hết rát về đêm thì sẽ ngủ lại được. Đi ngủ và dậy đúng giờ, không trà đặc buổi tối (QĐ 2058/2020, Bài 27 mục 4.3).",
+     "Đến ngay bệnh viện nếu nuốt đau hay nghẹn, nôn ra máu, phân đen, sụt cân; gọi cấp cứu nếu đau ngực kéo dài hoặc khi gắng sức, vã mồ hôi, khó thở (VNAGE 2026, KC 3; ESC 2023, mục 3.1.1).",
+     "Cầm giấy giới thiệu nội soi, bàn với anh Dũng; tái khám sau 3 tuần (mốc của ca, không có trong tài liệu đã tải), sớm hơn nếu có dấu hiệu trên. Phòng khám đã ghi nhận bà chưa đồng ý xét nghiệm máu và nội soi, sẽ đề nghị lại khi tái khám."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 3 tuần",
+   "tiep_don": "Bà Sen tái khám sau 3 tuần, con trai Dũng chở đến. Vẫn nóng rát sau xương ức như cũ, đêm vẫn tỉnh giấc. Sinh hiệu: HA 142/82 mmHg, mạch 78 l/p, SpO₂ 97%. Cân nặng 49,5 kg (lần trước 52 kg).",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Bà Sen đã uống PPI đúng giờ ba tuần mà vẫn rát, lại mới nuốt đau và sụt 2,5 kg trong 3 tuần: đó là dấu báo động, cần nội soi sớm (ACG 2022: 'as soon as feasible'; VNAGE 2026, KC 3 liệt kê nuốt đau, sụt cân không chủ ý). Chỉ tăng PPI lên 2 lần/ngày rồi hẹn 4–8 tuần là trì hoãn việc loại trừ loét thực quản và u. Bà ngại nội soi, nay đã chịu đi thì hẹn lui sẽ mất cơ hội, bà dễ đổi ý; nếu có loét hay u, bà sẽ gầy thêm, ăn kém, và bác sĩ chỉ gặp lại khi đã nặng hơn.",
+    "cap_cuu": "Gọi xe cấp cứu chuyển bà Sen đêm nay là quá mức: bà nuốt được nước và cơm mềm, không nôn máu, phân vàng, sinh hiệu ổn, ECG lượt trước bình thường. Cần nội soi sớm chứ không phải cấp cứu: dấu báo động đòi hỏi nội soi 'as soon as feasible' (ACG 2022), đặt hẹn ngày hôm sau với thư giới thiệu đầy đủ là đủ. Xe cấp cứu tốn tiền, bà lại càng sợ 'bệnh nặng', có thể từ chối đi, và khoa cấp cứu không phải nơi làm nội soi theo hẹn."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi uống thuốc bao tử đủ ba tuần rồi mà vẫn rát y như cũ, đêm nào cũng thức.",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "142/82",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "khong_do",
+     "noi_dung": "Sau 3 tuần vẫn nóng rát sau xương ức và ợ chua gần như mỗi ngày, đêm tỉnh 1–2 lần. Kê cao đầu giường và ăn tối sớm chỉ bớt chút ít.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đáp ứng sau 3 tuần điều trị"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Bà uống omeprazol 20 mg mỗi sáng, 30–60 phút trước ăn, không bỏ ngày nào (vỉ thuốc còn đúng số viên). Ăn tối trước 19 giờ 30, không nằm ngay; kê chân giường cao khoảng 20 cm, nằm nghiêng trái.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã kiểm tra tuân thủ thuốc và lối sống"
+    },
+    {
+     "id": "nsaid2",
+     "noi_dung": "Bà đã ngưng diclofenac, dùng paracetamol và gel bôi gối. Có 3 lần đau gối nhiều khi đứng bán lâu, bà uống lại 1 viên diclofenac cũ còn dư lúc bụng đói; lần gần nhất cách đây 4 ngày. Bà nói thật khi được hỏi về thuốc đau gối.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Còn dùng lại NSAID (tuân thủ chưa trọn vẹn)"
+    },
+    {
+     "id": "nuot_dau",
+     "noi_dung": "Khoảng 5 ngày nay mỗi lần nuốt cơm, nhất là miếng khô hoặc nước nóng, thấy rát nhói sau xương ức khoảng giữa ngực, vài chục giây sau mất. Không bị nghẹn mắc lại; nuốt nước lọc ít đau hơn. Chưa đến mức không ăn được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu báo động mới: nuốt đau"
+    },
+    {
+     "id": "sut_can",
+     "noi_dung": "Từ khi nuốt đau bà ăn ít đi vì sợ rát; quần rộng ra. Cân phòng khám 49,5 kg so với 52 kg ba tuần trước (giảm khoảng 5%), không do ăn kiêng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu báo động: sụt cân không chủ ý"
+    },
+    {
+     "id": "bao_dong_am2",
+     "noi_dung": "Không nôn, không nôn ra máu, phân vàng không đen, không chóng mặt khi đứng dậy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc xuất huyết tiêu hóa"
+    },
+    {
+     "id": "tim_mach2",
+     "noi_dung": "Vẫn không đau ngực khi gắng sức, không khó thở, không hồi hộp. Rát vẫn theo tư thế nằm và bữa ăn, giống lần trước.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rà lại triệu chứng tim mạch"
+    },
+    {
+     "id": "giac_ngu2",
+     "noi_dung": "Vẫn mất ngủ, ban ngày gật gà. Lần trước nghe giải thích bà đồng ý 'thử thuốc bao tử trước'; nay hỏi lại xin viên ngủ nếu 'bao tử chưa hết'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mong muốn thuốc ngủ vẫn còn"
+    },
+    {
+     "id": "tu_choi2",
+     "noi_dung": "Bà vẫn không muốn rút máu ở phòng khám. Về nội soi: ban đầu nói 'để bà nghĩ', nhưng khi bác sĩ giải thích nuốt đau và sụt cân là dấu cần nhìn tận nơi để loại trừ loét hay u, và anh Dũng khuyên, bà đồng ý đi bệnh viện tỉnh nếu được báo trước ngày để nhờ con dâu trông sạp, và 'họ làm một lần cho xong, đừng bắt bà đi nhiều chuyến'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Từ chối xét nghiệm; đồng ý chuyển tuyến sau giải thích"
+    },
+    {
+     "id": "o_xa2",
+     "noi_dung": "Bệnh viện tỉnh cách 35 km. Anh Dũng chở được sáng mai (nghỉ chạy xe một ngày). Bà có thẻ bảo hiểm y tế và đã nhờ con dâu trông sạp.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, gầy hơn lần trước. Cân nặng 49,5 kg, BMI 21,4. Niêm mạc mắt hồng nhạt, lòng bàn tay hồng nhạt, không vàng da, không hạch thượng đòn.",
+     "k": 1
+    },
+    "quan_sat_nuot": {
+     "a": "Uống từng ngụm nước lọc: nuốt trơn, hơi nhăn mặt. Ăn miếng bánh mì mềm: nuốt xong bà đưa tay lên giữa ngực nói 'rát chỗ này', vị trí khoảng 1/3 dưới sau xương ức, mất sau chục giây; không ho sặc, không mắc lại.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn đau nhẹ thượng vị, không phản ứng thành bụng, không sờ thấy khối, gan lách không to.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không hạch cổ, không bướu giáp. Niêm mạc miệng hồng, lưỡi sạch, không tưa, không loét miệng.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 78 l/p, T1 T2 rõ, không âm thổi, không tiếng ngựa phi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 78 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ecg": {
+     "n": "Đã làm lượt trước (bình thường); lượt này không đau ngực mới, không gắng sức: không cần lặp lại hôm nay (có thể làm lại ở nơi nội soi nếu họ cần)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "(Bà Sen vẫn chưa đồng ý rút máu ở phòng khám: 'lên trên đó họ làm một lần luôn cho đỡ chích nhiều lần'. Đã giải thích, ghi nhận từ chối; công thức máu sẽ làm ở nơi nội soi.)",
+     "n": "Thiếu máu và sụt cân là dấu báo động cần nội soi (ACG 2022, mục Endoscopy; VNAGE 2026, KC 3 thảo luận). Lâm sàng niêm mạc hồng nhạt: ghi vào thư chuyển để nơi nội soi làm công thức máu."
+    },
+    "creat": {
+     "v": "u",
+     "r": "(Bà Sen vẫn chưa đồng ý rút máu ở phòng khám: 'lên trên đó họ làm một lần luôn cho đỡ chích nhiều lần'. Đã giải thích, ghi nhận từ chối; công thức máu sẽ làm ở nơi nội soi.)",
+     "n": "Còn dùng lại NSAID ở người 78 tuổi tăng huyết áp (QĐ 361/2014, Phụ lục NSAID mục 3.3): nên kiểm tra thận, nhờ tuyến trên làm cùng lúc."
+    },
+    "noi_soi": {
+     "v": "u",
+     "r": "(Phòng khám không làm nội soi tiêu hóa. Bà Sen đồng ý đi nội soi ở bệnh viện tỉnh vào sáng mai cùng anh Dũng sau khi được giải thích dấu báo động.)",
+     "n": "Có chỉ định sớm vì nuốt đau và sụt cân không chủ ý (VNAGE 2026, KC 3 thảo luận; ACG 2022, chẩn đoán KC 6 và mục Endoscopy: 'as soon as feasible'). Thời hạn số ngày cụ thể không có trong tài liệu đã tải; ca chọn trong 1–2 ngày."
+    },
+    "xq_thuc_quan": {
+     "n": "Có dấu báo động thì nội soi là xét nghiệm đầu tiên (ACG 2022, chẩn đoán KC 6); chụp thực quản cản quang không thay thế (KC 5)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Trào ngược dạ dày – thực quản không đáp ứng sau 3 tuần PPI đúng cách, kèm dấu báo động mới (nuốt đau, sụt 2,5 kg): cần nội soi sớm để xác định viêm thực quản trào ngược và loại trừ loét thực quản, u; còn dùng lại diclofenac; đã loại trừ vành trên lâm sàng",
+     "ok": 1,
+     "n": "Đã kiểm tra tuân thủ trước khi gọi không đáp ứng (VNAGE 2026, KC 17). Chưa đủ gọi là GERD kháng trị vì chưa có bằng chứng khách quan (VNAGE 2026, KC 10: định nghĩa cần bằng chứng khách quan) và mới 3 tuần. Nội soi được khuyến cáo vì dấu báo động và không đáp ứng (VNAGE 2026, KC 3)."
+    },
+    {
+     "t": "Loét thực quản (do trào ngược nặng hoặc do thuốc)",
+     "n": "Nuốt đau mới xuất hiện, dùng lại NSAID: phải nghĩ tới; chỉ nội soi xác định hoặc loại trừ. Loét thực quản ít gặp ở Việt Nam (VNAGE 2026, KC 4: 1,3–5%) nhưng dấu báo động buộc phải soi."
+    },
+    {
+     "t": "Ung thư thực quản hoặc dạ dày",
+     "n": "Sụt cân không chủ ý, nuốt đau ở người 78 tuổi: dấu báo động cần loại trừ bằng nội soi (ACG 2022, chẩn đoán KC 6); VNAGE 2026, KC 4: ung thư ít gặp ở Việt Nam nhưng không loại trừ khi chưa soi."
+    },
+    {
+     "t": "Bệnh mạch vành",
+     "n": "Triệu chứng vẫn theo tư thế và bữa ăn, không gắng sức, ECG lượt trước bình thường, nuốt đau gợi bệnh thực quản; vẫn dặn gọi cấp cứu khi đau ngực kiểu tim (ESC 2023, mục 3.1.1)."
+    },
+    {
+     "t": "Bệnh dạ dày – loét do NSAID",
+     "n": "Còn dùng lại diclofenac lúc đói; bà thuộc nhóm nguy cơ cao (AGS Beers 2023, Bảng 2). Nội soi cũng nhìn được dạ dày."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Kiểm tra tuân thủ và lối sống trước khi kết luận không đáp ứng: giờ uống PPI, ăn tối, kê đầu giường, còn dùng NSAID không",
+     "v": "c",
+     "n": "Không tuân thủ gặp ở 20–50% người bệnh GERD, cần kiểm tra trước khi tăng liều hay đổi thuốc (VNAGE 2026, KC 17 và phần thảo luận; ACG 2022, GERD kháng trị KC 1: tối ưu hóa PPI là bước đầu)."
+    },
+    {
+     "t": "Nhận ra dấu báo động (nuốt đau, sụt cân không chủ ý) và chuyển tuyến nội soi sớm tại bệnh viện tỉnh (viết giấy chuyển, hẹn trong 1–2 ngày), không chờ đủ 8 tuần PPI",
+     "v": "c",
+     "n": "Nội soi khi có dấu báo động (nuốt nghẹn, nuốt đau, sụt cân, chảy máu, thiếu máu) hoặc không đáp ứng PPI (VNAGE 2026, KC 3; ACG 2022, chẩn đoán KC 6, 'as soon as feasible' ở mục Endoscopy). Phòng khám không có nội soi nên chuyển tuyến. Thời hạn tính bằng ngày: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giải thích vì sao cần nội soi cho bà và anh Dũng, tôn trọng quyết định, ghi nhận bà đồng ý đi nội soi nhưng vẫn từ chối rút máu ở phòng khám, đề nghị làm máu ở nơi nội soi",
+     "v": "c",
+     "n": "Tôn trọng quyền tự quyết và có phương án B (đặc tả sổ cái). Giao tiếp tốt giúp tuân thủ (VNAGE 2026, KC 17 thảo luận). Thủ tục ghi nhận từ chối: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Chuẩn bị chuyển và bàn giao: thư giới thiệu ghi bệnh sử, thuốc đang dùng (omeprazol 3 tuần, diclofenac dùng lại), nuốt đau, sụt 2,5 kg, ECG bình thường lượt trước, bà từ chối xét nghiệm máu; dặn mang theo vỉ thuốc, báo nơi nội soi đang dùng PPI, hỏi nơi nội soi về giờ nhịn ăn",
+     "v": "c",
+     "n": "ACG 2022 và VNAGE 2026 nêu nội soi có thể bị ảnh hưởng khi đang dùng PPI (nên ngưng 2–4 tuần nếu soi không gấp) nên cần báo thuốc; với dấu báo động ca chọn không trì hoãn nội soi để ngưng PPI. Nội dung thư chuyển, giờ nhịn ăn: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ngưng hẳn mọi NSAID; tiếp tục omeprazol 20 mg mỗi sáng trước ăn cho tới ngày nội soi",
+     "v": "c",
+     "n": "NSAID không chọn lọc COX-2 tránh ở người trên 75 tuổi (AGS Beers 2023, Bảng 2; QĐ 361/2014, Phụ lục NSAID mục 3.3). Giữ PPI trong lúc chờ vì còn triệu chứng; ngưng PPI 2–4 tuần trước nội soi là cho trường hợp không đáp ứng không gấp (ACG 2022, chẩn đoán KC 3): chấm a cho cách ngưng PPI chờ."
+    },
+    {
+     "t": "Không kê thuốc ngủ (benzodiazepin, nhóm Z); giải thích mất ngủ sẽ đỡ khi hết rát; vệ sinh giấc ngủ",
+     "v": "c",
+     "n": "Như lượt 1 (Beers 2023, Bảng 2; QĐ 2058/2020, Bài 27 mục 4.3; ESRS 2023: ghi cả hai)."
+    },
+    {
+     "t": "Dặn kỹ dấu hiệu cần đến ngay trước ngày nội soi: nôn ra máu, phân đen, không uống nổi nước, đau ngực kiểu gắng sức hoặc kéo dài, khó thở",
+     "v": "c",
+     "n": "Chảy máu tiêu hóa và nuốt nghẹn là dấu báo động (VNAGE 2026, KC 3 thảo luận); đau ngực tương đương (ESC 2023, mục 3.1.1)."
+    },
+    {
+     "t": "Tăng PPI lên 2 lần/ngày (sáng và trước bữa tối) trong lúc chờ nội soi",
+     "v": "a",
+     "n": "VNAGE 2026, KC 17 thảo luận: PPI 2 lần/ngày hiệu quả hơn khi đáp ứng chưa đủ sau khi đã kiểm tra tuân thủ; ACG 2022, GERD kháng trị KC 3 nhắc 'twice-daily PPI'. Không bắt buộc và không thay cho nội soi."
+    },
+    {
+     "t": "Ngưng PPI 2–4 tuần rồi mới nội soi",
+     "v": "a",
+     "n": "ACG 2022, chẩn đoán KC 3 (nên nội soi sau ngưng PPI 2–4 tuần cho người không đáp ứng); với dấu báo động ACG 2022 nói nội soi 'as soon as feasible', nên ngưng chờ làm chậm là không tối ưu nhưng không nguồn nào nói có hại."
+    },
+    {
+     "t": "Chỉ tăng PPI gấp đôi rồi hẹn 4–8 tuần, chưa chuyển nội soi",
+     "v": "w",
+     "n": "Có dấu báo động thì nội soi trước (ACG 2022, chẩn đoán KC 6; VNAGE 2026, KC 3). Nhóm khuyến cáo chỉ xét tăng liều sau khi tối ưu và khi chưa có dấu báo động (VNAGE 2026, KC 17)."
+    },
+    {
+     "t": "Gọi xe cấp cứu chuyển ngay đêm nay",
+     "v": "w",
+     "n": "Không chảy máu, không nghẹn hoàn toàn, huyết động ổn; cần nội soi sớm chứ không phải cấp cứu (ACG 2022, mục Endoscopy). Tiêu chuẩn chuyển cấp cứu thực quản: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kê diazepam hoặc zolpidem cho bà ngủ được",
+     "v": "w",
+     "n": "AGS Beers 2023, Bảng 2 khuyên tránh ở người từ 65 tuổi; nguyên nhân tỉnh giấc chưa xử trí xong; thuốc ngủ còn làm khó theo dõi và dễ té khi dậy đêm."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "GERD không đáp ứng sau 3 tuần PPI liều chuẩn đúng cách, kèm dấu báo động mới (nuốt đau, sụt 2,5 kg trong 3 tuần): chuyển tuyến nội soi sớm",
+     "Cần xác định viêm thực quản trào ngược (LA B trở lên là bằng chứng khách quan) và loại trừ loét thực quản, u",
+     "Đã loại trừ bệnh mạch vành trên lâm sàng và ECG lượt 1; không có triệu chứng tim mới",
+     "Yếu tố làm nặng: còn dùng lại diclofenac (3 lần) và bữa tối muộn nhiều mỡ trước đó",
+     "Bệnh nhân từ chối xét nghiệm máu (ghi nhận), đồng ý nội soi sau giải thích; bệnh kèm: tăng huyết áp, thoái hóa khớp gối"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: tuân thủ PPI và lối sống đã tốt (VNAGE 2026, KC 17: kiểm tra tuân thủ trước khi gọi không đáp ứng), nhưng còn dùng lại diclofenac. Dấu báo động mới: nuốt đau 5 ngày, sụt 2,5 kg trong 3 tuần (VNAGE 2026, KC 3 thảo luận; ACG 2022, mục Endoscopy).",
+     "Khám: gầy hơn, niêm mạc hồng nhạt, nuốt miếng mềm rát 1/3 dưới sau xương ức, bụng không khối, không hạch, không tưa miệng. Chưa có máu: không làm được công thức máu vì bà từ chối nên dựa vào khám và gửi thư chuyển.",
+     "Vì sao chưa gọi GERD kháng trị: định nghĩa cần bằng chứng khách quan của GERD (VNAGE 2026, KC 10) và điều trị tối ưu; ở bà chưa có nội soi, mới 3 tuần, còn dùng lại NSAID. Nội soi quyết định: viêm thực quản trợt LA B trở lên sẽ khẳng định GERD (VNAGE 2026, KC 6; Lyon 2.0 2024, Bảng 2; ACG 2022 mục Endoscopy: LA A chưa đủ, LA B đủ khi có triệu chứng điển hình và đáp ứng PPI).",
+     "Loại trừ vành: lượt 1 ECG bình thường, triệu chứng vẫn theo bữa ăn và tư thế, nuốt đau gợi thực quản; vẫn dặn dấu hiệu gọi cấp cứu (ESC 2023, mục 3.1.1, 12.3.4.1).",
+     "Loại trừ loét thực quản và u: chỉ bằng nội soi (ACG 2022, chẩn đoán KC 6). Nguy cơ: nuốt đau mới, sụt cân, tuổi 78, NSAID; biến chứng nặng ít gặp ở Việt Nam (VNAGE 2026, KC 4) nhưng không đủ để bỏ qua."
+    ],
+    "phan_tich_xu_tri": [
+     "Kiểm tra tuân thủ rồi mới kết luận không đáp ứng; vì có dấu báo động nên không tăng liều thuần túy mà chuyển nội soi sớm (VNAGE 2026, KC 3, 17; ACG 2022, KC 6).",
+     "Tôn trọng quyền tự quyết: lượt 1 bà từ chối, lượt 2 bà đồng ý sau khi nghe giải thích dấu báo động và có con trai cùng nghe; vẫn ghi nhận bà chưa muốn rút máu ở phòng khám và đề nghị làm ở nơi nội soi, tránh chuyến đi thứ hai.",
+     "Bàn giao: thư giới thiệu đủ thông tin (thuốc, thời gian dùng PPI, dùng lại diclofenac, sụt cân, ECG, từ chối xét nghiệm), báo nơi nội soi về PPI (ACG 2022, chẩn đoán KC 3: ngưng PPI 2–4 tuần giúp nội soi chính xác nếu không gấp). Với dấu báo động ca không trì hoãn; nơi nội soi quyết định.",
+     "Ngưng NSAID hoàn toàn (Beers 2023, Bảng 2; QĐ 361/2014, Phụ lục NSAID mục 3.3); đau gối dùng paracetamol dưới 3 g/ngày, gel bôi, chườm nóng (QĐ 361/2014, Thoái hóa khớp gối mục 4.2).",
+     "Thuốc ngủ: giữ quan điểm lượt 1 (Beers 2023, Bảng 2; QĐ 2058/2020 Bài 27 mục 4.3; ESRS 2023: ghi cả hai).",
+     "Những việc sai: chỉ tăng PPI gấp đôi rồi hẹn dài; gọi xe cấp cứu; thuốc ngủ. Ghi chú áp dụng: các hướng dẫn GERD đã tải không có phần riêng cho người từ 75 tuổi."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Omeprazol",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg × 1 lần/ngày (có thể 2 lần/ngày, sáng và trước bữa tối, trong lúc chờ nội soi)",
+      "duong": "Uống",
+      "thoi_diem": "30–60 phút trước ăn sáng (và trước bữa tối nếu dùng 2 lần)",
+      "so_ngay": "Đến ngày nội soi; tuyến trên quyết định thời gian tiếp",
+      "ghi_chu": "VNAGE 2024, Bảng 4 (liều chuẩn); ACG 2022, điều trị KC 8 (thời điểm); VNAGE 2026, KC 17 thảo luận (2 lần/ngày sau khi kiểm tra tuân thủ); Beers 2023, Bảng 2 (trên 8 tuần cần lý do, như viêm thực quản)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên mỗi lần, 2–4 lần/ngày khi đau; tối đa 2 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau gối, sau ăn",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "QĐ 361/2014, Thoái hóa khớp gối mục 4.2.2 (1–2 g/ngày); Phụ lục NSAID mục 3.3 (dưới 3 g/ngày)."
+     },
+     {
+      "thuoc": "Gel giảm đau bôi ngoài da (diclofenac gel)",
+      "ham_luong": "Nồng độ không có trong tài liệu đã tải",
+      "lieu": "Bôi mỏng tại gối đau 2–3 lần/ngày",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Khi đau gối",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "QĐ 361/2014, Thoái hóa khớp gối mục 4.2.2."
+     },
+     {
+      "thuoc": "Amlodipin (đang dùng)",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên mỗi sáng như cũ",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "Giữ nguyên; đánh giá lại huyết áp sau khi ngưng NSAID (QĐ 361/2014, Phụ lục NSAID mục 3.3)."
+     }
+    ],
+    "dan_do": [
+     "Ngưng hẳn diclofenac, kể cả viên còn dư trong nhà; đau gối dùng paracetamol (tối đa 2 g/ngày, 4 viên 500 mg), gel bôi, chườm nóng (QĐ 361/2014).",
+     "Mai anh Dũng chở lên bệnh viện tỉnh nội soi; mang theo giấy giới thiệu, thẻ bảo hiểm, vỉ omeprazol; hỏi nơi nội soi giờ nhịn ăn và báo đang uống thuốc dạ dày (ACG 2022, chẩn đoán KC 3). Bà đồng ý làm máu ở đó cho đỡ chích nhiều lần.",
+     "Cứ uống omeprazol sáng như cũ cho tới ngày nội soi; ăn tối sớm, không nằm sau ăn, kê cao đầu giường (ACG 2022, điều trị KC 2, 5; VNAGE 2026, KC 12).",
+     "Ăn mềm, chia nhỏ bữa, tránh món nóng và khô cứng khi đang nuốt đau (lời khuyên của ca; không có trong tài liệu đã tải).",
+     "Đến bệnh viện ngay nếu nôn ra máu, phân đen, không uống nổi nước, nghẹn không nuốt được; gọi cấp cứu nếu đau ngực kéo dài hoặc khi gắng sức, vã mồ hôi, khó thở (VNAGE 2026, KC 3; ESC 2023, mục 3.1.1).",
+     "Không dùng thuốc ngủ lúc này (AGS Beers 2023, Bảng 2); đi ngủ và dậy đúng giờ, không trà đặc buổi tối (QĐ 2058/2020, Bài 27 mục 4.3). Sau nội soi mang kết quả về cho bác sĩ để tái khám."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Sáng hôm sau anh Dũng chở bà Sen lên bệnh viện tỉnh. Nội soi: thực quản 1/3 dưới có hai vết trợt dài trên 5 mm, nằm trên hai nếp niêm mạc khác nhau, chưa nối liền (LA B), không loét, không hẹp, không u, không thấy Barrett; thoát vị hoành khoảng 2 cm; dạ dày viêm trợt nhẹ vùng hang, không loét. Bà đồng ý lấy máu một lần cùng lúc: Hb 121 g/L, creatinin 78 µmol/L. Kết luận viêm thực quản trào ngược LA B, tức đã có bằng chứng khách quan của GERD (VNAGE 2026, KC 6; Lyon Consensus 2.0 2024, Bảng 2). Tuyến tỉnh cho PPI liều chuẩn 8 tuần (VNAGE 2026, KC 13), ngưng hẳn NSAID, dặn lối sống và giữ thuốc đau gối bằng paracetamol, gel bôi. Bà hết nuốt đau sau khoảng 10 ngày, hết rát về đêm, ngủ lại được mà không cần thuốc ngủ; cân nặng tăng dần lại. Nhờ chuyển kịp thời, dấu báo động được giải quyết bằng một lần nội soi, loại trừ loét thực quản và u, trước khi bà sụt cân và ăn kém thêm. Bà dặn anh Dũng: 'lần sau bác sĩ nói đi soi là đi'.",
+ "nhieu": [
+  "Đau ngực nghi do tim: rát sau xương ức ở người 78 tuổi tăng huyết áp. ECG bình thường, triệu chứng theo tư thế và bữa ăn, không gắng sức giúp loại trừ lâm sàng; hs-troponin không làm được vì bà từ chối nên phải dặn rõ dấu hiệu gọi cấp cứu.",
+  "Từ chối xét nghiệm: bà không từ chối vì sợ đau mà vì tin 'rút máu hao người' và tiếc buổi bán; chịu khám và đo ECG. Phải hỏi riêng lý do, giải thích từng xét nghiệm, ghi nhận từ chối, làm những gì bà chịu, có phương án B và đề nghị lại.",
+  "Lý do thật là xin thuốc ngủ: chỉ lộ khi hỏi giấc ngủ hoặc hỏi bà mong gì. Mất ngủ là do rát về đêm nên điều trị nguyên nhân thay vì thuốc ngủ (Beers 2023).",
+  "Thuốc giảm đau khớp tự mua (diclofenac): vừa là yếu tố làm nặng vừa là bẫy 'loét thực quản/dạ dày do thuốc'. Lượt 2 bà dùng lại 3 lần nên 'không đỡ' không hoàn toàn là do PPI thất bại.",
+  "Yếu tố khởi phát 'sau sinh' gán cho người nhà: con gái bà sinh, về nhà mẹ ở cữ, bà nấu và ăn món bồi bổ nhiều mỡ, ăn muộn, nằm ngay, thức đêm bế cháu."
+ ],
+ "bai_hoc_bien": [
+  "Ợ nóng, ợ chua điển hình không dấu báo động: thử PPI 8 tuần, sửa giờ ăn, cách nằm; nhưng chẩn đoán GERD chắc chắn cần bằng chứng khách quan (VNAGE 2026, KC 2, 6).",
+  "Người từ 75 tuổi: rát sau xương ức vẫn phải ECG và dặn dấu hiệu gọi cấp cứu; không thể chỉ dựa vào kiểu đau (ESC 2023, mục 3.1.1, 12.3.4.1).",
+  "Không đỡ sau PPI: kiểm tra tuân thủ, lối sống, thuốc làm nặng (NSAID) trước khi tăng liều (VNAGE 2026, KC 17); nhưng nếu xuất hiện dấu báo động (nuốt đau, sụt cân) thì chuyển nội soi sớm (VNAGE 2026, KC 3; ACG 2022).",
+  "Từ chối xét nghiệm: tôn trọng, hỏi lý do, giải thích, ghi nhận, làm phần chấp nhận được, đề nghị lại đúng lúc (lượt 2 có dấu báo động là lúc thích hợp).",
+  "Xin thuốc ngủ ở người từ 65 tuổi: tìm và điều trị nguyên nhân gây mất ngủ; tránh benzodiazepin, nhóm Z (Beers 2023, Bảng 2)."
+ ],
+ "diem_nho": [
+  "Dấu báo động của GERD: nuốt nghẹn, nuốt đau, nôn kéo dài, sụt cân không chủ ý, chảy máu tiêu hóa, thiếu máu: nội soi sớm (VNAGE 2026, KC 3; ACG 2022, KC 6).",
+  "PPI 1 lần/ngày, 30–60 phút trước ăn sáng, 8 tuần cho triệu chứng điển hình (ACG 2022, KC 1, 8); VNAGE 2026: 4–8 tuần không viêm thực quản, 8 tuần viêm thực quản (KC 13, 15).",
+  "Bằng chứng khách quan của GERD: viêm thực quản LA B trở lên, Barrett, AET trên 6% (VNAGE 2026, KC 6; Lyon 2.0 2024). LA A chưa đủ.",
+  "Kê cao đầu giường 20 cm, không ăn trong 2–3 giờ trước ngủ (VNAGE 2026, KC 12; ACG 2022, điều trị KC 2, 5)."
+ ],
+ "nguon": [
+  "VNAGE 2026 – GERD – TL-0177 – KC 1–6, 10, 12–15, 17 và phần thảo luận (KC 3 dấu báo động và ngưng PPI 2–4 tuần trước nội soi; KC 4 biến chứng ở Việt Nam; KC 12 kê cao đầu giường 20 cm, khoảng cách bữa ăn; KC 17 tuân thủ, PPI 2 lần/ngày, kháng H2, alginat)",
+  "VNAGE 2024 – khó tiêu chức năng – TL-0178 – Bảng 4 (liều chuẩn PPI: omeprazol 20 mg)",
+  "ACG 2022 – GERD – TL-0212 – chẩn đoán KC 1, 3, 5, 6; điều trị KC 1, 2, 5, 8, 11, 14, 15; GERD kháng trị KC 1, 3; mục Endoscopy; Bảng 3",
+  "Lyon Consensus 2.0 2024 – TL-0206 – Bảng 2 (LA B, C, D, Barrett là bằng chứng khách quan của GERD)",
+  "ESC 2023 hội chứng vành cấp – TL-0069 – mục 3.1.1, 3.2, 3.3.1, 12.3.4.1",
+  "AGS Beers 2023 – TL-0022 – Bảng 2 (benzodiazepin, nhóm Z, PPI trên 8 tuần, NSAID không chọn lọc COX-2)",
+  "BYT QĐ 361/2014 – bệnh cơ xương khớp – TL-0286 – Thoái hóa khớp gối (mục 4.2.1, 4.2.2), Phụ lục NSAID (mục 3.3), Phụ lục thuốc giảm đau (mục 2, bảng liều bậc 1)",
+  "BYT QĐ 2058/2020 – rối loạn tâm thần thường gặp – TL-0443 – Bài 27 Mất ngủ không thực tổn (mục 4.1, 4.3)",
+  "ESRS 2023 – hướng dẫn châu Âu về mất ngủ – TL-0464 – mục 4.2.1, Bảng 16; phần bệnh đồng mắc",
+  "Không có trong tài liệu đã tải: mốc tái khám 3 tuần; thời hạn nội soi tính bằng ngày khi có dấu báo động; chỉ định hs-troponin trong đau ngực mạn; viêm/loét thực quản do NSAID; nồng độ gel diclofenac; liều alginat và kháng H2; mẫu ghi nhận từ chối xét nghiệm; nội dung thư chuyển tuyến; hướng dẫn GERD riêng cho người từ 75 tuổi."
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-18: viết bản 1 theo GIAO_VIEC.md. Tài liệu đã đọc: TL-0177 (KC 1–6, 10, 12–15, 17), TL-0178 (Bảng 4), TL-0212 (chẩn đoán, điều trị, kháng trị, mục Endoscopy, Bảng 3), TL-0206 (Bảng 2), TL-0069 (mục 3.1.1, 3.2, 12.3.4.1), TL-0022 (Bảng 2), TL-0286 (Thoái hóa khớp gối, Phụ lục NSAID, Phụ lục thuốc giảm đau), TL-0443 (Bài 27), TL-0464 (4.2.1).",
+  "Biến sổ cái phi lý với bệnh cảnh: 'sau sinh' ở bà 78 tuổi → gán cho người nhà (con gái út sinh, về nhà mẹ ở cữ) để bà bị đổi giờ ăn, ăn món nhiều mỡ, nằm ngay, thức đêm bế cháu. 'Ràng buộc nguồn lực = bệnh nhân từ chối xét nghiệm' nên khoa_cls = null; xét nghiệm máu, hs-troponin, nội soi khai v:u kèm lời từ chối; ECG bà đồng ý; nội soi còn do phòng khám không có máy (lượt 2 bà đồng ý đi bệnh viện tỉnh).",
+  "Mục sổ mâu thuẫn đã tra bằng rg (GERD, trào ngược, thuốc ngủ, paracetamol, NSAID, từ chối) và áp dụng: thời điểm uống PPI (TH-0295), nội soi khi GERD ≥ 40/50 tuổi không dấu báo động (TH-0364), thêm alginat (TH-0372), benzodiazepin/nhóm Z ở người từ 65 tuổi (TT-0161), paracetamol dưới 3 g/ngày (TH-0295).",
+  "Thiết kế: ca 'không đỡ' lượt 2 vừa do tuân thủ chưa trọn (dùng lại diclofenac 3 lần, nói thật khi được hỏi), vừa có dấu báo động mới (nuốt đau, sụt 2,5 kg) nên chuyển nội soi sớm; hs-troponin bà từ chối nên loại vành bằng khám + ECG + dặn gọi cấp cứu. Không dùng cụm 'GERD kháng trị' vì chưa có bằng chứng khách quan (VNAGE 2026, KC 10).",
+  "Chỗ thiếu tài liệu: xem mục cuối của nguon. Chưa tìm web bổ sung (viêm/loét thực quản do thuốc). Ca không cần ảnh da, không cần mục danh mục mới."
+ ]
+}
