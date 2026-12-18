@@ -1,0 +1,1028 @@
+{
+ "ma_ca": "TH-1269",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TH_viem_tui_mat_cap",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Viêm túi mật cấp",
+  "chan_doan_phai_loai_tru": [
+   "Viêm tụy cấp",
+   "Loét thủng"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 3,
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Thân nhân trả lời thay",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "nghe_nghiep": "Nội trợ",
+  "yeu_to_khoi_phat": "Sau đi du lịch vùng dịch",
+  "thuoc_dang_dung": "Thuốc ho long đờm",
+  "ly_do_that_su_den_kham": "Muốn được cho thuốc ngủ",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Trần Thị Lụa",
+  "tuoi": 82,
+  "gioi": "Nữ",
+  "nghe": "Nội trợ, sống cùng con gái",
+  "can_nang": 46,
+  "chieu_cao": 148,
+  "xung_ho": "Bác sĩ gọi bà là 'bà'; bà tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'. Chị Mai gọi bà là 'mẹ', xưng 'em' với bác sĩ.",
+  "tinh_cach": "Hiền, ít nói, tai trái nghe kém, hay nói 'tôi không sao, đừng làm phiền con', giấu đau để con khỏi lo. Hay ngủ gật khi mệt.",
+  "kieu_nhieu": "Thân nhân trả lời thay: chị Mai trả lời mọi câu ('mẹ ăn kém, hơi mệt, không ngủ, ho') và cắt lời mẹ. Bà Lụa chỉ nói chỗ đau khi bác sĩ hỏi thẳng bà hoặc mời chị ra ngoài. Chị chỉ nói chuyện bỏ thuốc, thuốc an thần khi được hỏi cụ thể và không bị trách.",
+  "nguoi_nha": "Con gái, chị Mai, 54 tuổi, bán hàng tại nhà, chăm mẹ một mình. Lo lắng, nói nhanh, kiệt sức vì thức đêm. Chị biết: mẹ ăn kém, ho, lú lẫn đêm, có sỏi túi mật 3 năm trước. Chị KHÔNG biết (lúc đầu): mẹ đau hạ sườn phải sau ăn, lú lẫn là dấu hiệu nhiễm khuẩn. Chị trả lời (nguoi_noi = nguoi_nha); hỏi thẳng bà thì bà trả lời (nguoi_noi = benh_nhan).",
+  "ten_nguoi_nha": "Chị Mai (con gái)",
+  "ngoai_hinh": {
+   "da": "#d6b08f",
+   "toc": "#d9d6d0",
+   "kieuToc": "ngan",
+   "ao": "#8aa6a3",
+   "aoKieu": "baba",
+   "kinh": true,
+   "nep": 3,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#e0b894",
+    "toc": "#2a211c",
+    "kieuToc": "dai",
+    "ao": "#b56576",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Xin thuốc ngủ cho mẹ; mẹ ăn kém, ho",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám không có máy siêu âm (nên cũng không CT, không nội soi); có xét nghiệm cơ bản, X-quang và điện tim. Bệnh viện huyện cách 8 km có siêu âm và khoa ngoại mổ nội soi; bệnh viện tỉnh có đủ phương tiện can thiệp."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bà Trần Thị Lụa, 82 tuổi, nội trợ, tăng huyết áp, con gái là chị Mai đưa đến và trả lời thay. Lý do: xin thuốc ngủ cho mẹ vì mẹ ăn kém, ho, mấy đêm nay không ngủ. Sinh hiệu: HA 118/68 mmHg, mạch 92 l/p, nhiệt độ 38,0 °C, nhịp thở 20 l/p, SpO₂ 96%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Cho bà Lụa về với thuốc ngủ và kháng sinh uống, hẹn lại vài ngày: bà 82 tuổi, đau > 72 giờ (độ II, Tokyo 2018 Table 7), sốt, bạch cầu 15,8, CRP 142 mà chưa ai nhìn thấy túi mật. EASL 2016 (tr. 13): 10–30% viêm túi mật cấp có biến chứng nặng (hoại thư, mủ, thủng). Thuốc ngủ làm lú lẫn nặng thêm, che dấu hiệu cần theo dõi (Beers 2023 Bảng 3).",
+    "cap_cuu": "Gọi xe cấp cứu vào khoa cấp cứu là quá tay: bà tỉnh, HA 118/68, mạch 92, SpO₂ 96%, chưa suy cơ quan nào (Tokyo 2018 Table 7). Cần siêu âm và hội chẩn ngoại trong ngày, không cần hồi sức; vào cấp cứu tốn kém, chờ lâu, chị Mai thức hai đêm sẽ hoảng thêm, trong khi bệnh viện huyện có siêu âm cách 8 km."
+   },
+   "loi_mo": "Bác sĩ ơi, cho mẹ em thuốc ngủ với. Mẹ em mấy đêm nay không ngủ, cứ lục đục rồi nói nhảm, em cũng mệt quá. Ăn thì kém, lại còn ho nữa.",
+   "sinh_hieu": {
+    "mach": 92,
+    "ha": "118/68",
+    "nhiet": "38,0",
+    "nhip_tho": 20,
+    "spo2": 96,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Con gái xin thuốc ngủ cho mẹ: mẹ ăn kém, ho, ba đêm nay không ngủ, đêm lục đục và nói nhảm.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "dau_hsp",
+     "noi_dung": "Bà đau âm ỉ dưới sườn phải, lan ra sau lưng và vai phải, đau tăng sau ăn và khi hít sâu; hai đêm nay đau làm bà không nằm yên được. Bà không kể vì sợ con lo.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chị Mai chỉ nói 'mẹ ăn kém, hơi mệt, không ngủ'. Chỉ khi bác sĩ hỏi thẳng bà Lụa (nhất là mời chị Mai ra ngoài rồi hỏi riêng) về chỗ đau, bà mới chỉ vùng dưới sườn phải và kể đau lan ra sau lưng.",
+     "k": 1,
+     "y": "Đau hạ sườn phải (dấu viêm khu trú)"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Cả nhà đi Nha Trang bốn ngày, lúc ở đó đang có dịch sốt xuất huyết; bà ăn nhiều đồ biển, thịt béo, uống ít nước. Về nhà 2 ngày thì đau: khoảng 90 giờ trước đau thượng vị rồi dồn xuống hạ sườn phải sau bữa tối nhiều mỡ; đỡ chút rồi đau lại, ăn kém từ đó.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát sau chuyến đi; thời gian đau > 72 giờ"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Sốt nhẹ về chiều, ớn lạnh; chị Mai đo tối qua 38,1 °C. Không đau cơ, không nhức hai hố mắt, không chảy máu chân răng, không chấm đỏ dưới da. Không ai khác trong nhà bị sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt; không giống sốt xuất huyết"
+    },
+    {
+     "id": "lu_lan",
+     "noi_dung": "Hai đêm nay bà lú lẫn: gọi tên ông nhà đã mất, đòi 'về nhà', ban ngày lơ mơ, hay ngủ gật. Trước chuyến đi bà tỉnh táo, tự đi lại, nấu ăn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lú lẫn mới (mê sảng giảm hoạt động)"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Ba ngày ăn vài thìa cháo, uống ít nước, nôn một lần sau ăn, nước tiểu ít và sẫm. Phân vàng, không tiêu chảy, mắt không vàng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mất nước, nôn"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Ba năm trước siêu âm ở huyện nói 'sỏi túi mật nhỏ', không đau nên bà không khám lại. Tăng huyết áp, uống amlodipin 5 mg mỗi sáng nhiều năm. Không tiểu đường, chưa mổ bụng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sỏi túi mật đã biết; bệnh nền"
+    },
+    {
+     "id": "thuoc_ho",
+     "noi_dung": "Từ khi về bà ho nhẹ, sổ mũi; chị Mai mua siro ho long đờm (chai ghi bromhexin) cho uống ngày 2–3 lần theo chai.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'bà uống thuốc gì' chị chỉ kể amlodipin. Chỉ kể siro ho khi bác sĩ hỏi thuốc tự mua, thuốc ho, hoặc ho đã uống gì.",
+     "k": 0,
+     "y": "Thuốc ho long đờm (nhiễu)"
+    },
+    {
+     "id": "that",
+     "noi_dung": "Chị Mai mất ngủ hai đêm vì mẹ lục đục, sáng còn phải đi làm; hàng xóm khuyên 'cho bà cụ viên an thần là ngủ ngay'. Chị tin lú lẫn là do mẹ mất ngủ và già, không nghĩ do bệnh.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chị mong bác sĩ giúp gì nhất, hoặc hỏi chị mấy đêm nay ngủ được không.",
+     "k": 1,
+     "y": "Động cơ thật: muốn thuốc ngủ"
+    }
+   ],
+   "kham": {
+    "bung": {
+     "a": "Bụng mềm, không chướng. Ấn đau hạ sườn phải, bà nhăn mặt và ngừng hít vào khi ấn sâu dưới bờ sườn phải (Murphy dương), phản ứng thành bụng nhẹ khu trú. Không sờ thấy khối, gan không to, không phản ứng dội, thượng vị ấn không đau, nhu động ruột nghe được.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, môi khô, da nhăn do mất nước, niêm mạc hồng nhạt, củng mạc không vàng, gầy (46 kg), không chấm xuất huyết.",
+     "k": 1
+    },
+    "sang_loc_sang": {
+     "a": "Mở mắt khi gọi, trả lời đúng tên và nơi ở; đọc ngược các tháng sai sau tháng 9, hay ngủ gật giữa chừng; theo chị Mai mới lú lẫn hai đêm nay. 4AT dương tính: gợi ý mê sảng giảm hoạt động, chưa giảm mức ý thức.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 92 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số khoảng 92 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Vài ran ngáy thưa hai đáy, mất sau khi ho; không ran nổ, không co kéo.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, thở đều 20 l/p, không dùng cơ phụ.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-NGAY-01",
+       "chu": "Vài ran ngáy thưa, mất sau ho."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-RAN-NGAY-01",
+       "chu": "Vài ran ngáy thưa, mất sau ho."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "BC 15,8 G/L · Neutrophil 88% · Hb 118 g/L · TC 236 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 15.8,
+      "neu_pct": 88.0,
+      "neu": 13.9,
+      "lym_pct": 7.0,
+      "lym": 1.1,
+      "mono_pct": 4.5,
+      "mono": 0.71,
+      "eos_pct": 0.3,
+      "eos": 0.05,
+      "baso_pct": 0.2,
+      "baso": 0.03,
+      "rbc": 4.0,
+      "hgb": 118,
+      "hct": 0.36,
+      "mcv": 90.0,
+      "mch": 29.5,
+      "mchc": 328,
+      "rdw": 13.8,
+      "plt": 236
+     },
+     "n": "Bạch cầu tăng: dấu viêm toàn thân (Tokyo 2018 Table 1, mục B), chưa > 18 G/L của độ II (Table 7). Bạch cầu tăng, tiểu cầu bình thường: không giống sốt xuất huyết giai đoạn sốt (QĐ 2760/2023 mục II)."
+    },
+    "crp": {
+     "v": "e",
+     "r": "142 mg/L",
+     "ab": 1,
+     "bang": {
+      "crp": 142
+     },
+     "n": "CRP tăng là dấu viêm toàn thân (Tokyo 2018 Table 1, mục B)."
+    },
+    "chuc_nang_gan": {
+     "v": "e",
+     "r": "Bilirubin TP 26 µmol/L (trực tiếp 14) · ALP 168 U/L · GGT 112 U/L · Albumin 31 g/L · INR 1,1",
+     "ab": 1,
+     "n": "Bilirubin, ALP, GGT tăng nhẹ: bộ men gan để ước nguy cơ sỏi ống mật chủ (WSES 2020 KC 2.4); men gan hay bilirubin đơn độc không đủ xác định (KC 2.1)."
+    },
+    "liver": {
+     "v": "u",
+     "r": "AST 58 · ALT 46 U/L",
+     "ab": 1
+    },
+    "lipase": {
+     "v": "e",
+     "r": "Lipase 38 U/L, dưới giới hạn trên bình thường",
+     "n": "Viêm tụy cấp cần lipase ≥ 3 lần giới hạn trên (Atlanta 2012, tiêu chuẩn chẩn đoán; ACG 2024)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 9,2 mmol/L · Creatinin 104 µmol/L · eGFR 46 mL/ph/1,73m²",
+     "ab": 1,
+     "bang": {
+      "ure": 9.2,
+      "creat": 104,
+      "egfr": 46
+     },
+     "n": "Mất nước, nền 82 tuổi nhẹ cân; chưa độ III (Tokyo 2018 Table 7: creatinin > 2,0 mg/dL). Tránh NSAID (Beers 2023 Bảng 2; EASL 2016 tr. 8 xét chức năng thận)."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 131 · K 3,6 · Cl 96 mmol/L",
+     "ab": 1,
+     "bang": {
+      "na": 131,
+      "k": 3.6,
+      "cl": 96
+     },
+     "n": "Hạ natri nhẹ do ăn uống kém, mất nước."
+    },
+    "xq_bung": {
+     "v": "u",
+     "r": "Không liềm hơi dưới hoành, vài quai ruột chướng hơi nhẹ; không thấy sỏi cản quang vùng hạ sườn phải.",
+     "n": "Không hơi tự do: không ủng hộ loét thủng (WSES 2020 loét thủng). X-quang không thấy sỏi mật không cản quang."
+    },
+    "ns1": {
+     "v": "u",
+     "r": "NS1 âm tính; IgM, IgG dengue âm tính",
+     "n": "NS1 làm trong 7 ngày đầu (QĐ 2760/2023 mục III); sốt mới 3 ngày nên giá trị."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Tỷ trọng 1,030 · Ceton 2+ · Bạch cầu, nitrit, hồng cầu âm",
+     "ab": 1
+    },
+    "cay": {
+     "v": "a",
+     "r": "Đã lấy cấy máu, kết quả sau 48–72 giờ",
+     "n": "Ca nhẹ thường không cần cấy (WHO AWaRe 2022 tr. 397); không hoãn chuyển tuyến để chờ cấy."
+    },
+    "abdus": {
+     "v": "e",
+     "r": "(Phòng khám không có siêu âm.)",
+     "n": "Siêu âm là hình ảnh ưu tiên (WSES 2020 KC 1.3; Tokyo 2018 Table 1). Không có thì chỉ nghi ngờ (A + B) và chuyển nơi có siêu âm."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nghi viêm túi mật cấp (dấu viêm khu trú + dấu viêm toàn thân, chưa có hình ảnh) do sỏi, độ II vì đau > 72 giờ, ở bà 82 tuổi; kèm mất nước, hạ natri nhẹ, tổn thương thận cấp nhẹ và mê sảng giảm hoạt động do nhiễm khuẩn",
+     "ok": 1,
+     "n": "Dấu A: Murphy dương, đau hạ sườn phải; dấu B: sốt 38,0 °C, CRP 142, bạch cầu 15,8 (Tokyo 2018 Table 1: A + B là nghi ngờ, xác định cần hình ảnh). Độ II vì đau > 72 giờ, chưa suy cơ quan (Table 7). Lú lẫn mới, ăn kém, rối loạn ngủ là biểu hiện không điển hình ở người cao tuổi (NICE CG103 1.3.1, 1.3.2)."
+    },
+    {
+     "t": "Viêm tụy cấp",
+     "n": "Đau không dữ dội theo vành đai xuyên lưng, lipase 38 U/L không tăng ≥ 3 lần (Atlanta 2012; ACG 2024). Sỏi mật vẫn là nguyên nhân hay gặp nên cần siêu âm xem ống mật chủ (WSES 2020 KC 2.4)."
+    },
+    {
+     "t": "Loét thủng",
+     "n": "Bụng mềm, không phản ứng dội, X-quang bụng không liềm hơi, không dùng NSAID (WSES 2020 loét thủng)."
+    },
+    {
+     "t": "Sốt xuất huyết Dengue",
+     "n": "Đi vùng có dịch nhưng không đau cơ, không nhức hố mắt, không xuất huyết, bạch cầu tăng, tiểu cầu 236, NS1 âm tính; đau khu trú hạ sườn phải kèm Murphy dương (QĐ 2760/2023 mục II, III)."
+    },
+    {
+     "t": "Viêm đường mật cấp, sỏi ống mật chủ",
+     "n": "Không vàng da, bilirubin 26 µmol/L, không rét run; chưa loại hẳn khi chưa có siêu âm (QĐ 708/2015 tr. 181: đau, sốt, vàng da; tiêu chuẩn Tokyo 2018 viêm đường mật không có trong tài liệu đã tải)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển tuyến trong ngày đến bệnh viện huyện có siêu âm và ngoại khoa mổ nội soi: gọi báo trước, giấy chuyển ghi sinh hiệu, xét nghiệm, thuốc đang dùng; chị Mai lái xe đưa đi",
+     "v": "c",
+     "n": "Cần hình ảnh để xác định (Tokyo 2018 Table 1; WSES 2020 KC 1.3) và đánh giá phẫu thuật: cắt túi mật nội soi cả ở người trên 80 tuổi (WSES 2020 KC 3.3; EASL 2016 tr. 14). Thời điểm cắt: trong 7 ngày từ nhập viện, 10 ngày từ khởi phát (WSES 2020 KC 4.1) hoặc ưu tiên 72 giờ từ nhập viện (EASL 2016 tr. 13): hai nguồn đều đúng (sổ TH-1258)."
+    },
+    {
+     "t": "Tách bà Lụa ra hỏi riêng; giải thích với chị Mai rằng lú lẫn mới là dấu hiệu bệnh nhiễm trùng chứ không phải chỉ do mất ngủ, vì vậy cần đi khám ngay",
+     "v": "c",
+     "n": "Thay đổi nhận thức, giấc ngủ, ăn uống là dấu hiệu mê sảng cần đánh giá, nhất là thể giảm hoạt động hay bị bỏ sót (NICE CG103 1.3.1, 1.3.2)."
+    },
+    {
+     "t": "Không kê thuốc ngủ (benzodiazepin, nhóm Z) cho bà",
+     "v": "c",
+     "n": "Beers 2023 Bảng 2: tránh benzodiazepin và nhóm Z ở người cao tuổi; Bảng 3: tránh ở người đang hoặc có nguy cơ mê sảng."
+    },
+    {
+     "t": "Giảm đau, hạ sốt: paracetamol dưới 3 g/ngày, hoặc NSAID liều thấp ngắn ngày nếu thận cho phép",
+     "v": "c",
+     "n": "QĐ 361/2014 Phụ lục NSAID mục 3.3: người cao tuổi, gầy yếu → paracetamol < 3 g/ngày, tránh NSAID; EASL 2016 tr. 8: NSAID cho đau mật nhưng xét chức năng thận. Ở bà eGFR 46, mất nước nên chọn paracetamol (sổ TH-1221)."
+    },
+    {
+     "t": "Liều đầu kháng sinh tĩnh mạch (ceftriaxone 2 g + metronidazole 500 mg, hoặc amoxicillin–clavulanic 1 g + 200 mg) trước khi đi, hoặc không dùng thường quy ở viêm túi mật nhẹ để bệnh viện quyết định",
+     "v": "c",
+     "n": "WHO AWaRe 2022 mục 29 tr. 398; EASL 2016 tr. 8 (sổ TH-1253). Bà sốt, đau > 72 giờ, 82 tuổi: hai cách đều chấp nhận. Chỉnh liều theo thận: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn trong lúc đi: sốt rét run, vàng mắt, đau lan khắp bụng, lơ mơ nhiều hơn thì báo ngay",
+     "v": "c",
+     "n": "Dấu hiệu nặng của viêm túi mật, nhiễm khuẩn đường mật (WHO AWaRe 2022 tr. 397; Tokyo 2018 Table 7)."
+    },
+    {
+     "t": "Kê thuốc ngủ (diazepam hoặc zolpidem) cho bà ngủ đêm rồi hẹn lại",
+     "v": "w",
+     "n": "Beers 2023 Bảng 2, 3: gây hoặc làm nặng mê sảng, té ngã; che dấu hiệu theo dõi (sổ TT-0161)."
+    },
+    {
+     "t": "Kê amoxicillin–clavulanic uống, cho về nhà theo dõi, hẹn tái khám sau 2–3 ngày",
+     "v": "w",
+     "n": "Chưa có hình ảnh, đau > 72 giờ, 82 tuổi: cần đánh giá ngoại khoa sớm (WSES 2020 KC 4.1); 10–30% có biến chứng nặng (EASL 2016 tr. 13)."
+    },
+    {
+     "t": "Kê thuốc ngủ và cho về, bảo chị Mai chờ vài ngày xem bà có đỡ không, không chuyển tuyến",
+     "v": "h",
+     "n": "Làm lú lẫn nặng thêm, chậm kiểm soát ổ nhiễm khuẩn ở người 82 tuổi (Beers 2023 Bảng 3; EASL 2016 tr. 13)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nghi viêm túi mật cấp do sỏi (Tokyo 2018: một dấu viêm khu trú + một dấu viêm toàn thân), chưa có hình ảnh vì phòng khám không có siêu âm",
+     "Độ II (đau > 72 giờ), chưa có suy cơ quan",
+     "Mê sảng giảm hoạt động do nhiễm khuẩn; mất nước, hạ natri nhẹ, tổn thương thận cấp nhẹ",
+     "Đã loại trừ: viêm tụy cấp (lipase), loét thủng (X-quang), sốt xuất huyết (NS1, bạch cầu, tiểu cầu); chưa loại hẳn sỏi ống mật chủ",
+     "Bệnh nền: tăng huyết áp (amlodipin 5 mg); sỏi túi mật biết từ 3 năm trước"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi: lý do, rồi tách riêng bà Lụa hỏi đau; thời gian đau, bữa mỡ, sốt, nôn, nước tiểu; tiền sử sỏi; thuốc tự mua; động cơ thật của chị Mai. Người rất cao tuổi hay biểu hiện bằng lú lẫn, ăn kém, rối loạn ngủ (NICE CG103 1.3.1, 1.3.2).",
+     "Khám và CLS: Murphy dương, đau hạ sườn phải (dấu A), sốt, bạch cầu 15,8, CRP 142 (dấu B): nghi ngờ viêm túi mật cấp; xác định cần hình ảnh, siêu âm là ưu tiên (Tokyo 2018 Table 1; WSES 2020 KC 1.3). Lipase bình thường, X-quang không hơi tự do, NS1 âm. Bộ men gan để ước nguy cơ sỏi ống mật chủ (WSES 2020 KC 2.4).",
+     "Độ nặng: đau > 72 giờ là tiêu chuẩn độ II; chưa tụt huyết áp, giảm ý thức, creatinin > 2,0 mg/dL, INR > 1,5, tiểu cầu < 100 nên chưa độ III (Tokyo 2018 Table 7). Sốt xuất huyết: đi vùng dịch là nhiễu; không đau cơ, nhức mắt, xuất huyết, bạch cầu tăng chứ không giảm (QĐ 2760/2023 mục II, III)."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển tuyến trong ngày vì cần siêu âm và ngoại khoa; không cấp cứu vì chưa suy cơ quan. Thời điểm cắt túi mật: WSES 2020 KC 4.1 hoặc EASL 2016 tr. 13; Tokyo 2018 Table 7 chú thích a: độ II nên mổ nội soi trong 96 giờ từ khởi phát. Nếu không hợp mổ thì điều trị nội (WSES 2020 KC 6.1).",
+     "Kháng sinh: ceftriaxone 2 g + metronidazole 500 mg hoặc amoxicillin–clavulanic (WHO AWaRe 2022 tr. 398), hoặc không dùng thường quy ở ca nhẹ (EASL 2016 tr. 8): EASL bàn có nên dùng không, WHO liệt kê thuốc khi đã quyết định. Giảm đau: paracetamol (QĐ 361/2014) hoặc NSAID liều thấp ngắn ngày (EASL 2016); ở bà chọn paracetamol.",
+     "Thuốc ngủ: không kê (Beers 2023 Bảng 2, 3). Siro ho: ngưng hoặc dùng tiếp vài ngày đều được (sổ HH-0650). Giải thích đúng nỗi lo thật: chị Mai kiệt sức, cần ngủ được; bà cần đi viện hôm nay."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên mỗi lần, cách 6–8 giờ khi đau hoặc sốt",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau, sốt, sau ăn",
+      "so_ngay": "Đến khi bệnh viện tiếp nhận; tổng dưới 3 g/ngày",
+      "ghi_chu": "QĐ 361/2014 Phụ lục NSAID mục 3.3 (dưới 3 g/ngày ở người cao tuổi, gầy yếu). Dùng đường uống nếu bà nuốt được."
+     },
+     {
+      "thuoc": "Ceftriaxone kèm metronidazole (liều đầu, hoặc amoxicillin–clavulanic)",
+      "ham_luong": "Ceftriaxone 2 g; metronidazole 500 mg (hoặc amoxicillin–clavulanic 1 g + 200 mg)",
+      "lieu": "Một liều đầu, ceftriaxone 2 g; metronidazole 500 mg",
+      "duong": "Tiêm tĩnh mạch",
+      "thoi_diem": "Trước khi chuyển nếu có điều kiện",
+      "so_ngay": "Bệnh viện quyết định tiếp",
+      "ghi_chu": "WHO AWaRe 2022 mục 29 tr. 398 (liều cho thận bình thường; chỉnh theo eGFR 46: không có trong tài liệu đã tải). Hoặc không dùng thường quy ở ca nhẹ (EASL 2016 tr. 8)."
+     },
+     {
+      "thuoc": "Amlodipin (đang dùng)",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên/ngày như cũ",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Theo bệnh viện; hỏi lại nếu huyết áp thấp, ăn uống kém",
+      "ghi_chu": "HA 118/68 thấp hơn thường ngày, đang mất nước; bệnh viện xét tạm ngưng (không có trong tài liệu đã tải)."
+     }
+    ],
+    "dan_do": [
+     "Đi ngay hôm nay đến bệnh viện huyện có siêu âm và khoa ngoại; mang giấy chuyển, vỉ thuốc, chai siro.",
+     "Không cho bà uống thuốc ngủ hay an thần nào, kể cả thuốc hàng xóm cho (Beers 2023 Bảng 3).",
+     "Sốt rét run, vàng mắt, đau lan khắp bụng, lơ mơ nhiều, tiểu rất ít thì gọi 115; nói với bác sĩ viện chuyện lú lẫn hai đêm, sỏi 3 năm, thuốc đang uống."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 9 ngày",
+   "tiep_don": "Bà Lụa, 82 tuổi, chị Mai đưa lại sau 9 ngày. Bà đã nhập bệnh viện huyện sáu ngày, mang giấy ra viện. Từ khi ra viện bà vẫn đau âm ỉ hạ sườn phải; hai ngày nay sốt lại, ăn rất ít, lơ mơ. Sinh hiệu: HA 108/62 mmHg, mạch 115 l/p, nhiệt độ 38,6 °C, nhịp thở 22 l/p, SpO₂ 95%.",
+   "ket_luan": "nhap_vien",
+   "neu_sai": {
+    "ve_hen": "Cho bà Lụa về với kháng sinh uống khác, hẹn lại 2 ngày: sốt 38,6 °C, mạch 115, bạch cầu 18,9 G/L, khối căng đau hạ sườn phải sau sáu ngày kháng sinh tĩnh mạch là điều trị nội thất bại, cần dẫn lưu hoặc cắt bỏ ổ viêm (WSES 2020 KC 6.2, 6.4). Thuốc uống không vào được ổ mủ; bà có thể sang độ III (Tokyo 2018 Table 7) hoặc thủng, viêm phúc mạc (EASL 2016 tr. 13).",
+    "theo_doi": "Giữ bà ở phòng khám truyền dịch, kháng sinh rồi theo dõi 24 giờ là không đủ: không có siêu âm, ngoại khoa, dẫn lưu túi mật, không theo dõi được creatinin, ý thức, tiểu cầu từng giờ. Bà đã thất bại sau sáu ngày điều trị tĩnh mạch; thêm một ngày kháng sinh không thay ổ nhiễm khuẩn (WSES 2020 KC 6.2)."
+   },
+   "loi_mo": "Bác sĩ ơi, mẹ em ra viện mà vẫn đau, hai bữa nay sốt lại, lờ đờ cả ngày. Em cho uống thuốc đủ mà sao mẹ không khỏi.",
+   "sinh_hieu": {
+    "mach": 115,
+    "ha": "108/62",
+    "nhiet": "38,6",
+    "nhip_tho": 22,
+    "spo2": 95,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "khong_do",
+     "noi_dung": "Ra viện ba ngày thì đau hạ sườn phải tăng lại, sốt chiều tối 38,5–39 °C kèm rét run, ăn vài thìa cháo, nôn hai lần, tiểu ít sẫm.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đỡ sau điều trị"
+    },
+    {
+     "id": "giay_ra_vien",
+     "noi_dung": "Giấy ra viện: siêu âm sỏi túi mật nhiều viên nhỏ, thành dày 5 mm, dịch quanh túi mật, ống mật chủ 6 mm không sỏi; viêm túi mật cấp độ II. Truyền ceftriaxone và metronidazole sáu ngày, hết sốt thì ra viện. Bác sĩ ngoại nói tuổi cao, gầy yếu, nguy cơ gây mê cao, gia đình chưa muốn mổ nên điều trị nội, hẹn khám ngoại sau 4–6 tuần. Đơn ra viện: amoxicillin–clavulanic 875 + 125 mg ngày 3 lần, 5 ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Điều trị nội khoa đã làm"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Bà nuốt viên to khó, nhè ra hai lần, nôn hai lần; ngày thứ ba thấy bà ngủ yên chị cho bỏ liều chiều, ngày thứ tư thấy hết sốt thì ngưng. Bà uống được khoảng 9 trên 15 viên.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'thuốc uống đủ không' chị Mai nói 'đủ ạ'. Chỉ kể thật khi bác sĩ hỏi đếm số viên còn trong vỉ, hỏi bà có nuốt được không, hoặc hỏi nhẹ nhàng ngày nào bỏ liều.",
+     "k": 1,
+     "y": "Không tuân thủ một phần"
+    },
+    {
+     "id": "an_than",
+     "noi_dung": "Hai đêm nay bà vật vã, chị cho uống nửa viên 'thuốc an thần' vợ ông hàng xóm cho (viên trắng nhỏ, vỉ ghi diazepam 5 mg). Bà ngủ li bì sáng hôm sau.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chị có cho bà uống thuốc ngủ hoặc an thần nào không, hoặc hỏi vì sao bà li bì buổi sáng.",
+     "k": 1,
+     "y": "Thuốc an thần tự cho (che lú lẫn)"
+    },
+    {
+     "id": "lu_lan",
+     "noi_dung": "Ban ngày bà lơ mơ, nói chậm, ban đêm vật vã và nói lung tung. Không té ngã.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rối loạn ý thức"
+    },
+    {
+     "id": "khac",
+     "noi_dung": "Không ho nữa, đã bỏ siro. Không buốt rát khi tiểu, không tiêu chảy, mắt không vàng. Vẫn uống amlodipin 5 mg.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nhiễu và triệu chứng âm tính"
+    }
+   ],
+   "kham": {
+    "bung": {
+     "a": "Hạ sườn phải ấn đau rõ, phản ứng thành bụng, sờ thấy khối căng đau khoảng 6 × 5 cm dưới bờ sườn phải di động theo nhịp thở; Murphy dương. Không phản ứng dội lan tỏa, không bụng gỗ, nhu động ruột còn.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Sốt, môi khô, lưỡi bẩn, niêm mạc nhợt, củng mạc không vàng rõ. Mạch nhanh, chi ấm, mao mạch hồi phục dưới 2 giây.",
+     "k": 1
+    },
+    "sang_loc_sang": {
+     "a": "Lơ mơ, mở mắt khi gọi, không định hướng được ngày; đọc ngược các tháng sai ngay từ đầu. 4AT dương tính, nặng hơn lượt trước (khó tách tác dụng diazepam và nhiễm khuẩn).",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim nhanh đều 115 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, nhanh, tần số khoảng 115 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, thở đều 22 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "BC 18,9 G/L · Neutrophil 91% · Hb 109 g/L · TC 198 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 18.9,
+      "neu_pct": 91.0,
+      "neu": 17.2,
+      "lym_pct": 5.0,
+      "lym": 0.95,
+      "mono_pct": 3.5,
+      "mono": 0.66,
+      "eos_pct": 0.3,
+      "eos": 0.06,
+      "baso_pct": 0.2,
+      "baso": 0.04,
+      "rbc": 3.6,
+      "hgb": 109,
+      "hct": 0.33,
+      "mcv": 91.0,
+      "mch": 30.3,
+      "mchc": 330,
+      "rdw": 14.5,
+      "plt": 198
+     },
+     "n": "Bạch cầu > 18 G/L (> 18.000/mm³) là tiêu chuẩn độ II (Tokyo 2018 Table 7); tiểu cầu > 100 G/L nên chưa suy huyết học."
+    },
+    "crp": {
+     "v": "e",
+     "r": "238 mg/L",
+     "ab": 1,
+     "bang": {
+      "crp": 238
+     },
+     "n": "CRP tăng cao hơn lượt 1: viêm đang nặng lên dù đã dùng kháng sinh."
+    },
+    "pct": {
+     "v": "u",
+     "r": "Procalcitonin 6,8 ng/mL",
+     "ab": 1,
+     "n": "WHO AWaRe 2022 mục 29 tr. 397: dùng bạch cầu, CRP và/hoặc procalcitonin để đánh giá độ nặng."
+    },
+    "chuc_nang_gan": {
+     "v": "e",
+     "r": "Bilirubin TP 31 µmol/L (trực tiếp 19) · ALP 210 U/L · GGT 160 U/L · Albumin 27 g/L · INR 1,2",
+     "ab": 1,
+     "n": "Tăng nhẹ nhưng ống mật chủ 6 mm không sỏi (giấy ra viện): chưa đủ viêm đường mật; INR 1,2 dưới 1,5 (Tokyo 2018 Table 7)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 12,4 mmol/L · Creatinin 118 µmol/L · eGFR 40 mL/ph/1,73m²",
+     "ab": 1,
+     "bang": {
+      "ure": 12.4,
+      "creat": 118,
+      "egfr": 40
+     },
+     "n": "Chức năng thận giảm do mất nước và nhiễm khuẩn; creatinin dưới 2,0 mg/dL (176 µmol/L) nên chưa độ III (Tokyo 2018 Table 7). Cần theo dõi sát."
+    },
+    "cay": {
+     "v": "u",
+     "r": "Đã lấy cấy máu, kết quả sau 48–72 giờ",
+     "n": "Ca biến chứng và đã dùng kháng sinh trước thì nguy cơ vi khuẩn kháng thuốc (WSES 2020 KC 7.3, tr. 20); lấy trước liều kháng sinh mới nhưng không hoãn nhập viện để chờ kết quả (sổ mâu thuẫn TH-1258)."
+    },
+    "ma_tuy_nt": {
+     "v": "a",
+     "r": "Benzodiazepine dương tính; opioid, amphetamin, THC âm tính",
+     "ab": 1,
+     "n": "Xác nhận thuốc an thần có góp phần làm lơ mơ nhưng không giải thích được sốt, khối túi mật và bạch cầu 18,9."
+    },
+    "abdus": {
+     "v": "e",
+     "r": "(Phòng khám không có siêu âm.)",
+     "n": "Cần siêu âm hoặc CT để thấy túi mật căng, mủ, thành dày, ổ áp xe quanh túi mật; làm tại bệnh viện (WSES 2020 KC 1.3, 1.4; WHO AWaRe 2022 tr. 398: triệu chứng kéo dài dù dùng kháng sinh thì cần hình ảnh bụng)."
+    },
+    "ct_bung": {
+     "n": "Có chỉ định ở bệnh viện khi nghi biến chứng (WHO AWaRe 2022 tr. 397); phòng khám không có."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm túi mật cấp do sỏi thất bại điều trị nội khoa, nghi túi mật mủ hoặc viêm quanh túi mật (khối túi mật căng đau, bạch cầu 18,9, sốt lại), độ II và đang gần độ III; ở người 82 tuổi, mất nước, thận giảm, lơ mơ",
+     "ok": 1,
+     "n": "Bạch cầu > 18.000/mm³ và khối đau hạ sườn phải: hai tiêu chuẩn độ II (Tokyo 2018 Table 7). Sau sáu ngày kháng sinh tĩnh mạch vẫn sốt lại: điều trị nội khoa thất bại, cần xét dẫn lưu túi mật hoặc mổ (WSES 2020 KC 6.2, 6.4)."
+    },
+    {
+     "t": "Không tuân thủ thuốc uống",
+     "n": "Có thật (9/15 viên) nhưng không giải thích khối túi mật căng và bạch cầu 18,9; chỉ là yếu tố góp phần. Diazepam góp phần lơ mơ, không giải thích sốt và khối đau (Beers 2023 Bảng 3)."
+    },
+    {
+     "t": "Viêm đường mật cấp, sỏi ống mật chủ",
+     "n": "Ống mật chủ 6 mm không sỏi (giấy ra viện), không vàng da, bilirubin chỉ 31 µmol/L; chưa loại hẳn (WSES 2020 KC 2.4)."
+    },
+    {
+     "t": "Viêm tụy cấp",
+     "n": "Lipase 42 U/L, không đau vành đai (Atlanta 2012). Nước tiểu, ho, phổi không gợi ý nhiễm khuẩn tiết niệu hay phổi."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nhập viện lại ngay trong ngày bệnh viện huyện đã điều trị (nơi có hồ sơ, siêu âm, ngoại khoa): gọi báo trước, xe nhà có chị Mai và một người nữa đi cùng; giấy nhập viện ghi rõ thuốc đã dùng và thời gian, đã uống thiếu liều amoxicillin–clavulanic, đã dùng diazepam",
+     "v": "c",
+     "n": "Thất bại điều trị nội khoa: xét dẫn lưu túi mật hoặc mổ (WSES 2020 KC 6.2, 6.4, 3.3); kháng sinh nhiều ngày làm tăng nguy cơ ESBL (WSES 2020 mục 7, tr. 20) nên bệnh viện cần biết. Nếu viện không dẫn lưu được thì chuyển tiếp: không có thời hạn trong tài liệu đã tải."
+    },
+    {
+     "t": "Lấy cấy máu rồi cho liều kháng sinh tĩnh mạch đầu (ceftriaxone 2 g + metronidazole 500 mg; bệnh viện chỉnh theo nguy cơ ESBL), không hoãn nhập viện để chờ cấy",
+     "v": "c",
+     "n": "WHO AWaRe 2022 mục 29 tr. 398; WSES 2020 KC 7.2, 7.3. Chỉnh liều theo eGFR 40: không có trong tài liệu đã tải. Sổ mâu thuẫn TH-1258."
+    },
+    {
+     "t": "Đặt đường truyền, bù dịch tinh thể, giảm đau bằng paracetamol; nhịn ăn trước khi đi",
+     "v": "c",
+     "n": "Hồi sức ban đầu (EASL 2016 tr. 8); lượng dịch: không có trong tài liệu đã tải. Paracetamol < 3 g/ngày (QĐ 361/2014 Phụ lục NSAID mục 3.3); tránh NSAID vì eGFR 40."
+    },
+    {
+     "t": "Ngưng thuốc an thần; giải thích không trách chị Mai về chuyện bỏ liều, nói rõ viên lớn bà khó nuốt, xin bệnh viện đổi dạng thuốc",
+     "v": "c",
+     "n": "Diazepam: Beers 2023 Bảng 2, Bảng 3. Hỏi nhẹ nhàng thì chị mới nói thật về tuân thủ."
+    },
+    {
+     "t": "Kê kháng sinh uống khác (ciprofloxacin + metronidazole) hẹn tái khám sau 48 giờ",
+     "v": "w",
+     "n": "Thuốc uống không tới ổ viêm đã thất bại sau sáu ngày tĩnh mạch; cần kiểm soát nguồn (WSES 2020 KC 6.2, 6.4); ciprofloxacin chỉ là lựa chọn thứ hai ca nhẹ (WHO AWaRe 2022 tr. 398)."
+    },
+    {
+     "t": "Dặn chị Mai ép bà uống đủ thuốc cũ, cho về nhà theo dõi thêm",
+     "v": "w",
+     "n": "Chỉ quy cho không tuân thủ sẽ bỏ sót biến chứng của túi mật (khối căng đau, bạch cầu 18,9)."
+    },
+    {
+     "t": "Cho thuốc an thần mạnh hơn để bà ngủ, hẹn khám lại",
+     "v": "h",
+     "n": "Beers 2023 Bảng 3: làm nặng mê sảng; che dấu hiệu ý thức của nhiễm khuẩn nặng."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm túi mật cấp do sỏi thất bại điều trị nội, nghi túi mật mủ hoặc viêm quanh túi mật, độ II",
+     "Mất nước, giảm eGFR 40, hạ natri nhẹ; mê sảng do nhiễm khuẩn cộng thêm tác dụng diazepam",
+     "Không tuân thủ thuốc uống một phần (9/15 viên): yếu tố góp phần",
+     "Đã loại trừ: viêm tụy cấp, viêm đường mật rõ, nhiễm khuẩn tiết niệu và phổi"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi: giấy ra viện, đơn thuốc; hỏi nhẹ nhàng đếm số viên còn lại và thuốc an thần tự cho; tách riêng bà Lụa nếu có thể.",
+     "Khám và CLS: khối căng đau hạ sườn phải, bạch cầu 18,9 là hai tiêu chuẩn độ II (Tokyo 2018 Table 7); CRP 238, procalcitonin 6,8, creatinin 118: viêm nặng lên, chưa suy cơ quan; ống mật chủ không giãn trên giấy ra viện.",
+     "Thất bại điều trị: sai chẩn đoán? không (siêu âm đã xác định); sai thuốc? không (phù hợp WHO 2022); không tuân thủ? có một phần; biến chứng? có thể mủ túi mật; đề kháng? chờ cấy máu. Tuổi ≥ 70 và túi mật căng lúc nhập viện liên quan thất bại điều trị nội; bạch cầu tăng kéo dài, mạch nhanh dự báo cần cắt túi mật (EASL 2016 tr. 8). Điều trị nội ở người không hợp mổ được WSES 2020 KC 6.1 cho phép; thất bại thì dẫn lưu (KC 6.2, 6.4)."
+    ],
+    "phan_tich_xu_tri": [
+     "Nhập viện lại ngay vì ổ viêm phải được kiểm soát (WSES 2020 KC 6.2, 6.4, 3.3); phòng khám không có siêu âm, ngoại khoa nên không giữ lại.",
+     "Kháng sinh ceftriaxone 2 g + metronidazole 500 mg (WHO AWaRe 2022 tr. 398); đã dùng kháng sinh trước nên bệnh viện xét ESBL (WSES 2020 tr. 20); cấy máu không hoãn chuyển. Bù dịch, paracetamol, không NSAID vì eGFR 40. Ngưng an thần (Beers 2023 Bảng 3). Không trách chị Mai; đề nghị đổi dạng thuốc cho bà dễ nuốt (suy luận, không có trong tài liệu đã tải)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Ceftriaxone",
+      "ham_luong": "2 g",
+      "lieu": "2 g một lần",
+      "duong": "Tiêm tĩnh mạch",
+      "thoi_diem": "Sau khi lấy cấy máu, trước khi chuyển",
+      "so_ngay": "Một liều; bệnh viện quyết tiếp",
+      "ghi_chu": "WHO AWaRe 2022 mục 29 tr. 398 (ca nặng: ceftriaxone 2 g mỗi 24 giờ kèm metronidazole 500 mg mỗi 8 giờ). Chỉnh liều theo thận: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Metronidazole",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg một lần",
+      "duong": "Truyền tĩnh mạch",
+      "thoi_diem": "Cùng lúc ceftriaxone",
+      "so_ngay": "Một liều; bệnh viện quyết tiếp",
+      "ghi_chu": "WHO AWaRe 2022 mục 29 tr. 398 (ceftriaxone 2 g mỗi 24 giờ kèm metronidazole 500 mg mỗi 8 giờ, ca nặng); chỉnh theo eGFR 40: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên mỗi lần, cách 6–8 giờ khi đau hoặc sốt",
+      "duong": "Uống (nếu bà nuốt được)",
+      "thoi_diem": "Khi đau, sốt",
+      "so_ngay": "Đến khi nhập viện; tổng dưới 3 g/ngày",
+      "ghi_chu": "QĐ 361/2014 Phụ lục NSAID mục 3.3. Không NSAID vì eGFR 40."
+     },
+     {
+      "thuoc": "Diazepam (tự cho)",
+      "ham_luong": "5 mg",
+      "lieu": "Ngưng hẳn",
+      "duong": "Uống",
+      "thoi_diem": "—",
+      "so_ngay": "Không dùng lại",
+      "ghi_chu": "Theo nguồn AGS Beers 2023 Bảng 2, Bảng 3 (tránh benzodiazepin ở người cao tuổi và khi mê sảng)."
+     }
+    ],
+    "dan_do": [
+     "Nhập viện lại ngay hôm nay, mang giấy ra viện cũ, vỉ thuốc còn dư và vỉ diazepam; nói thẳng với bác sĩ viện chuyện uống 9/15 viên, đã dùng diazepam; không ai trách chị Mai (Beers 2023 Bảng 3).",
+     "Bà lơ mơ thì không cho ăn uống nhiều, sợ sặc; gọi 115 nếu bà lịm dần, thở nhanh, tay chân lạnh, không tiểu.",
+     "Chị Mai nhờ người nhà thay phiên; viên thuốc to khó nuốt thì xin đổi dạng."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 3 · sau 12 tuần",
+   "tiep_don": "Bà Lụa, 82 tuổi, chị Mai đưa đến sau 12 tuần. Sau lần nhập viện thứ hai bà được dẫn lưu túi mật, hết sốt, rồi mổ nội soi cắt túi mật cách đây 3 tuần. Hôm nay chị xin thuốc ngủ vì bà ngủ ngày, đêm thức. Sinh hiệu: HA 132/76 mmHg, mạch 76 l/p, nhiệt độ 36,8 °C, nhịp thở 16 l/p, SpO₂ 97%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện bà Lụa 'để xử lý mất ngủ' là không cần: bà không sốt, bụng mềm, vết mổ khô, CRP và bilirubin bình thường, 4AT âm tính. Nằm viện lạ, đổi giờ, đèn, tiếng ồn ban đêm dễ làm bà lú lẫn lại ở tuổi 82 (NICE CG103 1.1.1, 1.2.1), tốn chi phí, mà nguyên nhân thật là ngủ ngày, trà chiều, ít vận động vẫn còn.",
+    "theo_doi": "Kê thuốc ngủ ngắn ngày rồi tái khám sau 2 tuần cho chị Mai yên tâm, không chỉnh nếp ngủ: bà vừa té nhẹ sau nửa viên diazepam, mà benzodiazepin và nhóm Z làm tăng té ngã, gãy xương ở người có tiền sử ngã (Beers 2023 Bảng 2, 3). Gãy cổ xương đùi ở tuổi 82 là biến cố lớn hơn nhiều so với một đêm mất ngủ."
+   },
+   "loi_mo": "Chào bác sĩ. Mẹ em hết đau rồi, ăn được, nhưng ban ngày ngủ gà ban đêm lại thức. Bác sĩ cho mẹ thuốc ngủ như lần trước đi, em kiệt sức rồi.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "132/76",
+    "nhiet": "36,8",
+    "nhip_tho": 16,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Chị Mai xin thuốc ngủ cho mẹ: ban ngày ngủ gà, đêm thức; bà đã hết đau, ăn uống tốt sau mổ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "hau_phau",
+     "noi_dung": "Lần nhập viện thứ hai, bệnh viện chuyển bà lên bệnh viện tỉnh dẫn lưu túi mật qua da; hết sốt sau 3 ngày, truyền kháng sinh, ra viện sau 9 ngày. Sau đó bà được mổ nội soi cắt túi mật cách đây 3 tuần, ra viện ngày thứ 2; giấy ra viện: viêm túi mật có sỏi, không biến chứng, ống dẫn lưu đã rút.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến sau lượt 2; đã mổ"
+    },
+    {
+     "id": "vet_mo",
+     "noi_dung": "Không sốt, không đau bụng, không vàng mắt, phân vàng, nước tiểu bình thường; vết mổ khô. Ăn ngon, tăng 2 kg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu hiệu biến chứng sau mổ"
+    },
+    {
+     "id": "sinh_hoat",
+     "noi_dung": "Ban ngày bà ngủ gà 3–4 giờ, ít ra khỏi nhà. Chiều tối uống trà đặc, xem tivi đến khuya, đêm tỉnh dậy đi tiểu 2–3 lần. Không đau, không ho, không khó thở khi nằm.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chị Mai chỉ nói 'ban ngày ngủ gà đêm thức'. Chỉ kể trà đặc, ngủ ngày, tivi khi bác sĩ hỏi một ngày của bà từ sáng tới tối, hoặc bà uống gì buổi chiều.",
+     "k": 1,
+     "y": "Nguyên nhân mất ngủ: nếp sinh hoạt"
+    },
+    {
+     "id": "thuoc_ngu",
+     "noi_dung": "Chị còn 8 viên diazepam 5 mg của đợt trước, mấy đêm nay cho bà uống nửa viên. Đêm qua bà đi vệ sinh lúc nửa đêm, loạng choạng, bầm đầu gối, không đau hông, không chấn thương đầu.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'bà uống thuốc gì' chị nói amlodipin. Chỉ nhắc diazepam và chuyện té khi bác sĩ hỏi thuốc ngủ, thuốc an thần, hoặc bà có bị ngã không.",
+     "k": 1,
+     "y": "Dùng diazepam và té ngã"
+    },
+    {
+     "id": "tinh_tao",
+     "noi_dung": "Ban ngày bà tỉnh, nói chuyện bình thường, nhớ người và việc như trước chuyến đi Nha Trang.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không còn mê sảng"
+    },
+    {
+     "id": "that",
+     "noi_dung": "Chị Mai chăm mẹ một mình ba tháng, nghỉ làm nhiều, đêm nào cũng thức nghe mẹ dậy; chị cần ngủ được và thật ra tự cũng muốn thuốc ngủ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chị ngủ thế nào, ai thay phiên, hoặc 'chị mệt lắm không'.",
+     "k": 1,
+     "y": "Động cơ thật: người chăm kiệt sức"
+    }
+   ],
+   "kham": {
+    "bung": {
+     "a": "Bụng mềm, bốn sẹo mổ nội soi lành, không sưng đỏ, không đau, không khối, Murphy âm tính (không còn túi mật), gan không to.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, niêm mạc hồng, củng mạc không vàng, cân nặng 48 kg. Đầu gối phải có vết bầm nhỏ, không sưng, đi lại được.",
+     "k": 1
+    },
+    "sang_loc_sang": {
+     "a": "Tỉnh táo, định hướng đúng, đọc ngược các tháng đúng. 4AT âm tính.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số khoảng 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, thở đều 16 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "u",
+     "r": "BC 7,4 G/L · Neutrophil 62% · Hb 112 g/L · TC 245 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 7.4,
+      "neu_pct": 62.0,
+      "neu": 4.59,
+      "lym_pct": 28.0,
+      "lym": 2.07,
+      "mono_pct": 7.0,
+      "mono": 0.52,
+      "eos_pct": 2.5,
+      "eos": 0.19,
+      "baso_pct": 0.5,
+      "baso": 0.04,
+      "rbc": 3.9,
+      "hgb": 112,
+      "hct": 0.35,
+      "mcv": 90.0,
+      "mch": 28.7,
+      "mchc": 320,
+      "rdw": 14.0,
+      "plt": 245
+     },
+     "n": "Bạch cầu bình thường: không còn dấu viêm toàn thân. Hb 112 g/L thiếu máu nhẹ sau bệnh và mổ; nguyên nhân và theo dõi: không có trong tài liệu đã tải."
+    },
+    "crp": {
+     "v": "u",
+     "r": "4 mg/L",
+     "bang": {
+      "crp": 4
+     }
+    },
+    "chuc_nang_gan": {
+     "v": "u",
+     "r": "Bilirubin TP 11 µmol/L · ALP 98 U/L · GGT 36 U/L · Albumin 36 g/L · INR 1,0",
+     "n": "Bình thường: không ủng hộ rò mật, sót sỏi ống mật chủ."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 5,6 mmol/L · Creatinin 80 µmol/L · eGFR 64 mL/ph/1,73m²",
+     "bang": {
+      "ure": 5.6,
+      "creat": 80,
+      "egfr": 64
+     }
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đã khỏi viêm túi mật cấp do sỏi (sau dẫn lưu túi mật và cắt túi mật nội soi, 3 tuần); ngủ ngày, thức đêm do nếp sinh hoạt ở người 82 tuổi; có dùng diazepam và té nhẹ",
+     "ok": 1,
+     "n": "Không sốt, bụng mềm, vết mổ lành, bạch cầu, CRP, bilirubin bình thường (Tokyo 2018 Table 1: dấu viêm khu trú và toàn thân đều hết). Ngủ gà ban ngày, trà đặc buổi chiều, tiểu đêm, ít vận động là nguyên nhân có thể sửa; vệ sinh giấc ngủ là điều trị trước (QĐ 2058/2020 Bài 27 mục 4.3)."
+    },
+    {
+     "t": "Biến chứng sau mổ (rò mật, sót sỏi ống mật chủ, nhiễm trùng vết mổ)",
+     "n": "Không sốt, không vàng da, bilirubin 11, ALP 98, vết mổ khô; theo dõi dấu hiệu mới (EASL 2016 tr. 14 mục Bile duct injuries)."
+    },
+    {
+     "t": "Mất ngủ mạn tính không thực tổn",
+     "n": "Mới vài tuần, có nguyên nhân sinh hoạt, thuốc: chưa đủ tiêu chuẩn kéo dài ít nhất một tháng, ít nhất ba lần mỗi tuần (QĐ 2058/2020 Bài 27 mục 3.2)."
+    },
+    {
+     "t": "Tác dụng phụ của diazepam (ngủ gà, loạng choạng, té)",
+     "n": "Có: nửa viên mấy đêm, té nhẹ đêm qua; Beers 2023 Bảng 2, Bảng 3 (tiền sử té ngã) tránh benzodiazepin và nhóm Z."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xác nhận đã khỏi: không sốt, bụng mềm, vết mổ lành, xét nghiệm bình thường; không cần nhập viện hay chuyển tuyến; tái khám ngoại khoa theo hẹn của bệnh viện tỉnh",
+     "v": "c",
+     "n": "Dấu viêm khu trú và toàn thân đều hết (Tokyo 2018 Table 1). Lịch tái khám sau mổ: không có trong tài liệu đã tải. Cắt túi mật ở người trên 80 tuổi được ủng hộ (WSES 2020 KC 3.3; EASL 2016 tr. 14)."
+    },
+    {
+     "t": "Ngưng diazepam, lấy số viên còn lại về nhà thuốc hoặc bỏ đi; không dùng thêm thuốc an thần của người khác",
+     "v": "c",
+     "n": "Beers 2023 Bảng 2, 3 (tiền sử té ngã, mê sảng). Cách hủy thuốc: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Chưa kê thuốc ngủ, sửa nếp ngủ (vệ sinh giấc ngủ), hoặc thuốc ngắn hạn tối đa 4 tuần sau quyết định chung nếu vẫn không ngủ được",
+     "v": "c",
+     "n": "Vệ sinh giấc ngủ: chỉ đi ngủ khi buồn ngủ, thức dậy giờ cố định, không cà phê buổi tối, tập thể dục hằng ngày, không rượu, thư giãn (QĐ 2058/2020 Bài 27 mục 4.3); thuốc ngủ tối đa 4 tuần (European Insomnia Guideline 2023 Bảng 16, mục 4.2.1); Beers 2023 Bảng 2 tránh (sổ TT-0161). Trà chứa caffeine: suy luận từ mục cà phê."
+    },
+    {
+     "t": "Tách riêng hỏi chị Mai về giấc ngủ, ai thay phiên; khuyên chia ca với người nhà, và chị tự khám nếu mất ngủ kéo dài",
+     "v": "c",
+     "n": "Động cơ thật là người chăm kiệt sức; cách chia ca chăm sóc: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn dấu hiệu sau mổ: sốt, vàng mắt, đau bụng tăng, nôn, vết mổ chảy dịch thì khám lại ngay; dặn phòng té ngã ban đêm (đèn đêm, dép chống trượt)",
+     "v": "c",
+     "n": "Biến chứng đường mật sau mổ (EASL 2016 tr. 14). Biện pháp phòng té cụ thể: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Thử thuốc ngủ ngắn ngày (zolpidem hoặc benzodiazepin) mỗi tối vài ngày rồi tái khám",
+     "v": "a",
+     "n": "Chỉ khi đã sửa nếp ngủ vẫn không đỡ, tối đa 4 tuần (European Insomnia Guideline 2023 Bảng 16); Beers 2023 tránh, nhất là người vừa té."
+    },
+    {
+     "t": "Kê diazepam hoặc zolpidem hằng đêm kéo dài cho bà ngủ được",
+     "v": "w",
+     "n": "Beers 2023 Bảng 2, Bảng 3: tăng té ngã, gãy xương, lú lẫn; bà vừa té nhẹ."
+    },
+    {
+     "t": "Bảo chị Mai cho bà uống thêm thuốc ho, thuốc bổ, thuốc an thần nhẹ của hàng xóm cho dễ ngủ",
+     "v": "h",
+     "n": "Thuốc an thần tự mua gây té ngã, lú lẫn ở người cao tuổi (Beers 2023 Bảng 2, 3)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đã khỏi viêm túi mật cấp do sỏi sau dẫn lưu túi mật và cắt túi mật nội soi",
+     "Ngủ ngày, thức đêm do nếp sinh hoạt (trà chiều, ít vận động, tiểu đêm); chưa phải mất ngủ mạn",
+     "Dùng diazepam, té nhẹ một lần, chưa gãy xương",
+     "Bệnh nền: tăng huyết áp (amlodipin 5 mg); người chăm kiệt sức"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi: sau mổ ra sao, dấu hiệu biến chứng, một ngày của bà từ sáng tới tối, thuốc ngủ còn lại, té ngã, chị Mai ngủ thế nào. 4AT âm tính: không còn mê sảng (NICE CG103 1.3.1).",
+     "CLS: bạch cầu, CRP, bilirubin, ALP bình thường: không còn viêm, không gợi ý rò mật hay sót sỏi (WSES 2020 KC 2.4). Ngủ gà do nếp sinh hoạt, chưa đủ tiêu chuẩn mất ngủ mạn (QĐ 2058/2020 Bài 27 mục 3.2)."
+    ],
+    "phan_tich_xu_tri": [
+     "Về nhà, tái khám ngoại khoa theo hẹn; không nhập viện, không siêu âm thêm. Không thuốc ngủ: Beers 2023 Bảng 2, 3 tránh benzodiazepin, nhóm Z (té ngã, mê sảng); QĐ 2058/2020 liệt kê benzodiazepin nhưng ưu tiên vệ sinh giấc ngủ; European Insomnia Guideline 2023 giới hạn 4 tuần (sổ TT-0161): chưa kê, sửa nếp ngủ, nếu buộc phải dùng thì ngắn hạn, quyết định chung.",
+     "Điều trị nguyên nhân thật: giảm ngủ ngày, trà chiều, tập nhẹ, tiểu đêm. Thiếu máu nhẹ: không có hướng dẫn trong tài liệu đã tải."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amlodipin (đang dùng)",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên mỗi sáng như cũ",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "Huyết áp 132/76 mmHg; không đổi ở lượt này."
+     },
+     {
+      "thuoc": "Diazepam (còn lại ở nhà)",
+      "ham_luong": "5 mg",
+      "lieu": "Ngưng hẳn",
+      "duong": "Uống",
+      "thoi_diem": "—",
+      "so_ngay": "Không dùng lại",
+      "ghi_chu": "Beers 2023 Bảng 2, Bảng 3. Không kê thuốc ngủ mới ở lượt này (sổ mâu thuẫn TT-0161)."
+     }
+    ],
+    "dan_do": [
+     "Dậy cùng giờ mỗi sáng, ra ngoài sáng sớm hoặc đi bộ nhẹ mỗi ngày, hạn chế ngủ trưa quá một giờ, không uống trà đặc buổi chiều tối (QĐ 2058/2020 Bài 27 mục 4.3).",
+     "Chỉ đi ngủ khi buồn ngủ; tắt tivi sớm; dùng đèn đêm đường đi vệ sinh để khỏi té.",
+     "Không uống diazepam và thuốc an thần của người khác; mang số viên còn lại đi bỏ.",
+     "Sốt, vàng mắt, đau bụng tăng, nôn, vết mổ chảy dịch thì đến khám ngay; đi tái khám ngoại khoa theo hẹn.",
+     "Chị Mai nhờ người nhà thay phiên; nếu chị mất ngủ kéo dài thì đi khám cho chính chị."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bà Lụa nhập lại viện, được dẫn lưu túi mật, hết sốt, rồi mổ nội soi cắt túi mật; ba tháng sau khỏe, ăn tốt, tăng cân. Chị Mai được dặn chia ca chăm sóc và không còn xin thuốc ngủ. Các quyết định đúng; tuổi cao và việc bỏ thuốc làm đợt điều trị nội đầu tiên không đủ.",
+ "nhieu": [
+  "Chuyến đi Nha Trang vùng dịch sốt xuất huyết: không đau cơ, nhức hố mắt, xuất huyết; bạch cầu tăng, NS1 âm. Không liên quan (QĐ 2760/2023 mục II, III).",
+  "Siro ho long đờm (bromhexin): không giải thích đau và sốt; ngưng hoặc dùng tiếp đều được. Ho nhẹ, ran ngáy thưa: viêm phế quản, không phải bệnh chính.",
+  "Thân nhân trả lời thay: chị Mai nói 'mẹ ăn kém, không ngủ'; hỏi thẳng bà Lụa mới có chuyện đau hạ sườn phải. Lý do thật: chị muốn thuốc ngủ; lú lẫn ban đêm là mê sảng do nhiễm khuẩn."
+ ],
+ "bai_hoc_bien": [
+  "Tách bệnh nhân ra hỏi riêng: người rất cao tuổi hay giấu đau để con khỏi lo; con trả lời thay chỉ kể điều con thấy.",
+  "Lú lẫn mới, ăn kém, rối loạn ngủ ở người 82 tuổi là dấu hiệu bệnh nặng, đừng cho thuốc ngủ (NICE CG103 1.3.1, 1.3.2; Beers 2023 Bảng 3).",
+  "Không có siêu âm: A + B theo Tokyo 2018 Table 1 chỉ là nghi ngờ, đủ để chuyển tuyến. Điều trị nội thất bại: tìm biến chứng, không tuân thủ, thuốc tự cho; kiểm soát nguồn bằng dẫn lưu hoặc mổ (WSES 2020 KC 6.2, 6.4)."
+ ],
+ "diem_nho": [
+  "Tokyo 2018 Table 1: nghi ngờ = một dấu viêm khu trú (Murphy, đau hạ sườn phải) + một dấu viêm toàn thân (sốt, CRP, bạch cầu); xác định cần thêm hình ảnh.",
+  "Tokyo 2018 Table 7: độ II khi bạch cầu > 18.000/mm³, khối căng đau hạ sườn phải, đau > 72 giờ hoặc viêm khu trú nặng; độ III khi suy cơ quan.",
+  "Cắt túi mật nội soi sớm: trong 7 ngày từ nhập viện và 10 ngày từ khởi phát (WSES 2020 KC 4.1) hoặc ưu tiên 72 giờ (EASL 2016 tr. 13); tuổi trên 80 không phải chống chỉ định (WSES 2020 KC 3.3)."
+ ],
+ "nguon": [
+  "Tokyo Guidelines 2018 – TL-0229 – Table 1, Table 7 (chú thích a).",
+  "WSES 2020, viêm túi mật cấp do sỏi – TL-0223 – KC 1.2–1.4, 2.1, 2.4, 3.1, 3.3, 4.1, 6.1, 6.2, 6.4, 7.2, 7.3.",
+  "EASL 2016, sỏi mật – TL-0234 – tr. 8, 13, 14.",
+  "WHO AWaRe 2022 – TL-0018 – mục 29, tr. 396–398.",
+  "AGS Beers 2023 – TL-0022 – Bảng 2, Bảng 3.",
+  "NICE CG103 (mê sảng, cập nhật 2023) – TL-0108 – 1.1.1, 1.2.1, 1.3.1, 1.3.2.",
+  "QĐ 2760/QĐ-BYT 2023 (sốt xuất huyết) – TL-0029 – mục II, III.",
+  "Atlanta 2012 – TL-0104; ACG 2024 – TL-0060; WSES 2020 loét thủng – TL-0088.",
+  "QĐ 361/QĐ-BYT 2014 – TL-0286 – Phụ lục NSAID mục 3.3; QĐ 2058/QĐ-BYT 2020 – TL-0443 – Bài 27 mục 3.2, 4.3; European Insomnia Guideline 2023 – TL-0464 – Bảng 16; QĐ 708/QĐ-BYT 2015 – TL-0015 – tr. 181."
+ ],
+ "ghi_chu_bien_tap": [
+  "Ngày viết 18/12/2026. Tài liệu đã đọc: TL-0229 (Table 1, 7), TL-0223 (KC 1–4, 6, 7), TL-0234 (tr. 8, 13, 14), TL-0018 (mục 29), TL-0022 (Bảng 2, 3), TL-0108 (1.3), TL-0029 (mục II, III), TL-0104, TL-0088, TL-0286 (Phụ lục NSAID 3.3), TL-0443 (Bài 27), TL-0464, TL-0015. Bố cục tham khảo TH-1258, TH-0295.",
+  "Thiết kế: lượt 1 (đau > 72 giờ, độ II, không siêu âm: chỉ A + B) → chuyen_tuyen; lượt 2 như thể đã chuyển đúng: nằm huyện 6 ngày điều trị nội (WSES 2020 KC 6.1), ra viện, bỏ thuốc một phần, dùng diazepam → thất bại → nhap_vien dẫn lưu hoặc mổ; lượt 3 như thể đã dẫn lưu rồi cắt túi mật nội soi → ve_hen. Du lịch vùng dịch là nhiễu (NS1 âm).",
+  "Lựa chọn của ca, không phải dữ kiện tài liệu: lý do bệnh viện chọn điều trị nội; dẫn lưu qua da ở bệnh viện tỉnh; mổ 3 tuần trước lượt 3; mốc 9 ngày, 12 tuần; chỉ số xét nghiệm, cấy máu là minh họa.",
+  "Thiếu tài liệu: chỉnh liều kháng sinh theo eGFR; lượng dịch; lịch tái khám sau mổ; theo dõi thiếu máu; cách hủy thuốc; phòng té; Tokyo 2018 phần xử trí; WSES 2020 Table 4; cách tính 4AT. Chi tiết: TH-1269_bao_cao.md."
+ ]
+}
