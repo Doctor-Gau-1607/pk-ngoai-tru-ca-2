@@ -1,0 +1,830 @@
+{
+ "ma_ca": "TH-0027",
+ "phien_ban_kho": "0.3",
+ "benh": "TH_kho_tieu_chuc_nang",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Khó tiêu chức năng",
+  "chan_doan_phai_loai_tru": [
+   "Loét dạ dày-tá tràng",
+   "Ung thư dạ dày"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Xuất hiện triệu chứng mới",
+  "nhieu_benh_nhan": "Bệnh nhân hợp tác tốt",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "nghe_nghiep": "Buôn bán nhỏ",
+  "yeu_to_khoi_phat": "Tự ngưng thuốc đang dùng",
+  "thuoc_dang_dung": "Statin đang dùng",
+  "ly_do_that_su_den_kham": "Xin giấy chứng nhận sức khỏe",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến"
+ },
+ "benh_nhan": {
+  "ten": "Vũ Đình Lạc",
+  "tuoi": 66,
+  "gioi": "Nam",
+  "nghe": "Bán xôi, bánh giò ở sạp đầu chợ phường",
+  "can_nang": 58,
+  "chieu_cao": 163,
+  "xung_ho": "Bác sĩ gọi ông là 'bác'. Ông xưng 'tôi', gọi 'bác sĩ'.",
+  "tinh_cach": "Hiền, lễ phép, trả lời thẳng câu được hỏi. Chịu khó, tiếc tiền, tiếc buổi chợ. Hay đổ mọi chuyện cho tuổi già. Được giải thích rõ thì làm theo.",
+  "kieu_nhieu": "Hợp tác tốt. Ông chỉ không tự kể những gì ông cho là không liên quan (thuốc dạ dày đã bỏ) hoặc sợ ảnh hưởng tờ giấy sức khỏe; hỏi đúng thì kể đủ.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c99a72",
+   "toc": "#7d776f",
+   "kieuToc": "ngan",
+   "ao": "#6f8592",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 2,
+   "bieuCam": "binh"
+  }
+ },
+ "ly_do_kham": "Đầy hơi, ăn mau ngán, tức dưới mũi ức sau ăn; xin thuốc uống cho ăn ngon",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám ca tối, kỹ thuật viên đã về: không làm được xét nghiệm máu, phân, test H. pylori, X-quang, siêu âm; mẫu gửi đi chỉ có kết quả hôm sau. Còn dùng được: ống nghe, huyết áp kế, SpO₂, máy điện tim, máy đo đường huyết mao mạch, que thử nước tiểu do điều dưỡng Linh làm. Nội soi dạ dày làm ở bệnh viện huyện vào ngày làm việc."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · buổi tối",
+   "tiep_don": "Ông Vũ Đình Lạc, 66 tuổi, bán xôi và bánh giò ở sạp đầu chợ phường. Dọn hàng xong, ông đến lúc 19 giờ 30 vì đầy hơi, ăn mau ngán, tức dưới mũi ức sau ăn, người oải. Điều dưỡng Linh báo: ngoài giờ, kỹ thuật viên xét nghiệm và chẩn đoán hình ảnh đã về. Sinh hiệu: HA 134/82 mmHg, mạch 76 l/p, nhiệt 36,6 °C, nhịp thở 16 l/p, SpO₂ 98%. Cân 58 kg, cao 163 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "cap_cuu": "Đưa ông Lạc đi cấp cứu ngay tối nay là quá tay: sinh hiệu ổn, không nôn máu, không phân đen, không đau dữ dội, khó chịu đã kéo dài nhiều tháng. Nội soi sớm trong 24 giờ là khuyến cáo cho xuất huyết tiêu hóa trên cấp (ESGE 2026). Ông tốn tiền xe, mất buổi chợ sáng, và nhiều khả năng vẫn được cho về rồi hẹn lại.",
+    "nhap_vien": "Ông ăn uống được, cân không đổi, sinh hiệu bình thường: không có lý do nằm viện, việc cần làm là nội soi ngoại trú kèm test urease (VNAGE 2024, khuyến cáo 1; VNAGE 2023, Statement 3, 4). Nằm viện làm ông bỏ sạp, tốn chi phí, dễ bị xét nghiệm và truyền dịch thừa. Người buôn bán nhỏ như ông rất có thể từ chối rồi bỏ luôn việc đi khám.",
+    "chuyen_tuyen": "Chuyển hẳn ông lên tuyến trên rồi thôi theo dõi là không cần: chưa có biến chứng, phòng khám vẫn quản được triệu chứng, thuốc hạ mỡ máu và việc khám sức khỏe. Thứ ông cần ở tuyến trên là một lần nội soi có giấy giới thiệu (VNAGE 2024, khuyến cáo 1). Đi xa, chờ lâu, mất nhiều ngày bán hàng, ông dễ hoãn hoặc bỏ nội soi."
+   },
+   "loi_mo": "Chào bác sĩ. Dạo này tôi ăn cơm mau ngán quá, được lưng bát là đầy, tức tức ngay dưới mũi ức, người cũng oải. Chắc tại già rồi, bác sĩ cho tôi ít thuốc cho ăn ngon là được.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "134/82",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Ăn mau ngán, mau no, tức dưới mũi ức sau ăn, ợ hơi vài cái, người oải. Muốn xin thuốc cho ăn ngon.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "dac_diem",
+     "noi_dung": "Bữa nào ăn cũng chỉ được lưng bát đến một bát là đầy ứ, tức nặng ngay dưới mũi ức, có lúc như đẩy lên ngực dưới, kéo dài 1–2 giờ sau ăn. Hỏi đau bụng thì ông nói 'không đau, chỉ tức'. Không rát, không ợ chua, đại tiện không làm đỡ, đêm ngủ không bị thức giấc. Tuần nào cũng 4–5 ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "No sớm, đầy sau ăn, không đau (kiểu sau ăn, không điển hình)"
+    },
+    {
+     "id": "thoi_gian",
+     "noi_dung": "Bắt đầu khoảng một năm nay, từ sau Tết Dương lịch đầu năm. Trước đó ăn khỏe. Đợt này nặng lại khoảng hơn một tháng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát mới ở tuổi 65, kéo dài trên 6 tháng"
+    },
+    {
+     "id": "tu_ngung",
+     "noi_dung": "Tám tháng trước khám ở phòng mạch tư, được kê omeprazol 20 mg uống sáng. Đỡ chừng một nửa nên ông tự mua uống tiếp đều. Sáu tuần trước ông tự ngưng vì nghe người trong chợ nói uống thuốc dạ dày lâu loãng xương, hại thận, lại tốn tiền. Ngưng chừng hai tuần thì đầy tức quay lại, nặng hơn. Từ đó không uống thuốc dạ dày, không kháng sinh.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'đang uống thuốc gì' thì ông chỉ kể thuốc mỡ máu. Kể về omeprazol khi bác sĩ hỏi đã từng chữa dạ dày chưa, từng uống thuốc gì cho bụng, hoặc gần đây có tự ngưng thuốc nào không.",
+     "k": 1,
+     "y": "Tự ngưng omeprazol 6 tuần, triệu chứng tái phát"
+    },
+    {
+     "id": "statin",
+     "noi_dung": "Uống atorvastatin 10 mg mỗi tối đã hai năm, bác sĩ kê vì mỡ máu cao. Uống đều, không đau cơ. Thuốc mỡ máu uống trước cả một năm rồi bụng mới khó chịu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng: atorvastatin, uống trước triệu chứng một năm"
+    },
+    {
+     "id": "bao_dong_am",
+     "noi_dung": "Không sụt cân (cân ở chợ vẫn 58 kg từ hai năm nay), không nôn, không nuốt nghẹn hay đau khi nuốt, không nôn ra máu, không đi ngoài phân đen, không thấy xanh xao, không sờ thấy u cục.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu báo động lâm sàng"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Trong nhà không ai bị ung thư dạ dày, thực quản hay đại tràng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử gia đình"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không uống thuốc giảm đau xương khớp, không aspirin, không corticoid, không viên sắt, không thuốc nam hay thực phẩm chức năng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dùng thuốc gây khó tiêu khác"
+    },
+    {
+     "id": "chua_soi",
+     "noi_dung": "Chưa bao giờ nội soi dạ dày, chưa thử vi khuẩn HP. Ông bác sĩ phòng mạch có dặn đi soi nhưng ông ngại, lại sợ mất buổi chợ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa nội soi, chưa test H. pylori"
+    },
+    {
+     "id": "tim_mach",
+     "noi_dung": "Sáng nào cũng đẩy xe hàng gần 2 cây số, không đau ngực, không khó thở, không vã mồ hôi. Cái tức chỉ đến sau ăn, ngồi nghỉ hay đi lại vẫn thế. Không tăng huyết áp, không đái tháo đường, chưa từng bị tim.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không liên quan gắng sức"
+    },
+    {
+     "id": "loi_song",
+     "noi_dung": "Dậy 3 giờ rưỡi đồ xôi, bữa sáng thường bỏ, trưa ăn vội. Tối ăn muộn, hay ăn nốt bánh giò, thịt mỡ ế. Ngày hai ấm trà đặc. Bỏ thuốc lá hơn mười năm, rượu chỉ khi có giỗ.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "lo_lang",
+     "noi_dung": "Ông nghĩ bụng kém là do tuổi già, không lo gì lắm. Nghe đến nội soi thì ngại, nhưng bác sĩ giải thích rõ thì ông chịu làm.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Ban tổ chức chợ Tết của phường yêu cầu giấy khám sức khỏe mới cho đăng ký gian bán đồ ăn, hạn nộp còn sáu tuần. Ông định khám bụng cho êm rồi xin luôn tờ giấy. Ông nói bụng khó chịu nhẹ thôi, vì sợ ghi bệnh thì không được bán.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi hôm nay bác còn cần gì nữa, sao bây giờ mới đi khám, hoặc có cần giấy tờ gì không.",
+     "k": 1,
+     "y": "Lý do thật: xin giấy chứng nhận sức khỏe"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt. Da niêm mạc hồng, không vàng da, không phù. 58 kg, 163 cm, BMI 21,8. Không gầy sút.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không hạch thượng đòn, không hạch cổ. Tuyến giáp không to.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng. Ấn tức nhẹ ngay dưới mũi ức, không phản ứng thành bụng, không sờ thấy khối, gan lách không to, nghiệm pháp Murphy âm tính.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, T1 T2 rõ, không âm thổi, không tiếng ngựa phi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 16 l/p. Rì rào phế nang êm dịu hai bên, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 16 l/p. Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "truc_trang": {
+     "a": "Phân vàng thành khuôn, không đen, không máu.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 76 l/p. Không ST chênh, không sóng Q bệnh lý, không biến đổi ST–T.",
+     "n": "Nam 66 tuổi rối loạn lipid máu, tức dưới mũi ức lan ngực dưới: đau thượng vị có thể là triệu chứng tương đương đau ngực (ESC 2023, mục 3.1.1). Ở đây không liên quan gắng sức, ECG là bước rẻ, làm được tại chỗ."
+    },
+    "noi_soi": {
+     "v": "e",
+     "r": "(Phòng khám không làm được nội soi tối nay; làm ở bệnh viện huyện vào ngày làm việc.)",
+     "n": "Phải nội soi trước khi gọi là 'chức năng': khó tiêu từ 40 tuổi (VNAGE 2024, khuyến cáo 1), nam ≥ 40 (VNAGE 2023, Statement 3), ≥ 60 (ACG-CAG 2017, Statement 1), trên 50 (Maastricht VI, WG2 Statement 2). Không làm được tối nay thì viết giấy giới thiệu, hẹn trong tuần."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "(Chưa có tối nay.)",
+     "n": "Thiếu máu là dấu báo động (VNAGE 2024, khuyến cáo 2). Công thức máu nằm trong xét nghiệm nên làm khi khó tiêu (khuyến cáo 4): hẹn làm cùng buổi nội soi."
+    },
+    "liver": {
+     "v": "u",
+     "r": "(Chưa có tối nay.)",
+     "n": "VNAGE 2024, khuyến cáo 4 (sinh hóa gan); đang uống atorvastatin."
+    },
+    "creat": {
+     "v": "u",
+     "r": "(Chưa có tối nay.)",
+     "n": "VNAGE 2024, khuyến cáo 4."
+    },
+    "glu": {
+     "v": "u",
+     "r": "(Chưa có tối nay.)",
+     "n": "VNAGE 2024, khuyến cáo 4 (glucose đói). Phải lấy máu lúc nhịn đói, hẹn buổi sáng."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "(Chưa có tối nay.)",
+     "n": "VNAGE 2024, khuyến cáo 4 (điện giải)."
+    },
+    "tsh": {
+     "v": "u",
+     "r": "(Chưa có tối nay.)",
+     "n": "VNAGE 2024, khuyến cáo 4 (chức năng tuyến giáp)."
+    },
+    "soi_phan": {
+     "v": "u",
+     "r": "(Chưa có tối nay.)",
+     "n": "VNAGE 2024, khuyến cáo 4: soi phân tìm ký sinh trùng."
+    },
+    "abdus": {
+     "v": "u",
+     "r": "(Chưa có tối nay.)",
+     "n": "VNAGE 2024, khuyến cáo 4; loại sỏi mật. Rome V 2026 (mục Clinical Evaluation) không khuyên chụp hình thường quy: hẹn làm hay chưa đều được."
+    },
+    "hp_ubt": {
+     "v": "a",
+     "r": "(Chưa làm tối nay.)",
+     "n": "Đã có chỉ định nội soi thì test H. pylori bằng sinh thiết, ưu tiên urease nhanh (VNAGE 2023, Statement 3, 4), không cần test thở riêng."
+    },
+    "hp_phan": {
+     "v": "a",
+     "r": "(Chưa làm tối nay.)",
+     "n": "Như test thở: nội soi có urease thay được."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "6,2 mmol/L (mao mạch, sau ăn nhẹ 2 giờ)",
+     "n": "Làm được tại chỗ, không đổi quyết định."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Không có đường, đạm, máu, bạch cầu, nitrit.",
+     "n": "Không đổi quyết định; tổng phân tích nước tiểu cho giấy sức khỏe làm sau."
+    },
+    "lipid": {
+     "v": "a",
+     "r": "(Chưa có tối nay.)",
+     "n": "Theo dõi statin, không liên quan triệu chứng tối nay."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "(Chưa có tối nay.)",
+     "n": "Cần cho giấy khám sức khỏe (TT 25/2026, Mẫu số 03, mục III.1), không cần cho triệu chứng bụng."
+    },
+    "trop": {
+     "n": "Không cần: tức sau ăn kéo dài cả năm, không liên quan gắng sức, ECG bình thường."
+    },
+    "ct_bung": {
+     "n": "Không có dấu báo động gợi ý cần CT; CT không thay được nội soi."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Khó tiêu chưa thăm dò (mau no, đầy sau ăn) tái phát sau tự ngưng omeprazol ở nam 66 tuổi; nghĩ nhiều khó tiêu chức năng nhưng phải nội soi loại trừ loét và ung thư dạ dày; rối loạn lipid máu đang dùng atorvastatin",
+     "ok": 1,
+     "n": "Khó chịu sau ăn khoảng một năm, khám bụng gần bình thường, nhưng 66 tuổi và tái phát sau ngưng PPI nên chưa được chốt 'chức năng'."
+    },
+    {
+     "t": "Khó tiêu chức năng đã đủ chẩn đoán, không cần thăm dò",
+     "n": "Chẩn đoán chức năng đòi hỏi không có bệnh thực thể giải thích được (Rome V, mục B1); ở tuổi này phải nội soi trước (VNAGE 2024, khuyến cáo 1)."
+    },
+    {
+     "t": "Loét dạ dày – tá tràng",
+     "n": "Không đau, không xuất huyết, không dùng NSAID hay aspirin làm ít nghĩ hơn nhưng không loại trừ được; PPI uống 6 tháng có thể đã làm mờ triệu chứng. Nội soi mới trả lời."
+    },
+    {
+     "t": "Ung thư dạ dày",
+     "n": "Không sụt cân, không nuốt nghẹn, không hạch, không khối. Nhưng giai đoạn sớm triệu chứng nghèo nàn: ậm ạch, đầy hơi, mệt mỏi, chán ăn (QĐ 3127/QĐ-BYT 2020, mục 3.1), đúng kiểu ông than. Chỉ loại trừ bằng nội soi."
+    },
+    {
+     "t": "Khó tiêu do tác dụng phụ atorvastatin",
+     "n": "Uống atorvastatin một năm trước khi có triệu chứng; statin không có trong danh sách thuốc gây khó tiêu (VNAGE 2024, Bảng 3)."
+    },
+    {
+     "t": "Đau thắt ngực ổn định / hội chứng vành cấp",
+     "n": "Tức sau ăn, không liên quan gắng sức, đẩy xe 2 km không sao, ECG bình thường."
+    },
+    {
+     "t": "Sỏi túi mật",
+     "n": "Không đau thành cơn hạ sườn phải, Murphy âm; siêu âm hẹn làm ban ngày."
+    },
+    {
+     "t": "Bệnh trào ngược dạ dày – thực quản",
+     "n": "Không ợ nóng, không ợ chua."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích: chưa gọi là 'chức năng' khi chưa soi; viết giấy giới thiệu nội soi dạ dày – tá tràng kèm test urease nhanh ở bệnh viện huyện ngay trong tuần",
+     "v": "c",
+     "n": "VNAGE 2024, khuyến cáo 1 (từ 40 tuổi); VNAGE 2023, Statement 3, 4; Bảng 2 xếp khó tiêu mới ở nam ≥ 40 và tái phát sau khi ngưng PPI 2–4 tuần là dấu báo động. Mốc 'trong tuần' là lựa chọn của ca, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn không mua lại omeprazol hay thuốc ức chế acid PPI, không tự uống kháng sinh, bismuth trước buổi soi",
+     "v": "c",
+     "n": "PPI trong 2 tuần, kháng sinh và bismuth trong 4 tuần làm test H. pylori âm tính giả (VNAGE 2023, Statement 6). Ông đã ngưng PPI 6 tuần nên buổi soi này đọc được."
+    },
+    {
+     "t": "Kê itopride 50 mg × 3 lần/ngày để đỡ đầy tức, mau no trong lúc chờ soi và đến lần tái khám",
+     "v": "c",
+     "n": "Thuốc vận động là lựa chọn đầu ở thể sau ăn (VNAGE 2024, khuyến cáo 9, 10; liều ở Bảng 5), không thuộc nhóm làm sai test H. pylori ở Statement 6. Đồng thuận châu Á 2026 (Statement 26) lưu ý thử nghiệm pha 3 không thấy itopride hơn giả dược: hẹn đánh giá lại, không hứa khỏi."
+    },
+    {
+     "t": "Ăn đủ ba bữa, chia nhỏ, bớt đồ mỡ, ăn tối sớm hơn, bớt trà đặc",
+     "v": "c",
+     "n": "Đổi ăn uống, lối sống có thể đỡ triệu chứng (VNAGE 2024, khuyến cáo 13; Rome V 2026, mục Treatment; Đồng thuận châu Á 2026, Statement 21). Riêng ăn tối sớm, bớt trà đặc là lời khuyên theo thói quen của ông, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tiếp tục atorvastatin mỗi tối, giải thích thuốc mỡ máu không phải thủ phạm",
+     "v": "c",
+     "n": "Người ≤ 75 tuổi dự phòng tiên phát được khuyên dùng statin theo mức nguy cơ (ESC/EAS 2019, mục 9.3, khuyến cáo I A); statin không nằm trong Bảng 3 thuốc gây khó tiêu (VNAGE 2024)."
+    },
+    {
+     "t": "Không ký giấy sức khỏe tối nay; giải thích cần khám đủ chuyên khoa, xét nghiệm và X-quang, hẹn một buổi sáng (ghép cùng ngày nội soi); hỏi ban tổ chức cần đúng mẫu nào",
+     "v": "c",
+     "n": "TT 25/2026, Phụ lục XXIV, Mẫu số 03 (khám phân loại đi học, đi làm): công thức máu, đường, urê, creatinin, AST, ALT, nước tiểu, X-quang phổi. Khám không đủ chuyên khoa thì không được phân loại sức khỏe (TT 32/2023, Điều 32 khoản 3)."
+    },
+    {
+     "t": "Dặn đến ngay nếu nôn ra máu, phân đen, nuốt nghẹn, nôn nhiều, sụt cân, mệt xanh; hẹn mang kết quả soi đến, tái khám trong khoảng 4–5 tuần",
+     "v": "c",
+     "n": "Dấu báo động theo VNAGE 2024, khuyến cáo 2. Đánh giá đáp ứng đủ ở tuần 8 (khuyến cáo 11); mốc 4–5 tuần là lựa chọn của ca."
+    },
+    {
+     "t": "Thêm thuốc kháng H2 trong lúc chờ soi",
+     "v": "a",
+     "n": "Đồng thuận châu Á 2026 (Statement 24) và Rome V 2026 (mục Treatment, chứng cứ thấp) có nêu; tài liệu đã tải không nói kháng H2 làm sai test H. pylori hay không. Không bắt buộc."
+    },
+    {
+     "t": "Chưa cho thuốc gì, chờ kết quả nội soi",
+     "v": "a",
+     "n": "An toàn vì không có dấu báo động lâm sàng, nhưng ông đang ăn kém và ít có khả năng quay lại nếu ra về tay trắng."
+    },
+    {
+     "t": "Kê lại omeprazol 20 mg ngay tối nay cho đỡ rồi mới đi soi",
+     "v": "w",
+     "n": "Uống PPI trong 2 tuần trước test làm urease có thể âm tính giả (VNAGE 2023, Statement 6). Sau nội soi mới xét đến PPI."
+    },
+    {
+     "t": "Chẩn đoán khó tiêu chức năng ngay, kê thuốc 1–2 tháng, không soi",
+     "v": "w",
+     "n": "Rome V 2026 cho phép không soi chỉ khi không có nguy cơ và dấu báo động. Ông 66 tuổi, ở nước nguy cơ ung thư dạ dày trung bình–cao (VNAGE 2024, phần bàn luận khuyến cáo 1; BSG 2022 khuyên soi khẩn người khó tiêu > 40 tuổi ở vùng tăng nguy cơ ung thư dạ dày)."
+    },
+    {
+     "t": "Cho ngưng atorvastatin để bụng đỡ",
+     "v": "w",
+     "n": "Không có gì trong tài liệu đã tải cho thấy statin gây khó chịu này; ngưng làm mất lợi ích tim mạch (ESC/EAS 2019, mục 9.3)."
+    },
+    {
+     "t": "Kê phác đồ diệt H. pylori 'cho chắc' khi chưa test",
+     "v": "w",
+     "n": "Chỉ test khi định diệt, và phải test bằng sinh thiết khi có chỉ định soi (VNAGE 2023, Statement 1, 3); diệt cho người có H. pylori (VNAGE 2024, khuyến cáo 6)."
+    },
+    {
+     "t": "Kê domperidon hoặc metoclopramid uống cả tháng",
+     "v": "w",
+     "n": "Domperidon tối đa 1 tuần, metoclopramid tối đa 5 ngày (VNAGE 2024, Bảng 5); người ≥ 65 tuổi tránh metoclopramid (AGS Beers 2023, Bảng 2)."
+    },
+    {
+     "t": "Kê amitriptylin liều thấp ngay từ đầu",
+     "v": "w",
+     "n": "Thuốc bậc hai sau PPI/thuốc vận động (VNAGE 2024, khuyến cáo 11); Beers 2023 khuyên tránh ở người ≥ 65 tuổi."
+    },
+    {
+     "t": "Ghi giấy 'đủ sức khỏe' ngay tối nay cho ông kịp nộp",
+     "v": "w",
+     "n": "Chưa khám đủ, chưa có cận lâm sàng: kết luận sẽ sai sự thật (TT 32/2023, Điều 32 khoản 3, Điều 36 khoản 5)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Khó tiêu chưa thăm dò, kiểu khó chịu sau ăn (mau no, đầy tức), khoảng một năm",
+     "Tái phát sau khi tự ngưng omeprazol 6 tuần",
+     "Nghĩ nhiều khó tiêu chức năng, chưa chốt: cần nội soi loại trừ loét, ung thư dạ dày; chưa rõ H. pylori",
+     "Không xuất huyết, sụt cân, nuốt nghẹn; nhưng khởi phát mới ở tuổi này và tái phát sau ngưng PPI đã được VNAGE 2023 (Bảng 2) tính là dấu báo động",
+     "Rối loạn lipid máu đang dùng atorvastatin",
+     "Nhu cầu thật: giấy khám sức khỏe để đăng ký gian hàng Tết"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh là chìa khóa. Ông không đau, chỉ 'ăn mau ngán, tức, oải' và tự đổ cho tuổi già. Người hỏi mỗi câu 'bác có đau bụng không' sẽ bỏ qua. Phải hỏi riêng: ăn được bao nhiêu thì no, đầy bao lâu, cân nặng, và đã từng chữa gì. Mau no, đầy sau ăn khớp kiểu sau ăn (Rome V 2026, mục B1a).",
+     "Tự ngưng thuốc: ông uống omeprazol hơn 6 tháng rồi tự ngưng, triệu chứng quay lại sau khoảng 2 tuần. VNAGE 2023 (Bảng 2) xếp triệu chứng tái phát sau ngưng PPI 2–4 tuần là dấu báo động. Ngưng PPI sau 6 tháng ở người đáp ứng vốn được khuyên (VNAGE 2024, khuyến cáo 8), nhưng ông chưa hề được soi. Đừng quy hết cho 'acid dội ngược': bằng chứng tăng triệu chứng sau ngưng PPI đột ngột còn yếu (ACG 2022 GERD, Key concept 2).",
+     "Vì sao không được dán nhãn chức năng ngay: khó tiêu mới ở người 66 tuổi. Ung thư dạ dày sớm thường chỉ ậm ạch, đầy hơi, mệt, chán ăn (QĐ 3127/2020, mục 3.1). PPI 6 tháng làm đỡ một phần không chứng minh lành tính; điều trị theo kinh nghiệm kéo dài có thể làm chậm chẩn đoán tổn thương thực thể (VNAGE 2024, bàn luận khuyến cáo 3).",
+     "Khám: không hạch thượng đòn, không khối, không thiếu máu trên lâm sàng, chỉ tức nhẹ dưới mũi ức. ECG bình thường; khó chịu không liên quan gắng sức nên ít nghĩ đến tim.",
+     "Statin: uống trước triệu chứng một năm, không nằm trong nhóm thuốc gây khó tiêu (VNAGE 2024, Bảng 3). Không dùng NSAID, aspirin, corticoid, sắt.",
+     "Các ngưỡng tuổi soi khác nhau (VNAGE ≥ 40; Maastricht VI > 50; ACG-CAG ≥ 60) nhưng ở ca này cùng một kết luận: soi. Rome V không bắt buộc soi khi không có nguy cơ, báo động; ông không thuộc nhóm đó."
+    ],
+    "phan_tich_xu_tri": [
+     "Ngoài giờ: tối nay chỉ có khám, ECG, đường mao mạch, que nước tiểu. Không có gì buộc làm ngay, nên cho về với lịch soi và xét nghiệm ban ngày, không chuyển cấp cứu.",
+     "Không kê lại PPI trước soi để urease đọc đúng (VNAGE 2023, Statement 6). Trong lúc chờ dùng thuốc vận động: lựa chọn đầu của thể sau ăn (VNAGE 2024, khuyến cáo 10). Rome V coi PPI hay thuốc vận động bậc đầu tùy sẵn có; thời điểm này thuốc vận động hợp hơn vì không ảnh hưởng test.",
+     "Giấy khám sức khỏe: nói thẳng là tối nay không làm đúng quy trình được, và cho lịch cụ thể trước hạn nộp. Nói thêm: giấy ghi bệnh đang có kèm phân loại, không phải cứ có bệnh là không được cấp (TT 25/2026, Mẫu số 03, mục IV); còn giấu bệnh thì ông mất cơ hội được soi. Câu này làm ông chịu kể thật.",
+     "Statin giữ nguyên. Đơn thuốc chỉ thêm một thuốc."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Itopride",
+      "ham_luong": "50 mg",
+      "lieu": "50 mg × 3 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Trước ba bữa ăn (giờ uống theo bữa không có trong tài liệu đã tải)",
+      "so_ngay": "4–5 tuần, đến lần tái khám",
+      "ghi_chu": "VNAGE 2024, khuyến cáo 9, 10, Bảng 5. Tác dụng phụ có thể gặp: phát ban, choáng váng, tiêu chảy (Đồng thuận châu Á 2026, Bảng 2): dặn báo lại."
+     },
+     {
+      "thuoc": "Atorvastatin (đang dùng)",
+      "ham_luong": "10 mg",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối như cũ",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "Giữ nguyên (ESC/EAS 2019, mục 9.3)."
+     }
+    ],
+    "dan_do": [
+     "Cầm giấy giới thiệu đi soi dạ dày ở bệnh viện huyện trong tuần này; hỏi trước cần nhịn ăn thế nào.",
+     "Từ giờ đến lúc soi: không mua omeprazol hay thuốc ức chế acid khác, không tự uống kháng sinh, bismuth (VNAGE 2023, Statement 6).",
+     "Uống itopride đủ các bữa như đơn, không đợi tức mới uống; nổi mẩn, choáng váng hay tiêu chảy thì báo (Đồng thuận châu Á 2026, Bảng 2).",
+     "Đừng bỏ bữa sáng; ăn ít một, bớt thịt mỡ, bánh ế buổi tối; bớt trà đặc.",
+     "Thuốc mỡ máu vẫn uống mỗi tối.",
+     "Đến ngay nếu nôn ra máu, đi ngoài phân đen, nuốt nghẹn, nôn nhiều, sụt cân, xanh mệt (VNAGE 2024, khuyến cáo 2); đau ngực khi gắng sức hoặc đau ngực kéo dài thì gọi cấp cứu.",
+     "Giấy sức khỏe: hẹn một buổi sáng khám đủ và làm xét nghiệm, X-quang (TT 25/2026, Mẫu số 03); hỏi lại ban tổ chức cần mẫu nào. Mang kết quả soi đến khi tái khám."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 5 tuần, buổi tối",
+   "tiep_don": "Ông Lạc tái khám lúc 19 giờ 40, sau 5 tuần, mang theo một tập giấy. Ông nói ăn đỡ hơn một chút, nhưng mười ngày nay thêm chứng ợ hơi liên tục thành tiếng. Vẫn ngoài giờ, không có kỹ thuật viên. Sinh hiệu: HA 132/80 mmHg, mạch 74 l/p, nhiệt 36,5 °C, nhịp thở 16 l/p, SpO₂ 98%. Cân 58 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Gửi ông đi chụp CT hoặc soi lại vì ợ hơi là không có chỉ định: vừa soi 5 tuần trước bình thường, không có dấu báo động, ợ ngưng khi ông chú tâm việc khác. Rome V 2026 không ủng hộ chụp hình thường quy trong khó tiêu chức năng (mục Clinical Evaluation), và ghi nhận càng chú ý vào cái ợ thì càng ợ nhiều (mục B3). Ông tốn tiền, càng tin mình bệnh nặng, còn điều giúp được là giải thích và tập thì không ai làm.",
+    "nhap_vien": "Cho nhập viện để theo dõi đầy bụng, ợ hơi là không có cơ sở: sinh hiệu bình thường, ăn được, cân không đổi. Ông bỏ sạp đúng mùa chuẩn bị Tết, thêm lo, mà cả hai triệu chứng đều chữa ngoại trú bằng trấn an, tập thở và thuốc (Rome V 2026, mục B3 và Treatment)."
+   },
+   "loi_mo": "Bác sĩ ơi, soi rồi, người ta bảo không sao. Ăn thì đỡ được một ít. Mà chục hôm nay tự nhiên tôi ợ suốt, ợ to lắm, khách đứng mua cũng nhìn. (Ợ.) Đấy, lại nữa. Còn cái giấy khỏe, bác sĩ ghi giúp tôi luôn hôm nay nhé.",
+   "sinh_hieu": {
+    "mach": 74,
+    "ha": "132/80",
+    "nhiet": "36,5",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "noi_soi_kq",
+     "noi_dung": "Soi ở bệnh viện huyện bốn ngày sau lần khám trước: thực quản bình thường, dạ dày niêm mạc hồng, không trợt, không loét, không u; tá tràng bình thường. Test urease nhanh âm tính.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Nội soi bình thường, urease âm tính"
+    },
+    {
+     "id": "xn_kq",
+     "noi_dung": "Phiếu xét nghiệm cùng ngày soi: Hb 141 g/L, bạch cầu, tiểu cầu bình thường; glucose đói 5,3 mmol/L; creatinin 82 µmol/L; AST 24, ALT 30 U/L; điện giải, TSH bình thường; nước tiểu bình thường; soi phân không có ký sinh trùng. Siêu âm bụng: gan, mật, tụy bình thường, không sỏi. X-quang phổi bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Xét nghiệm, siêu âm, X-quang bình thường"
+    },
+    {
+     "id": "dap_ung",
+     "noi_dung": "Uống itopride đều ngày ba lần. Đầy tức, mau no đỡ chừng một phần ba: giờ ăn được gần một bát, còn đầy 3 ngày mỗi tuần. Không đau, không rát, không ợ chua.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đáp ứng một phần sau 5 tuần"
+    },
+    {
+     "id": "o_hoi",
+     "noi_dung": "Khoảng mười ngày nay ợ liên tục, to, có lúc cả chục cái một phút khi ngồi rỗi. Ợ ra hơi không mùi. Đang đông khách, đếm tiền thì gần như hết; ngủ thì không ợ. Ông thấy 'phải ợ ra cho nhẹ bụng', có khi rướn cổ nuốt hơi rồi ợ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Triệu chứng mới: ợ hơi lặp lại, giảm khi phân tâm, hết khi ngủ"
+    },
+    {
+     "id": "chuyen_lo",
+     "noi_dung": "Mười hai hôm trước, ông Tư bán phở sạp bên cạnh đi viện phát hiện ung thư dạ dày. Từ đó ông Lạc cứ nghĩ trong bụng còn 'hơi độc', hay là máy soi sót, nên cố ợ ra. Đêm ngủ kém hơn, nghĩ ngợi.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi dạo này có chuyện gì lo, ợ bắt đầu từ sau việc gì, hoặc ông nghĩ vì sao mình ợ.",
+     "k": 1,
+     "y": "Khởi phát ợ hơi sau chuyện lo ung thư"
+    },
+    {
+     "id": "bao_dong_am2",
+     "noi_dung": "Không sụt cân (58 kg), không nôn, không nuốt nghẹn, không nôn máu, không phân đen, không đau ngực khi đẩy xe.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không xuất hiện dấu báo động"
+    },
+    {
+     "id": "thuoc2",
+     "noi_dung": "Vẫn uống atorvastatin đều. Có mua vỉ thuốc xổ hơi uống vài hôm không ăn thua. Không uống nước có ga, không nhai kẹo cao su, không kháng sinh.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "nho_giay",
+     "noi_dung": "Xét nghiệm, X-quang làm xong rồi nhưng chưa đi khám đủ các chuyên khoa vì bận. Ông muốn bác sĩ ghi luôn 'khỏe mạnh' tối nay, đừng ghi bệnh dạ dày, sợ ban tổ chức không cho bán; hạn nộp còn một tuần.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi đã khám sức khỏe đến đâu hoặc cần giấy ghi thế nào; lời mở đầu chỉ xin chung chung.",
+     "k": 1,
+     "y": "Xin giấy 'khỏe mạnh' tối nay"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, da niêm hồng, 58 kg. Khi kể về chuyện ợ, ông ợ thành tiếng dồn dập, gần chục lần một phút, mỗi lần rướn cổ nhẹ. Khi bác sĩ nhờ đếm ngược từ 50 hoặc đọc phiếu, gần như ngưng ợ. Không nấc.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không ấn đau, không khối, gan lách không to, không lắc óc ách lúc đói.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không hạch thượng đòn, không hạch cổ.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng sạch, không nấm, amidan không to.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 74 l/p, T1 T2 rõ, không âm thổi, không tiếng ngựa phi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 74 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 16 l/p. Rì rào phế nang êm dịu hai bên, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 16 l/p. Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "noi_soi": {
+     "n": "Vừa soi 5 tuần trước bình thường, không dấu báo động mới: không soi lại."
+    },
+    "hp_ubt": {
+     "n": "Urease lúc soi âm tính, lúc đó đã ngưng PPI hơn 2 tuần, không kháng sinh (VNAGE 2023, Statement 4, 6)."
+    },
+    "ctm": {
+     "n": "Đã có công thức máu bình thường cùng ngày soi."
+    },
+    "liver": {
+     "n": "ALT, AST vừa làm bình thường; không cần kiểm định kỳ khi dùng statin nếu không có triệu chứng gan (ESC/EAS 2019, bảng theo dõi men gan và CK)."
+    },
+    "abdus": {
+     "n": "Siêu âm đã bình thường."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 74 l/p, không thay đổi so với lần trước.",
+     "n": "Không có triệu chứng mới gợi ý tim; làm lại cũng chấp nhận."
+    },
+    "ct_bung": {
+     "n": "Không dấu báo động, soi và siêu âm bình thường: CT không thêm gì."
+    },
+    "xq_bung": {
+     "n": "Không giúp phân biệt kiểu ợ và không đổi xử trí (Rome V 2026, mục B3: độ tin cậy chưa rõ)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Khó tiêu chức năng thể sau ăn, đáp ứng một phần sau 5 tuần; kèm ợ hơi quá mức kiểu trên dạ dày mới xuất hiện (hành vi, sau lo sợ ung thư); rối loạn lipid máu",
+     "ok": 1,
+     "n": "Soi, urease, xét nghiệm, siêu âm bình thường; mau no đầy sau ăn hơn 1 năm; ợ dồn dập, ngưng khi phân tâm, hết khi ngủ."
+    },
+    {
+     "t": "Loét dạ dày – tá tràng",
+     "n": "Nội soi không có ổ loét."
+    },
+    {
+     "t": "Ung thư dạ dày",
+     "n": "Nội soi niêm mạc bình thường, không thiếu máu, không sụt cân. Ợ hơi không phải dấu báo động (VNAGE 2024, khuyến cáo 2)."
+    },
+    {
+     "t": "Khó tiêu liên quan H. pylori",
+     "n": "Urease âm tính làm đúng điều kiện (VNAGE 2023, Statement 4, 6)."
+    },
+    {
+     "t": "Bệnh trào ngược dạ dày – thực quản",
+     "n": "Không ợ nóng, ợ chua, thực quản bình thường. Ợ trên dạ dày đôi khi kích hoạt trào ngược (Rome V, mục B3) nên theo dõi."
+    },
+    {
+     "t": "Liệt dạ dày hoặc hẹp môn vị",
+     "n": "Không nôn, không óc ách, soi không ứ đọng."
+    },
+    {
+     "t": "Nấc",
+     "n": "Nấc không đưa hơi vào thực quản như ợ (Rome V, mục B3); quan sát thấy ợ thật."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nói rõ tên bệnh: khó tiêu chức năng thể sau ăn, không phải ung thư; khỏi chậm, đỡ dần qua nhiều tháng là thường gặp",
+     "v": "c",
+     "n": "Rome V 2026, mục B1: thể sau ăn khi mau no, đầy sau ăn ≥ 2 ngày/tuần (Rome IV, VNAGE 2024: ≥ 3 ngày), 3 tháng gần đây, khởi phát ≥ 6 tháng, không bệnh thực thể. Lắng nghe, trấn an từ lần đầu giúp người bệnh hài lòng và tuân thủ (VNAGE 2024, phần điều trị)."
+    },
+    {
+     "t": "Giải thích cơ chế ợ (nuốt/hút hơi vào thực quản rồi đẩy ra), cho ông thấy ợ ngưng khi chú tâm hoặc ngậm ngang cây bút; tập thở bụng (thở cơ hoành)",
+     "v": "c",
+     "n": "Rome V 2026, mục B3 (Treatment): trấn an, giải thích cơ chế, chứng minh hành vi ngắt được; liệu pháp ngôn ngữ, thở bụng. Chưa đủ 3 tháng để gọi là rối loạn ợ hơi theo tiêu chuẩn B3."
+    },
+    {
+     "t": "Tiếp tục thuốc đến đủ 8 tuần: itopride đơn độc hoặc thêm omeprazol 20 mg trước ăn sáng; không nâng liều PPI",
+     "v": "c",
+     "n": "PPI và/hoặc thuốc vận động 8 tuần rồi đánh giá lại (VNAGE 2024, khuyến cáo 7, 11). Rome V: PPI liều chuẩn 4–8 tuần, ngưng nếu không đủ đỡ, không tăng liều. Đồng thuận châu Á 2026 (Statement 23) cho đến 12 tuần. Giờ uống: ACG 2022 GERD, khuyến cáo 8. Người ≥ 65 tuổi tránh PPI đều đặn quá 8 tuần (Beers 2023)."
+    },
+    {
+     "t": "Giấy sức khỏe: hẹn buổi sáng khám nốt đủ chuyên khoa rồi mới kết luận, ghi trung thực bệnh đang có và đang điều trị",
+     "v": "c",
+     "n": "Không đủ chuyên khoa thì không phân loại (TT 32/2023, Điều 32 khoản 3); có bệnh thì ghi và tư vấn điều trị (Điều 37 khoản 2, 3b; TT 25/2026, Mẫu số 03, mục IV). Giấy có giá trị 12 tháng (TT 32/2023, Điều 38 khoản 4)."
+    },
+    {
+     "t": "Giữ atorvastatin; nhắc ăn bữa nhỏ, bớt mỡ, ăn chậm, ngủ đủ",
+     "v": "c",
+     "n": "VNAGE 2024, khuyến cáo 13; Rome V 2026, mục Treatment; ESC/EAS 2019, mục 9.3."
+    },
+    {
+     "t": "Tái khám khi đủ 8 tuần điều trị (khoảng 3 tuần nữa); đến sớm nếu sụt cân, nôn, nuốt nghẹn, phân đen, xanh mệt",
+     "v": "c",
+     "n": "Đánh giá lại sau 8 tuần (VNAGE 2024, khuyến cáo 11); dấu báo động (khuyến cáo 2)."
+    },
+    {
+     "t": "Gửi tâm lý (liệu pháp nhận thức – hành vi) nếu ợ và lo không bớt",
+     "v": "a",
+     "n": "Liệu pháp tâm lý khi thuốc không đủ (VNAGE 2024, khuyến cáo 12); CBT giảm ợ trên dạ dày (Rome V, mục B3). Ở tuyến này chưa sẵn, chưa bắt buộc."
+    },
+    {
+     "t": "Thử kháng H2 thay PPI",
+     "v": "a",
+     "n": "Đồng thuận châu Á 2026, Statement 24; Rome V mục Treatment (chứng cứ thấp)."
+    },
+    {
+     "t": "Kê simethicon, than hoạt để hết hơi",
+     "v": "a",
+     "n": "Thuốc giảm sức căng bề mặt khó giúp được ợ trên dạ dày (Rome V 2026, mục B3): không hại nhiều nhưng tốn tiền và làm ông tin là 'thừa hơi độc'."
+    },
+    {
+     "t": "Đổi sang amitriptylin ngay vì chưa khỏi",
+     "v": "w",
+     "n": "Chưa đủ 8 tuần điều trị đầu (VNAGE 2024, khuyến cáo 11); Beers 2023 khuyên tránh ở người ≥ 65 tuổi. Nếu sau này cần thì cân nhắc kỹ, khởi 10 mg."
+    },
+    {
+     "t": "Soi lại hoặc chụp CT bụng cho ông yên tâm",
+     "v": "w",
+     "n": "Không dấu báo động mới; Rome V 2026 không ủng hộ hình ảnh thường quy; làm thêm dễ củng cố nỗi sợ, tốn kém."
+    },
+    {
+     "t": "Ghi 'khỏe mạnh, không bệnh' ngay tối nay theo yêu cầu",
+     "v": "w",
+     "n": "Chưa khám đủ và giấu bệnh đang điều trị là sai quy trình (TT 32/2023, Điều 32 khoản 3, Điều 37 khoản 2)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Khó tiêu chức năng thể sau ăn (hội chứng khó chịu sau ăn)",
+     "Đã loại trừ loét, ung thư dạ dày bằng nội soi; H. pylori âm tính",
+     "Đáp ứng một phần với thuốc vận động sau 5 tuần",
+     "Triệu chứng mới: ợ hơi quá mức kiểu trên dạ dày, khởi phát sau lo sợ ung thư",
+     "Rối loạn lipid máu đang dùng atorvastatin",
+     "Nhu cầu giấy khám sức khỏe: chưa đủ điều kiện kết luận tối nay"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: đọc kết quả ông mang đến trước, rồi hỏi riêng triệu chứng cũ (đỡ bao nhiêu) và triệu chứng mới (từ bao giờ, sau chuyện gì, khi nào hết). Câu 'dạo này bác lo gì' mở ra chuyện ông Tư bán phở.",
+     "Triệu chứng mới phải được hỏi báo động lại: không sụt cân, không nôn, không nuốt nghẹn, không phân đen. Ợ hơi đơn thuần không nằm trong dấu báo động (VNAGE 2024, khuyến cáo 2).",
+     "Khám: quan sát chính là thăm dò. Ợ dồn dập, ngắt được khi phân tâm là tiêu chuẩn hỗ trợ ợ trên dạ dày; người ợ kiểu này hay có lo âu, nặng lên khi căng thẳng (Rome V 2026, mục B3). Ông còn hết ợ khi ngủ.",
+     "Vì sao giờ mới được chốt 'chức năng': triệu chứng hơn một năm, soi, urease, xét nghiệm, siêu âm không thấy bệnh thực thể giải thích được (Rome V, mục B1; VNAGE 2024, khuyến cáo 5).",
+     "Khỏi chậm có bất thường không: đỡ một phần ở tuần 5 vẫn trong khung điều trị 8 tuần. Đáng lo nếu có dấu báo động, nặng dần, hoặc không đỡ sau 8 tuần: khi đó đánh giá lại từ đầu (VNAGE 2024, khuyến cáo 11)."
+    ],
+    "phan_tich_xu_tri": [
+     "Việc quan trọng nhất là giải thích, không phải thêm xét nghiệm: nối được chuyện ông hàng phở, nỗi sợ, cái ợ và kết quả soi bình thường.",
+     "Thuốc: VNAGE 2024 (khuyến cáo 11) cho PPI và/hoặc thuốc vận động 8 tuần; thêm PPI hay giữ đơn trị đều đúng. Đơn mẫu thêm omeprazol vì mới đỡ một phần và đã xong test H. pylori; ông từng uống PPI hơn 6 tháng nên lần này đặt sẵn ngày ngưng. Mốc dừng khác nhau: 4–8 tuần (Rome V), 8 tuần (VNAGE), 12 tuần (đồng thuận châu Á); ở người 66 tuổi nên không quá 8 tuần nếu không có lý do (Beers 2023).",
+     "Amitriptylin là bậc hai; VNAGE cho tối đa 75 mg, BSG 2022 30–50 mg (thận trọng hơn), Beers 2023 khuyên tránh ở người cao tuổi. Chưa đến lúc bàn.",
+     "Giấy sức khỏe: giữ lòng tin bằng cách giải thích giấy phải ghi đúng bệnh đang có (TT 25/2026, Mẫu số 03, mục IV); khó tiêu chức năng và mỡ máu không lây qua đồ ăn, không có lý do phải giấu; hẹn buổi sáng trước hạn để khám nốt. Phân loại theo tiêu chuẩn của Bộ Y tế, không hứa trước loại."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Itopride",
+      "ham_luong": "50 mg",
+      "lieu": "50 mg × 3 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Trước ba bữa ăn (giờ uống theo bữa không có trong tài liệu đã tải)",
+      "so_ngay": "Thêm khoảng 3 tuần, đủ 8 tuần rồi đánh giá",
+      "ghi_chu": "VNAGE 2024, khuyến cáo 10, 11, Bảng 5; theo dõi phát ban, choáng váng, tiêu chảy (Đồng thuận châu Á 2026, Bảng 2)."
+     },
+     {
+      "thuoc": "Omeprazol",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "30–60 phút trước ăn sáng",
+      "so_ngay": "4–8 tuần; đánh giá khi tái khám, không đỡ thêm thì ngưng; không quá 8 tuần",
+      "ghi_chu": "Liều chuẩn VNAGE 2024, Bảng 4; ACG 2022 GERD, khuyến cáo 8; Rome V 2026 mục Treatment; Beers 2023 (không quá 8 tuần nếu không có lý do)."
+     },
+     {
+      "thuoc": "Atorvastatin (đang dùng)",
+      "ham_luong": "10 mg",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "Giữ nguyên (ESC/EAS 2019, mục 9.3)."
+     }
+    ],
+    "dan_do": [
+     "Kết quả soi và xét nghiệm của bác bình thường: không phải ung thư. Cái đầy bụng là khó tiêu chức năng, đỡ từ từ.",
+     "Khi muốn ợ: đừng cố ợ; ngậm ngang cây bút hoặc hít thở bằng bụng chậm một lúc; ngày nào cũng tập thở bụng (Rome V 2026, mục B3).",
+     "Uống omeprazol trước ăn sáng 30–60 phút, itopride ngày ba lần; không tự mua thêm thuốc.",
+     "Ăn ít một, ăn chậm, bớt mỡ; cố ăn sáng.",
+     "Thuốc mỡ máu uống đều.",
+     "Buổi sáng đến khám nốt các chuyên khoa cho giấy sức khỏe, mang đủ phiếu xét nghiệm, X-quang.",
+     "Tái khám khi đủ 8 tuần thuốc; đến ngay nếu sụt cân, nôn, nuốt nghẹn, đi ngoài phân đen, xanh mệt (VNAGE 2024, khuyến cáo 2, 11)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ông tập thở bụng, ngậm bút khi muốn ợ; sau hai tuần cơn ợ thưa hẳn. Khi đủ 8 tuần điều trị, ông vẫn còn đầy bụng 1–2 ngày mỗi tuần, chậm hơn ông mong. Bác sĩ đánh giá lại: không dấu báo động, cân 58 kg; uống nốt omeprazol cho đủ 4 tuần rồi ngưng, itopride giữ thêm một đợt ngắn. Khoảng sáu tháng sau lần khám đầu ông mới ăn gần như trước, chỉ đầy sau bữa nhiều mỡ. Ông khám đủ các chuyên khoa vào một buổi sáng, giấy sức khỏe ghi trung thực bệnh đang điều trị, và ông vẫn có gian hàng bán Tết.",
+ "nhieu": [
+  "Atorvastatin đang dùng: dễ bị đổ tội, nhưng uống trước triệu chứng cả năm và không nằm trong nhóm thuốc gây khó tiêu.",
+  "Omeprazol từng giúp đỡ một phần: dễ làm ta yên tâm 'bệnh acid' và kê lại ngay, làm hỏng test H. pylori và trì hoãn nội soi.",
+  "Tức dưới mũi ức lan ngực dưới ở người 66 tuổi rối loạn lipid: phải nghĩ tim, nhưng không liên quan gắng sức, ECG bình thường.",
+  "Ợ hơi dồn dập ở lượt 2: trông như bệnh nặng lên, thực ra là hành vi sau nỗi sợ."
+ ],
+ "bai_hoc_bien": [
+  "Không điển hình: người già than 'ăn mau ngán, oải', không đau. Hỏi lượng ăn, độ no, cân nặng thay vì chỉ hỏi đau.",
+  "Tự ngưng thuốc: phải hỏi cả thuốc đã bỏ. Tái phát sau ngưng PPI là lý do đi soi, không phải lý do kê lại ngay.",
+  "Đang dùng statin: nhiễu thường gặp; đối chiếu mốc thời gian trước khi đổ tội và đừng tự ý ngưng.",
+  "Ngoài giờ không kỹ thuật viên: tách việc phải quyết tối nay (có nguy cấp không) khỏi việc hẹn ban ngày (soi, xét nghiệm, giấy).",
+  "Xin giấy sức khỏe: nhu cầu thật làm người bệnh giảm nhẹ triệu chứng. Gọi tên nhu cầu, nói rõ quy trình, không ký khống.",
+  "Triệu chứng mới: hỏi báo động lại, rồi hỏi 'sau chuyện gì'; quan sát khi người bệnh phân tâm.",
+  "Khỏi chậm: báo trước quỹ đạo nhiều tháng, hẹn mốc đánh giá ở tuần 8, nói rõ khi nào cần lo."
+ ],
+ "diem_nho": [
+  "Khó tiêu từ 40 tuổi: nội soi trước khi gọi là chức năng (VNAGE 2024, khuyến cáo 1).",
+  "Tái phát sau ngưng PPI 2–4 tuần là dấu báo động (VNAGE 2023, Bảng 2).",
+  "Trước test H. pylori: ngưng PPI 2 tuần, kháng sinh và bismuth 4 tuần (VNAGE 2023, Statement 6).",
+  "Thể sau ăn: thuốc vận động là lựa chọn đầu (VNAGE 2024, khuyến cáo 10).",
+  "Ợ dồn dập, ngắt được khi phân tâm: ợ trên dạ dày; trấn an, giải thích, thở bụng (Rome V 2026, mục B3).",
+  "Giấy sức khỏe chỉ kết luận khi khám đủ (TT 32/2023, Điều 32 khoản 3)."
+ ],
+ "nguon": [
+  "VNAGE 2024 – đồng thuận khó tiêu chức năng – TL-0178 – khuyến cáo 1–14, Bảng 2–5",
+  "VNAGE 2023 – H. pylori – TL-0179 – Statement 1–6, Bảng 2",
+  "Rome V – Gastroduodenal Disorders 2026 – TL-0191 (tệp _ban_02) – mục B1, B3, Clinical Evaluation, Treatment",
+  "Đồng thuận châu Á về khó tiêu chức năng 2026 – TL-0193 – Statement 3, 21, 23, 24, 26, Bảng 2",
+  "BSG 2022 – khó tiêu chức năng – TL-0213 – Summary of recommendations",
+  "ACG-CAG 2017 – dyspepsia – TL-0232 – Statement 1; Maastricht VI 2022 – TL-0215 – WG2 Statement 2",
+  "ACG 2022 GERD – TL-0212 – khuyến cáo 8, Key concept 2",
+  "ESC 2023 hội chứng vành cấp – TL-0069 – mục 3.1.1",
+  "ESC/EAS 2019 rối loạn lipid máu – TL-0320 – mục 9.3 và bảng theo dõi men gan, CK",
+  "AGS Beers 2023 – TL-0022 – Bảng 2",
+  "ESGE 2026 – xuất huyết do loét – TL-0189 – nội soi sớm ≤ 24 giờ",
+  "QĐ 3127/QĐ-BYT 2020 – ung thư dạ dày – TL-0170 – mục 3.1",
+  "TT 32/2023/TT-BYT – TL-0669 – Điều 32, 36, 37, 38; TT 25/2026/TT-BYT – TL-0668 – Phụ lục XXIV, Mẫu số 03",
+  "Không có trong tài liệu đã tải: thời hạn nội soi theo hẹn, mốc tái khám 4–5 tuần, giờ uống itopride theo bữa."
+ ],
+ "phien_ban_ca": "1",
+ "ghi_chu_bien_tap": [
+  "Viết 22/12/2026. Lượt 1 cố ý chưa gọi là 'chức năng' (66 tuổi, tái phát sau ngưng PPI, chưa soi): chẩn đoán đích được chốt ở lượt 2 sau nội soi.",
+  "Mâu thuẫn đã tra sổ và ghi theo mục cũ: tuổi nội soi; thuốc vận động hay PPI ở thể sau ăn; mốc ngừng PPI; liều tối đa amitriptylin; Beers so với amitriptylin và PPI; itopride; giờ uống PPI.",
+  "TT 25/2026 (mẫu mới) dùng cùng TT 32/2023 (nguyên tắc) như ghi nhận trong sổ; cần bác sĩ xác nhận việc TT 25/2026 có sửa Điều 36–38 hay không.",
+  "Kết cục 'sáu tháng' và tình huống ợ hơi là thiết kế của ca."
+ ]
+}
