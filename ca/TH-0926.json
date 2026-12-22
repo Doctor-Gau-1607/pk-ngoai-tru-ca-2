@@ -1,0 +1,616 @@
+{
+ "ma_ca": "TH-0926",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "TH_tao_bon_chuc_nang",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Táo bón chức năng",
+  "chan_doan_phai_loai_tru": [
+   "Ung thư đại trực tràng",
+   "Tắc ruột"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "nghe_nghiep": "Buôn bán nhỏ",
+  "yeu_to_khoi_phat": "Không rõ yếu tố khởi phát",
+  "thuoc_dang_dung": "Thuốc hạ áp đang dùng",
+  "ly_do_that_su_den_kham": "Gia đình thúc ép đi khám",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Ngô Văn Lành",
+  "tuoi": 78,
+  "gioi": "Nam",
+  "nghe": "Buôn bán nhỏ: cùng vợ bán cá khô, mắm, gia vị ở sạp chợ xã",
+  "can_nang": 55,
+  "chieu_cao": 162,
+  "xung_ho": "Bác sĩ gọi ông là 'bác'. Ông xưng 'tui', gọi 'bác sĩ'. Bà Nguyệt (vợ) xưng 'tui', gọi ông là 'ổng', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Ông Lành 78 tuổi, còn minh mẫn, tự tính tiền ở sạp, nghe rõ. Tính xuề xòa, hay gạt đi 'chuyện người già', tiếc buổi chợ, không thích đi bệnh viện nhưng nể vợ con. Hỏi đúng chuyện thì trả lời thật.",
+  "kieu_nhieu": "Tự uống thuốc trước 5 ngày: ông mua thuốc xổ ở tiệm thuốc tây uống mỗi tối, có tối uống 3 viên, nên đang vừa đau quặn, vừa đi phân lỏng lẫn cục cứng. Ông không coi thuốc xổ là 'thuốc', hỏi thuốc đang dùng chỉ kể thuốc huyết áp. Lời khai về mấy hôm nay dễ làm tưởng bệnh mới: lỏng xen cứng, đau bụng.",
+  "nguoi_nha": "Vợ, bà Nguyễn Thị Nguyệt, 74 tuổi, cùng bán sạp, ngồi bên cạnh. Sốt ruột, lo ông 'có gì trong ruột', nhắc lời con trai đòi soi và chụp. Biết chuyện ăn uống, chuyện ông rên trong cầu tiêu; không biết chính xác ông uống bao nhiêu viên thuốc xổ.",
+  "ten_nguoi_nha": "Vợ (bà Nguyệt)",
+  "ngoai_hinh": {
+   "da": "#c99a74",
+   "toc": "#cfcac2",
+   "kieuToc": "hoi",
+   "ao": "#8a9a7b",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#e0b48f",
+    "toc": "#8f8a84",
+    "kieuToc": "bui",
+    "ao": "#8a6f9e",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 3,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Đi cầu khó, quặn bụng mấy hôm nay",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám chỉ làm được xét nghiệm cơ bản (công thức máu, sinh hóa nền, nước tiểu); không có X-quang, siêu âm, CT, nội soi và không làm được xét nghiệm chuyên sâu (hormon giáp, canxi máu, FIT, calprotectin)."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Ông Ngô Văn Lành, 78 tuổi, buôn bán hàng khô ở chợ xã, cùng vợ đến khám. Ông kể mấy hôm nay đi cầu khó, quặn bụng. Tiền sử tăng huyết áp đang uống thuốc. Sinh hiệu: HA 134/76 mmHg, mạch 84 l/p, nhiệt 36,6 °C, nhịp thở 18 l/p, SpO₂ 96%. Cân nặng 55 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Ông Lành 78 tuổi, bụng mềm không chướng, còn trung tiện, không nôn, không có khối phân lớn trong trực tràng: giữ nằm viện để thụt tháo, truyền dịch là quá tay, vì táo bón chức năng không dấu báo động được điều trị bước đầu bằng chỉnh nếp sống và thuốc nhuận tràng uống (WGO 2025, mục 4.6). Hai ông bà phải đóng sạp, tốn tiền, còn thói quen uống thuốc xổ, uống ít nước, nhịn đi cầu vẫn nguyên khi về nhà.",
+    "chuyen_tuyen": "Chuyển ông lên tuyến trên soi ruột, chụp CT ngay theo ý gia đình khi chưa có dấu báo động nào (WGO 2025, Bảng 6) là quá tay; tai biến của nội soi đại tràng tăng theo tuổi (USPSTF 2021). Ông mất buổi chợ, tốn chi phí đi lại, vẫn chưa ai bảo ông ngưng thuốc xổ và kê thuốc đúng. Muốn tầm soát thì bàn sau, không khẩn.",
+    "cap_cuu": "Gọi xe cấp cứu vì nghĩ tắc ruột là không phù hợp: ông còn trung tiện, không nôn, bụng không chướng, không sẹo mổ, không thoát vị (Bologna 2018, mục History taking and physical examination). Ông bà hoảng sợ, tốn kém, có thể phải chụp chiếu thêm, trong khi việc cần làm là ngưng thuốc xổ và dặn đúng các dấu hiệu tắc ruột để đi ngay khi có."
+   },
+   "loi_mo": "Chào bác sĩ. Mấy bữa nay tui đi cầu khó quá, bụng cứ quặn quặn. Bác sĩ coi cho ít thuốc được rồi.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "134/76",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 96,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mấy hôm nay đi cầu khó mà lại quặn bụng, phân lúc lỏng lúc ra cục cứng, ngồi lâu vẫn thấy chưa hết.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "nen_cu",
+     "noi_dung": "Táo bón đã khoảng 4 năm, lâu nay cứ vậy: tuần đi 2–3 lần, phân cục cứng như phân dê hoặc khúc sần sùi (Bristol 1–2), lần nào cũng phải rặn, đi xong vẫn thấy còn. Trước đây hầu như không bao giờ đi lỏng, không đau bụng, không phải móc phân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nền mạn tính đủ tiêu chuẩn Rome IV; đau và phân lỏng là chuyện mới"
+    },
+    {
+     "id": "dot_nay",
+     "noi_dung": "Tuần trước có lần 4 ngày không đi, lâu hơn thường lệ, không biết vì sao: không ốm, không đổi ăn uống, không đổi thuốc huyết áp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đợt nặng lên không rõ yếu tố khởi phát"
+    },
+    {
+     "id": "thuoc_xo",
+     "noi_dung": "Năm ngày nay tự ra tiệm mua thuốc xổ viên bisacodyl 5 mg (còn giữ vỉ trong túi). Hai tối đầu uống 2 viên, chỉ ra ít phân cứng; tối thứ ba uống 3 viên, nửa đêm quặn bụng, sáng đi lỏng 3 lần; hai tối sau lại uống 2 viên, mỗi ngày 1–2 lần phân lỏng lẫn cục cứng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'đang uống thuốc gì' thì chỉ kể thuốc huyết áp. Chỉ kể khi bác sĩ hỏi cụ thể thuốc xổ, thuốc nhuận tràng, thuốc tự mua, hoặc mấy hôm nay đã làm gì để đi cầu được.",
+     "k": 1,
+     "y": "Tự uống thuốc xổ vượt liều: nguyên nhân của quặn và phân lỏng"
+    },
+    {
+     "id": "dau_hien_tai",
+     "noi_dung": "Đau quặn quanh rốn và bụng dưới từng lúc, chừng vài giờ sau khi uống thuốc xổ; đi cầu hoặc trung tiện được thì đỡ. Giữa các cơn thì không đau. Chưa uống thuốc xổ thì không đau kiểu này bao giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau quặn gắn với thuốc xổ"
+    },
+    {
+     "id": "tac_ruot",
+     "noi_dung": "Vẫn xì hơi được, không nôn, không buồn nôn, bụng không căng to lên. Chưa mổ bụng, chưa mổ thoát vị, chưa xạ trị, không có cục gì ở bẹn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc tắc ruột"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Không đi cầu ra máu, phân không đen. Cân giữ 55 kg cả năm (cân ở trạm khi đo huyết áp). Ăn được như thường, chỉ hai hôm nay ngại ăn vì quặn. Phân không nhỏ dẹt. Không sốt. Trước đợt này không bị đánh thức ban đêm để đi cầu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc dấu báo động ung thư"
+    },
+    {
+     "id": "gia_dinh_soi",
+     "noi_dung": "Trong nhà không ai ung thư ruột. Ông chưa bao giờ soi ruột, chưa thử phân tìm máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử gia đình, tầm soát"
+    },
+    {
+     "id": "thuoc_ha_ap",
+     "noi_dung": "Tăng huyết áp, uống viên phối hợp losartan 50 mg + hydrochlorothiazid 12,5 mg mỗi sáng, khoảng 8 năm nay, đều, không đổi. Ngoài ra không uống viên sắt, canxi, thuốc giảm đau, thuốc ngủ, thuốc dạ dày hay thuốc ho.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc hạ áp đang dùng (có lợi tiểu thiazid)"
+    },
+    {
+     "id": "uong_nuoc",
+     "noi_dung": "Cả ngày chỉ uống chừng 3–4 ly nhỏ, vì uống viên huyết áp đi tiểu nhiều mà chợ không có nhà vệ sinh gần, sạp đông không bỏ được.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'uống nước đủ không' thì nói 'cũng uống'. Chỉ nói số ly và lý do khi bác sĩ hỏi mỗi ngày uống mấy ly, hoặc đi tiểu ở chợ ra sao.",
+     "k": 1,
+     "y": "Uống quá ít nước"
+    },
+    {
+     "id": "an_van_dong",
+     "noi_dung": "Ăn cơm với cá khô, mắm, thịt kho; rau trái rất ít vì răng giả lỏng, nhai cực. Ngồi sạp từ 5 giờ đến 11 giờ, chiều nằm võng, ít đi bộ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn ít chất xơ, ít vận động"
+    },
+    {
+     "id": "nhin_cau",
+     "noi_dung": "Buổi sáng hay mắc đi cầu lúc đang bán, ráng nhịn tới trưa về thì hết mắc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nhịn đi cầu"
+    },
+    {
+     "id": "choang",
+     "noi_dung": "Sáng nay đứng dậy hơi xây xẩm một chút rồi hết. Không té, không ngất. Miệng khô.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đi lỏng ở người đang dùng lợi tiểu: kiểm mất nước, điện giải"
+    },
+    {
+     "id": "benh_nen",
+     "noi_dung": "Không tiểu đường, không bệnh tuyến giáp, không bệnh thận, chưa tai biến, không run tay. Ngủ được, không buồn chán, trí nhớ tốt. Tiểu đêm 1 lần, tia tiểu hơi yếu.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "ruou_thuoc",
+     "noi_dung": "Bỏ thuốc lá hơn 20 năm, không uống rượu; sáng uống một ly trà.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "ep_kham",
+     "noi_dung": "Tự ông không định đi khám. Bà nhà nghe ông rên trong cầu tiêu lúc nửa đêm nên gọi con trai ở Bình Dương; con gọi ngày mấy cuộc bắt ba đi 'soi ruột, chụp CT cho chắc'. Ông đi cho vợ con yên, chỉ mong có thuốc rồi về bán.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi vì sao hôm nay bác đi khám, ai bảo đi, gia đình lo gì, hoặc bác mong muốn gì.",
+     "k": 1,
+     "y": "Lý do thật: gia đình thúc ép đi khám"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh táo, tự đi lại, tiếp xúc tốt. Niêm mạc hồng, môi và lưỡi hơi khô. Không vàng da, không phù. Cân 55 kg, cao 162 cm (BMI 21).",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 134/76 mmHg, mạch 84 l/p; đứng 1 phút và 3 phút 122/72 mmHg, mạch 92 l/p, thoáng xây xẩm rồi hết. Chưa tới ngưỡng hạ huyết áp tư thế (giảm ≥ 20/10 mmHg, ESC 2024 tăng huyết áp, mục 5.5.3).",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không sẹo mổ. Nhu động ruột nghe bình thường. Sờ thấy chuỗi cục phân cứng ở hố chậu trái, ấn hơi tức. Không khối bất thường khác, không đề kháng, không phản ứng thành bụng. Gan lách không sờ thấy. Hai bên bẹn không có khối thoát vị.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Hậu môn không nứt, không trĩ sa, trương lực cơ thắt bình thường. Bóng trực tràng có vài cục phân cứng lẫn ít phân lỏng, không thành khối lớn bít lòng trực tràng. Không sờ thấy u. Rút găng không máu. Bảo rặn: cơ thắt giãn ra bình thường. Tuyến tiền liệt hơi to, mềm đều, không nhân cứng.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không hạch cổ, không hạch thượng đòn. Tuyến giáp không to.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 84 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 84 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "than_kinh": {
+     "a": "Không yếu liệt, không run, không cứng đơ; dáng đi bình thường theo tuổi, định hướng và trí nhớ tốt.",
+     "k": 0
+    },
+    "tiet_nieu": {
+     "a": "Không có cầu bàng quang, hố thắt lưng không đau.",
+     "k": 0
+    },
+    "sang_loc_sang": {
+     "a": "4AT: 0 điểm, không gợi ý sảng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "Hb 138 g/L · MCV 89 fL · bạch cầu 7,0 G/L · tiểu cầu 230 G/L",
+     "n": "Công thức máu là xét nghiệm máu cơ bản khi cần (WGO 2025, mục 3.3); thiếu máu thiếu sắt là dấu báo động (Bảng 6). Ở đây không thiếu máu.",
+     "bang": {
+      "wbc": 7.0,
+      "neu_pct": 62.0,
+      "neu": 4.34,
+      "lym_pct": 28.0,
+      "lym": 1.96,
+      "mono_pct": 7.0,
+      "mono": 0.49,
+      "eos_pct": 2.5,
+      "eos": 0.18,
+      "baso_pct": 0.5,
+      "baso": 0.04,
+      "rbc": 4.6,
+      "hgb": 138,
+      "hct": 0.41,
+      "mcv": 89.1,
+      "mch": 30.0,
+      "mchc": 337,
+      "rdw": 13.2,
+      "plt": 230
+     }
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 137 · K 3,5 · Cl 100 mmol/L",
+     "n": "Người 78 tuổi dùng lợi tiểu thiazid lại đi lỏng do thuốc xổ: hạ kali vừa gây táo bón (WGO 2025, Bảng 3) vừa là tác hại của lạm dụng thuốc kích thích (mục 4.6); theo dõi natri khi dùng lợi tiểu ở người cao tuổi (AGS Beers 2023, bảng thuốc dùng thận trọng). K 3,5 sát giới hạn dưới: kiểm lại.",
+     "bang": {
+      "na": 137,
+      "k": 3.5,
+      "cl": 100
+     }
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 7,0 mmol/L · creatinin 96 µmol/L · eGFR 70 mL/ph/1,73m²",
+     "n": "Thuộc bộ sinh hóa cơ bản (WGO 2025, mục 3.3). Chức năng thận quyết định việc chọn magie (AGA-ACG 2023, Khuyến cáo 3).",
+     "bang": {
+      "ure": 7.0,
+      "creat": 96,
+      "egfr": 70
+     }
+    },
+    "glu": {
+     "v": "u",
+     "r": "5,6 mmol/L",
+     "bang": {
+      "glu": 5.6
+     },
+     "ghi_chu_mau": "Lấy lúc khám, sau ăn sáng khoảng 3 giờ.",
+     "n": "Đái tháo đường là bệnh đi kèm táo bón (WGO 2025, Bảng 3); glucose nằm trong xét nghiệm khi cần (mục 3.3)."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Tỷ trọng 1,022 · pH 6,0 · bạch cầu, nitrit, protein, glucose, ceton, hồng cầu đều âm tính",
+     "n": "Không cần cho chẩn đoán táo bón.",
+     "bang": {
+      "u_sg": 1.022,
+      "u_ph": 6.0,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Âm tính",
+      "u_glu": "Âm tính",
+      "u_ket": "Âm tính",
+      "u_ery": "Âm tính"
+     }
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 84 l/p, không biến đổi ST–T, không sóng U.",
+     "n": "Chấp nhận được ở người cao tuổi dùng lợi tiểu, kali sát ngưỡng dưới; không bắt buộc."
+    },
+    "tsh": {
+     "v": "u",
+     "r": "(Phòng khám không làm được TSH, FT4.)",
+     "n": "Suy giáp là nguyên nhân thứ phát (WGO 2025, Bảng 3; mục 3.3 làm khi cần). Ca này không có dấu gợi ý; gửi làm nếu táo bón không đáp ứng điều trị."
+    },
+    "canxi": {
+     "v": "u",
+     "r": "(Phòng khám không làm được canxi máu.)",
+     "n": "Tăng canxi máu gây táo bón (WGO 2025, Bảng 3; mục 3.3). Làm ở tuyến trên nếu không đáp ứng."
+    },
+    "fit": {
+     "n": "Phòng khám không làm được FIT, và lần này không cần để quyết định xử trí. Tầm soát ở 76–85 tuổi là lựa chọn cá thể, bàn khi bụng đã ổn (USPSTF 2021)."
+    },
+    "noi_soi_dt": {
+     "n": "Không có tại phòng khám. Chưa có dấu báo động (WGO 2025, Bảng 6) nên không chuyển soi khẩn."
+    },
+    "ct_bung": {
+     "n": "Không có tại phòng khám; không chướng, không nôn, còn trung tiện, không khối bụng nên không chuyển đi chụp."
+    },
+    "xq_bung": {
+     "n": "Không có tại phòng khám. Lâm sàng không gợi ý tắc ruột; X-quang bụng cũng có giá trị hạn chế khi đánh giá tắc ruột non (Bologna 2018, mục Plain X-rays)."
+    },
+    "abdus": {
+     "n": "Không có tại phòng khám và không cần cho táo bón không dấu báo động."
+    },
+    "soi_phan": {
+     "n": "Phân lỏng xuất hiện sau thuốc xổ, không sốt, không máu: không cần."
+    },
+    "crp": {
+     "n": "Không sốt, không dấu viêm: không cần."
+    },
+    "hba1c": {
+     "n": "Không cần cho quyết định hôm nay."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Táo bón chức năng (mạn khoảng 4 năm), đợt này tự uống bisacodyl quá liều gây quặn bụng, phân lỏng; góp phần: uống ít nước, ăn ít xơ, nhịn đi cầu, ít vận động, lợi tiểu thiazid",
+     "ok": 1,
+     "n": "Đủ tiêu chuẩn Rome IV (WGO 2025, Bảng 5): rặn, phân cứng, đi chưa hết, dưới 3 lần/tuần, kéo dài nhiều năm; phân lỏng chỉ có khi dùng thuốc xổ; không đau bụng trước đó."
+    },
+    {
+     "t": "Ung thư đại trực tràng",
+     "n": "Ít nghĩ tới: thói quen đại tiện ổn định 4 năm (thay đổi mấy hôm nay trùng với thuốc xổ), không máu, không sụt cân, không thiếu máu, không khối bụng hay u trực tràng (WGO 2025, Bảng 6). Chưa soi nên không loại trừ tuyệt đối."
+    },
+    {
+     "t": "Tắc ruột",
+     "n": "Không phù hợp: còn trung tiện, không nôn, bụng không chướng, nhu động bình thường, không sẹo mổ, không thoát vị (Bologna 2018, mục History taking and physical examination). Người già có thể ít đau nên phải hỏi và khám đủ; tắc không hoàn toàn vẫn có thể đi lỏng."
+    },
+    {
+     "t": "Ứ phân ở trực tràng gây tiêu chảy tràn",
+     "n": "Thăm trực tràng chỉ có vài cục phân cứng, không có khối phân lớn; phân lỏng bắt đầu đúng sau khi uống 3 viên bisacodyl."
+    },
+    {
+     "t": "Táo bón thứ phát do thuốc (hydrochlorothiazid)",
+     "n": "Thiazid nằm trong danh sách thuốc gây táo bón (WGO 2025, Bảng 4), nhưng ông dùng đã 8 năm, táo bón mới 4 năm, không có mốc đổi thuốc: coi là yếu tố góp phần, chưa phải nguyên nhân duy nhất."
+    },
+    {
+     "t": "Táo bón thứ phát do chuyển hóa – nội tiết (hạ kali, tăng canxi máu, suy giáp, đái tháo đường)",
+     "n": "Kali 3,5 và glucose 5,6 mmol/L bình thường; canxi, TSH không làm được, không có dấu gợi ý; kiểm nếu không đáp ứng (WGO 2025, Bảng 3, mục 3.3)."
+    },
+    {
+     "t": "Hội chứng ruột kích thích thể táo bón",
+     "n": "Trước đợt này không đau bụng; đau hiện tại đi theo thuốc xổ: chưa đủ tiêu chuẩn (WGO 2025, Bảng 5)."
+    },
+    {
+     "t": "Viêm dạ dày – ruột hoặc viêm đại tràng cấp",
+     "n": "Không sốt, không nôn, không máu, bạch cầu bình thường; phân lỏng theo đúng các tối uống thuốc xổ."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích cho ông bà (và con trai qua điện thoại nếu ông đồng ý): táo bón chức năng; quặn bụng, phân lỏng mấy hôm nay do thuốc xổ; chưa thấy dấu hiệu tắc ruột hay dấu báo động ung thư; nói rõ chưa soi ruột và khi nào sẽ phải soi",
+     "v": "c",
+     "n": "Trả lời đúng áp lực gia đình. Cần đặt kỳ vọng đây là bệnh mạn, điều trị kéo dài (AGA CPU 2026, BPA 4 – viết cho táo bón kháng trị, ca suy rộng). Dấu báo động: WGO 2025, Bảng 6."
+    },
+    {
+     "t": "Ngưng tự uống thuốc xổ mỗi tối; vỉ bisacodyl còn lại đưa bà giữ, không bao giờ quá 10 mg (2 viên 5 mg) một ngày",
+     "v": "c",
+     "n": "Bisacodyl tối đa 10 mg/ngày (AGA-ACG 2023, Bảng 4); thuốc kích thích dùng ngắt quãng, khi cần, vì quặn bụng, rối loạn điện giải (WGO 2025, mục 4.6)."
+    },
+    {
+     "t": "Macrogol (PEG) 17 g mỗi ngày, bắt đầu khi hết phân lỏng, chỉnh theo đáp ứng",
+     "v": "c",
+     "n": "Thuốc thẩm thấu là lựa chọn đầu tay (WGO 2025, mục 4.6); PEG khuyến cáo mạnh (AGA-ACG 2023, Khuyến cáo 2), 17 g/ngày (Bảng 4). Chờ hết phân lỏng là lựa chọn của ca."
+    },
+    {
+     "t": "Bisacodyl 5 mg buổi tối chỉ để cứu khi 2 ngày liền không đi cầu; tối đa 10 mg/ngày, ngắn hạn",
+     "v": "c",
+     "n": "Ngắn hạn (≤ 4 tuần) hoặc cứu (AGA-ACG 2023, Khuyến cáo 5, Bảng 4). Mốc '2 ngày' là lựa chọn của ca."
+    },
+    {
+     "t": "Chỉnh nếp sống: uống đủ nước rải trong buổi sáng (sắp xếp chỗ đi tiểu ở chợ), thêm rau mềm, trái cây từ từ, đi bộ, ngồi cầu sau ăn sáng, không nhịn; sửa răng giả nếu được",
+     "v": "c",
+     "n": "Tăng nước, vận động, không nhịn (WGO 2025, mục 4.6); tăng xơ dần tới 20–30 g/ngày (mục 4.2). BDA 2025 (mục Additional fluids) cho rằng chỉ uống thêm nước đơn thuần chưa đủ bằng chứng, nên đi cùng tăng xơ."
+    },
+    {
+     "t": "Tiếp tục viên huyết áp, không tự ngưng; ghi nhận hydrochlorothiazid có thể góp phần táo bón; theo dõi huyết áp, natri, kali; vẫn táo dù điều trị đủ thì bàn đổi lợi tiểu",
+     "v": "c",
+     "n": "Rà thuốc và bỏ thuốc góp phần khi được (WGO 2025, mục 4.6, Bảng 4); thiazid ở người cao tuổi cần theo dõi natri (AGS Beers 2023). HA hôm nay 134/76, chưa cần đổi gấp."
+    },
+    {
+     "t": "Dặn đến ngay nếu: bí trung đại tiện, nôn, bụng chướng to, đau bụng liên tục, ra máu hoặc phân đen, sốt, sụt cân, choáng ngất, mệt yếu cơ",
+     "v": "c",
+     "n": "Triệu chứng tắc ruột (Bologna 2018, mục History taking) và dấu báo động (WGO 2025, Bảng 6). Mệt yếu cơ, choáng: nghĩ rối loạn điện giải."
+    },
+    {
+     "t": "Hẹn tái khám sau 2 tuần kèm nhật ký đi cầu: xem đáp ứng, huyết áp, kiểm lại kali, natri; còn lỏng, đau sau khi ngưng thuốc xổ hoặc không đỡ dù dùng đủ thì chuyển tuyến thăm dò",
+     "v": "c",
+     "n": "Đổi dạng phân còn kéo dài là dấu báo động (WGO 2025, Bảng 6); thăm dò chức năng khi đã thất bại điều trị bước đầu (mục 3.5). Mốc 2 tuần là lựa chọn của ca."
+    },
+    {
+     "t": "Đổi viên phối hợp sang losartan đơn thuần ngay hôm nay, đo lại huyết áp sớm",
+     "v": "a",
+     "n": "Bỏ thuốc góp phần là hợp lý (WGO 2025, mục 4.6, Bảng 4) nhưng phải theo dõi để huyết áp không tăng trở lại."
+    },
+    {
+     "t": "Thêm vỏ hạt mã đề (psyllium) khi đã uống đủ nước, tăng dần",
+     "v": "a",
+     "n": "Gợi ý có điều kiện (AGA-ACG 2023, Khuyến cáo 1); cần kèm đủ nước, tăng dần theo tuần (BDA 2025, Fiber supplements: good practice statements)."
+    },
+    {
+     "t": "Lactulose 15 g/ngày hoặc magie oxid 400–500 mg/ngày thay PEG nếu không có hoặc không dung nạp PEG",
+     "v": "a",
+     "n": "AGA-ACG 2023, Khuyến cáo 3, 4, Bảng 4. Lactulose hay gây chướng, đầy hơi; magie tránh khi suy thận; ông 78 tuổi nên ưu tiên PEG."
+    },
+    {
+     "t": "Bàn tầm soát ung thư đại trực tràng không khẩn (nội soi hoặc FIT ở nơi làm được) khi bụng đã ổn, nếu ông muốn",
+     "v": "a",
+     "n": "76–85 tuổi: tầm soát chọn lọc theo sức khỏe, tiền sử tầm soát và ý muốn (USPSTF 2021, Grade C); người chưa từng tầm soát có lợi hơn. Tuổi đơn thuần không phải lý do loại người còn khỏe (Asia-Pacific 2022, Statement 7)."
+    },
+    {
+     "t": "Chuyển tuyến nội soi đại tràng hoặc chụp CT bụng khẩn trong hôm nay theo yêu cầu gia đình",
+     "v": "w",
+     "n": "Không có dấu báo động (WGO 2025, Bảng 6); tai biến nội soi đại tràng tăng theo tuổi (USPSTF 2021)."
+    },
+    {
+     "t": "Nhập viện để thụt tháo, 'tẩy ruột', truyền dịch",
+     "v": "w",
+     "n": "Bước đầu là chỉnh nếp sống và thuốc nhuận tràng uống (WGO 2025, mục 4.6); không ứ phân, không tắc ruột."
+    },
+    {
+     "t": "Kê bisacodyl uống mỗi tối lâu dài làm thuốc chính",
+     "v": "w",
+     "n": "Thuốc kích thích chỉ nên dùng ngắt quãng/khi cần ở bước đầu (WGO 2025, mục 4.6); ngắn hạn ≤ 4 tuần (AGA-ACG 2023, Khuyến cáo 5)."
+    },
+    {
+     "t": "Cho loperamid để cầm đi lỏng",
+     "v": "w",
+     "n": "Loperamid gây táo bón (WGO 2025, Bảng 4); phân lỏng này sẽ hết khi ngưng thuốc xổ."
+    },
+    {
+     "t": "Đổi thuốc huyết áp sang verapamil hoặc diltiazem",
+     "v": "w",
+     "n": "Cả hai nằm trong danh sách thuốc gây táo bón (WGO 2025, Bảng 4)."
+    },
+    {
+     "t": "Ngưng hẳn thuốc huyết áp vì 'thuốc làm táo bón'",
+     "v": "w",
+     "n": "Huyết áp sẽ mất kiểm soát; thiazid chỉ là yếu tố góp phần, có thể thay bằng thuốc khác nếu cần."
+    },
+    {
+     "t": "Dặn cứ tăng số viên bisacodyl mỗi tối (trên 10 mg/ngày) cho tới khi đi được",
+     "v": "h",
+     "n": "Vượt liều tối đa 10 mg/ngày (AGA-ACG 2023, Bảng 4): quặn, tiêu chảy, rối loạn điện giải ở người già đang dùng lợi tiểu (WGO 2025, mục 4.6)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Táo bón chức năng mạn (Rome IV), khoảng 4 năm",
+     "Đợt này: tự uống bisacodyl 5 ngày, có tối 15 mg, gây đau quặn và phân lỏng",
+     "Yếu tố góp phần: uống ít nước, ăn ít chất xơ, nhịn đi cầu, ít vận động, hydrochlorothiazid",
+     "Chưa có dấu báo động ung thư đại trực tràng; không phù hợp tắc ruột",
+     "Bệnh kèm: tăng huyết áp đang điều trị (HA 134/76); kali 3,5 mmol/L sát giới hạn dưới",
+     "Người 78 tuổi còn tự chủ, đang buôn bán"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự nên làm: hỏi nếp đi cầu trước đợt này, rồi mấy hôm nay đã uống gì; dấu báo động và tắc ruột; rà thuốc, nước, ăn uống, nhịn đi cầu; hỏi vì sao đi khám → khám bụng, bẹn, thăm trực tràng, huyết áp tư thế → công thức máu, điện giải, ure–creatinin → kết luận. Thăm hỏi, khám đủ rồi mới chọn xét nghiệm (WGO 2025, mục 3.3).",
+     "Vì sao là táo bón chức năng: rặn, phân Bristol 1–2, đi chưa hết, dưới 3 lần/tuần, nhiều năm; Rome IV cần ≥ 2 tiêu chuẩn trong 3 tháng gần đây, khởi phát ≥ 6 tháng, phân lỏng hiếm khi không dùng thuốc xổ (WGO 2025, Bảng 5). Tiêu chuẩn Rome V cho người lớn: không có trong tài liệu đã tải.",
+     "Mấy hôm nay 'lỏng xen cứng, quặn bụng' trông như bệnh mới, nhưng trùng khít với bisacodyl: ở liều 10 mg, tiêu chảy gặp 53,4% và đau bụng 24,7% trong thử nghiệm (AGA-ACG 2023, bàn luận Khuyến cáo 5); ông còn uống tới 15 mg. Không hỏi ra thuốc xổ sẽ dễ đi lạc sang tiêu chảy, IBS hay 'đổi thói quen đại tiện'.",
+     "Tắc ruột: hỏi mổ cũ, xạ trị, đau quặn, chướng, nôn, bí; khám thoát vị (Bologna 2018, mục History taking and physical examination). Người cao tuổi ít đau hơn và tắc không hoàn toàn vẫn có thể đi phân nước, nên đi lỏng không tự loại trừ tắc (văn bản viết cho tắc ruột non do dính, áp dụng suy rộng). Ở ông: còn trung tiện, không chướng, không nôn, nhu động bình thường.",
+     "Ung thư đại trực tràng: đổi dạng phân và thức dậy vì đau mấy hôm nay đúng là mục trong Bảng 6 (WGO 2025), nhưng giải thích được bằng thuốc xổ; nền 4 năm không đổi, không máu, sụt cân, thiếu máu, khối. Ít khả năng, chưa loại hẳn: ngưng thuốc xổ mà còn thay đổi, có dấu báo động hoặc không đáp ứng thì phải soi.",
+     "Không rõ yếu tố khởi phát cho đợt nặng lên. Thiazid có trong Bảng 4 (WGO 2025) nhưng dùng 8 năm, không đổi: góp phần, không đổ hết cho thuốc.",
+     "Vì sao đi khám: vợ con ép, đòi soi – chụp. Nếu chỉ kê thuốc mà không nói rõ vì sao chưa cần soi, gia đình sẽ đưa ông đi nơi khác."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về, điều trị ngoại trú và hẹn: không dấu báo động, không tắc ruột, không ứ phân, mất dịch nhẹ uống bù được.",
+     "Bỏ cái đang gây hại trước: ngưng thuốc xổ mỗi tối; sau đó PEG làm nền, bisacodyl chỉ cứu (WGO 2025, mục 4.6; AGA-ACG 2023, Khuyến cáo 2, 5). Bisacodyl chống chỉ định khi liệt ruột, tắc ruột, mất nước nặng, viêm ruột cấp (AGA-ACG 2023, bàn luận Khuyến cáo 5).",
+     "Người ≥ 75 tuổi: hai thử nghiệm PEG ở Ý chỉ nhận người 18–70 tuổi (AGA-ACG 2023, bàn luận Khuyến cáo 2), hai thử nghiệm lactulose ở người già đã cũ, ít đối tượng (Khuyến cáo 4); áp dụng cho ông là suy rộng, nên theo dõi đáp ứng, đi lỏng, điện giải. Khuyến cáo riêng cho ≥ 75 tuổi: không có trong tài liệu đã tải.",
+     "Thuốc hạ áp: giữ, không tự ngưng; nếu táo dai dẳng thì đổi thành phần lợi tiểu (đổi ngay cũng chấp nhận được nếu theo dõi huyết áp). Tránh verapamil, diltiazem.",
+     "Nước và xơ: WGO 2025 (mục 4.6) khuyên tăng nước; BDA 2025 (mục Additional fluids) thấy chưa đủ bằng chứng cho việc chỉ tăng nước. Ông uống 3–4 ly nên vẫn khuyên uống đủ, kèm tăng xơ từ từ; không đặt con số lít vì không có trong tài liệu đã tải.",
+     "Gia đình đòi soi, chụp: giải thích lợi – hại ở tuổi 78; để ngỏ tầm soát không khẩn (USPSTF 2021, Grade C).",
+     "Không đỡ sau khi dùng đúng và đủ: rà lại thuốc, xét nghiệm canxi, TSH và chuyển tuyến đánh giá rối loạn tống phân (WGO 2025, mục 3.5; AGA CPU 2026, BPA 2)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Macrogol (polyethylene glycol, PEG)",
+      "ham_luong": "Gói bột pha uống; lấy đủ 17 g PEG (quy đổi theo chế phẩm trong nước: không có trong tài liệu đã tải)",
+      "lieu": "17 g × 1 lần/ngày; phân lỏng thì giảm, cứng thì tăng lại",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, sau khi đã hết phân lỏng",
+      "so_ngay": "Dùng đều, đánh giá sau 2 tuần; có thể cần kéo dài",
+      "ghi_chu": "AGA-ACG 2023, Khuyến cáo 2, Bảng 4 (17 g/ngày, chỉnh theo đáp ứng, không có liều tối đa rõ; đáp ứng bền tới 6 tháng). Tác dụng phụ: chướng, đầy hơi, phân lỏng, buồn nôn."
+     },
+     {
+      "thuoc": "Bisacodyl",
+      "ham_luong": "Viên 5 mg (vỉ đang có)",
+      "lieu": "1 viên 5 mg khi cần cứu; không quá 10 mg/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối, chỉ khi 2 ngày liền không đi cầu",
+      "so_ngay": "Khi cần; không quá 4 tuần dùng liên tục",
+      "ghi_chu": "AGA-ACG 2023, Khuyến cáo 5, Bảng 4 (khởi đầu 5 mg, tối đa 10 mg). Ngưng nếu quặn nhiều, đi lỏng."
+     },
+     {
+      "thuoc": "Losartan + hydrochlorothiazid (đang dùng)",
+      "ham_luong": "50 mg + 12,5 mg",
+      "lieu": "1 viên × 1 lần/ngày như cũ",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "Giữ nguyên; theo dõi huyết áp, natri, kali; thiazid có thể góp phần táo bón (WGO 2025, Bảng 4)."
+     }
+    ],
+    "dan_do": [
+     "Tối nay không uống thuốc xổ. Đưa vỉ thuốc cho bà giữ; không tự mua thêm thuốc xổ, 'thuốc nam xổ' hay thuốc cầm tiêu chảy.",
+     "Khi phân hết lỏng thì bắt đầu gói PEG mỗi sáng, uống đều, đừng chờ bón mới uống.",
+     "Hai ngày liền không đi cầu mới uống 1 viên bisacodyl 5 mg buổi tối; không quá 2 viên một ngày (AGA-ACG 2023, Bảng 4).",
+     "Uống nước rải ra từ sáng tới chiều, nhờ bà hoặc sạp bên trông hàng lúc đi tiểu; thêm rau nấu mềm, trái cây chín, tăng từ từ cho đỡ đầy hơi.",
+     "Ăn sáng xong dành giờ ngồi cầu, mắc là đi, đừng nhịn; chiều đi bộ vừa sức.",
+     "Vẫn uống viên huyết áp mỗi sáng. Đứng dậy từ từ; xây xẩm nhiều, mệt yếu tay chân thì đến khám.",
+     "Đến ngay cơ sở y tế nếu không xì hơi được, nôn, bụng chướng to, đau bụng liên tục, đi cầu ra máu hoặc phân đen, sốt, ngất.",
+     "Tái khám sau 2 tuần (lịch bác sĩ hẹn, không lấy từ tài liệu), mang nhật ký (ngày đi, cứng hay lỏng, thuốc đã uống) và các vỉ thuốc. Ngưng thuốc xổ vài ngày mà vẫn lỏng, quặn, hoặc sụt cân thì đến sớm."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ông Lành đưa vỉ thuốc xổ cho bà giữ; bác sĩ giải thích với con trai qua điện thoại, anh chịu để ba điều trị tại chỗ và để chuyện tầm soát sau. Hai ngày sau phân hết lỏng, hết quặn, ông bắt đầu uống PEG; bà sắp cho ông bình nước ở sạp. Tái khám sau 2 tuần: đi cầu cách ngày, phân mềm (Bristol 3–4), ít rặn, không phải dùng bisacodyl, huyết áp ổn, kali 4,0 mmol/L. Ông được dặn duy trì nếp sống và PEG, không tự ngưng rồi quay lại thuốc xổ. (Diễn tiến minh họa; thời gian đáp ứng này không lấy từ tài liệu.)",
+ "nhieu": [
+  "Thuốc xổ tự mua 5 ngày: đau quặn, phân lỏng lẫn cứng làm bệnh mạn trông như rối loạn mới.",
+  "Gia đình đòi soi, chụp ngay: nỗi lo có thật nhưng không thay được dấu báo động.",
+  "Thuốc huyết áp có lợi tiểu thiazid: đáng ghi nhận nhưng không phải lời giải thích duy nhất."
+ ],
+ "bai_hoc_bien": [
+  "Tự uống thuốc trước khi khám: hỏi riêng 'đã uống gì để đi cầu, mấy viên, mấy tối' – người bệnh thường không coi thuốc xổ là thuốc.",
+  "Người ≥ 75 tuổi: hỏi nước, răng, nhịn đi cầu, choáng khi đứng; bằng chứng thuốc ở tuổi này ít, nên theo dõi.",
+  "Không rõ yếu tố khởi phát: không ép đổ cho một nguyên nhân; rà thuốc, dấu báo động và nếp sống.",
+  "Gia đình thúc ép: hỏi người nhà sợ gì, giải thích lợi – hại và nói rõ khi nào sẽ soi.",
+  "Chỉ có xét nghiệm cơ bản: công thức máu và điện giải đủ cho quyết định hôm nay; phần thiếu (canxi, TSH) để khi không đáp ứng."
+ ],
+ "diem_nho": [
+  "Táo bón chức năng theo Rome IV: ≥ 2 tiêu chuẩn, 3 tháng gần đây, khởi phát ≥ 6 tháng (WGO 2025, Bảng 5).",
+  "Phân lỏng ở người đang táo: hỏi thuốc xổ, thăm trực tràng tìm ứ phân, nhớ tắc không hoàn toàn (Bologna 2018).",
+  "Bước đầu: nước, xơ tăng dần, vận động, không nhịn; thuốc thẩm thấu (PEG 17 g); bisacodyl chỉ cứu, tối đa 10 mg/ngày (WGO 2025, mục 4.6; AGA-ACG 2023, Bảng 4).",
+  "Thuốc gây táo cần nhớ: thiazid, lợi tiểu quai, verapamil, diltiazem, sắt, canxi, opioid, loperamid (WGO 2025, Bảng 4).",
+  "76–85 tuổi: tầm soát đại trực tràng là quyết định cá thể (USPSTF 2021)."
+ ],
+ "nguon": [
+  "WGO Global Guideline – Chronic Constipation 2025 – kho cũ tltk-10000-ca – mục 3.3–3.5, 4.2, 4.6; Bảng 3, 4, 5, 6",
+  "AGA-ACG 2023 – Pharmacological management of chronic idiopathic constipation – TL-0208 – Khuyến cáo 1–5 (Bảng 1), Bảng 4",
+  "AGA Clinical Practice Update 2026 – Refractory constipation – TL-0184 – BPA 2, 4",
+  "BDA 2025 – Dietary management of chronic constipation in adults – kho cũ tltk-10000-ca – Fiber supplements: good practice statements; mục Additional fluids",
+  "WSES Bologna 2018 – tắc ruột non do dính – TL-0093 – mục History taking and physical examination, Plain X-rays",
+  "USPSTF 2021 – Colorectal cancer screening – TL-0221 – 76–85 tuổi (Grade C)",
+  "Asia-Pacific 2022 – colorectal cancer screening – TL-0217 – Statement 7",
+  "AGS Beers 2023 – TL-0022 – bảng thuốc dùng thận trọng (lợi tiểu: SIADH, hạ natri)",
+  "ESC 2024 – tăng huyết áp – TL-0305 – mục 5.5.3 (tiêu chuẩn hạ huyết áp tư thế)",
+  "Không có trong tài liệu đã tải: tiêu chuẩn Rome V cho táo bón người lớn, khuyến cáo táo bón riêng cho người ≥ 75 tuổi, quy đổi PEG theo chế phẩm trong nước, lượng nước mỗi ngày, mốc '2 ngày' dùng thuốc cứu và mốc tái khám 2 tuần."
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-23: viết bản 1. Đã đọc: WGO 2025 (mục 2–4.9, Bảng 2–9); TL-0208 (Bảng 1, Bảng 4, bàn luận Khuyến cáo 2, 4, 5); TL-0184 (BPA 2, 4); BDA 2025 (Fiber supplements, Additional fluids); TL-0093 (History taking and physical examination); TL-0221; TL-0217 (Statement 7); TL-0022 (bảng thận trọng); TL-0305 (hạ huyết áp tư thế).",
+  "Sổ mâu thuẫn: theo TH-0870 #1–3 (Rome IV, bisacodyl, magie oxid), TH-0889 #1 (thời điểm thăm dò chức năng), TH-0896 (nước: WGO và BDA). Không có mâu thuẫn mới.",
+  "Ràng buộc 'chỉ có xét nghiệm cơ bản': khóa X-quang, siêu âm (kéo theo CT, nội soi); TSH, canxi, FIT ghi 'không làm được'. Không dùng ảnh. Âm thanh tim, phổi bình thường (mạch 84 l/p).",
+  "Lựa chọn thiết kế (không lấy từ tài liệu): chờ hết phân lỏng mới dùng PEG, mốc '2 ngày', tái khám 2 tuần, diễn tiến ở kết cục."
+ ]
+}
