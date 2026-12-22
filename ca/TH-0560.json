@@ -1,0 +1,640 @@
+{
+ "ma_ca": "TH-0560",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "TH_tieu_chay_cap_nhiem_trung",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Tiêu chảy cấp nhiễm trùng",
+  "chan_doan_phai_loai_tru": [
+   "Tả",
+   "Lỵ trực trùng",
+   "Viêm ruột thừa"
+  ],
+  "nhom_tuoi": "Nhũ nhi (1–12 tháng)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Bệnh nhân hợp tác tốt",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Trẻ nhũ nhi",
+  "yeu_to_khoi_phat": "Sau ăn hải sản",
+  "thuoc_dang_dung": "Không",
+  "ly_do_that_su_den_kham": "Sợ mắc ung thư"
+ },
+ "benh_nhan": {
+  "ten": "Đinh Bảo Lâm",
+  "tuoi": 0.75,
+  "gioi": "Nam",
+  "nghe": "Trẻ nhũ nhi",
+  "can_nang": 8.8,
+  "chieu_cao": 72,
+  "xung_ho": "Bé trai 9 tháng, chưa nói. Mẹ là người kể bệnh: bác sĩ gọi mẹ là 'chị', mẹ xưng 'em' và gọi con là 'bé Lâm'.",
+  "tinh_cach": "Mẹ tên Thoa, 27 tuổi, bán tạp hóa tại nhà ở thị trấn ven biển. Nhẹ nhàng, kể mạch lạc, hỏi gì đáp nấy, làm theo hướng dẫn. Hay ngập ngừng nhìn con, chưa dám nói điều mình sợ.",
+  "kieu_nhieu": "Hợp tác tốt: trả lời đúng câu hỏi, không giấu chuyện ăn uống hay thuốc. Riêng nỗi sợ ung thư thì chỉ nói khi được hỏi điều chị lo nhất hoặc bệnh đường ruột trong nhà.",
+  "nguoi_nha": "Mẹ bé (chị Thoa) bế bé đi khám; mọi câu hỏi do mẹ trả lời (nguoi_noi = nguoi_nha), bé chỉ khóc quấy.",
+  "ten_nguoi_nha": "Mẹ bé (chị Thoa)",
+  "ngoai_hinh": {
+   "da": "#e6b48c",
+   "toc": "#1d1512",
+   "kieuToc": "tre",
+   "ao": "#8fc3e0",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#dba77c",
+    "toc": "#21160f",
+    "kieuToc": "bui",
+    "ao": "#c9a3c4",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé đi ngoài phân lỏng và nôn từ sáng hôm qua",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé trai 9 tháng, 8,8 kg (Linh vừa cân), mẹ bế đến vì đi ngoài phân lỏng và nôn từ sáng hôm qua, tối qua sốt. Nhiệt độ nách 37,9 °C, mạch 138 l/p, nhịp thở 34 l/p, SpO₂ 99%. Bé quấy, bám mẹ.",
+   "ket_luan": "theo_doi",
+   "neu_sai": {
+    "ve_hen": "Nếu chỉ phát vài gói oresol rồi cho bé Lâm về ngay, mẹ vẫn đang bớt bú, cho uống nước lọc và không ai kiểm được 660 ml oresol trong 4 giờ đầu (QĐ 3312, mục 4.1; WHO 2013, mục 5.2.2 khuyên uống tại cơ sở có theo dõi). Bé 9 tháng còn nôn, sốt có thể chuyển sang mất nước nặng ngay trong ngày: li bì, uống kém, véo da mất rất chậm, lúc đó phải truyền dịch khẩn (QĐ 3312, mục 4.1, Phác đồ C). Nếu tới tối mẹ mới quay lại thì bé đã nặng hơn và nỗi sợ 'ung thư' càng lớn.",
+    "nhap_vien": "Cho bé nhập viện truyền dịch ngay khi còn uống háo hức và chỉ nôn một lần sáng nay là quá tay: bù đường uống ít biến cố nặng hơn và nằm viện ngắn hơn truyền tĩnh mạch (ESPGHAN/ESPID 2014, mục 8.3). Bé phải chịu kim luồn, bú mẹ bị gián đoạn, gia đình tốn thêm tiền và ngày công. Chị Thoa còn dễ tin con mắc bệnh rất nặng đúng như điều chị đang sợ.",
+    "chuyen_tuyen": "Chuyển tuyến trên lúc này không cần: bé chưa mất nước nặng, không sốc, không nôn mật, bụng không có dấu ngoại khoa (QĐ 3312, mục 5.1; ESPGHAN/ESPID 2014, mục 8.1). Thời gian đi đường và chờ khám làm chậm oresol, việc quan trọng nhất trong 4 giờ đầu; nếu vẫn phải chuyển thì cho uống từng thìa dọc đường."
+   },
+   "loi_mo": "Dạ chào bác sĩ, bé nhà em đi ngoài lỏng với ói từ sáng hôm qua tới giờ, tối lại hâm hấp sốt. Bác sĩ coi kỹ giùm em đường ruột của cháu có sao không nghen.",
+   "sinh_hieu": {
+    "mach": 138,
+    "ha": "Không đo",
+    "nhiet": "37,9",
+    "nhip_tho": 34,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Từ sáng hôm qua bé đi ngoài phân lỏng, nôn mấy lần, tối qua hâm hấp sốt. Sáng nay vẫn đi lỏng.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, thời điểm khởi phát (ngày thứ 2)"
+    },
+    {
+     "id": "phan",
+     "noi_dung": "Từ lúc bắt đầu tới giờ đi 8 lần, phân lỏng nhiều nước, vàng xanh, mùi tanh, có ít sợi nhầy. Không thấy máu. Không trắng đục như nước vo gạo, không ào ạt chảy tràn ra ngoài tã. Đi xong không rặn đau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Số lần, tính chất phân (máu, nhầy, nước vo gạo, mót rặn)"
+    },
+    {
+     "id": "non",
+     "noi_dung": "Hôm qua nôn 4 lần, sáng nay 1 lần, ra sữa và nước, không xanh vàng như mật. Cho uống từng chút thì giữ được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nôn: số lần, nôn mật, giữ được dịch không"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Tối qua đo nách 38,2 °C, chưa cho thuốc, sáng nay còn âm ấm. Không co giật.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt, co giật"
+    },
+    {
+     "id": "uong",
+     "noi_dung": "Bé khát, thấy ca nước là chồm tới, uống ừng ực. Vẫn bú mẹ được nhưng em bớt cho bú từ hôm qua.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khát, khả năng uống và bú"
+    },
+    {
+     "id": "tieu",
+     "noi_dung": "Trong một ngày chỉ có 3 tã ướt nước tiểu (bình thường 6–7 tã), lần cuối cách đây khoảng 5 tiếng. Tã nào cũng dính phân lỏng nên em cũng khó coi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lượng nước tiểu"
+    },
+    {
+     "id": "toan_trang",
+     "noi_dung": "Bé quấy, khó dỗ, đòi bế suốt, khóc ít nước mắt. Gọi vẫn quay lại, không ngủ li bì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Toàn trạng: vật vã hay li bì"
+    },
+    {
+     "id": "can",
+     "noi_dung": "Tuần trước đi tiêm ở trạm, cân được 9,4 kg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cân nặng trước bệnh"
+    },
+    {
+     "id": "con_khoc",
+     "noi_dung": "Không có lúc nào đang chơi tự nhiên khóc thét từng cơn rồi co hai chân lên, không tái xanh. Bụng không to lên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khóc từng cơn, co chân, bụng chướng (lồng ruột, bụng ngoại khoa)"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Tối hôm kia cả nhà ăn nghêu hấp mua ở chợ, nhiều con mới hé miệng, còn tai tái. Em lấy nước hấp với thịt nghêu băm nấu cháo cho bé, cháo nấu xong bé còn ngủ nên để trên bàn hơn hai tiếng mới đút. Bé ăn nghêu lần đầu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bữa ăn 2–3 ngày trước, hải sản chưa chín, bảo quản thức ăn"
+    },
+    {
+     "id": "me_bi",
+     "noi_dung": "Em cũng đau bụng âm ỉ, đi lỏng 2 lần hôm qua, nay hết. Chồng em ăn thì không sao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Người cùng ăn bị tương tự (chùm ca)"
+    },
+    {
+     "id": "dich_te",
+     "noi_dung": "Xóm không có ai tiêu chảy hàng loạt, không nghe loa báo dịch gì. Nhà không đi đâu xa, uống nước đun sôi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dịch tễ tả, nguồn nước"
+    },
+    {
+     "id": "cho_an",
+     "noi_dung": "Sợ sữa làm đi thêm nên từ hôm qua em cho bú ít lại, ngưng cữ sữa công thức, cho uống nước lọc với cháo trắng loãng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cách cho ăn, cho uống khi bệnh"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Bé không đang uống thuốc gì. Từ lúc bệnh em chưa cho thuốc, lá hay men gì cả, chưa dám tự mua.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng, thuốc cầm tiêu chảy tự mua"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Bé sinh đủ tháng, 3,1 kg. Tiêm chủng theo lịch, đã uống đủ vắc-xin rota. Chưa nằm viện, không dị ứng gì. Bú mẹ sáng tối, ban ngày thêm sữa công thức, ăn dặm từ 6 tháng; tôm, cá ăn rồi không sao.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử sản khoa, tiêm chủng, dinh dưỡng, dị ứng"
+    },
+    {
+     "id": "kem_theo",
+     "noi_dung": "Không ho, không sổ mũi, không chảy mủ tai, không nổi ban hay mề đay, môi mắt không sưng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ổ nhiễm khuẩn ngoài ruột, dấu dị ứng"
+    },
+    {
+     "id": "moc_rang",
+     "noi_dung": "Bé đang nhú hai cái răng dưới, bà nội bảo là đi tướt mọc răng, khỏi lo.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Cách hiểu của gia đình (đi tướt mọc răng)"
+    },
+    {
+     "id": "lanh_bung",
+     "noi_dung": "Bà nội còn nói con nít ăn đồ biển bị lạnh bụng, dị ứng, kiêng tanh là hết.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Cách hiểu của gia đình (lạnh bụng, dị ứng)"
+    },
+    {
+     "id": "ung_thu",
+     "noi_dung": "Mẹ ruột em (bà ngoại bé), 54 tuổi, mới mổ ung thư đại tràng hai tháng trước. Hồi đầu bà cũng đau bụng, đi lỏng sau một bữa đồ biển, tưởng trúng thực. Em đọc trên mạng thấy ung thư ruột có di truyền, hai đêm nay sợ con bị giống bà, chưa dám nói với ai.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ không tự kể. Chỉ nói khi bác sĩ hỏi điều chị lo nhất, hỏi chị nghĩ con bị gì, hoặc hỏi trong nhà có ai mắc bệnh đường ruột.",
+     "k": 1,
+     "y": "Lý do thật: sợ con mắc ung thư"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Cân 8,8 kg. Bé tỉnh, quấy khóc, vật vã, dỗ khó nín; khóc ít nước mắt; môi khô. Đưa thìa nước: chồm tới, uống háo hức. Không li bì, gọi và chạm đều đáp ứng.",
+     "k": 1,
+     "hien": "Cân 8,8 kg. Quấy khóc, khó dỗ. Môi khô. Đưa thìa nước thì chồm tới uống."
+    },
+    "dau_mat_co": {
+     "a": "Mắt hơi trũng (mẹ xác nhận sâu hơn mọi ngày), thóp trước hơi lõm. Cổ mềm, không hạch.",
+     "k": 1,
+     "hien": "Mắt trông sâu hơn (mẹ xác nhận), thóp trước hơi lõm. Cổ mềm."
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, nhu động ruột tăng. Sờ khắp bụng và hố chậu phải bé không khóc to hơn, không co cứng, không đề kháng, không sờ thấy khối; gan lách không to. Nếp véo da bụng trở lại chậm (dưới 2 giây).",
+     "k": 1,
+     "hien": "Bụng mềm, không chướng, sờ không khóc thêm, không sờ thấy khối. Nếp véo da bụng trở lại chậm, dưới 2 giây."
+    },
+    "da": {
+     "a": "Không ban, không mày đay, không phù môi mắt, không chấm xuất huyết. Nếp véo da bụng trở lại chậm (dưới 2 giây).",
+     "k": 0,
+     "hien": "Không ban, không mề đay. Nếp véo da bụng trở lại chậm, dưới 2 giây."
+    },
+    "quan_sat_hau_mon": {
+     "a": "Hăm đỏ nhẹ quanh hậu môn, không nứt, không sa trực tràng. Tã vừa thay: phân lỏng nhiều nước, vàng xanh, vài sợi nhầy, không máu, không trắng đục.",
+     "k": 1,
+     "hien": "Đỏ nhẹ quanh hậu môn. Tã: phân lỏng nước, vàng xanh, vài sợi nhầy, không máu."
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay rõ, đều. Đầu chi ấm, mao mạch hồi sắc dưới 2 giây, không nổi vân tím: chưa có dấu sốc.",
+     "k": 1,
+     "hien": "Mạch quay rõ. Đầu chi ấm, mao mạch hồi sắc dưới 2 giây."
+    },
+    "tim": {
+     "a": "Tim nhanh đều 138 l/p, chưa tới ngưỡng nhịp nhanh của trẻ dưới 12 tháng (NICE NG143, bảng 1), không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 138 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 34 l/p, thở êm, không rút lõm lồng ngực, không thở sâu kiểu toan, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 34 l/p, không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "hong_tai_mui": {
+     "a": "Họng không đỏ, không nấm miệng; hai răng cửa dưới mới nhú, lợi hơi sưng; màng nhĩ hai bên không phồng, không chảy mủ; mũi thông.",
+     "k": 0,
+     "hien": "Hai răng cửa dưới mới nhú. Họng, màng nhĩ, mũi không gì lạ."
+    },
+    "than_kinh": {
+     "a": "Tỉnh, nhìn theo, đạp đều hai chân, trương lực bình thường, cổ mềm, không dấu màng não.",
+     "k": 0
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 8,8 kg (cân trạm tuần trước 9,4 kg: giảm 0,6 kg, khoảng 6,4%). Dài 72 cm; cân theo chiều dài giữa −1SD và trung vị (WHO 2013, bảng A5.2.1). MUAC 14,0 cm, không phù. Vòng đầu 45 cm.",
+     "k": 1,
+     "hien": "Cân 8,8 kg, dài 72 cm, MUAC 14,0 cm, vòng đầu 45 cm, không phù."
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "a",
+     "r": "BC 10,2 G/L · Neutrophil 48% · Lymphocyte 42% · Hb 118 g/L · Hct 0,36 · TC 360 G/L",
+     "bang": {
+      "wbc": 10.2,
+      "neu_pct": 48.0,
+      "neu": 4.9,
+      "lym_pct": 42.0,
+      "lym": 4.28,
+      "mono_pct": 8.0,
+      "mono": 0.82,
+      "eos_pct": 1.5,
+      "eos": 0.15,
+      "baso_pct": 0.5,
+      "baso": 0.05,
+      "rbc": 4.6,
+      "hgb": 118,
+      "hct": 0.36,
+      "mcv": 78.3,
+      "mch": 25.7,
+      "mchc": 328,
+      "rdw": 13.6,
+      "plt": 360
+     },
+     "n": "Không bắt buộc. QĐ 3312 (Tiêu chảy cấp, mục 3.2) chỉ định công thức máu, CRP khi nghi nhiễm khuẩn kèm theo hoặc mất nước nặng; QĐ 5642 (Tiêu chảy do vi khuẩn, mục 4.2.1) lại lấy bạch cầu tăng làm một tiêu chí cân nhắc kháng sinh. Khoảng tham chiếu riêng cho nhũ nhi: không có trong tài liệu đã tải."
+    },
+    "crp": {
+     "r": "9 mg/L",
+     "n": "Bỏ được: không nghi nhiễm khuẩn ngoài ruột, không mất nước nặng (QĐ 3312, mục 3.2)."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 138 · K 4,0 · Cl 105 mmol/L",
+     "bang": {
+      "na": 138,
+      "k": 4.0,
+      "cl": 105
+     },
+     "n": "Không bắt buộc. QĐ 3312 (mục 3.2): khi điều trị tại bệnh viện có mất nước hoặc diễn biến không tương xứng; QĐ 4068 (ô [6]): khi mất nước, chướng bụng, co giật; WHO 2013 (tr. 133): khi vật vã kèm co giật."
+    },
+    "creat": {
+     "r": "Ure 4,8 mmol/L · Creatinin 30 µmol/L",
+     "n": "Bỏ được: không sốc, còn đi tiểu. QĐ 3312 (mục 3.2) không nêu chỉ định thường quy."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "4,9 mmol/L",
+     "n": "Không bắt buộc: WHO 2013 (tr. 133) thử đường huyết khi trẻ vật vã hoặc kích thích và co giật; bé không co giật."
+    },
+    "soi_phan": {
+     "v": "a",
+     "r": "Phân lỏng, ít nhầy, hồng cầu (−), bạch cầu rải rác, không thấy ký sinh trùng.",
+     "n": "Không bắt buộc. WHO 2013 (mục 5.1, tr. 126): phân không máu không cần soi, cấy thường quy; QĐ 3312 (mục 3.2): soi tươi khi nghi ký sinh trùng; QĐ 5642 (mục 3.3, 4.2.1) dùng soi phân tìm hồng cầu, bạch cầu."
+    },
+    "cay_phan": {
+     "v": "u",
+     "r": "Đã gửi; kết quả sau 48–72 giờ: không phân lập được Salmonella, Shigella, Vibrio.",
+     "n": "Có ích nhưng không chờ kết quả mới bù dịch. IDSA 2017 (khuyến cáo 10b): tìm Vibrio khi ăn nhuyễn thể chưa chín trong 3 ngày trước khởi phát; khuyến cáo 8: cấy khi tiêu chảy kèm sốt, phân nhầy. Ngược lại, QĐ 3312 (mục 3.2) chỉ cấy khi phân máu, nghi tả, nặng kéo dài hoặc suy giảm miễn dịch. Hai cách đều chấp nhận."
+    },
+    "test_rota": {
+     "r": "Âm tính.",
+     "n": "Bỏ được: biết tác nhân virus không đổi xử trí; không nằm trong chỉ định xét nghiệm của QĐ 3312 (mục 3.2)."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Tỷ trọng 1,030 · Ceton (+) · Bạch cầu (−) · Nitrit (−)",
+     "n": "Không bắt buộc: sốt đã có ổ rõ ở đường ruột. Lấy nước tiểu ở trẻ đang đi lỏng dễ lẫn phân."
+    },
+    "abdus": {
+     "r": "Quai ruột chứa dịch, nhu động tăng. Không hình ảnh lồng ruột, không thấy ruột thừa viêm, không dịch ổ bụng.",
+     "n": "Chưa có chỉ định: bụng mềm, không khối, không khóc từng cơn. Khi nghi viêm ruột thừa ở trẻ em, siêu âm là hình ảnh đầu tay (WSES 2025, khuyến cáo 3.2)."
+    },
+    "xq_bung": {
+     "r": "Hơi trong các quai ruột, không mức nước – hơi.",
+     "n": "Không chỉ định: không chướng bụng, không nôn mật, không dấu tắc ruột."
+    },
+    "noi_soi_dt": {
+     "r": "Không thực hiện ở nhũ nhi tiêu chảy cấp.",
+     "n": "Không chỉ định: ESPGHAN/ESPID 2014 (mục 7.5): không có chỉ định nội soi trong viêm dạ dày ruột cấp, trừ ca chọn lọc. Nội soi để trấn an nỗi lo ung thư là can thiệp xâm lấn vô ích."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tiêu chảy cấp nhiễm trùng (nhiều khả năng lây qua thức ăn: nghêu chưa chín, cháo để lâu), phân nước, CÓ MẤT NƯỚC, trẻ không suy dinh dưỡng",
+     "ok": 1,
+     "n": "Đi lỏng cấp ngày thứ 2, nôn, sốt nhẹ, mẹ cùng ăn cũng bị. Vật vã, uống háo hức, mắt trũng, véo da chậm: đủ phân loại có mất nước (QĐ 3312, mục 3.1c)."
+    },
+    {
+     "t": "Tả",
+     "n": "Ít nghĩ: phân vàng xanh, không như nước vo gạo, không ào ạt, có sốt, địa phương không có dịch (QĐ 5642, Tiêu chảy do vi khuẩn mục 3.2; QĐ 4178, mục II.1). Không loại chắc trên lâm sàng vì trẻ có thể mắc thể nhẹ giống tiêu chảy thường (QĐ 4178, mục II.3e) và có ăn nhuyễn thể tái: theo dõi sát, cấy phân."
+    },
+    {
+     "t": "Lỵ trực trùng (Shigella)",
+     "n": "Ít nghĩ: không máu, không mót rặn, không sốt cao 39–40 °C. Nhưng khởi phát Shigella có thể chỉ là phân lỏng nước 1–3 ngày (QĐ 5642, Lỵ trực khuẩn mục 3.1b): phải dặn quay lại nếu có máu."
+    },
+    {
+     "t": "Viêm ruột thừa cấp",
+     "n": "Ít nghĩ: bụng mềm, không chướng, không đau khu trú, không co cứng. Là bệnh ngoại khoa phải nhớ khi trẻ tiêu chảy (QĐ 3312, mục 2); trẻ nhỏ thường không điển hình (WSES 2020, nói về trẻ tuổi mẫu giáo, suy rộng cho nhũ nhi): khám lại bụng sau bù dịch."
+    },
+    {
+     "t": "Lồng ruột",
+     "n": "Ít nghĩ: không khóc thét từng cơn co chân, không tái, không khối, không phân nhầy máu (WHO 2013, mục 9.4.4, tr. 284). Phải dặn vì bé đúng lứa tuổi (dưới 2 tuổi)."
+    },
+    {
+     "t": "Dị ứng thức ăn với hải sản",
+     "n": "Ít nghĩ: không mề đay, không phù, có sốt, mẹ cùng ăn cũng đi lỏng. Dị ứng thức ăn là một chẩn đoán phân biệt (QĐ 3312, mục 2)."
+    },
+    {
+     "t": "Tiêu chảy triệu chứng của nhiễm khuẩn ngoài ruột (tai, hô hấp, tiết niệu, màng não)",
+     "n": "Ít nghĩ: tai, họng, phổi, thóp, cổ không có ổ nhiễm khuẩn; nguyên nhân đường ruột rõ (QĐ 3312, mục 2.1b)."
+    },
+    {
+     "t": "Đi tướt do mọc răng",
+     "n": "Không dùng làm chẩn đoán: mọc răng không giải thích được mất nước, nôn, sốt 38,2 °C và việc mẹ cùng bị; tài liệu đã tải không coi mọc răng là nguyên nhân tiêu chảy."
+    },
+    {
+     "t": "Khối u, ung thư đại tràng (điều mẹ lo)",
+     "n": "Không phù hợp: khởi phát cấp mới hai ngày, có nguồn lây và người cùng bị. Gần 94% ca ung thư đại trực tràng mới ở người từ 45 tuổi (USPSTF 2021)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Bù oresol áp lực thẩm thấu thấp theo Phác đồ B tại phòng khám: 660 ml trong 4 giờ (75 ml × 8,8 kg), đút từng thìa mỗi 1–2 phút; nôn thì ngừng 10 phút rồi cho chậm hơn",
+     "v": "c",
+     "n": "QĐ 3312 (Tiêu chảy cấp, mục 4.1, tr. 321); WHO 2013 (mục 5.2.2, tr. 132; Chart 14: 6 đến dưới 10 kg là 400–700 ml); IDSA 2017 (khuyến cáo 39): ORS áp lực thẩm thấu thấp là đầu tay. Bảng cân nặng của QĐ 4068 không có dải 8–10,9 kg nên tính theo ml/kg."
+    },
+    {
+     "t": "Đánh giá lại sau 4 giờ, sớm hơn nếu nôn nhiều, không uống được hoặc li bì; hết dấu mất nước thì chuyển Phác đồ A, còn thì lặp Phác đồ B, nặng lên thì Phác đồ C và chuyển viện",
+     "v": "c",
+     "n": "QĐ 3312 (mục 4.1); WHO 2013 (mục 5.2.2, tr. 133)."
+    },
+    {
+     "t": "Tiếp tục bú mẹ nhiều và lâu hơn; trong 4 giờ bù dịch chưa cho ăn gì ngoài sữa mẹ, sau đó ăn lại cháo, sữa như trước, không kiêng, không pha loãng sữa; khỏi rồi thêm một bữa/ngày trong 2 tuần hoặc 2–4 tuần",
+     "v": "c",
+     "n": "QĐ 3312 (mục 4.4, tr. 323: ăn sớm sau bù dịch 4–6 giờ, không pha loãng sữa, thêm bữa 2–4 tuần); WHO 2013 (mục 5.2.2, tr. 134: 4 giờ đầu chỉ bú mẹ, thêm bữa 2 tuần); IDSA 2017 (khuyến cáo 44, 45)."
+    },
+    {
+     "t": "Kẽm uống 10–14 ngày: 5 mg/ngày (WHO 2024) hoặc 10–20 mg/ngày (WHO AWaRe 2022) hoặc 20 mg/ngày vì bé từ 6 tháng (QĐ 3312)",
+     "v": "c",
+     "n": "WHO 2024 (khuyến cáo 3a, 3c): 5 mg/ngày tới 14 ngày, liều 20 mg gây nôn nhiều hơn (thận trọng hơn khi bé còn nôn); AWaRe 2022 (chương 14, tr. 174); QĐ 3312 (mục 4.3, tr. 323); WHO 2013 (tr. 134). Các cách đều đúng."
+    },
+    {
+     "t": "Không kê kháng sinh (bé còn tỉnh, phân không máu) hoặc cân nhắc kháng sinh uống theo kinh nghiệm vì trẻ nhỏ có sốt, phân nhầy",
+     "v": "c",
+     "n": "Không dùng: WHO 2024 (khuyến cáo 1a), QĐ 3312 (mục 4.2), WHO AWaRe 2022 (chương 14, tr. 174: thường không cần, kể cả có sốt), IDSA 2017 (khuyến cáo 36, ngoại lệ trẻ nhỏ có vẻ ốm). Cân nhắc: QĐ 5642 (Tiêu chảy do vi khuẩn, mục 4.2.1: trẻ nhỏ, sốt, phân nhầy). QĐ 5642 là văn bản chung, liều chủ yếu cho người lớn; các nguồn kia viết cho điều trị trẻ em hoặc mới hơn. Liều kinh nghiệm riêng cho nhũ nhi phân nước: không có trong tài liệu đã tải (QĐ 3312, mục 4.2 chỉ cho liều theo tác nhân, ví dụ azithromycin 6–20 mg/kg/ngày, 1–5 ngày, cho Campylobacter)."
+    },
+    {
+     "t": "Khi về: Phác đồ A, uống oresol 50–100 ml sau mỗi lần đi ngoài, phát đủ gói cho khoảng 500 ml/ngày (ít nhất 2 gói); hướng dẫn mẹ pha đúng và đút thử tại chỗ",
+     "v": "c",
+     "n": "QĐ 3312 (mục 4.1, tr. 320–321); WHO 2013 (mục 5.2.3, tr. 136; Chart 14 phát 2 gói)."
+    },
+    {
+     "t": "Dặn đưa bé lại ngay: không uống hoặc bú được, nôn tất cả, li bì, phân có máu, đi nhiều và nhiều nước hơn, khát nhiều, sốt cao hơn, khóc thét từng cơn, bụng chướng, nôn ra mật",
+     "v": "c",
+     "n": "QĐ 3312 (mục 5.1–5.2, tr. 323–324); WHO 2013 (mục 5.2.3, tr. 137; mục 9.4.4: khóc từng cơn, chướng bụng, phân máu gợi lồng ruột)."
+    },
+    {
+     "t": "Hẹn tái khám sau 2 ngày hoặc sau 5 ngày nếu chưa đỡ",
+     "v": "c",
+     "n": "QĐ 4068 (ô [8]): tái khám mỗi 1–2 ngày; WHO 2013 (tr. 137): sau 5 ngày nếu không đỡ. Ca này chọn 2 ngày vì bé nhỏ, vừa mất nước."
+    },
+    {
+     "t": "Hỏi điều mẹ lo nhất, giải thích vì sao đợt này là nhiễm trùng cấp chứ không phải ung thư, và khi nào cần khám thêm",
+     "v": "c",
+     "n": "Tiêu chảy cấp kéo dài không quá 14 ngày (QĐ 3312, mục 1); kéo dài từ 14 ngày là tiêu chảy kéo dài, phải đánh giá lại (WHO 2013, mục 5.3). Gần 94% ca ung thư đại trực tràng mới ở người từ 45 tuổi (USPSTF 2021). Không nói 'chắc chắn không bao giờ'."
+    },
+    {
+     "t": "Dặn rửa tay trước khi pha oresol, chế biến và đút ăn, sau khi thay tã; ăn chín uống sôi, không cho bé ăn nhuyễn thể chưa chín, không để thức ăn đã nấu ngoài lâu",
+     "v": "c",
+     "n": "QĐ 3312 (mục 6); QĐ 5642 (Tiêu chảy do vi khuẩn, mục 6); QĐ 4178 (mục IV.2: tránh hải sản sống); IDSA 2017 (khuyến cáo 52, 54). Số giờ tối đa được để thức ăn: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Paracetamol 100 mg/lần khi sốt làm bé khó chịu, cách ít nhất 6 giờ",
+     "v": "a",
+     "n": "AWaRe 2022 (bảng cân nặng 6 đến dưới 10 kg: 100 mg mỗi 6 giờ; 10–15 mg/kg = 88–132 mg); QĐ 708 (mục 4.2 bài Viêm màng não mủ): không quá 60 mg/kg/ngày; NICE NG143 (mục 1.6.4–1.6.5): dùng khi trẻ khó chịu, không chỉ để hạ số."
+    },
+    {
+     "t": "Men vi sinh (S. boulardii hoặc L. rhamnosus GG) kèm oresol",
+     "v": "a",
+     "n": "QĐ 3312 (mục 4.5: S. boulardii 200–250 mg/ngày, 5–6 ngày); ESPGHAN/ESPID 2014 (mục 9.3.5) cho phép. WHO 2024 (khuyến cáo 4a) không dùng. Không bắt buộc."
+    },
+    {
+     "t": "Racecadotril hoặc diosmectit (chỉ một loại) trong những ngày đầu",
+     "v": "a",
+     "n": "QĐ 3312 (mục 4.5: racecadotril 1,5 mg/kg/lần × 3 lần/ngày, không quá 7 ngày); ESPGHAN/ESPID 2014 (mục 9.3.3, 9.3.4); QĐ 4068 (ô [7B]): 2 ngày đầu, không phối hợp. Liều diosmectit nhũ nhi: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ondansetron nếu nôn cản trở việc uống oresol",
+     "v": "a",
+     "n": "Chưa cần: sáng nay nôn 1 lần. ESPGHAN/ESPID 2014 (mục 9.3.1) cho là có thể hiệu quả ở trẻ nhỏ; QĐ 3312 (mục 4.5) không dùng thuốc cầm nôn; IDSA 2017 (khuyến cáo 48) chỉ cho trẻ trên 4 tuổi."
+    },
+    {
+     "t": "Khuyên mẹ (con gái người bệnh) được tư vấn tầm soát ung thư đại trực tràng từ 40 tuổi, hoặc trước tuổi bà được chẩn đoán 10 năm nếu mốc này sớm hơn",
+     "v": "a",
+     "n": "US Multi-Society Task Force 2017, dẫn trong USPSTF 2021. Chuyện của mẹ, không làm lúc này cho bé."
+    },
+    {
+     "t": "Truyền dịch tĩnh mạch ngay thay cho oresol",
+     "v": "w",
+     "n": "Bé uống được, nôn ít: đường uống trước (QĐ 3312, mục 4.1; ESPGHAN/ESPID 2014, mục 8.3: bù đường ruột ít biến cố nặng, nằm viện ngắn hơn truyền). Truyền khi mất nước nặng hoặc thất bại đường uống (QĐ 5642, Tiêu chảy do vi khuẩn mục 4.2.3a: mất nước từ độ II, không uống được)."
+    },
+    {
+     "t": "Tiêm hoặc truyền kháng sinh (ceftriaxon) cho chắc",
+     "v": "w",
+     "n": "Kháng sinh đường truyền chỉ cho trường hợp nặng có nhiễm khuẩn toàn thân (QĐ 5642, Tiêu chảy do vi khuẩn mục 4.2.2)."
+    },
+    {
+     "t": "Kiêng bú, ngưng sữa, nhịn ăn hoặc chỉ ăn cháo trắng, pha loãng sữa",
+     "v": "w",
+     "n": "QĐ 3312 (mục 4.4): bú nhiều hơn, không pha loãng, tránh thức ăn ít năng lượng, ít đạm."
+    },
+    {
+     "t": "Cho uống nước lọc, nước ngọt, nước trái cây đóng hộp thay oresol",
+     "v": "w",
+     "n": "Bé đã mất nước cần oresol (QĐ 3312, mục 4.1); không dùng đồ uống nhiều đường (ESPGHAN/ESPID 2014, mục 9.2)."
+    },
+    {
+     "t": "Xét nghiệm dấu ấn ung thư, chụp CT hoặc nội soi đại tràng để mẹ yên tâm",
+     "v": "w",
+     "n": "Không có chỉ định trong tiêu chảy cấp (ESPGHAN/ESPID 2014, mục 7.5); gây thêm lo, tốn kém và xâm lấn."
+    },
+    {
+     "t": "Loperamid hoặc thuốc cầm đi ngoài cho bé",
+     "v": "h",
+     "n": "Không dùng (QĐ 3312, mục 4.5; ESPGHAN/ESPID 2014, mục 9.3.2; IDSA 2017, khuyến cáo 47); thuốc chống tiêu chảy ở trẻ nhỏ có thể gây tai biến nguy hiểm, có khi tử vong (WHO 2013, chương 5, tr. 126)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tiêu chảy cấp nhiễm trùng, ngày thứ 2, phân lỏng nước (ít nhầy, không máu)",
+     "Căn nguyên chưa xác định; nhiều khả năng lây qua thức ăn (nghêu chưa chín, cháo để lâu), mẹ cùng bị",
+     "CÓ MẤT NƯỚC: vật vã, uống háo hức, mắt trũng, véo da chậm; sụt khoảng 6,4% cân nặng",
+     "Chưa có dấu sốc, chưa có dấu nguy hiểm, bụng không có dấu ngoại khoa",
+     "Không suy dinh dưỡng (MUAC 14,0 cm; cân theo chiều dài trong giới hạn)",
+     "Mẹ lo con mắc ung thư đại tràng vì bà ngoại mới mổ"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: ngày khởi phát, số lần và tính chất phân (máu, nước vo gạo, mót rặn), nôn, sốt, khát, nước tiểu, tri giác, cơn khóc, bữa ăn 2–3 ngày trước, người cùng ăn, cân trước bệnh, cách cho ăn và thuốc đã dùng (QĐ 3312, mục 3.1a; WHO 2013, mục 5.1). Cuối cùng hỏi điều mẹ lo nhất.",
+     "Khám: phân loại mất nước theo 4 nhóm dấu (toàn trạng, mắt, khát, véo da), rồi thóp, môi, mạch, đầu chi, nhịp thở; sờ bụng, hố chậu phải, tìm khối; tìm ổ nhiễm khuẩn ngoài ruột; cân và đo MUAC.",
+     "Phân loại mất nước (trẻ 2 tháng–5 tuổi): đủ hai trong bốn dấu vật vã kích thích, mắt trũng, uống háo hức, véo da chậm là CÓ MẤT NƯỚC (QĐ 3312, mục 3.1c; WHO 2013, bảng 12). Bé có cả bốn. Không li bì, uống được, véo da không mất rất chậm nên chưa nặng.",
+     "Mức mất dịch: (9,4 − 8,8)/9,4 = 6,4%, nằm trong khoảng 5–10% là mất nước vừa và nhẹ (QĐ 3312, mục 3.1b). Cân trạm và cân phòng khám có thể lệch nhau, nên dấu lâm sàng là chính.",
+     "Cận lâm sàng: phần lớn trẻ tiêu chảy cấp không cần xét nghiệm thường quy (QĐ 3312, mục 3.2). Cấy phân là tuỳ chọn có ích vì ăn nhuyễn thể tái và có sốt (IDSA 2017, khuyến cáo 8, 10b); không chờ kết quả mới bù dịch.",
+     "Vì sao nhiễm trùng: cấp, nôn, sốt, khởi phát khoảng 12 giờ sau bữa ăn chung, mẹ cũng đi lỏng. Tác nhân có thể là virus (norovirus, rotavirus) hoặc vi khuẩn (Vibrio, Salmonella, E. coli); nhuyễn thể sống hoặc chưa chín gắn với Vibrio và norovirus (IDSA 2017, bảng 2). Đã uống vắc-xin rota không loại hẳn các tác nhân khác.",
+     "Tả: nghĩ tới khi phân như nước vo gạo, ồ ạt, nôn dễ, thường không sốt, có dịch hoặc ăn hải sản sống (QĐ 4178, mục II.1). Bé ít giống nhưng trẻ em hay gặp thể nhẹ (mục II.3e); phân nước tăng vọt hoặc cấy ra Vibrio cholerae phải cách ly, báo dịch và dùng azithromycin (QĐ 4178, mục III.2b, IV.1).",
+     "Lỵ trực trùng: hội chứng lỵ gồm đau quặn, mót rặn, phân nhầy máu, thường sốt cao (QĐ 5642, Lỵ trực khuẩn mục 3.3). Bé chưa có, nhưng giai đoạn đầu có thể chỉ là phân nước.",
+     "Viêm ruột thừa và lồng ruột: bụng mềm, không chướng, không đau khu trú, không khối, không khóc từng cơn, không nôn mật. Tỉ lệ viêm ruột thừa ở nhũ nhi không có trong tài liệu đã tải; khám lại bụng sau 4 giờ.",
+     "Bẫy tư duy cần tránh (dừng lại trước khi kết luận): 'đi tướt mọc răng', 'lạnh bụng do đồ biển', 'ăn hải sản thì là ngộ độc nhẹ' đều làm bỏ sót việc bé đang mất nước."
+    ],
+    "phan_tich_xu_tri": [
+     "Phác đồ B tại phòng khám: 75 ml × 8,8 kg = 660 ml trong 4 giờ (khoảng 165 ml/giờ), đút từng thìa; mẹ tự làm dưới hướng dẫn, đó cũng là buổi tập cho lúc về nhà (WHO 2013, mục 5.2.2).",
+     "Bú mẹ tiếp tục; sau 4 giờ ăn lại. Ngưng việc kiêng sữa và thay oresol bằng nước lọc (QĐ 3312, mục 4.1, 4.4).",
+     "Kẽm: ba cách đều có nguồn và đều đúng. WHO 2024 khuyến cáo 5 mg vì 20 mg gây nôn nhiều hơn (khuyến cáo 3c); QĐ 3312/2015 và AWaRe 2022 dùng liều cao hơn, theo bằng chứng trước đó.",
+     "Kháng sinh: phần lớn tiêu chảy phân nước không cần. QĐ 5642 cho cân nhắc ở trẻ nhỏ có sốt; nếu chọn chờ thì phải có hẹn và dặn dấu hiệu máu. Phân có máu, nghi tả, hoặc nhiễm khuẩn kèm theo là chỉ định rõ (QĐ 3312, mục 4.2).",
+     "Không thuốc cầm đi ngoài. Men vi sinh, racecadotril, diosmectit là tùy chọn, không thay oresol.",
+     "Theo dõi tại cơ sở 4 giờ đáp ứng yêu cầu theo dõi trẻ khi cần đánh giá lại (QĐ 3312, mục 5.1). Chuyển viện hoặc truyền dịch khi mất nước nặng, sốc, li bì, co giật, nôn tái diễn hoặc nôn mật, thất bại đường uống, nghi bụng ngoại khoa (QĐ 3312, mục 5.1; ESPGHAN/ESPID 2014, mục 8.1).",
+     "Nỗi lo ung thư: nói đúng bằng chứng, không gạt đi. Bé bệnh cấp hai ngày cùng mẹ sau một bữa ăn; dấu cần khám thêm là kéo dài từ 14 ngày, phân máu, sụt cân không hồi (QĐ 3312, mục 1; WHO 2013, mục 5.3). Bà ngoại ung thư thì mẹ mới là người cần nói chuyện tầm soát (USPSTF 2021)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oresol (ORS) áp lực thẩm thấu thấp",
+      "ham_luong": "Gói pha theo đúng lượng nước ghi trên gói",
+      "lieu": "Tại phòng khám: 660 ml trong 4 giờ. Ở nhà: 50–100 ml sau mỗi lần đi ngoài",
+      "duong": "Uống từng thìa",
+      "thoi_diem": "Mỗi 1–2 phút một thìa; nôn thì ngừng 10 phút rồi cho chậm hơn",
+      "so_ngay": "Đến khi hết tiêu chảy",
+      "ghi_chu": "QĐ 3312 (Tiêu chảy cấp, mục 4.1); WHO 2013 (mục 5.2.2–5.2.3); không pha đặc hơn hay loãng hơn hướng dẫn trên gói."
+     },
+     {
+      "thuoc": "Kẽm nguyên tố (viên phân tán hoặc siro)",
+      "ham_luong": "Theo dạng sẵn có",
+      "lieu": "5 mg/ngày (WHO 2024) hoặc 10–20 mg/ngày (AWaRe 2022) hoặc 20 mg/ngày (QĐ 3312, bé từ 6 tháng)",
+      "duong": "Uống, hòa tan trong ít nước sạch hoặc oresol",
+      "thoi_diem": "1 lần/ngày, bắt đầu khi đã uống được",
+      "so_ngay": "10–14 ngày, cả khi đã hết tiêu chảy",
+      "ghi_chu": "Kẽm 20 mg gây nôn nhiều hơn 5 mg (WHO 2024, khuyến cáo 3c); cách hòa viên theo WHO 2013 (mục 5.2.3)."
+     },
+     {
+      "thuoc": "Paracetamol (chỉ khi cần)",
+      "ham_luong": "Dạng gói hoặc siro sẵn có",
+      "lieu": "100 mg/lần (≈ 11,4 mg/kg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt làm bé khó chịu, cách ít nhất 6 giờ, tối đa 4 lần/24 giờ",
+      "so_ngay": "Trong những ngày còn sốt",
+      "ghi_chu": "AWaRe 2022; không quá 60 mg/kg/ngày, tức 528 mg (QĐ 708); NICE NG143 mục 1.6.4–1.6.5."
+     }
+    ],
+    "dan_do": [
+     "Cho bé bú nhiều hơn, uống oresol sau mỗi lần đi ngoài 50–100 ml bằng thìa; không thay bằng nước ngọt, nước trái cây đóng hộp (QĐ 3312, mục 4.1; ESPGHAN/ESPID 2014, mục 9.2).",
+     "Ăn lại cháo, sữa như thường, chia nhiều bữa, không kiêng đạm, không pha loãng sữa; khỏi rồi thêm mỗi ngày một bữa trong ít nhất 2 tuần (QĐ 3312, mục 4.4; WHO 2013).",
+     "Uống kẽm đủ 10–14 ngày (QĐ 3312, mục 4.3; WHO 2013). Không tự mua thuốc cầm đi ngoài, không tự mua kháng sinh.",
+     "Đưa bé lại ngay nếu: không uống hoặc bú được, nôn tất cả, li bì khó đánh thức, co giật, phân có máu, đi nhiều hơn hẳn hoặc toàn nước trắng đục, khát nhiều, mắt trũng thêm, sốt cao hơn (QĐ 3312, mục 5.2; WHO 2013, mục 5.2.3).",
+     "Cũng đến ngay nếu bé khóc thét từng cơn co chân, tái xanh, bụng chướng, nôn ra nước xanh vàng (WHO 2013, mục 9.4.4; QĐ 3312, mục 5.1).",
+     "Tái khám sau 2 ngày; chậm nhất sau 5 ngày nếu chưa đỡ (QĐ 4068; WHO 2013). Đi lỏng kéo dài từ 14 ngày phải khám lại tìm nguyên nhân (WHO 2013, mục 5.3).",
+     "Rửa tay trước khi pha oresol, đút ăn và sau khi thay tã; nhà ăn chín uống sôi, không cho bé ăn nghêu, sò tái, không đút cháo đã để ngoài lâu (QĐ 3312, mục 6; QĐ 4178, mục IV.2).",
+     "Về chuyện bà ngoại: đợt này của bé là nhiễm trùng cấp đường ruột. Chị là con của người bệnh, nên hỏi bác sĩ về tầm soát đại trực tràng cho chính mình khi tới tuổi (US Multi-Society Task Force 2017 khuyên từ 40 tuổi, dẫn trong USPSTF 2021)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bé ở lại phòng khám 4 giờ, mẹ đút oresol từng thìa và cho bú xen kẽ; nôn một lần ở giờ đầu, chờ 10 phút rồi uống tiếp được. Cuối giờ thứ tư đã uống khoảng 660 ml, tã ướt hai lần, bớt quấy, mắt hết trũng, véo da trở lại nhanh, cân 9,0 kg: hết mất nước, về nhà theo Phác đồ A kèm kẽm. Tái khám sau 2 ngày: hết sốt, không nôn, đi ngoài 3–4 lần phân sệt. Đến ngày bệnh thứ 6 phân thành khuôn, cân 9,3 kg. Mẹ nói đã ngủ được sau khi hiểu con bị nhiễm trùng đường ruột, và đã ghi lại việc sẽ hỏi bác sĩ về tầm soát cho mình.",
+ "nhieu": [
+  "Đang nhú răng, bà nội gọi là 'đi tướt mọc răng': không giải thích được mất nước, sốt và việc mẹ cùng bị.",
+  "'Ăn đồ biển bị lạnh bụng, dị ứng': không mề đay, không phù, có sốt và chùm ca trong nhà.",
+  "Phân có ít sợi nhầy: chưa phải lỵ khi không có máu, mót rặn; nhưng phải theo dõi.",
+  "Bà ngoại cũng khởi đầu bằng đi lỏng sau bữa đồ biển: trùng hợp làm mẹ sợ, không phải bằng chứng cho bé."
+ ],
+ "bai_hoc_bien": [
+  "Nhũ nhi không tự khai: hỏi mẹ đủ khát, nước tiểu, tri giác, cân trước bệnh và cách cho ăn; cân nặng quyết định mọi liều.",
+  "Ca điển hình, không cài bẫy: điểm chấm nằm ở sự chặt chẽ của quy trình (phân loại mất nước, tính thể tích, hẹn đánh giá lại, dấu hiệu quay lại), dễ ẩu vì thấy quen.",
+  "Mẹ hợp tác tốt vẫn có thể giữ điều sợ nhất: hỏi 'chị lo nhất điều gì' trước khi kết thúc.",
+  "Nguồn lực đầy đủ không có nghĩa là làm hết: mỗi xét nghiệm phải đổi được xử trí; cấy phân là tùy chọn, nội soi và dấu ấn ung thư là không.",
+  "Sau ăn hải sản: hỏi độ chín, thời gian để thức ăn, người cùng ăn, dịch ở địa phương.",
+  "Sợ ung thư vì người thân mới mổ: trả lời bằng diễn tiến của chính bé và mốc khám lại cụ thể, đồng thời chuyển đúng việc tầm soát sang người lớn."
+ ],
+ "diem_nho": [
+  "Có mất nước = đủ 2 trong: vật vã kích thích, mắt trũng, uống háo hức, véo da chậm (QĐ 3312, mục 3.1c; WHO 2013, bảng 12).",
+  "Phác đồ B: 75 ml/kg oresol trong 4 giờ, tại cơ sở, đánh giá lại (QĐ 3312, mục 4.1).",
+  "Phác đồ A dưới 2 tuổi: 50–100 ml oresol sau mỗi lần đi ngoài (QĐ 3312; WHO 2013).",
+  "Kẽm 10–14 ngày: 5 mg (WHO 2024) hoặc 10–20 mg (AWaRe 2022) hoặc 20 mg/ngày từ 6 tháng (QĐ 3312).",
+  "Phân nước không kháng sinh thường quy; không thuốc cầm đi ngoài cho trẻ nhỏ.",
+  "Tiêu chảy kéo dài từ 14 ngày, phân máu, sụt cân: đánh giá lại."
+ ],
+ "nguon": [
+  "QĐ 3312 – Bộ Y tế, QĐ 3312/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị một số bệnh thường gặp ở trẻ em – TL-0037 – ĐÃ ĐỌC: Tiêu chảy cấp, mục 1–6 (tr. 316–324)",
+  "QĐ 4068 – Quy trình chuyên môn điều trị tiêu chảy cấp ở trẻ em kèm QĐ 4068/QĐ-BYT – kho tltk-10000-ca – ĐÃ ĐỌC: toàn văn (ô [2]–[8])",
+  "QĐ 5642 – Bộ Y tế, QĐ 5642/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm – TL-0038 – ĐÃ ĐỌC: Lỵ trực khuẩn (mục 3–4); Tiêu chảy do vi khuẩn (mục 3–6)",
+  "QĐ 4178 – Bộ Y tế, QĐ 4178/QĐ-BYT 2007, Hướng dẫn chẩn đoán, điều trị bệnh tả – TL-0176 – ĐÃ ĐỌC: toàn văn",
+  "QĐ 708 – Bộ Y tế, QĐ 708/QĐ-BYT 2015, Hướng dẫn sử dụng kháng sinh – TL-0015 – ĐÃ ĐỌC: Viêm màng não mủ (mục 4.2, hạ sốt)",
+  "WHO 2013 – Pocket book of hospital care for children, ấn bản 2 – TL-0250 – ĐÃ ĐỌC: chương 5 (tr. 125–137), Chart 13–14, mục 9.4.4 (tr. 284), bảng A5.2.1",
+  "WHO 2024 – Guideline on management of pneumonia and diarrhoea in children up to 10 years of age – TL-0245 – ĐÃ ĐỌC: khuyến cáo tiêu chảy 1a, 3a, 3c, 4a",
+  "WHO AWaRe 2022 – The WHO AWaRe antibiotic book – TL-0018 – ĐÃ ĐỌC: bảng liều paracetamol theo cân nặng; chương 14 Acute infectious diarrhoea (tr. 173–174)",
+  "ESPGHAN/ESPID 2014 – Guidelines for the management of acute gastroenteritis in children – TL-0268 – ĐÃ ĐỌC: mục 3, 7, 8, 9",
+  "IDSA 2017 – Infectious diarrhea guidelines – TL-0230 – ĐÃ ĐỌC: khuyến cáo 8, 10, 36, 39, 44–49, 52, 54; bảng 2",
+  "NICE NG143 2021 – Fever in under 5s – TL-0262 – ĐÃ ĐỌC: mục 1.2.15 (bảng 1), 1.6",
+  "WSES 2020 – Acute appendicitis (cập nhật Jerusalem) – TL-0263; WSES 2025 – TL-0053 – ĐÃ ĐỌC: đoạn về trẻ em, khuyến cáo 3.2",
+  "USPSTF 2021 – Colorectal Cancer: Screening – TL-0221 – ĐÃ ĐỌC: đối tượng, tỉ lệ theo tuổi, khuyến cáo của US Multi-Society Task Force 2017 được dẫn"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 23/12/2026. Đặc tả sổ cái lô 21: nhũ nhi nam, điển hình, 1 lượt, sau ăn hải sản, không thuốc, sợ mắc ung thư, ổn định.",
+  "Tài liệu: TL-0037, TL-0038, TL-0176, TL-0015, TL-0250, TL-0245, TL-0018, TL-0268, TL-0230, TL-0262, TL-0263, TL-0053, TL-0221, QĐ 4068 (kho cũ, năm ban hành chưa xác định).",
+  "Mâu thuẫn theo sổ cũ, ghi cả các cách: kẽm, men vi sinh, ondansetron, racecadotril/diosmectit, mốc tái khám, thêm bữa 2 hay 2–4 tuần, kháng sinh kinh nghiệm ở trẻ nhỏ có sốt (TH-0739), cấy phân sau ăn nhuyễn thể tái, điện giải đồ (TH-0725).",
+  "Chỗ thiếu: liều kháng sinh trẻ em theo QĐ 5642; liều diosmectit nhũ nhi; thời gian tối đa giữ thức ăn đã nấu; tỉ lệ viêm ruột thừa ở nhũ nhi; khoảng tham chiếu huyết học nhũ nhi. 'Trẻ tuổi mẫu giáo' của WSES suy rộng cho nhũ nhi."
+ ]
+}
