@@ -1,0 +1,632 @@
+{
+ "ma_ca": "TH-0804",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "TH_hoi_chung_ruot_kich_thich",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Hội chứng ruột kích thích (IBS)",
+  "chan_doan_phai_loai_tru": [
+   "Ung thư đại trực tràng",
+   "Bệnh viêm ruột (IBD)"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Kể lể lộn xộn",
+  "rang_buoc_nguon_luc": "Không có X-quang",
+  "loai_ket_cuc": "Tái phát",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Giáo viên",
+  "yeu_to_khoi_phat": "Sau ngồi máy tính lâu",
+  "thuoc_dang_dung": "Insulin đang dùng",
+  "ly_do_that_su_den_kham": "Xin giấy nghỉ ốm"
+ },
+ "benh_nhan": {
+  "ten": "Phạm Gia Huy",
+  "tuoi": 31,
+  "gioi": "Nam",
+  "nghe": "Giáo viên Toán trung học phổ thông",
+  "can_nang": 66,
+  "chieu_cao": 170,
+  "xung_ho": "Bác sĩ gọi là 'anh' hoặc 'thầy'. Anh xưng 'em', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Nhiệt tình, nói nhanh, chu đáo nhưng đang quá tải. Hay mở điện thoại xem tin nhắn phụ huynh giữa lúc khám.",
+  "kieu_nhieu": "Kể lể lộn xộn: trộn chuyện chấm bài, thi học kỳ, hiệu trưởng, lần đau hai năm trước, insulin và cà phê vào một mạch, nhảy mốc thời gian. Để bác sĩ tóm tắt lại và hỏi từng câu (bắt đầu từ bao giờ, đau ở đâu, đi ngoài ra sao) thì trả lời rõ.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#d9a882",
+   "toc": "#1f1a17",
+   "kieuToc": "ngan",
+   "ao": "#cfe0f0",
+   "aoKieu": "so_mi",
+   "kinh": true,
+   "nep": 0,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Đầy bụng, đau tức dưới sườn trái, đi ngoài phân nát từng đợt; xin giấy nghỉ ốm",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "ct",
+   "noi_soi"
+  ],
+  "loi_bao": "Phòng khám không có máy X-quang, CT hay nội soi; cần thì viết giấy giới thiệu lên bệnh viện tỉnh."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Anh Phạm Gia Huy, 31 tuổi, giáo viên, đái tháo đường típ 1 đang tiêm insulin. Đến vì đầy bụng, đau tức dưới sườn trái, đi ngoài phân nát từng đợt. Sinh hiệu ổn; đường huyết mao mạch 8,9 mmol/L.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "theo_doi": "Giữ anh Huy nằm theo dõi vài giờ không cho thêm dữ kiện nào: sinh hiệu ổn, không mất nước, không có dấu báo động, bệnh kéo dài nhiều tháng không diễn biến theo giờ. Anh lỡ tiết dạy, có thể lỡ bữa sau mũi insulin và bị hạ đường huyết, trong khi điều cần là chẩn đoán dương tính và kế hoạch ăn uống, vận động (BSG 2021, Diagnosis of IBS in primary care).",
+    "nhap_vien": "Nhập viện để 'làm cho ra bệnh' là quá tay: không sụt cân, không chảy máu, không sốt, chẩn đoán IBS làm được ở ngoại trú với xét nghiệm tối thiểu (ACG 2021 KC 5, 6). Anh tốn tiền, đảo lộn lịch tiêm insulin và bữa ăn, dễ nghĩ mình mắc bệnh nặng; việc này cũng hợp thức hóa nghỉ dài ngày không cần thiết.",
+    "chuyen_tuyen": "Chuyển lên tỉnh nội soi đại tràng ngay: người 31 tuổi không có dấu báo động, ACG 2021 (KC 4) khuyên không nội soi thường quy dưới 45 tuổi và BSG 2021 nói nội soi không có vai trò trong IBS không có dấu báo động. Anh mất ngày công, phải uống thuốc xổ và nhịn ăn khi đang tiêm insulin, chịu nguy cơ hạ đường huyết mà khả năng tìm ra tổn thương thấp.",
+    "cap_cuu": "Gọi xe cấp cứu cho đau tức bụng nhiều tháng, bụng mềm, sinh hiệu bình thường là không cần. Anh tốn kém, chờ lâu ở khoa cấp cứu, dễ bị chụp chiếu thừa và vẫn chưa được giải thích bệnh."
+   },
+   "loi_mo": "Bác sĩ ơi, em đang chấm thi, ngồi máy tới một hai giờ sáng, cái bụng nó căng, rồi đau bên này này... à mà hai năm trước cũng bị, người ta bảo viêm đại tràng. Em tiểu đường tiêm insulin nữa, hôm qua quên ăn tối. Hiệu trưởng thì cứ nhắn... Đi dạy kiểu này khổ lắm bác sĩ.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "118/76",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đầy hơi, đau tức dưới sườn trái lan vào trên rốn, đi ngoài phân nát từng đợt; mấy hôm nay nặng hơn vì chấm bài trên máy tính tới khuya. Muốn được nghỉ ốm vài ngày.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "thoi_gian",
+     "noi_dung": "Lần đầu bị khoảng hai năm trước, đúng mùa thi, hết dần khi nghỉ hè. Đợt này quay lại từ khoảng 4 tháng nay, đầu tiên thỉnh thoảng, giờ gần như tuần nào cũng có.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát ≥ 6 tháng, từng đợt, tái phát"
+    },
+    {
+     "id": "dau",
+     "noi_dung": "Đau âm ỉ, căng tức dưới sườn trái, có lúc lan lên vùng trên rốn; khoảng 2 ngày mỗi tuần suốt hơn 3 tháng. Đi ngoài hoặc xì hơi được thì đỡ rõ. Ít khi đau bụng dưới. Không đau đánh thức lúc ngủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau liên quan đại tiện, vị trí không điển hình"
+    },
+    {
+     "id": "phan",
+     "noi_dung": "Ngày đau thì đi 2–4 lần, phân nát đến lỏng (Bristol 6), mót gấp buổi sáng; ngày thường đi 1 lần, thành khuôn. Hiếm khi táo. Không đi ngoài ban đêm, không són phân, phân không nổi váng mỡ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thay đổi tần số và hình dạng phân; không tiêu chảy đêm"
+    },
+    {
+     "id": "chuong",
+     "noi_dung": "Bụng chướng tăng dần về chiều, nhất là sau buổi ngồi chấm bài 4–5 giờ, phải nới thắt lưng. Sáng ngủ dậy gần như hết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chướng bụng tăng trong ngày"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Không đi ngoài ra máu, không phân đen, không sụt cân (66 kg cả năm nay), không sốt, ăn vẫn ngon, không nuốt nghẹn, không nôn, không đau khớp hay loét miệng, không bệnh quanh hậu môn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu báo động âm tính"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Nhà không ai bị ung thư đại trực tràng, viêm loét đại tràng, bệnh Crohn hay bệnh celiac.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử gia đình"
+    },
+    {
+     "id": "ngoi_an",
+     "noi_dung": "Mùa chấm bài ngồi máy tính tối 4–5 giờ liền, không đứng dậy. Bỏ bữa tối hoặc ăn mì lúc 10 giờ đêm. Ngày 3–4 ly cà phê. Đã nghỉ đá cầu từ đầu học kỳ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố khởi phát: ngồi lâu, ăn thất thường, cà phê, ít vận động"
+    },
+    {
+     "id": "keo",
+     "noi_dung": "Ngồi chấm bài hay nhai kẹo cao su và ngậm kẹo 'không đường' cho đỡ buồn miệng mà không sợ tăng đường huyết, ngày hơn chục viên; vỏ hộp ghi có sorbitol.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi cụ thể ăn vặt, kẹo, kẹo cao su, đồ 'không đường', chất tạo ngọt; hỏi chung 'ăn uống thế nào' chỉ nói bỏ bữa và cà phê.",
+     "y": "Polyol (FODMAP) làm nặng triệu chứng"
+    },
+    {
+     "id": "dtd",
+     "noi_dung": "Đái tháo đường típ 1 từ năm 19 tuổi. Tiêm glargine 18 đơn vị buổi tối, aspart 5–7 đơn vị trước bữa. HbA1c 3 tháng trước 7,6%; được bác sĩ nội tiết hẹn định kỳ, khám mắt, chân và xét nghiệm tuyến giáp năm nay bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lý do dùng insulin: ĐTĐ típ 1"
+    },
+    {
+     "id": "ha_duong",
+     "noi_dung": "Vài lần run, vã mồ hôi khi chấm bài quên ăn tối sau khi đã tiêm aspart; uống nước đường thì hết. Chưa lần nào ngất hay cần người giúp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hạ đường huyết nhẹ khi bỏ bữa"
+    },
+    {
+     "id": "than_kinh_tc",
+     "noi_dung": "Không tê chân, không choáng khi đứng dậy, không no sớm hay nôn thức ăn cũ, không tiểu khó.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không gợi ý biến chứng thần kinh tự chủ"
+    },
+    {
+     "id": "lan_truoc",
+     "noi_dung": "Hai năm trước phòng khám tư bảo 'viêm đại tràng mạn', cho hai đợt kháng sinh và thuốc co thắt; uống thì lúc đỡ lúc không, chỉ hết hẳn khi nghỉ hè. Chưa từng nội soi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nhãn chẩn đoán cũ, đợt tái phát"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không uống thuốc giảm đau, không kháng sinh trong 3 tháng nay, không thuốc nam. Tự mua men vi sinh uống một tuần rồi bỏ.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "cang_thang",
+     "noi_dung": "Ngủ khoảng 5 tiếng, lo vì hạn nộp điểm và bị nhắc chậm tiến độ. Không chán sống, không nghĩ tự làm hại mình.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Căng thẳng, thiếu ngủ"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Tuần tới phải coi thi và nộp điểm, muốn xin giấy nghỉ ốm 7 ngày để ở nhà chấm cho xong và khỏi coi thi, vì coi thi không được đi vệ sinh tự do.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói rõ khi bác sĩ hỏi anh mong gì ở buổi khám, công việc tuần này ra sao, hoặc hỏi thẳng có cần giấy tờ gì không. Trước đó chỉ nói lấp lửng 'dạo này đi dạy cũng khổ'.",
+     "y": "Lý do thật: xin giấy nghỉ ốm"
+    },
+    {
+     "id": "cong_viec",
+     "noi_dung": "Trường công, có đóng bảo hiểm xã hội. Tiết dạy đứng lớp vẫn làm được; khó nhất là 120 phút coi thi không ra ngoài được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mức ảnh hưởng tới công việc"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, niêm mạc hồng, không vàng da, không phù, không dấu mất nước. BMI 22,8. Không hạch thượng đòn.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, hơi chướng, gõ vang vùng hạ sườn trái, ấn tức nhẹ dưới sườn trái và hố chậu trái, không phản ứng thành bụng, không khối, gan lách không to, nhu động ruột bình thường.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Không trĩ, không nứt hay lỗ dò quanh hậu môn, lòng trực tràng không u, phân vàng theo găng, không máu.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 118/76 mmHg, mạch 80 l/p; đứng 1–3 phút 114/76 mmHg, mạch 88 l/p, không choáng. Không tụt huyết áp tư thế.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Cảm giác rung, sờ sợi đơn hai bàn chân còn tốt, phản xạ gân gót đều.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không lồi mắt, không loét miệng.",
+     "k": 0
+    },
+    "da": {
+     "a": "Không ban mụn nước ở khuỷu, gối; chỗ tiêm insulin vùng bụng không loạn dưỡng mỡ.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Ấn bờ sườn trái không đau chói, vặn mình không làm đau tăng; co cứng nhẹ cơ vai gáy.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Lo lắng, mệt, ngủ ít; tư duy mạch lạc khi được dẫn dắt, không có ý tưởng tự hại.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 84 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 84 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Phổi trong, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "Hb 148 g/L · bạch cầu 6,4 G/L · tiểu cầu 262 G/L",
+     "n": "Công thức máu cho mọi người nghi IBS lần đầu; thiếu máu là dấu cần thăm dò thêm (BSG 2021, Recommendations for diagnosis).",
+     "bang": {
+      "wbc": 6.4,
+      "neu_pct": 58.0,
+      "neu": 3.71,
+      "lym_pct": 32.0,
+      "lym": 2.05,
+      "mono_pct": 7.0,
+      "mono": 0.45,
+      "eos_pct": 2.5,
+      "eos": 0.16,
+      "baso_pct": 0.5,
+      "baso": 0.03,
+      "rbc": 4.9,
+      "hgb": 148,
+      "hct": 0.44,
+      "mcv": 89.8,
+      "mch": 30.2,
+      "mchc": 336,
+      "rdw": 12.8,
+      "plt": 262
+     }
+    },
+    "crp": {
+     "v": "e",
+     "r": "CRP 1,6 mg/L",
+     "bang": {
+      "crp": 1.6
+     },
+     "n": "CRP (hoặc VS) trong bộ tối thiểu (BSG 2021); ACG 2021 KC 2 dùng cùng calprotectin để loại trừ viêm ruột ở người nghi IBS có tiêu chảy."
+    },
+    "calprotectin": {
+     "v": "e",
+     "r": "Calprotectin phân 34 µg/g",
+     "n": "< 45 tuổi có tiêu chảy: nên làm (ACG 2021 KC 2; BSG 2021). < 100 µg/g nói chung là bình thường; 100–249 làm lại; ≥ 250 chuyển khẩn (BSG 2021, Investigation in primary care)."
+    },
+    "celiac": {
+     "v": "e",
+     "r": "Anti-tTG IgA âm tính; IgA toàn phần bình thường",
+     "n": "Người lớn ĐTĐ típ 1 có triệu chứng tiêu hóa phải tầm soát celiac (ADA 2026 KC 4.7); IBS có tiêu chảy cũng cần (ACG 2021 KC 1)."
+    },
+    "glu_mm": {
+     "v": "e",
+     "r": "8,9 mmol/L",
+     "bang": {
+      "glu": 8.9
+     },
+     "n": "Người đang tiêm insulin, hay bỏ bữa: kiểm đường huyết trước khi khám tiếp."
+    },
+    "hba1c": {
+     "v": "a",
+     "r": "7,6% (kết quả 3 tháng trước)",
+     "n": "Đã làm 3 tháng trước, không cần lặp lại hôm nay."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH 1,9 mUI/L · FT4 14,5 pmol/L",
+     "n": "ĐTĐ típ 1 hay kèm bệnh tuyến giáp tự miễn (ADA 2026 mục 4); năm nay đã bình thường, làm lại chấp nhận được."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Glucose (+), ceton âm tính, các chỉ số khác âm tính.",
+     "n": "Rẻ, cho biết có ceton hay không."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Creatinin 82 µmol/L · eGFR > 90",
+     "bang": {
+      "creat": 82
+     },
+     "n": "Không cần cho câu hỏi hôm nay."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 139 · K 4,1 · Cl 103 mmol/L",
+     "bang": {
+      "na": 139,
+      "k": 4.1,
+      "cl": 103
+     },
+     "n": "Không mất nước, không tiêu chảy nhiều."
+    },
+    "fit": {
+     "v": "u",
+     "r": "FIT < 10 µg Hb/g phân",
+     "n": "FIT ≥ 10 µg Hb/g là ngưỡng chuyển khẩn ở người có triệu chứng đường tiêu hóa dưới (ACPGBI/BSG 2022, KC 2). Người 31 tuổi không dấu báo động: không thiết yếu."
+    },
+    "soi_phan": {
+     "v": "u",
+     "r": "Không hồng cầu, không bạch cầu, không thấy ký sinh trùng.",
+     "n": "ACG 2021 KC 3 khuyên không xét nghiệm tìm mầm bệnh ruột thường quy ở người IBS."
+    },
+    "abdus": {
+     "v": "u",
+     "r": "Gan, mật, tụy, lách, thận bình thường; ruột nhiều hơi.",
+     "n": "Không có dấu gợi ý bệnh gan mật – tụy; BSG 2021 khuyên hạn chế thăm dò khi xét nghiệm máu, phân bình thường."
+    },
+    "noi_soi_dt": {
+     "v": "n",
+     "r": "(Phòng khám không có nội soi.)",
+     "n": "Không dấu báo động, < 45 tuổi: không nội soi thường quy (ACG 2021 KC 4; BSG 2021)."
+    },
+    "noi_soi": {
+     "v": "n",
+     "r": "(Phòng khám không có nội soi.)",
+     "n": "Không nuốt nghẹn, không nôn, không sụt cân; đau gắn với đại tiện."
+    },
+    "ct_bung": {
+     "v": "n",
+     "r": "(Phòng khám không có CT.)",
+     "n": "Không có chỉ định."
+    },
+    "xq_bung": {
+     "v": "n",
+     "r": "(Phòng khám không có X-quang.)",
+     "n": "Đau không cấp, bụng mềm, vẫn đi ngoài và trung tiện: không cần. BSG 2021 chỉ nêu cân nhắc X-quang bụng tìm ứ phân khi táo bón là chính."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Hội chứng ruột kích thích thể tiêu chảy (IBS-D), đợt tái phát sau ngồi máy tính lâu, ăn thất thường và nhiều kẹo sorbitol; kèm đái tháo đường típ 1 đang tiêm insulin",
+     "ok": 1,
+     "n": "Đau tái diễn khoảng 2 ngày/tuần hơn 3 tháng, khởi phát 2 năm, đỡ sau đại tiện, kèm đổi số lần và hình dạng phân: đạt Rome IV (ACG 2021 Bảng 1); cũng vượt ngưỡng ≥ 3 ngày/tháng của Rome V (Sperber, Gut 2026)."
+    },
+    {
+     "t": "Ung thư đại trực tràng",
+     "n": "31 tuổi, không máu, không sụt cân, không khối bụng hay trực tràng, không thiếu máu, không tiền sử gia đình: không thuộc tiêu chí chuyển nghi ung thư (BSG 2021 Box 1)."
+    },
+    {
+     "t": "Bệnh viêm ruột (IBD)",
+     "n": "Không tiêu chảy đêm, không máu, không sốt, không tổn thương quanh hậu môn; CRP bình thường, calprotectin 34 µg/g (< 100, BSG 2021). Chẩn đoán viêm loét đại tràng cần nội soi đại tràng khi có nghi ngờ (ACG 2025 UC, mục Diagnosis), ở đây không có."
+    },
+    {
+     "t": "Bệnh celiac",
+     "n": "Nguy cơ cao hơn ở ĐTĐ típ 1 (ADA 2026 mục 14: 1,6–16,4% so với 0,3–1% dân số chung); anti-tTG IgA âm với IgA toàn phần bình thường."
+    },
+    {
+     "t": "Tiêu chảy do bệnh thần kinh tự chủ đái tháo đường",
+     "n": "Bệnh thần kinh tự chủ có thể gây tiêu chảy, táo bón, són phân (ADA 2026 mục 12); thường là tiêu chảy nhiều nước, có thể són (ADA 2017 Position Statement, Bảng 5). Anh không tiêu chảy đêm, không són, không tụt huyết áp tư thế, cảm giác chân bình thường, đau gắn với đại tiện."
+    },
+    {
+     "t": "Khó tiêu chức năng hoặc viêm loét dạ dày",
+     "n": "Đau lan lên thượng vị dễ gây nhầm, nhưng đau đỡ sau đại tiện/xì hơi, đi kèm đổi phân, không dùng NSAID. Vị trí đau trong IBS có thể ở bụng trên (BSG 2021, The first consultation in secondary care)."
+    },
+    {
+     "t": "Viêm đại tràng nhiễm khuẩn hoặc ký sinh trùng mạn ('viêm đại tràng mạn')",
+     "n": "Hai đợt kháng sinh không giải quyết, triệu chứng theo mùa thi chứ không theo đợt nhiễm; không sốt, không máu. ACG 2021 KC 3 không khuyên tìm mầm bệnh thường quy."
+    },
+    {
+     "t": "Cường giáp",
+     "n": "Không sụt cân, mạch 84, tuyến giáp không to, xét nghiệm tuyến giáp năm nay bình thường."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nói rõ chẩn đoán dương tính là hội chứng ruột kích thích: rối loạn tương tác ruột – não, hay tái diễn, không phải ung thư hay viêm ruột theo các dữ kiện hiện có; giải thích vai trò của ngồi lâu, căng thẳng, ăn uống",
+     "v": "c",
+     "n": "Chẩn đoán dương tính, không loại trừ tràn lan (ACG 2021 KC 5, 6); giải thích trục ruột – não và yếu tố khởi phát, khó khỏi hẳn nhưng cải thiện được (BSG 2021, Recommendations)."
+    },
+    {
+     "t": "Lời khuyên ăn uống bước một: ăn đúng bữa, giảm cà phê, bỏ kẹo và kẹo cao su có sorbitol, hạn chế đồ béo cay; khớp với giờ tiêm insulin, không bỏ bữa",
+     "v": "c",
+     "n": "Ăn đúng bữa, hạn chế rượu và caffein, chỉnh chất xơ, giảm đồ béo cay là lời khuyên bước một (BSG 2021, Dietary therapies). Sorbitol là polyol thuộc nhóm FODMAP làm tăng nước và hơi trong ruột (cùng mục)."
+    },
+    {
+     "t": "Vận động đều và ngắt thời gian ngồi: đứng dậy đi lại giữa các xấp bài, đá cầu hoặc đi bộ trở lại, ngủ đủ",
+     "v": "c",
+     "n": "Mọi người IBS nên tập thể dục đều (BSG 2021, khuyến cáo mạnh). Khoảng cách nghỉ cụ thể cho IBS không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Chất xơ hòa tan psyllium/ispaghula, bắt đầu 3–4 g/ngày, tăng chậm; tránh cám lúa mì",
+     "v": "c",
+     "n": "Xơ hòa tan cải thiện triệu chứng chung (ACG 2021 KC 11; BSG 2021: bắt đầu 3–4 g/ngày, tăng dần; tránh xơ không hòa tan)."
+    },
+    {
+     "t": "Giữ insulin đang dùng, đo đường huyết, mang sẵn đường nhanh; hạ đường huyết uống 15 g glucose (ADA 2026 mục 6) hoặc 15–20 g (QĐ 5481/2020), đo lại sau 15 phút; báo bác sĩ nội tiết về các lần hạ",
+     "v": "c",
+     "n": "ADA 2026 mục 6, Hypoglycemia Treatment: 15 g; QĐ 5481/2020 Phần 6 mục 1c: 15–20 g. Hai nguồn đều đúng. Đổi chế độ ăn có thể đổi nhu cầu insulin."
+    },
+    {
+     "t": "Giấy nghỉ: nói thật theo tình trạng khám được; nếu không đủ sức đi làm hôm nay thì cấp nghỉ ngắn 1–2 ngày đúng chẩn đoán hoặc không cấp, kèm giấy đề nghị được đi vệ sinh, đổi ca coi thi; không cấp 7 ngày để chấm bài",
+     "v": "c",
+     "n": "Thời gian nghỉ điều trị ngoại trú là thời gian người lao động không đủ sức khỏe đi làm, theo chỉ định người hành nghề; giấy theo Mẫu 07, phải trung thực (TT 25/2025/TT-BYT, Điều 2, 10, 28 – nguồn bổ sung tự tìm). Tối đa 30 ngày một lần cấp là trần, không phải mức mặc định. Số ngày cho IBS không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn dấu báo động phải khám lại sớm và hẹn tái khám trong 4–8 tuần",
+     "v": "c",
+     "n": "Theo dõi trong 2 tháng để bảo đảm triệu chứng không nặng dần (BSG 2021, Investigation in primary care). Dấu báo động: máu, sụt cân, thiếu máu, khối bụng (BSG 2021 Box 1; ACG 2021 mục về KC 4); tiêu chảy đêm là nét không điển hình cần xét thêm (BSG 2021, khuyến cáo về nội soi đại tràng)."
+    },
+    {
+     "t": "Thuốc chống co thắt khi đau",
+     "v": "a",
+     "n": "ACG 2021 KC 12 không khuyến cáo; BSG 2021: một số thuốc có thể giúp (yếu). Dùng hay không đều được. Liều: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dầu bạc hà bao tan trong ruột",
+     "v": "a",
+     "n": "ACG 2021 KC 13 (có điều kiện); BSG 2021 (yếu); có thể gây trào ngược."
+    },
+    {
+     "t": "Loperamid liều thấp khi cần vào ngày coi thi",
+     "v": "a",
+     "n": "BSG 2021: giúp tiêu chảy (mạnh, chứng cứ rất thấp); ACG 2021 không coi là đầu tay vì không đỡ triệu chứng chung."
+    },
+    {
+     "t": "Amitriptylin 10 mg buổi tối nếu bước một không đủ, hoặc bàn ngay",
+     "v": "a",
+     "n": "ACG 2021 KC 23 (mạnh); BSG 2021: bước hai, 10 mg, tăng dần tới 30–50 mg."
+    },
+    {
+     "t": "Thử chế độ ít FODMAP có thời hạn với chuyên viên dinh dưỡng",
+     "v": "a",
+     "n": "ACG 2021 KC 10 khuyên thử có thời hạn; BSG 2021 xếp bước hai, cần chuyên viên dinh dưỡng."
+    },
+    {
+     "t": "Men vi sinh thử tối đa 12 tuần",
+     "v": "a",
+     "n": "ACG 2021 KC 14 gợi ý không dùng; BSG 2021 cho thử tới 12 tuần."
+    },
+    {
+     "t": "Kê thêm một đợt kháng sinh trị 'viêm đại tràng' như lần trước",
+     "v": "w",
+     "n": "Không có bằng chứng nhiễm khuẩn; tìm mầm bệnh thường quy còn không được khuyên (ACG 2021 KC 3). Rifaximin làm đầu tay khi chưa thử bước một cũng không hợp (BSG 2021 xếp hàng hai)."
+    },
+    {
+     "t": "Chuyển nội soi đại tràng hoặc CT ngay cho chắc",
+     "v": "w",
+     "n": "< 45 tuổi, không dấu báo động (ACG 2021 KC 4; BSG 2021)."
+    },
+    {
+     "t": "Cho kiêng gluten hoàn toàn",
+     "v": "w",
+     "n": "Huyết thanh celiac âm; BSG 2021 không khuyến cáo chế độ không gluten trong IBS; thêm một chế độ kiêng làm khó quản lý carbohydrate."
+    },
+    {
+     "t": "Bảo giảm hoặc ngưng insulin vì nghĩ insulin gây đau bụng, tiêu chảy",
+     "v": "h",
+     "n": "ĐTĐ típ 1 phụ thuộc insulin, thiếu insulin có nguy cơ nhiễm toan ceton (ADA 2026 mục 2)."
+    },
+    {
+     "t": "Ghi giấy nghỉ 7 ngày với chẩn đoán nặng hơn thực tế để anh ở nhà chấm bài",
+     "v": "h",
+     "n": "Ghi sai tình trạng là vi phạm tính chính xác, trung thực của giấy tờ (TT 25/2025/TT-BYT, Điều 3, 28)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Hội chứng ruột kích thích thể tiêu chảy, đợt tái phát",
+     "Yếu tố làm nặng: ngồi máy tính lâu, ít vận động, bỏ bữa, cà phê, sorbitol, thiếu ngủ, căng thẳng",
+     "Đái tháo đường típ 1 đang tiêm insulin, có hạ đường huyết nhẹ khi bỏ bữa",
+     "Không có dấu báo động; đã xét loại ung thư đại trực tràng, viêm ruột, celiac",
+     "Nhu cầu chưa nói ra: xin giấy nghỉ ốm"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: để anh nói hết một lượt ngắn, tóm tắt lại, rồi đi theo trục: khởi phát và diễn tiến → đau (vị trí, liên quan đại tiện, tần suất) → phân → dấu báo động và tiền sử gia đình → ăn uống, ngồi lâu → insulin, hạ đường huyết, thần kinh tự chủ → mong muốn và công việc.",
+     "Thứ tự khám: tổng trạng, cân nặng → bụng → thăm trực tràng (BSG 2021: khám bụng và trực tràng giúp loại chẩn đoán khác) → huyết áp tư thế, cảm giác bàn chân để tìm bệnh thần kinh tự chủ.",
+     "Vì sao 'không điển hình': đau chính ở dưới sườn trái lan lên thượng vị, không phải bụng dưới; nổi bật là chướng; người bệnh ĐTĐ típ 1 nên dễ quy cho insulin hay biến chứng. Điểm neo vẫn là đau tái diễn gắn với đại tiện và đổi phân (ACG 2021 Bảng 1, Rome IV).",
+     "Tiêu chuẩn: Rome IV cần đau ≥ 1 ngày/tuần trong 3 tháng, khởi phát ≥ 6 tháng, ≥ 2 trong 3 yếu tố (ACG 2021 Bảng 1). Rome V hạ ngưỡng còn ≥ 3 ngày/tháng và thêm 'khó chịu' (Sperber, Gut 2026); toàn văn tiêu chuẩn Rome V không có trong tài liệu đã tải. NICE, theo BSG 2021, dùng định nghĩa thực dụng ≥ 6 tháng. Anh đạt cả ba.",
+     "Xét nghiệm tối thiểu: công thức máu, CRP hoặc VS, huyết thanh celiac, calprotectin phân vì < 45 tuổi và có tiêu chảy (BSG 2021); bình thường thì hạn chế thăm dò thêm. Thiếu X-quang, CT, nội soi không cản trở chẩn đoán.",
+     "Loại trừ: ung thư đại trực tràng (không tiêu chí Box 1); IBD (calprotectin 34 µg/g, CRP bình thường, không tiêu chảy đêm); celiac (anti-tTG âm); thần kinh tự chủ (không triệu chứng kèm, khám bình thường). Triệu chứng nặng hoặc không đáp ứng về sau thì phải xét lại chẩn đoán (BSG 2021)."
+    ],
+    "phan_tich_xu_tri": [
+     "Thứ tự: giải thích chẩn đoán → gỡ yếu tố khởi phát (ngồi lâu, bỏ bữa, cà phê, sorbitol, thiếu vận động) → xơ hòa tan → thuốc theo triệu chứng nếu cần → hẹn 4–8 tuần. Bước hai khi chưa đỡ: amitriptylin liều thấp hoặc ít FODMAP có chuyên viên dinh dưỡng (ACG 2021 KC 10, 23; BSG 2021 Hình 2); đánh giá lại thuốc sau 3 tháng, ngưng nếu không đáp ứng (BSG 2021).",
+     "Nguồn khác nhau ở chống co thắt (ACG 2021 không khuyên, BSG 2021 cho là có thể giúp) và men vi sinh: cả hai cách đều chấp nhận. Lý do: BSG tính thêm các thuốc không có ở Mỹ và phân bậc theo chăm sóc ban đầu.",
+     "Insulin không phải thủ phạm để ngưng: giữ liều, không bỏ bữa. Ngồi lâu quên ăn sau mũi nhanh là đường dẫn tới hạ đường huyết.",
+     "Giấy nghỉ: công nhận khó khăn thật (phải ngồi coi thi lâu khi đang mót gấp), giải quyết đúng nhu cầu bằng giấy đề nghị được ra ngoài hoặc đổi ca; nghỉ ngắn chỉ khi khám thấy không đủ sức đi làm. Từ chối 7 ngày một cách rõ và nhẹ, không dán nhãn anh 'giả bệnh' (TT 25/2025/TT-BYT, Điều 2, 28).",
+     "Đợt trước dùng kháng sinh và nhãn 'viêm đại tràng' không ngăn được tái phát; lần này phải nói trước khả năng tái phát theo mùa thi và kế hoạch dùng lại.",
+     "Kết luận: cho về, hẹn khám lại. Không cần nhập viện, chuyển tuyến hay cấp cứu."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Psyllium (ispaghula)",
+      "ham_luong": "Gói bột, xem lượng xơ trên nhãn",
+      "lieu": "Bắt đầu 3–4 g/ngày, tăng dần theo dung nạp",
+      "duong": "Uống với nhiều nước",
+      "thoi_diem": "Cùng bữa ăn cố định",
+      "so_ngay": "4–8 tuần, đánh giá khi tái khám",
+      "ghi_chu": "BSG 2021, Recommendations (Fibre): xơ hòa tan, bắt đầu 3–4 g/ngày; ACG 2021 KC 11. Tính carbohydrate của chế phẩm vào khẩu phần."
+     },
+     {
+      "thuoc": "Loperamid (tùy chọn, không dùng đều)",
+      "ham_luong": "2 mg",
+      "lieu": "2 mg khi cần trước buổi coi thi; không quá 8 mg/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Ngày tiêu chảy, mót gấp",
+      "so_ngay": "Vài ngày thi",
+      "ghi_chu": "BSG 2021: chỉnh liều cẩn thận vì gây táo, chướng. Liều trong IBS không có trong tài liệu đã tải; trần 8 mg/ngày lấy từ tiêu chảy cấp (ACG 2016 tiêu chảy cấp). Không dùng khi có sốt, phân máu."
+     },
+     {
+      "thuoc": "Insulin glargine (đang dùng)",
+      "ham_luong": "100 đơn vị/mL",
+      "lieu": "18 đơn vị, giữ nguyên",
+      "duong": "Tiêm dưới da",
+      "thoi_diem": "Buổi tối, giờ cố định",
+      "so_ngay": "Dùng liên tục",
+      "ghi_chu": "Liều đang dùng theo lời khai của người bệnh, không phải liều khuyến cáo; ĐTĐ típ 1 cần insulin liên tục (ADA 2026 mục 2). Chỉnh theo bác sĩ nội tiết."
+     },
+     {
+      "thuoc": "Insulin aspart (đang dùng)",
+      "ham_luong": "100 đơn vị/mL",
+      "lieu": "5–7 đơn vị theo bữa như cũ",
+      "duong": "Tiêm dưới da",
+      "thoi_diem": "Trước bữa ăn thật",
+      "so_ngay": "Dùng liên tục",
+      "ghi_chu": "Liều đang dùng theo lời khai; đã tiêm thì phải ăn; hạ đường huyết xử trí theo ADA 2026 mục 6, báo để chỉnh liều."
+     }
+    ],
+    "dan_do": [
+     "Đây là ruột kích thích: đau là thật, hay quay lại khi ngồi lâu, căng thẳng, ăn thất thường, nhưng cải thiện được.",
+     "Ăn đúng ba bữa, giảm cà phê, bỏ kẹo 'không đường' có sorbitol; ghi nhật ký ăn – triệu chứng để mang theo.",
+     "Đứng dậy đi lại giữa các xấp bài, tập thể dục đều, ngủ đủ.",
+     "Đo đường huyết khi chấm bài khuya, để sẵn đường ở bàn; dưới 3,9 mmol/L thì uống 15 g glucose (ADA 2026 mục 6) hoặc 15–20 g (QĐ 5481/2020), đo lại sau 15 phút.",
+     "Khám lại ngay nếu đi ngoài ra máu hoặc phân đen, sụt cân, sốt, đi ngoài đêm, đau tăng liên tục, nôn nhiều; đến cấp cứu nếu đau bụng dữ dội, hoặc đường huyết cao kèm nôn, thở nhanh, lơ mơ.",
+     "Tái khám sau 4–8 tuần (BSG 2021: theo dõi trong 2 tháng); đợt sau tái phát thì quay lại, không tự mua kháng sinh."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Anh nhận giấy đề nghị đổi ca coi thi, không lấy giấy nghỉ dài. Sau 6 tuần bỏ kẹo sorbitol, ăn đúng giờ, dùng psyllium và đá cầu lại, số ngày đau còn khoảng 2 lần/tháng, không còn hạ đường huyết. Năm tháng sau, đến mùa thi học kỳ, anh lại ngồi chấm tới khuya, bỏ tập, ngậm kẹo lại, triệu chứng tái phát y kiểu cũ. Khám lại không có dấu báo động; bác sĩ rà lại các yếu tố đã buông và bàn bước hai (amitriptylin 10 mg buổi tối hoặc ít FODMAP có chuyên viên dinh dưỡng). Tái phát ở đây do yếu tố nền quay lại, không phải do sai chẩn đoán, nhưng mỗi đợt vẫn phải hỏi lại dấu báo động.",
+ "nhieu": [
+  "Câu chuyện nhảy mốc (đợt hai năm trước, chấm thi, hiệu trưởng, insulin): tóm tắt lại và hỏi theo trục thời gian.",
+  "Nhãn 'viêm đại tràng mạn' và hai đợt kháng sinh cũ dễ kéo bác sĩ kê lại.",
+  "Đái tháo đường típ 1 dễ làm mọi triệu chứng tiêu hóa bị quy cho insulin hoặc biến chứng.",
+  "Đau dưới sườn trái lan thượng vị dễ bị hướng sang dạ dày, lách hay thành ngực."
+ ],
+ "bai_hoc_bien": [
+  "Nam trẻ, đau ở bụng trên: vẫn là IBS khi đau gắn với đại tiện và đổi phân.",
+  "Kể lộn xộn: xin phép tóm tắt, hỏi từng trục, để người bệnh sửa lại.",
+  "Ngồi máy tính lâu kéo theo cả chuỗi: ít vận động, bỏ bữa, cà phê, kẹo sorbitol.",
+  "Đang dùng insulin: nghĩ thêm celiac và thần kinh tự chủ, hỏi hạ đường huyết.",
+  "Xin giấy nghỉ: hỏi nhu cầu thật, giải quyết bằng phương án trung thực.",
+  "Không có X-quang: IBS chẩn đoán bằng hỏi, khám và xét nghiệm tối thiểu.",
+  "Tái phát: nói trước cho người bệnh, kiểm yếu tố nền và dấu báo động mỗi đợt."
+ ],
+ "diem_nho": [
+  "Rome IV: đau ≥ 1 ngày/tuần trong 3 tháng, khởi phát ≥ 6 tháng, ≥ 2/3 yếu tố (ACG 2021 Bảng 1).",
+  "IBS nghi lần đầu: công thức máu, CRP/VS, huyết thanh celiac; < 45 tuổi có tiêu chảy thêm calprotectin (BSG 2021).",
+  "ĐTĐ típ 1 có triệu chứng tiêu hóa: tầm soát celiac (ADA 2026 KC 4.7).",
+  "Calprotectin < 100 bình thường, 100–249 làm lại, ≥ 250 µg/g chuyển khẩn (BSG 2021).",
+  "Không nội soi đại tràng thường quy dưới 45 tuổi khi không có dấu báo động (ACG 2021 KC 4)."
+ ],
+ "nguon": [
+  "ACG 2021 – Management of IBS (kho tltk-10000-ca; TL-0218) – Bảng 1, 2, KC 1–6, 10–14, 23",
+  "BSG 2021 – IBS – TL-0220 – Box 1, Diagnosis in primary care, Dietary therapies, Drugs, Hình 2",
+  "Rome V – Sperber AD và cs., Gut 2026 (khảo sát dịch tễ, TL-0187)",
+  "ADA 2026 – TL-0296 – mục 2, KC 4.7, mục 6 Hypoglycemia Treatment, mục 12, mục 14 (Celiac Disease)",
+  "ADA 2017 – Diabetic neuropathy position statement – TL-0323 – Bảng 5",
+  "ACG 2025 – Ulcerative colitis – TL-0195 – mục Diagnosis",
+  "ACPGBI/BSG 2022 – FIT – TL-0214 – KC 2",
+  "ACG 2016 – tiêu chảy cấp – TL-0233 (trần liều loperamid)",
+  "BYT QĐ 5481/2020 – TL-0031 – Phần 6 mục 1c",
+  "TT 25/2025/TT-BYT – nguồn bổ sung tự tìm, https://cdn.thuvienphapluat.vn/uploads/tintuc/2025/07/01/tt-25-BYT.pdf ; trần 30 ngày (Phụ lục II, Mẫu 07) theo https://thuvienphapluat.vn/lao-dong-tien-luong/giay-nghi-om-huong-bhxh-toi-da-bao-nhieu-ngay-58307.html",
+  "Không có trong tài liệu đã tải: toàn văn tiêu chuẩn Rome V, liều chống co thắt, liều loperamid riêng cho IBS, số ngày nghỉ cho IBS, khoảng nghỉ ngồi cụ thể."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-22. Đọc: ACG 2021 IBS (kho cũ; Bảng 1, 2, mục KC 1–13), TL-0220 (Box 1, primary care, dietary, loperamide/antispasmodic/TCA), TL-0187, TL-0296 (KC 4.7, mục 6, 14), TL-0446 (mục 12), TL-0323 (Bảng 5), TL-0214, TL-0195, TL-0031.",
+  "Lý do dùng insulin: ĐTĐ típ 1 từ 19 tuổi.",
+  "Triệu chứng thỏa cả Rome IV và ngưỡng Rome V (theo sổ mâu thuẫn, mục TH-0837).",
+  "Phân biệt với TH-0836 (IBS-D, ĐTĐ típ 1): ca này trọng tâm là đau bụng trên trái, sorbitol, giấy nghỉ và tái phát."
+ ]
+}
