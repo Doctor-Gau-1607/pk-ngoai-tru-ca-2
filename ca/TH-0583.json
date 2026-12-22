@@ -1,0 +1,504 @@
+{
+ "ma_ca": "TH-0583",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "Tiêu chảy cấp nhiễm trùng",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Tiêu chảy cấp nhiễm trùng",
+  "chan_doan_phai_loai_tru": [
+   "Tả",
+   "Lỵ trực trùng",
+   "Viêm ruột thừa"
+  ],
+  "nhom_tuoi": "Mẫu giáo (1–5 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Sợ hãi quá mức",
+  "rang_buoc_nguon_luc": "Không có xét nghiệm nào",
+  "nghe_nghiep": "Trẻ mẫu giáo",
+  "yeu_to_khoi_phat": "Sau ăn đồ sống, gỏi cá",
+  "thuoc_dang_dung": "Đông y đắp ngoài da",
+  "ly_do_that_su_den_kham": "Sợ mắc ung thư",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Cao Tường Vi",
+  "tuoi": 3,
+  "gioi": "Nữ",
+  "nghe": "Trẻ mẫu giáo",
+  "can_nang": 14,
+  "chieu_cao": 96,
+  "xung_ho": "Bé 3 tuổi, xưng 'con', chỉ nói vài chữ khi được hỏi thẳng (vd 'Con đau bụng'). Mẹ là người kể bệnh: bác sĩ gọi mẹ là 'chị', mẹ xưng 'em', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Mẹ 28 tuổi, công nhân xưởng chế biến thủy sản, thương con, mất ngủ cả đêm, dễ khóc, nói dồn, câu nào cũng kèm 'có sao không'. Bình thường là người cẩn thận, nghe lời nếu được cho xem tận mắt và được giao việc cụ thể. Bé Vi nhút nhát, thấy người mặc áo trắng là khóc, được mẹ dỗ thì nín, chỉ tay vào tranh trên tường.",
+  "kieu_nhieu": "Sợ hãi quá mức: mẹ nói quá mọi triệu chứng ('mắt trũng sâu hoắm', 'đi cả chục lần', 'sắp lả rồi'), đòi truyền nước, kháng sinh, tẩy sán, chuyển tỉnh ngay. Trả lời đúng số khi bác sĩ hỏi từng việc, từng mốc giờ. Điều sợ nhất (ung thư do sán) và chuyện bà ngoại đắp lá không tự kể.",
+  "nguoi_nha": "Mẹ bé, chị Thắm, 28 tuổi, bế bé đi khám. Hầu hết câu hỏi do mẹ trả lời (nguoi_noi = nguoi_nha); bé chỉ trả lời rất ngắn khi được hỏi thẳng (nguoi_noi = benh_nhan).",
+  "ten_nguoi_nha": "Mẹ bé (chị Thắm)",
+  "ngoai_hinh": {
+   "da": "#eec19c",
+   "toc": "#1f1613",
+   "kieuToc": "tre",
+   "ao": "#9fc7e0",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d9a679",
+    "toc": "#24170f",
+    "kieuToc": "dai",
+    "ao": "#6f8f72",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé nôn, đi ngoài phân lỏng từ đêm; mẹ hoảng, xin truyền nước",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "sieu_am"
+  ],
+  "loi_bao": "Trạm y tế xã không làm được xét nghiệm nào (máu, soi và cấy phân, test nhanh virus, ký sinh trùng) và không có siêu âm; vì vậy cũng không có X-quang, CT, nội soi. Có cân, thước, nhiệt kế, máy đo SpO₂ trẻ em, ống nghe, oresol, kẽm. Bệnh viện huyện cách 18 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé gái 3 tuổi, 14 kg, mẹ bế đến trạm y tế xã lúc 9 giờ sáng vì nôn và đi ngoài lỏng từ đêm qua. Sinh hiệu: mạch 112 l/p, nhiệt 38,1 °C, nhịp thở 26 l/p, SpO₂ 98%. Bé tỉnh, bám mẹ, thấy điều dưỡng lại gần thì khóc.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "theo_doi": "Giữ bé Vi nằm lại trạm truyền dịch cho mẹ yên tâm là quá tay: bé uống được, đã hết nôn, không có chỉ định truyền nào (ESPGHAN/ESPID 2014 mục 8.4). Bé 3 tuổi sợ áo trắng sẽ phải giữ tay để đặt kim, mẹ càng tin con đang nguy kịch và không được tập pha oresol, nên tối nay về nhà vẫn pha sai. Lần sau tiêu chảy, cả nhà lại đi tìm chỗ truyền.",
+    "nhap_vien": "Cho bé nhập viện huyện cách 18 km khi không mất nước, không có dấu thần kinh, không nôn dai dẳng, gia đình chăm được là không đúng tiêu chuẩn (QĐ 3312 mục 5.1; ESPGHAN/ESPID 2014 mục 8.1). Gia đình tốn công đi lại, nghỉ làm, bé nằm nơi đông trẻ bệnh. Chị Thắm sẽ hiểu rằng bác sĩ cũng nghĩ con bệnh nặng, nỗi sợ ung thư vẫn còn nguyên vì chưa ai hỏi tới.",
+    "chuyen_tuyen": "Chuyển bé lên tuyến trên để siêu âm, CT hay 'tầm soát ung thư' theo lời mẹ không giải quyết được gì: nếu có nhiễm sán thì cũng phải 26–30 ngày sán mới trưởng thành để thấy trứng (QĐ 1172/2022 mục 1.4, 3.3). Trong lúc đi đường bé chỉ có chén oresol pha đặc và nước ngọt, dễ thêm rối loạn điện giải (QĐ 3312 mục 3.1d). Điều cần là khám, pha lại oresol và nói chuyện về ông ngoại ngay tại đây."
+   },
+   "loi_mo": "Bác sĩ ơi cứu con em với! Nửa đêm nó nôn, rồi đi toàn nước, mắt trũng sâu hoắm rồi đây này. Bác sĩ truyền nước cho nó liền đi, để lâu em sợ lắm!",
+   "sinh_hieu": {
+    "mach": 112,
+    "ha": "Không đo",
+    "nhiet": "38,1",
+    "nhip_tho": 26,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Từ khoảng 2 giờ sáng bé nôn, rồi đi ngoài phân lỏng nhiều lần, người hâm hấp. Mẹ sợ con mất nước, xin truyền nước và cho thuốc cầm ngay.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám: nôn, tiêu chảy, sốt"
+    },
+    {
+     "id": "an_gio",
+     "noi_dung": "Trưa hôm qua khoảng 12 giờ cả nhà ăn giỗ bên nội. Bố gắp cho bé vài miếng gỏi cá mè cuốn lá và hai con sò huyết chần tái 'cho quen miệng'; đĩa gỏi bày từ lúc 10 giờ, trời oi. Mẹ lúc đó đang dọn bếp, tối mới biết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn cá sống, sò tái; mốc giờ ăn"
+    },
+    {
+     "id": "dien_bien",
+     "noi_dung": "Nôn 3 lần (khoảng 2 giờ, 3 giờ rưỡi, 5 giờ): thức ăn rồi nước trong, không xanh vàng như mật, không máu; từ 6 giờ đến giờ không nôn nữa. Đi ngoài 5 lần từ 3 giờ đến 9 giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Số lần, giờ, chất nôn"
+    },
+    {
+     "id": "phan",
+     "noi_dung": "Phân toàn nước vàng, có lợn cợn, mùi tanh; không máu, không nhầy, không trắng đục như nước vo gạo; bé không rặn, không kêu đau hậu môn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tính chất phân (máu, nhầy, mót rặn, vo gạo)"
+    },
+    {
+     "id": "uong_tieu",
+     "noi_dung": "Từ 6 giờ bé uống được từng ngụm, không giật lấy cốc; đi tiểu lúc 8 giờ, nước tiểu vàng; khóc vẫn có nước mắt. Nằm yên thì xem tranh, nói chuyện được; chỉ khóc khi ai đụng vào, bế dỗ thì nín.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khả năng uống, tiểu, tri giác"
+    },
+    {
+     "id": "dau_bung",
+     "noi_dung": "Bé chỉ quanh rốn: đau từng lúc, trước khi đi ngoài, đi xong đỡ. Sáng nay vẫn tự tụt xuống giường, đi ra nhà vệ sinh bình thường. Không có cơn khóc thét rồi tái người.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vị trí, kiểu đau bụng"
+    },
+    {
+     "id": "nguy_hiem_am",
+     "noi_dung": "Không co giật, không li bì, gọi là dậy. Không phát ban, không cứng cổ, không ho, không khó thở, không kêu đau tai, đi tiểu không khóc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nguy hiểm và ổ nhiễm ngoài ruột"
+    },
+    {
+     "id": "dich_te",
+     "noi_dung": "Bố cũng ăn gỏi, sáng nay đi lỏng 2 lần nhưng vẫn đi làm. Lớp mẫu giáo không bạn nào bị, xã không báo có dịch tả. Nhà không ăn mắm tôm sống, uống nước đun sôi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Người cùng ăn, dịch tễ tả"
+    },
+    {
+     "id": "tu_xu_tri",
+     "noi_dung": "Mẹ đổ cả gói oresol vào nửa chén nước 'cho đặc, mau bù' (trên gói ghi pha nhiều nước hơn hẳn) và cho bé uống thêm nước ngọt có ga. Bé chê mặn, mới được vài thìa. Chưa cho kháng sinh, chưa cho thuốc cầm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cách pha oresol, dịch và thuốc đã dùng"
+    },
+    {
+     "id": "dap_la",
+     "noi_dung": "Từ 5 giờ sáng bà ngoại giã gừng với lá trầu, hơ nóng, đắp lên rốn bé rồi quấn khăn 'cho ấm bụng, cầm đi ngoài'; đã hơ lại đắp hai lần.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Mẹ ngại bị chê nên không tự kể. Chỉ nói khi bác sĩ hỏi có đắp, bôi, xoa, dùng thuốc nam/đông y gì không, hoặc khi khám bụng thấy da quanh rốn đỏ và hỏi.",
+     "y": "Thuốc đông y đắp ngoài da"
+    },
+    {
+     "id": "so_ung_thu",
+     "noi_dung": "Ông ngoại bé mất mười tháng trước vì ung thư đường mật; bác sĩ bảo do sán lá gan nhỏ, vì ông ăn gỏi cá mè mấy chục năm. Mẹ tin hôm qua con đã 'nuốt sán', tiêu chảy là sán đang lên gan, sau này con sẽ ung thư giống ông.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi nhẹ nhàng mẹ đang lo nhất điều gì, hoặc hỏi trong nhà có ai mắc bệnh gan, ung thư.",
+     "y": "Nỗi sợ thật: ung thư do sán lá gan"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Bé sinh đủ tháng, tiêm chủng theo sổ, chưa nằm viện, không bệnh mạn tính, không dị ứng thuốc hay thức ăn. Ba tuần trước lớp cân: 14,2 kg.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử, cân nặng gần đây"
+    },
+    {
+     "id": "soi_trang",
+     "noi_dung": "Mẹ thấy trong bô 'mấy sợi trắng', chắc là sán con. Hỏi kỹ thì sợi dẹt, giống cuống rau thơm ăn kèm gỏi.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "trach_bo",
+     "noi_dung": "Mẹ vừa kể vừa trách bố và bên nội cho con ăn đồ sống, đang giận, chưa muốn cho bố đến trạm.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, ngồi trong lòng mẹ nhìn tranh; khóc khi bác sĩ chạm vào, mẹ dỗ thì nín. Khóc có nước mắt, môi lưỡi ẩm. Mắt không trũng (mẹ so với ảnh chụp hôm qua, nhận là không khác). Đưa cốc: uống từng ngụm, không háo hức. Nếp véo da bụng (ngoài vùng da đỏ) mất ngay. Tay chân ấm, mạch quay rõ, đổ đầy mao mạch dưới 2 giây.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Gỡ khăn: quanh rốn có bã lá, da đỏ. Bụng mềm, không chướng, nhu động ruột tăng. Ấn quanh rốn hơi khó chịu, không có điểm đau cố định, hố chậu phải không đau hơn chỗ khác, không đề kháng. Ho và nhảy tại chỗ cùng mẹ không kêu đau. Gan lách không to, không sờ thấy khối.",
+     "k": 1
+    },
+    "da": {
+     "a": "Quanh rốn mảng đỏ khoảng 4 × 5 cm đúng chỗ đắp, ranh giới theo miếng lá, không mụn nước, không trợt. Nơi khác không ban, không chấm xuất huyết.",
+     "k": 0
+    },
+    "quan_sat_hau_mon": {
+     "a": "Da quanh hậu môn hơi hồng, không nứt. Phân trong bô tại trạm: toàn nước màu vàng, lợn cợn lá rau, không máu, không nhầy, không trắng đục.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng không đỏ, amidan không to. Màng nhĩ hai bên sáng, không phồng.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 26 l/p, không rút lõm lồng ngực. Rì rào phế nang rõ hai bên, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 26 l/p. Không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 112 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 112 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "than_kinh": {
+     "a": "Tỉnh, nhìn theo đồ vật, cổ mềm, không dấu màng não, trương lực cơ bình thường.",
+     "k": 0
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 14 kg, cao 96 cm (lớp cân ba tuần trước 14,2 kg, khác cân).",
+     "k": 0
+    }
+   },
+   "cls": {},
+   "chan_doan": [
+    {
+     "t": "Tiêu chảy cấp nhiễm trùng phân nước (nghĩ nhiều do vi khuẩn từ cá sống, sò tái), không mất nước, chưa biến chứng",
+     "ok": 1,
+     "n": "Đi ngoài phân nước ≥ 3 lần/24 giờ, không quá 14 ngày (QĐ 3312 tiêu chảy cấp mục 1), kèm nôn, sốt 38,1 °C, khởi phát khoảng 14 giờ sau bữa giỗ, bố ăn cùng cũng đi lỏng. Không đủ 2 dấu hiệu mất nước (mục 3.1c, tr. 318). Tác nhân không xác định được ở trạm và không cần để xử trí."
+    },
+    {
+     "t": "Bệnh tả",
+     "n": "Ít nghĩ: phân vàng, không vo gạo, không ồ ạt, không mất nước, không dịch tả. Nhưng sò ăn tái là phơi nhiễm (QĐ 4178 mục II.1c) và trẻ em hay gặp thể nhẹ giống tiêu chảy thường, trẻ lớn thường sốt nhẹ (mục II.3e): không gạt hẳn. Phân trắng đục ồ ạt thì quay lại ngay; nghi tả phải báo dịch (mục IV.1)."
+    },
+    {
+     "t": "Lỵ trực trùng (Shigella)",
+     "n": "Chưa có hội chứng lỵ: không phân nhầy máu, không mót rặn, sốt 38,1 °C (lỵ thường sốt 39–40 °C – QĐ 5642, Lỵ trực khuẩn mục 3.1). Cùng mục: 1–3 ngày đầu lỵ có thể chỉ đi phân lỏng toàn nước, nên dặn quay lại khi có máu, nhầy."
+    },
+    {
+     "t": "Viêm ruột thừa cấp",
+     "n": "Đau quanh rốn từng lúc, đi ngoài xong đỡ; không điểm đau cố định hố chậu phải, không đề kháng, ho và nhảy không đau (các mục của thang PAS – WSES 2020, Q.1.2). Trẻ trước tuổi đi học thường không điển hình, diễn tiến nhanh, điểm thấp (cùng mục), tiêu chảy không loại trừ: đau chuyển xuống phải, liên tục thì khám lại (WHO 2013 mục 9.4.2, tr. 282)."
+    },
+    {
+     "t": "Nhiễm sán lá gan nhỏ gây ra đợt tiêu chảy này",
+     "n": "Không: từ lúc ăn đến khi sán trưởng thành mất 26–30 ngày (QĐ 1172/2022 mục 1.4), đa số người nhiễm không có triệu chứng (mục 2.1). Việc một bữa gỏi có làm bé nhiễm sán hay không là câu hỏi riêng, trả lời sau."
+    },
+    {
+     "t": "Ngộ độc thức ăn do độc tố tụ cầu",
+     "n": "Ít hợp: ủ bệnh ngắn 1–6 giờ và không sốt (QĐ 5642, Tiêu chảy do vi khuẩn mục 3.2); bé khởi phát sau khoảng 14 giờ, có sốt."
+    },
+    {
+     "t": "Lồng ruột",
+     "n": "Không khóc thét từng cơn kèm tái, không phân nhầy máu, không sờ thấy khối (WHO 2013 Bảng 11, tr. 127)."
+    },
+    {
+     "t": "Nhiễm khuẩn ngoài ruột (viêm tai, viêm phổi, nhiễm khuẩn tiết niệu, viêm màng não) kèm tiêu chảy",
+     "n": "QĐ 3312 mục 2.1b và 3.1b yêu cầu tìm: tai, họng, phổi, màng não bình thường, tiểu không khóc."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Phân loại mất nước theo 4 dấu hiệu, kết luận KHÔNG mất nước; cho bé về điều trị tại nhà, không truyền dịch; cùng mẹ xem lại từng dấu hiệu (tri giác, mắt, cách uống, nếp véo da)",
+     "v": "c",
+     "n": "Không đủ 2 dấu hiệu (QĐ 3312 mục 3.1c, tr. 318; WHO 2013 Bảng 12, tr. 128). Truyền tĩnh mạch chỉ khi sốc, rối loạn tri giác, mất nước nặng hơn dù đã bù đường uống, nôn dai dẳng, chướng bụng nhiều/liệt ruột (ESPGHAN/ESPID 2014 mục 8.4). Mẹ sợ quá mức: cho xem tận mắt hiệu quả hơn nói 'không sao'."
+    },
+    {
+     "t": "Phác đồ A bằng ORS áp lực thẩm thấu thấp: pha cả gói với đúng lượng nước ghi trên gói (không pha đặc, không chia lẻ gói); sau mỗi lần đi ngoài uống thêm 100–200 ml, từng thìa/ngụm; nôn thì nghỉ 5–10 phút rồi cho chậm hơn; phát đủ ORS dùng tại nhà; mẹ pha và cho uống thử ngay tại trạm",
+     "v": "c",
+     "n": "QĐ 3312 mục 4.1 (2–10 tuổi: 100–200 ml sau mỗi lần, khoảng 1.000 ml/ngày để dùng tại nhà; nôn đợi 5–10 phút); WHO 2013 Chart 15, tr. 138 (≥ 2 tuổi 100–200 ml; nôn chờ 10 phút). Uống dung dịch ưu trương gây mất nước ưu trương (QĐ 3312 mục 3.1d, tr. 319–320). Xem mẹ làm để chắc điều kiện chăm sóc tại nhà (ESPGHAN 2014 mục 8.1)."
+    },
+    {
+     "t": "Tiếp tục cho ăn: cháo, cơm mềm mới nấu, có thịt cá chín, ít nhất 6 bữa/ngày, không nhịn, không kiêng kiểu chỉ cháo trắng; ngưng nước ngọt có ga, nước đường; khỏi rồi ăn thêm 1 bữa/ngày trong 2 tuần hoặc 2–4 tuần",
+     "v": "c",
+     "n": "WHO 2013 mục 5.2.2, tr. 134 (ít nhất 6 lần/ngày, thêm 1 bữa trong 2 tuần); QĐ 3312 mục 4.4 (ăn sớm; thêm 1 bữa trong 2–4 tuần; tránh món ít năng lượng, nhiều đường bột). ESPGHAN 2014 mục 9.2: ăn lại sớm, không dùng đồ uống nhiều đường, không khuyến cáo chế độ BRAT (chuối–cơm–táo–bánh mì nướng)."
+    },
+    {
+     "t": "Kẽm uống 10–14 ngày, 1 lần/ngày: 5 mg/ngày (WHO 2024) hoặc 20 mg/ngày (QĐ 3312, WHO 2013); uống đủ ngày dù đã hết tiêu chảy",
+     "v": "c",
+     "n": "WHO 2024 khuyến cáo 3a, 3c: trẻ ≤ 10 tuổi tiêu chảy phân nước, 5 mg/ngày tới 14 ngày (20 mg gây nôn nhiều hơn, RR 2,20). QĐ 3312 mục 4.3, tr. 323 và WHO 2013 Chart 15: ≥ 6 tháng 20 mg/ngày × 10–14 ngày. Khác năm và dữ liệu về nôn; bé vừa nôn đêm qua nên 5 mg thận trọng hơn."
+    },
+    {
+     "t": "Chưa kê kháng sinh hôm nay, giải thích lý do cho mẹ; xét lại nếu phân có máu, nghi tả, sốt cao nhiễm độc hoặc có ổ nhiễm khuẩn khác",
+     "v": "c",
+     "n": "WHO 2024 khuyến cáo 1a; QĐ 3312 mục 4.2, tr. 322 (chỉ phân máu, nghi tả mất nước nặng, Giardia, nhiễm khuẩn kèm theo); ESPGHAN 2014 mục 9.4.3; IDSA 2017 khuyến cáo 36. Vibrio không phải tả không xâm lấn thường không cần thuốc (IDSA 2017 Bảng 6). QĐ 5642 mục 4.2.1 nêu cân nhắc kháng sinh ở trẻ nhỏ, người có sốt, nhưng mục 4.2.2 ghi liều chủ yếu cho người lớn, trẻ em tham khảo hướng dẫn nhi: khác đối tượng."
+    },
+    {
+     "t": "Ngưng đắp gừng – lá trầu nóng, rửa sạch quanh rốn bằng nước ấm, để thoáng; không đắp, xoa thêm gì; nói nhẹ nhàng để mẹ chuyển lời cho bà; quay lại nếu da đỏ lan, nổi mụn nước, trợt",
+     "v": "c",
+     "n": "Da đã đỏ đúng chỗ đắp. Thực vật nằm trong số dị nguyên gây viêm da tiếp xúc; nguyên tắc là tìm và loại bỏ căn nguyên (QĐ 4416/2023, Viêm da tiếp xúc mục 1.3, 3.1). Hỏi thuốc đã dùng là bắt buộc (QĐ 3312 mục 3.1a). Đắp lá để 'cầm tiêu chảy': không có trong tài liệu đã tải, không thay được ORS."
+    },
+    {
+     "t": "Trả lời thẳng nỗi sợ ung thư: tiêu chảy đêm nay không phải do sán lá gan; một bữa gỏi không có nghĩa là đã nhiễm; nếu nhiễm thì có thuốc đặc hiệu, ung thư đường mật liên quan bệnh không được điều trị; từ nay không cho bé ăn gỏi cá, cá chưa chín",
+     "v": "c",
+     "n": "QĐ 1172/2022: sán trưởng thành sau 26–30 ngày (mục 1.4); đa số không triệu chứng (mục 2.1); không điều trị có thể dẫn đến xơ gan, liên quan ung thư biểu mô đường mật (mục 2.2); có thuốc diệt sán, tái khám đánh giá (mục 5.1); phòng bệnh: không ăn cá chưa chín (mục 8). Không hứa 'chắc chắn không nhiễm'."
+    },
+    {
+     "t": "Dặn dấu hiệu quay lại ngay, viết ra giấy và để mẹ nhắc lại: đi ngoài nhiều hơn hoặc ồ ạt trắng đục; phân có máu, nhầy; nôn tất cả, nôn xanh vàng; uống kém, không chịu ăn, khát nhiều; sốt cao hơn; li bì, co giật; đau bụng liên tục, nhất là bên phải dưới; khóc thét từng cơn, tái",
+     "v": "c",
+     "n": "QĐ 3312 mục 5.1–5.2, tr. 323–324 (nôn mật, li bì, co giật, khát, phân máu, sốt cao hơn); WHO 2013 tr. 133 (uống kém, nặng hơn, sốt, phân có máu); phân vo gạo (QĐ 4178 mục II.1a); hố chậu phải (WHO 2013 mục 9.4.2); khóc thét, tái (WHO 2013 mục 5.1)."
+    },
+    {
+     "t": "Hẹn tái khám sau 2 ngày, hoặc sau 5 ngày nếu chưa đỡ; đến sớm hơn khi có dấu hiệu trên",
+     "v": "c",
+     "n": "QĐ 4068, ô [8]: điều trị ngoại trú tái khám mỗi 1–2 ngày; WHO 2013 Bảng 12, tr. 128: chưa đỡ thì khám lại sau 5 ngày. Khác bối cảnh, đều chấp nhận; bé mới bệnh vài giờ, mẹ rất lo nên hẹn 2 ngày tiện hơn."
+    },
+    {
+     "t": "Giữ vệ sinh và phòng lây: rửa tay xà phòng sau đi vệ sinh, thay đồ, trước khi nấu và cho ăn; bỏ đồ sống còn lại; cả nhà ăn chín uống sôi, không ăn hải sản sống; bé nghỉ lớp đến khi hết tiêu chảy",
+     "v": "c",
+     "n": "QĐ 3312 mục 6 (rửa tay, an toàn thực phẩm); IDSA 2017 khuyến cáo 52 (rửa tay), 26 (quay lại nhà trẻ theo quy định y tế địa phương); QĐ 4178 mục IV.2 (không ăn hải sản tươi sống)."
+    },
+    {
+     "t": "Paracetamol 150 mg khi bé sốt kèm khó chịu, cách ít nhất 6 giờ (không dùng chỉ để hạ con số nhiệt độ)",
+     "v": "a",
+     "n": "AWaRe 2022, chương Viêm phế quản, bảng liều trẻ em: 10–15 mg/kg mỗi 6 giờ, 10–<15 kg 150 mg; NICE NG143 mục 1.6.4–1.6.5. Bé 38,1 °C đang chơi được thì chưa bắt buộc."
+    },
+    {
+     "t": "Men vi sinh (S. boulardii, L. rhamnosus GG), racecadotril hoặc diosmectit hỗ trợ, hoặc không dùng",
+     "v": "a",
+     "n": "WHO 2024 khuyến cáo 4a đề nghị không dùng men vi sinh cho phân nước; ESPGHAN 2023: LGG ≥ 10¹⁰ CFU/ngày hoặc S. boulardii 250–750 mg/ngày × 5–7 ngày; QĐ 3312 mục 4.5: S. boulardii 200–250 mg/ngày × 5–6 ngày, racecadotril 1,5 mg/kg/lần × 3 lần/ngày ≤ 7 ngày; ESPGHAN 2014 mục 9.3.3–9.3.4: diosmectit, racecadotril có thể cân nhắc (QĐ 4068 ô [7B]: không phối hợp hai thuốc này). Dùng hay không đều được."
+    },
+    {
+     "t": "Cấy phân tại bệnh viện huyện nếu gia đình muốn, không chờ kết quả để bù dịch",
+     "v": "a",
+     "n": "QĐ 3312 mục 3.2 và ESPGHAN 2014 mục 7.1: không làm thường quy. IDSA 2017 khuyến cáo 3 (có sốt: tìm Salmonella, Shigella, Campylobacter) và 10b (ăn hải sản có vỏ sống: tìm Vibrio). Bé phân nước, nhẹ: không bắt buộc."
+    },
+    {
+     "t": "Sau ít nhất 1 tháng, xét nghiệm phân tìm trứng sán lá gan nhỏ ở bệnh viện huyện nếu gia đình còn lo hoặc bé có rối loạn tiêu hóa kéo dài; bố và người lớn hay ăn gỏi nên đi khám, xét nghiệm",
+     "v": "a",
+     "n": "Chẩn đoán dựa vào trứng trong phân (QĐ 1172 mục 3.3, 4.2), sán mất 26–30 ngày mới trưởng thành và đẻ trứng (mục 1.4). Ca nghi ngờ là có ăn gỏi VÀ có triệu chứng (mục 4.1): sàng lọc bé không triệu chứng không bắt buộc, không tài liệu đã tải nào nêu."
+    },
+    {
+     "t": "Truyền dịch hoặc giữ nằm lại truyền nước cho mẹ yên tâm",
+     "v": "w",
+     "n": "Không có chỉ định nào của ESPGHAN 2014 mục 8.4; QĐ 3312 mục 4.1: không mất nước dùng Phác đồ A. Thêm kim truyền cho bé 3 tuổi và củng cố ý nghĩ 'cứ tiêu chảy là phải truyền'."
+    },
+    {
+     "t": "Kê kháng sinh vì ăn đồ sống hoặc vì mẹ đòi (cefixim, azithromycin, ciprofloxacin…)",
+     "v": "w",
+     "n": "WHO 2024 khuyến cáo 1a; QĐ 3312 mục 4.2; ESPGHAN 2014 mục 9.4.2: nếu là Salmonella, kháng sinh không đỡ triệu chứng mà kéo dài thải khuẩn."
+    },
+    {
+     "t": "Cho thuốc cầm đi ngoài (loperamid) hoặc thuốc chống nôn thường quy (domperidon, ondansetron)",
+     "v": "w",
+     "n": "QĐ 3312 mục 4.5; WHO 2013 chương 5 phần mở đầu, tr. 125 (tác dụng phụ nguy hiểm, có thể tử vong ở trẻ nhỏ); IDSA 2017 khuyến cáo 47 (không loperamid dưới 18 tuổi). Bé đã hết nôn: ondansetron không có đích (ESPGHAN 2014 mục 9.3.1 chỉ bàn cho trẻ đang nôn; IDSA khuyến cáo 48: trên 4 tuổi)."
+    },
+    {
+     "t": "Cho uống praziquantel 'tẩy sán' ngay hôm nay theo yêu cầu của mẹ",
+     "v": "w",
+     "n": "QĐ 1172/2022 mục 5.2: liều nêu cho người lớn và trẻ ≥ 4 tuổi (bé 3 tuổi); chống chỉ định người đang bị bệnh cấp tính (5.2b). Chưa có bằng chứng nhiễm sán."
+    },
+    {
+     "t": "Để mẹ tiếp tục pha oresol đặc, cho uống nước ngọt có ga để 'mau lại sức'",
+     "v": "w",
+     "n": "Dung dịch ưu trương có thể gây mất nước ưu trương, co giật (QĐ 3312 mục 3.1d); ESPGHAN 2014 mục 9.2: không dùng đồ uống nhiều đường."
+    },
+    {
+     "t": "Chuyển bệnh viện tuyến tỉnh để siêu âm, CT, 'tầm soát ung thư'",
+     "v": "w",
+     "n": "Không có dấu hiệu nhập viện hay ngoại khoa (ESPGHAN 2014 mục 8.1); không tài liệu đã tải nêu tầm soát ung thư ở trẻ tiêu chảy cấp. CT thêm tia xạ mà không trả lời được câu hỏi nào."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tiêu chảy cấp nhiễm trùng, phân nước, ngày đầu (không quá 14 ngày)",
+     "Nghĩ nhiều do vi khuẩn lây qua thức ăn (gỏi cá mè, sò huyết chần tái); chưa xác định tác nhân",
+     "Không mất nước; không có chỉ định nhập viện",
+     "Chưa thấy tả, lỵ, viêm ruột thừa (có mốc theo dõi cho cả ba)",
+     "Kèm: da quanh rốn đỏ do đắp gừng – lá trầu nóng; oresol pha sai",
+     "Vấn đề tâm lý cần giải quyết: mẹ sợ con ung thư do sán lá gan"
+    ],
+    "phan_tich_chan_doan": [
+     "Trình tự: nghe mẹ nói hết một lượt → hỏi mốc giờ (ăn gì, lúc nào, nôn và đi ngoài mấy lần) → tính chất phân → uống, tiểu, tri giác → đau bụng → người cùng ăn, dịch tễ → đã cho uống, đắp gì → mẹ lo nhất điều gì. Với người nhà hoảng, hỏi từng con số giúp tách sự việc khỏi nỗi sợ.",
+     "Tiêu chảy cấp: đi ngoài lỏng ≥ 3 lần/24 giờ, không quá 14 ngày (QĐ 3312 mục 1). Nhiễm trùng: nôn, sốt 38,1 °C, khởi phát khoảng 14 giờ sau bữa ăn đồ sống, bố cùng ăn cũng đi lỏng. Salmonella thường khởi phát 12–14 giờ sau ăn (QĐ 4178 mục II.2a); Vibrio nghĩ tới khi ăn sò sống/tái (IDSA 2017 khuyến cáo 10b). Virus vẫn có thể; xử trí ban đầu không đổi.",
+     "Không mất nước: tỉnh, dỗ được (không phải vật vã liên tục), mắt không trũng, uống không háo hức, nếp véo mất ngay – 0/4 dấu (QĐ 3312 mục 3.1c; WHO 2013 Bảng 12). Khóc vì sợ áo trắng, mẹ dỗ thì nín, không tính là kích thích: dấu ưu tiên khi phân loại cấp cứu của WHO 2013 (chương 1) ghi 'continuously irritable' – quấy liên tục. 'Mắt trũng' theo lời mẹ phải kiểm bằng mắt mình và ảnh cũ (QĐ 3312 mục 3.1b: hỏi mẹ mắt có khác ngày thường).",
+     "Tả: không phân vo gạo, không ồ ạt 20–50 lần/ngày, không dịch (QĐ 4178 mục II.1; QĐ 5642 Tiêu chảy do vi khuẩn mục 3.2). Trẻ em vẫn có thể bị tả thể nhẹ (QĐ 4178 mục II.3e) nên dặn dò cụ thể.",
+     "Lỵ: không máu, không mót rặn. Giai đoạn khởi phát 1–3 ngày của Shigella có thể chỉ tiêu chảy toàn nước (QĐ 5642 Lỵ mục 3.1b): khám hôm nay chưa loại trừ hẳn.",
+     "Viêm ruột thừa: đau quanh rốn từng lúc, không điểm đau khu trú, nhảy và ho không đau. Trẻ dưới tuổi đi học hay không điển hình, diễn tiến nhanh, nhiều biến chứng (WSES 2020 Q.1.2): không dùng thang điểm để yên tâm tuyệt đối, hẹn khám lại.",
+     "Xét nghiệm: phần lớn trẻ tiêu chảy cấp không cần (QĐ 3312 mục 3.2; ESPGHAN 2014 mục 7.1). Trạm không có gì cũng không làm chẩn đoán yếu đi: quyết định hôm nay dựa vào dấu mất nước, phân và khám bụng.",
+     "Nhiễu cần nhận ra: 'sợi trắng' là rau ăn kèm (sán lá gan nhỏ nằm ở đường mật, ra phân là trứng phải soi kính – QĐ 1172 mục 1.4, 3.3); chuyện trách bố không đổi chẩn đoán nhưng ảnh hưởng việc hợp tác.",
+     "Điểm dừng trước khi cho về: còn gì không khớp? Ai theo dõi đêm nay? Nhà cách trạm bao xa, có ai đưa đi khi nặng không?"
+    ],
+    "phan_tich_xu_tri": [
+     "Bốn việc của Phác đồ A: uống thêm dịch, kẽm, tiếp tục ăn, biết khi nào quay lại (WHO 2013 Chart 15; QĐ 3312 mục 4). Với người mẹ đang sợ, giao đúng việc làm được là cách trấn an tốt nhất.",
+     "Dùng ORS thẩm thấu thấp (QĐ 3312 mục 4.1; ESPGHAN 2014 mục 9.1.1; WHO 2024 khuyến cáo 5 nói riêng cho trẻ đã mất nước). Lỗi nguy hiểm nhất sáng nay là pha đặc: phải cho mẹ pha lại trước mặt mình.",
+     "Kẽm có hai liều đều đúng: 5 mg (WHO 2024, ít nôn hơn) hoặc 20 mg (QĐ 3312). Kháng sinh: không có chỉ định ở trẻ phân nước (QĐ 3312 mục 4.2; WHO 2024); câu 'ăn đồ sống nên phải có kháng sinh' là sai.",
+     "Trấn an có cấu trúc: (1) hỏi 'chị lo nhất điều gì'; (2) công nhận nỗi mất mát của ông ngoại; (3) tách hai chuyện: tiêu chảy hôm nay và nguy cơ sán; (4) đưa mốc kiểm tra cụ thể; (5) để mẹ nhắc lại. Không làm xét nghiệm hay chuyển tuyến chỉ để chiều nỗi sợ.",
+     "Sán lá gan nhỏ: hôm nay không xét nghiệm, không tẩy (chống chỉ định đang bệnh cấp; liều chỉ nêu cho ≥ 4 tuổi – QĐ 1172 mục 5.2). Nếu sau này xác định nhiễm ở trẻ dưới 4 tuổi: liều không có trong tài liệu đã tải, gửi chuyên khoa.",
+     "Đắp lá: không trách bà; nói lý do cụ thể (da đang đỏ, lại che mất chỗ cần khám bụng) và đề nghị việc bà làm được: đút ORS cho cháu."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oresol áp lực thẩm thấu thấp",
+      "ham_luong": "Gói bột, pha đúng lượng nước ghi trên gói",
+      "lieu": "100–200 ml sau mỗi lần đi ngoài; chuẩn bị khoảng 1.000 ml/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau mỗi lần đi ngoài, từng thìa/ngụm; nôn thì nghỉ 5–10 phút",
+      "so_ngay": "Đến khi hết tiêu chảy",
+      "ghi_chu": "Phác đồ A (QĐ 3312 mục 4.1; WHO 2013 Chart 15)."
+     },
+     {
+      "thuoc": "Kẽm (siro hoặc viên phân tán cho trẻ)",
+      "ham_luong": "Theo chế phẩm sẵn có, tính theo kẽm nguyên tố",
+      "lieu": "5 mg/ngày (WHO 2024) hoặc 20 mg/ngày (QĐ 3312)",
+      "duong": "Uống",
+      "thoi_diem": "1 lần/ngày",
+      "so_ngay": "10–14 ngày, không ngưng khi hết tiêu chảy",
+      "ghi_chu": "WHO 2024 khuyến cáo 3a, 3c; QĐ 3312 mục 4.3; WHO 2013 Chart 15."
+     },
+     {
+      "thuoc": "Paracetamol (gói hoặc siro trẻ em)",
+      "ham_luong": "Gói 150 mg hoặc siro 120 mg/5 ml",
+      "lieu": "150 mg/lần (≈ 10,7 mg/kg); tổng không quá 60 mg/kg/ngày (840 mg)",
+      "duong": "Uống",
+      "thoi_diem": "Chỉ khi sốt làm bé khó chịu, cách ít nhất 6 giờ",
+      "so_ngay": "Những ngày còn sốt; tối đa 4 lần/24 giờ",
+      "ghi_chu": "AWaRe 2022 (10–<15 kg: 150 mg mỗi 6 giờ); trần 60 mg/kg/ngày theo QĐ 5642, Lỵ trực khuẩn mục 4.2c; NICE NG143 mục 1.6.4–1.6.5."
+     }
+    ],
+    "dan_do": [
+     "Hôm nay bé chưa mất nước nên chăm ở nhà được; việc quan trọng nhất là cho uống đủ và đúng.",
+     "Pha cả gói oresol đúng lượng nước trên gói, không pha đặc; mỗi lần đi ngoài cho uống thêm 100–200 ml, từng thìa; nôn thì nghỉ 5–10 phút rồi cho tiếp (QĐ 3312 mục 4.1).",
+     "Cho ăn cháo, cơm mềm mới nấu, nhiều bữa; không nước ngọt có ga (ESPGHAN 2014 mục 9.2).",
+     "Uống kẽm đủ 10–14 ngày (QĐ 3312 mục 4.3; WHO 2024 khuyến cáo 3c: tối đa 14 ngày); không tự mua kháng sinh, thuốc cầm đi ngoài, thuốc chống nôn.",
+     "Ngưng đắp lá, rửa sạch quanh rốn, xem da mỗi ngày.",
+     "Quay lại ngay khi: đi ngoài ồ ạt trắng như nước vo gạo hoặc nhiều hơn hẳn; phân có máu, nhầy; nôn tất cả hoặc nôn xanh vàng; uống kém, khát nhiều, li bì, co giật; sốt cao hơn; đau bụng liên tục, nhất là bên phải dưới; khóc thét từng cơn, người tái (QĐ 3312 mục 5; WHO 2013).",
+     "Tái khám sau 2 ngày (QĐ 4068) hoặc sau 5 ngày nếu chưa đỡ (WHO 2013).",
+     "Về sán lá gan: từ nay không cho bé ăn gỏi cá, cá chưa chín (QĐ 1172 mục 8); hơn 1 tháng nữa nếu còn lo thì gửi phân lên bệnh viện huyện, không tự mua thuốc tẩy sán.",
+     "Rửa tay xà phòng, bỏ đồ sống còn lại, cả nhà ăn chín uống sôi; bé nghỉ lớp đến khi hết tiêu chảy."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị Thắm pha lại oresol tại trạm, đút được cho bé hơn một chén trong nửa giờ, bớt khóc. Tối đó bé còn sốt 38,2 °C, đi lỏng thêm 4 lần, không nôn, không máu; bà ngoại thôi đắp lá, nhận việc đút oresol. Tái khám sau 2 ngày: hết sốt, đi ngoài 2 lần phân sệt, cân 14,1 kg, da quanh rốn hết đỏ. Ngày thứ tư hết tiêu chảy, bé đi lớp lại và uống đủ kẽm. Bố hết đi lỏng sau một ngày. Hơn một tháng sau gia đình gửi mẫu phân của bé và bố lên bệnh viện huyện: chưa thấy trứng sán; cả nhà được dặn bỏ gỏi cá và đi khám nếu có rối loạn tiêu hóa kéo dài. Bác cả bên nội cũng thôi làm gỏi trong đám giỗ có trẻ con.",
+ "nhieu": [
+  "Lời mẹ 'mắt trũng sâu hoắm' và đòi truyền nước: khám trực tiếp, so ảnh cũ thì không có dấu mất nước.",
+  "'Sợi trắng trong phân': là rau ăn kèm, không phải sán lá gan.",
+  "Trẻ khóc khi bị khám: dỗ thì nín, không tính là vật vã, kích thích.",
+  "Chuyện mẹ trách bố và bên nội: không đổi chẩn đoán nhưng cần gỡ để cả nhà cùng chăm."
+ ],
+ "bai_hoc_bien": [
+  "Trẻ mẫu giáo: ăn theo người lớn, không tự chọn; phải hỏi người lớn nào cho ăn gì, lúc nào; dặn nghỉ lớp khi còn tiêu chảy.",
+  "Sau ăn gỏi cá, sò tái: nghĩ vi khuẩn (kể cả Vibrio), đừng quên tả và ký sinh trùng; ký sinh trùng đường mật không giải thích tiêu chảy sau vài giờ.",
+  "Đông y đắp ngoài da: hỏi đích danh, gỡ ra trước khi khám bụng, xem da, ngưng mà không làm bà phật lòng.",
+  "Sợ ung thư: đằng sau một đợt tiêu chảy là cái chết của người thân; không hỏi thì không bao giờ biết.",
+  "Sợ hãi quá mức: trấn an bằng dấu hiệu cho xem tận mắt và việc giao tận tay, không bằng xét nghiệm chiều lòng.",
+  "Không có xét nghiệm nào: phân loại mất nước, nhìn phân, khám bụng và hẹn lại là đủ cho quyết định hôm nay.",
+  "Ca điển hình, ổn định: phần dễ ẩu là cách pha oresol và lời dặn quay lại."
+ ],
+ "diem_nho": [
+  "Có mất nước khi ≥ 2 dấu: vật vã/kích thích, mắt trũng, uống háo hức, nếp véo mất chậm (QĐ 3312 mục 3.1c).",
+  "Không mất nước, 2–10 tuổi: ORS 100–200 ml sau mỗi lần đi ngoài (QĐ 3312 mục 4.1).",
+  "Kẽm 10–14 ngày: 5 mg (WHO 2024) hoặc 20 mg/ngày (QĐ 3312).",
+  "Phân nước không máu ở trẻ: không kháng sinh (WHO 2024 khuyến cáo 1a).",
+  "Praziquantel: không dùng khi đang bệnh cấp; liều trong QĐ 1172 chỉ cho ≥ 4 tuổi."
+ ],
+ "nguon": [
+  "Bộ Y tế QĐ 3312/2015 – bệnh trẻ em – TL-0037 – Tiêu chảy cấp mục 1–6 (tr. 316–324)",
+  "Bộ Y tế QĐ 4068 – quy trình chuyên môn tiêu chảy cấp trẻ em (kho tltk-10000-ca, tên tệp ghi BYT 2024) – ô [1], [2], [7B], [8]",
+  "Bộ Y tế QĐ 4178/2007 – bệnh tả – TL-0176 – mục II.1–II.3, IV.1–IV.2",
+  "Bộ Y tế QĐ 5642/2015 – bệnh truyền nhiễm – TL-0038 – Lỵ trực khuẩn mục 3.1, 4.2c; Tiêu chảy do vi khuẩn mục 3.2, 4.2",
+  "Bộ Y tế QĐ 1172/2022 – sán lá gan nhỏ – TL-0167 – mục 1.4, 2.1, 2.2, 3.3, 4, 5.1, 5.2, 8",
+  "Bộ Y tế QĐ 4416/2023 – da liễu – Viêm da tiếp xúc mục 1.3, 3.1",
+  "WHO 2024 – viêm phổi và tiêu chảy trẻ ≤ 10 tuổi – TL-0245 – khuyến cáo 1a, 3a, 3c, 4a, 5",
+  "WHO 2013 – Pocket book of hospital care for children – TL-0250 – mục 5.1–5.2, Bảng 11, 12, Chart 15, mục 9.4.2",
+  "ESPGHAN/ESPID 2014 – viêm dạ dày ruột cấp trẻ em – TL-0268 – mục 7.1, 8.1, 8.4, 9.1–9.4; ESPGHAN 2023 men vi sinh – TL-0258",
+  "IDSA 2017 – tiêu chảy nhiễm khuẩn – TL-0230 – khuyến cáo 3, 10b, 26, 36, 47, 48, 52, Bảng 6",
+  "WSES 2020 – viêm ruột thừa cấp – TL-0263 – Q.1.2",
+  "WHO AWaRe 2022 – TL-0018 – chương Viêm phế quản, bảng liều paracetamol; NICE NG143 2021 – TL-0262 – mục 1.6.4–1.6.5",
+  "Không có trong tài liệu đã tải: hiệu quả hay tác hại của đắp gừng – lá trầu khi tiêu chảy; liều praziquantel cho trẻ dưới 4 tuổi; tầm soát sán lá gan ở trẻ không triệu chứng; hàm lượng chế phẩm kẽm và thể tích nước của từng gói oresol."
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1, viết 2026-12-22 (Sonnet). Tài liệu đã đọc: TL-0037 (tiêu chảy cấp), QĐ 4068, TL-0176, TL-0038, TL-0167, TL-0245, TL-0250, TL-0268, TL-0230, TL-0263, TL-0018, TL-0262, QĐ 4416.",
+  "Thiết kế: không mất nước, ca 1 lượt cho về (khác TH-0741 có mất nước sau liên hoan ở trường, NH-0440 nhũ nhi đắp ngải cứu).",
+  "Theo sổ mâu thuẫn: kẽm, men vi sinh, mốc tái khám, kháng sinh khi có sốt ghi cả hai cách."
+ ]
+}
