@@ -1,0 +1,830 @@
+{
+ "ma_ca": "TH-0898",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "TH_tao_bon_chuc_nang",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Táo bón chức năng",
+  "chan_doan_phai_loai_tru": [
+   "Ung thư đại trực tràng",
+   "Tắc ruột"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "loai_ket_cuc": "Tái phát",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Buôn bán nhỏ",
+  "yeu_to_khoi_phat": "Phơi nắng lâu",
+  "thuoc_dang_dung": "Thuốc tránh thai đang dùng (vỉ của con dâu, ông uống nhầm tưởng thuốc bổ)",
+  "ly_do_that_su_den_kham": "Vấn đề tâm lý giấu sau triệu chứng"
+ },
+ "benh_nhan": {
+  "ten": "Huỳnh Văn Tư",
+  "tuoi": 79,
+  "gioi": "Nam",
+  "nghe": "Bán nón lá, dép ở sạp ngoài trời trước chợ",
+  "can_nang": 52,
+  "chieu_cao": 161,
+  "xung_ho": "Bác sĩ gọi ông là 'ông' hoặc 'bác'. Ông xưng 'tôi', gọi 'bác sĩ'.",
+  "tinh_cach": "Ít lời, hay cười trừ, tính toán từng đồng, không muốn phiền con. Ở với con trai và con dâu, vợ mới mất.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: nói trước là chỉ có chừng hai trăm ngàn, hỏi giá từng thứ, gạt đi 'thôi khỏi, cho thuốc là được'.",
+  "nguoi_nha": "Con trai, đứng chờ ngoài, vào khi bác sĩ mời.",
+  "ten_nguoi_nha": "Anh Hậu",
+  "ngoai_hinh": {
+   "da": "#b9835c",
+   "toc": "#d8d5d0",
+   "kieuToc": "ngan",
+   "ao": "#7b8794",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "buon"
+  }
+ },
+ "ly_do_kham": "Đi cầu khó, phân cứng, phải rặn lâu",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Ông Tư, 79 tuổi, dọn sạp sớm đến khám vì đi cầu khó. Da sạm nắng, con trai chở tới.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Ông Tư bụng mềm, còn trung tiện, không nôn, Hb 132 g/L: không có lý do nằm viện (WSES Bologna 2018, mục History taking). Ông mất buổi chợ, tốn tiền con trai, và nằm một mình càng buồn, ít vận động càng dễ táo bón (WGO 2025 Bảng 2).",
+    "chuyen_tuyen": "Chuyển đi nội soi, CT khi không có dấu báo động là quá tay (WGO 2025 mục 3.5, Bảng 6); lợi ích tầm soát sau 75 tuổi nhỏ, tai biến nội soi tăng theo tuổi (USPSTF 2021). Ông không đủ tiền nên nhiều khả năng bỏ luôn, ôm nỗi sợ ung thư và không được điều trị gì."
+   },
+   "loi_mo": "Bác sĩ cho tôi ít thuốc xổ. Đi cầu khổ quá, mà xét nghiệm thì thôi nghen, tôi không có nhiều tiền.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "134/78",
+    "nhiet": "37,0",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đi cầu khó, phân cứng, phải rặn lâu, bụng ậm ạch. Mấy tuần nắng gắt nên khó hơn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "lich_di",
+     "noi_dung": "Đã hơn 2 năm nay chỉ đi cầu 2–3 lần mỗi tuần, phân lổn nhổn từng cục như phân dê, lần nào cũng phải rặn, đi xong vẫn thấy chưa hết. Không phải dùng tay móc. Trước giờ không uống thuốc xổ, chỉ khi phân lỏng là do ăn bậy, hiếm lắm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đủ Rome IV, mạn tính trên 6 tháng"
+    },
+    {
+     "id": "dau_bung",
+     "noi_dung": "Bụng ậm ạch, đi được thì đỡ. Không đau quặn, không đau thành cơn, không tiêu chảy xen kẽ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không theo kiểu hội chứng ruột kích thích"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Không đi cầu ra máu, phân không đen. Không sụt cân, quần vẫn mặc như cũ. Kiểu đi cầu mấy năm nay không đổi hẳn. Không ai ruột thịt bị ung thư ruột.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu báo động âm"
+    },
+    {
+     "id": "tac_ruot",
+     "noi_dung": "Vẫn xì hơi được, không nôn, bụng không căng to dần, không đau từng cơn. Chưa mổ bụng lần nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại tắc ruột"
+    },
+    {
+     "id": "nang_uong",
+     "noi_dung": "Bán nón lá, dép ở sạp ngoài trời trước chợ từ 6 giờ sáng tới 5 giờ chiều, nắng chiếu thẳng. Cả ngày chỉ uống chừng 2 ly nước vì ngại đi tiểu: nhà vệ sinh chợ tính tiền, lại không ai trông sạp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phơi nắng lâu, uống ít"
+    },
+    {
+     "id": "nhin_cau",
+     "noi_dung": "Mắc đi cầu lúc đang bán thì nín, chiều về tới nhà lại hết mắc. Ăn sáng bánh mì, trưa cơm hộp ít rau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nín đi cầu, ít xơ"
+    },
+    {
+     "id": "tien",
+     "noi_dung": "Trong túi chỉ có chừng hai trăm ngàn, hôm nay bán ế. Nói bác sĩ đừng cho xét nghiệm nhiều, không có tiền.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đủ tiền xét nghiệm"
+    },
+    {
+     "id": "vien_bo",
+     "noi_dung": "Khoảng 10 ngày nay mỗi sáng uống một viên trong vỉ 'thuốc bổ' lấy trên bàn, của con dâu để quên, chữ nhỏ quá đọc không ra. Trong túi còn vỉ: đó là thuốc tránh thai hằng ngày.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Uống nhầm thuốc tránh thai (WGO Bảng 4)",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi cụ thể thuốc bổ, vitamin, thuốc người nhà để trong nhà, hoặc xin xem túi thuốc. Hỏi chung 'có uống thuốc gì không' thì ông nói 'không, tôi đâu có bệnh gì'."
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không uống thuốc giảm đau, thuốc ho, thuốc dạ dày, viên sắt, canxi hay thuốc ngủ. Chưa từng được báo tăng huyết áp, tiểu đường, bệnh tuyến giáp hay bệnh thận.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rà nguyên nhân thứ phát"
+    },
+    {
+     "id": "vo_mat",
+     "noi_dung": "Bà nhà mất hơn 8 tháng vì ung thư gan. Từ đó ngủ chập chờn, dậy lúc 3 giờ, không còn thiết đánh cờ, ăn qua loa. Sợ mình cũng ung thư rồi làm khổ con.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật: nỗi buồn và sợ ung thư giấu sau táo bón",
+     "dieu_kien_lo": "Chỉ kể khi con trai không đứng cạnh hoặc bác sĩ hỏi riêng, nhẹ nhàng về giấc ngủ, tâm trạng, chuyện nhà, điều ông lo nhất."
+    },
+    {
+     "id": "y_nghi",
+     "noi_dung": "Có lúc nghĩ 'sống thêm làm gì', nhưng không nghĩ cách tự làm hại mình, còn muốn nhìn cháu nội vào lớp một.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc ý nghĩ tự sát"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc được, người gầy, da sạm nắng. Môi khô nhẹ, da véo mất chậm nhẹ. Niêm mạc hồng, không hạch thượng đòn, tuyến giáp không to. Mắt buồn, ít nhìn thẳng.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không sẹo mổ. Sờ được phân cục ở hố chậu trái, ấn tức nhẹ, không phản ứng thành bụng, không khối u khác. Nhu động ruột bình thường. Không thoát vị bẹn nghẹt.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Không nứt kẽ, không trĩ sa. Bóng trực tràng có nhiều phân cứng khô, nâu, không máu. Trương lực cơ thắt bình thường, bảo rặn thì cơ thắt giãn ra bình thường. Không sờ thấy u.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 134/78 mmHg, mạch 84; đứng 1 phút 126/76 mmHg, mạch 90, không choáng.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Định hướng đúng, trả lời chậm. Buồn, mất hứng thú (bỏ đánh cờ), mệt, ngủ kém, tự thấy vô dụng, ăn kém. Không hoang tưởng, không ảo giác, không kế hoạch tự sát.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Không yếu liệt, không run, đi lại vững, trí nhớ gần còn khá.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 84 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 84 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "Hb 132 g/L · MCV 90 fL · WBC 6,8 G/L · TC 240 G/L",
+     "n": "Đổi quyết định: thiếu máu thiếu sắt là dấu báo động phải chuyển nội soi (WGO 2025 Bảng 6). Công thức máu có trong xét nghiệm máu chọn lọc (WGO 2025 mục 3.3).",
+     "bang": {
+      "wbc": 6.8,
+      "neu_pct": 62,
+      "neu": 4.22,
+      "lym_pct": 28,
+      "lym": 1.9,
+      "mono_pct": 7,
+      "mono": 0.48,
+      "eos_pct": 2.5,
+      "eos": 0.17,
+      "baso_pct": 0.5,
+      "baso": 0.03,
+      "rbc": 4.4,
+      "hgb": 132,
+      "hct": 0.4,
+      "mcv": 90,
+      "mch": 30,
+      "mchc": 330,
+      "rdw": 13.2,
+      "plt": 240
+     }
+    },
+    "glu": {
+     "v": "u",
+     "r": "5,9 mmol/L (không nhịn đói)",
+     "n": "Rẻ, tìm đái tháo đường là nguyên nhân thứ phát (WGO 2025 mục 3.3, Bảng 3).",
+     "bang": {
+      "glu": 5.9
+     }
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 7,8 mmol/L · Creatinin 101 µmol/L · eGFR 63",
+     "n": "79 tuổi, uống rất ít dưới nắng: mất nước và bệnh thận đều là yếu tố liên quan táo bón (WGO 2025 Bảng 3). Nếu dùng magie cần biết chức năng thận (AGA-ACG 2023 KC 3).",
+     "bang": {
+      "ure": 7.8,
+      "creat": 101,
+      "egfr": 63
+     }
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 141 · K 4,0 · Cl 103 mmol/L",
+     "n": "Hạ kali gây táo bón (WGO 2025 Bảng 3); hợp lý nếu đủ tiền, không bắt buộc.",
+     "bang": {
+      "na": 141,
+      "k": 4.0,
+      "cl": 103
+     }
+    },
+    "canxi": {
+     "v": "a",
+     "r": "Canxi toàn phần 2,32 mmol/L",
+     "n": "WGO 2025 mục 3.3 nêu canxi trong xét nghiệm chọn lọc; có thể để lần sau khi tiền eo hẹp."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH 2,1 mIU/L · FT4 15 pmol/L",
+     "n": "180 nghìn, gần hết số tiền ông có. Không dấu suy giáp nên để dành nếu không đỡ (WGO 2025 mục 3.3; QĐ 2058/2020 Bài 20 mục 3.2)."
+    },
+    "fit": {
+     "v": "a",
+     "r": "FIT dưới ngưỡng (< 10 µg Hb/g)",
+     "n": "Không dấu báo động, kiểu đi cầu ổn định hơn 2 năm: chưa bắt buộc hôm nay. FIT là công cụ phân loại khi có triệu chứng nghi ung thư đại trực tràng (ACPGBI/BSG 2022 KC 1, 11); ngưỡng ≥ 10 µg Hb/g là dương (KC 2)."
+    },
+    "noi_soi_dt": {
+     "v": "a",
+     "r": "(Chưa làm; hẹn theo yêu cầu.)",
+     "n": "76–85 tuổi: tầm soát chọn lọc theo sức khỏe, tiền sử tầm soát, nguyện vọng (USPSTF 2021, Grade C). Không khẩn."
+    },
+    "xq_bung": {
+     "v": "n",
+     "r": "Nhiều phân trong đại tràng, không mức nước hơi.",
+     "n": "Khám trực tràng và bụng đã đủ; không có dấu tắc ruột. X-quang bụng giá trị hạn chế trong đánh giá tắc ruột (WSES Bologna 2018, Level IIC)."
+    },
+    "ct_bung": {
+     "v": "n",
+     "n": "Không dấu báo động, không dấu tắc ruột; tốn kém và có thuốc cản quang ở người 79 tuổi."
+    },
+    "abdus": {
+     "v": "n",
+     "n": "Không trả lời được câu hỏi nào đang đặt ra."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Táo bón chức năng (Rome IV) ở người cao tuổi, ứ phân trực tràng; nặng thêm do uống ít nước, phơi nắng, nín đi cầu, ít xơ",
+     "n": "Rặn, phân cục, cảm giác không hết, dưới 3 lần/tuần, hơn 2 năm (WGO 2025 Bảng 5). Không dấu báo động, Hb bình thường, thăm trực tràng không u, cơ thắt giãn đúng.",
+     "ok": 1
+    },
+    {
+     "t": "Ung thư đại trực tràng",
+     "n": "Phải loại: 79 tuổi. Không máu, không sụt cân, không thiếu máu, không đổi hẳn kiểu đi cầu, không khối (WGO 2025 Bảng 6). Khám âm tính không loại tuyệt đối; theo dõi đáp ứng."
+    },
+    {
+     "t": "Tắc ruột",
+     "n": "Phải loại: còn trung tiện, không nôn, không đau từng cơn, bụng không chướng, chưa mổ bụng (WSES Bologna 2018, mục History taking)."
+    },
+    {
+     "t": "Hội chứng ruột kích thích thể táo bón",
+     "n": "Không có đau bụng là triệu chứng chính; Rome IV đòi chưa đủ tiêu chuẩn IBS (WGO 2025 Bảng 5)."
+    },
+    {
+     "t": "Táo bón do thuốc (vỉ thuốc tránh thai uống nhầm)",
+     "n": "Thuốc tránh thai uống nằm trong danh sách liên quan táo bón (WGO 2025 Bảng 4) nhưng mới uống 10 ngày, không giải thích được hơn 2 năm triệu chứng. Vẫn phải ngừng."
+    },
+    {
+     "t": "Táo bón thứ phát do suy giáp, tăng canxi máu, bệnh thận",
+     "n": "Không dấu gợi ý; glucose, thận bình thường. TSH, canxi để khi không đáp ứng (WGO 2025 Bảng 3, mục 3.3)."
+    },
+    {
+     "t": "Rối loạn đại tiện (co nghịch cơ sàn chậu)",
+     "n": "Thăm trực tràng: cơ thắt giãn đúng khi rặn, chưa nghĩ tới (AGA CPU 2026 BPA 2)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi riêng về tâm trạng, giấc ngủ, hứng thú, ý nghĩ tự hại; ghi nhận nỗi buồn sau khi vợ mất; dùng GDS hoặc PHQ-9 và hẹn đánh giá lại",
+     "v": "c",
+     "n": "Sức khỏe tâm thần kém là yếu tố nguy cơ, trầm cảm là bệnh đi kèm táo bón (WGO 2025 Bảng 2, 3). Thang GDS, PHQ-9 (QĐ 2058/2020 Bài 20 mục 3.1.5)."
+    },
+    {
+     "t": "Giải thích: đây là táo bón chức năng, hiện không có dấu hiệu ung thư hay tắc ruột; bệnh kéo dài, cần chăm lâu dài",
+     "v": "c",
+     "n": "Đặt kỳ vọng thực tế, nhiều người không biết táo bón mạn cần điều trị liên tục (AGA CPU 2026 BPA 4). Trả lời đúng nỗi sợ ung thư."
+    },
+    {
+     "t": "Ngừng ngay vỉ thuốc tránh thai uống nhầm, trả lại cho con dâu; để thuốc người nhà riêng chỗ",
+     "v": "c",
+     "n": "Thuốc tránh thai uống liên quan táo bón (WGO 2025 Bảng 4); ông không có chỉ định. Tác hại khác của thuốc này ở nam cao tuổi: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Macrogol (PEG) 17 g mỗi ngày, hòa nước, vào giờ ông ở gần nhà vệ sinh; chỉnh theo đáp ứng",
+     "v": "c",
+     "n": "PEG khuyến cáo mạnh (AGA-ACG 2023 KC 2), liều đầu 17 g/ngày (Bảng 4); thẩm thấu là thuốc đầu tay (WGO 2025 mục 4.6)."
+    },
+    {
+     "t": "Bisacodyl 5 mg uống tối chỉ khi 2 ngày liền không đi, tối đa 10 mg/ngày, ngắn hạn",
+     "v": "c",
+     "n": "AGA-ACG 2023 KC 5, Bảng 4; dùng cứu, ngắt quãng (WGO 2025 mục 4.6). Mốc '2 ngày' là lựa chọn của ca."
+    },
+    {
+     "t": "Sửa nếp sống ngoài sạp: mang chai nước uống đều, che dù, đội nón, đi cầu ngay khi mắc (nhờ người trông sạp), tập đi sau bữa sáng, thêm rau và trái cây tăng dần",
+     "v": "c",
+     "n": "Uống đủ nước, đáp ứng ngay khi mắc, ngồi xổm hoặc kê chân (WGO 2025 mục 4.6); xơ tổng 20–30 g/ngày, tăng dần trong nhiều tuần (mục 4.2). Lượng nước cụ thể: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn dấu hiệu quay lại ngay (máu, phân đen, sụt cân, nôn, chướng, không trung tiện, đau quặn) và hẹn 2 tuần, mang sổ ghi đi cầu; mời con trai cùng nắm",
+     "v": "c",
+     "n": "Dấu báo động (WGO 2025 Bảng 6), dấu tắc ruột (WSES Bologna 2018, mục History taking). Mốc 2 tuần là lựa chọn của ca."
+    },
+    {
+     "t": "Vỏ hạt mã đề (psyllium) trên 10 g/ngày, tăng dần",
+     "v": "a",
+     "n": "BDA 2025 khuyến cáo 1 (psyllium; trên 10 g/ngày cho đáp ứng cao hơn), AGA-ACG 2023 KC 1 (có điều kiện). Phải uống đủ nước; ông uống ít nên chưa ưu tiên."
+    },
+    {
+     "t": "Đặt đạn bisacodyl 10 mg hoặc thụt một lần tại phòng khám để lấy phân cứng",
+     "v": "a",
+     "n": "Đạn, thụt có thể có lợi; làm sạch ruột giúp khi nhiều phân (AGA CPU 2026 BPA 7). Đạn bisacodyl 10 mg tác dụng 30–60 phút (AGA-ACG 2023, phần bisacodyl)."
+    },
+    {
+     "t": "Lactulose 15 g/ngày thay PEG nếu không mua được PEG",
+     "v": "a",
+     "n": "Lactulose là thuốc thẩm thấu có bằng chứng nhưng hay đầy hơi (WGO 2025 mục 4.6); liều đầu 15 g (AGA-ACG 2023 Bảng 4)."
+    },
+    {
+     "t": "Viết hẹn nội soi đại tràng tầm soát không khẩn nếu ông muốn",
+     "v": "a",
+     "n": "USPSTF 2021: 76–85 tuổi chọn lọc (Grade C); người chưa từng tầm soát được lợi nhiều hơn. Không bắt buộc hôm nay."
+    },
+    {
+     "t": "Chuyển tuyến ngay để nội soi hoặc chụp CT vì 'già rồi táo bón là nghi ung thư'",
+     "v": "w",
+     "n": "Không dấu báo động, Hb bình thường (WGO 2025 Bảng 6, mục 3.5); tốn kém cho người đang thiếu tiền, lợi ích tầm soát sau 75 tuổi nhỏ (USPSTF 2021)."
+    },
+    {
+     "t": "Cho làm cả loạt xét nghiệm và X-quang, CT 'cho chắc' dù ông chỉ có hai trăm ngàn",
+     "v": "w",
+     "n": "Chỉ làm xét nghiệm đổi quyết định (WGO 2025 mục 3.3: xét nghiệm máu khi có chỉ định); phần còn lại để khi không đáp ứng (mục 3.5)."
+    },
+    {
+     "t": "Kê amitriptylin cho ngủ và đỡ buồn",
+     "v": "w",
+     "n": "Chống trầm cảm ba vòng kháng cholin làm táo bón nặng thêm, nên tránh (WGO 2025 mục 4.7, Bảng 4)."
+    },
+    {
+     "t": "Bảo ông uống thuốc xổ kích thích thật nhiều (bisacodyl trên 10 mg/ngày) cho tới khi đi được",
+     "v": "h",
+     "n": "Vượt liều tối đa (AGA-ACG 2023 Bảng 4), dễ tiêu chảy, mất nước và điện giải ở người già đang phơi nắng."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Táo bón chức năng theo Rome IV: ≥ 2 tiêu chí (rặn, phân Bristol 1–2, cảm giác chưa hết, < 3 lần/tuần) trong 3 tháng, khởi phát ≥ 6 tháng, không đủ tiêu chuẩn IBS (WGO 2025 Bảng 5). Tiêu chuẩn Rome V người lớn: không có trong tài liệu đã tải.",
+     "Kèm ứ phân trực tràng.",
+     "Yếu tố làm nặng: mất nước nhẹ do nắng và uống ít, nín đi cầu, ít xơ, thuốc tránh thai uống nhầm 10 ngày.",
+     "Vấn đề đi kèm: buồn kéo dài sau khi vợ mất, cần đánh giá trầm cảm."
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: kiểu đi cầu và thời gian → dấu báo động → dấu tắc ruột → nước, ăn, nắng, nín đi → mọi thứ đang uống (cả 'thuốc bổ', thuốc người nhà) → tâm trạng, điều ông sợ nhất, ý nghĩ tự hại.",
+     "Khám: toàn thân (mất nước, hạch), bụng, thăm trực tràng (phân ứ, u, co nghịch) là bắt buộc (WGO 2025 mục 3.3; AGA CPU 2026 BPA 2); thêm sàng lọc tâm thần.",
+     "Cận lâm sàng xếp theo tiền: công thức máu trước (đổi quyết định nếu thiếu máu); glucose, ure–creatinin kế tiếp (rẻ); điện giải, canxi tùy tiền; TSH, FIT để khi không đỡ; không CT, không X-quang.",
+     "Loại ung thư và tắc ruột bằng bệnh sử, khám, Hb (WGO 2025 Bảng 6; WSES Bologna 2018, mục History taking). Thuốc tránh thai là yếu tố phụ: mới 10 ngày, bệnh đã hơn 2 năm (WGO 2025 Bảng 4).",
+     "Lưu ý ≥ 75 tuổi: biểu hiện có thể kín, buồn và ăn kém dễ bị coi là 'tuổi già'; khuyến cáo riêng cho nhóm này: không có trong tài liệu đã tải, nên chọn thuốc ít tác dụng phụ và theo dõi sát."
+    ],
+    "phan_tich_xu_tri": [
+     "PEG là nền; thuốc kích thích chỉ cứu, ngắn hạn (AGA-ACG 2023 KC 2, 5; WGO 2025 mục 4.6).",
+     "Chữa thói quen theo hoàn cảnh bán hàng ngoài nắng thì mới bền.",
+     "Không chuyển tuyến: không dấu báo động; thăm dò nâng cao dành cho người thất bại điều trị bước đầu (WGO 2025 mục 3.5)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Polyethylene glycol (macrogol)",
+      "ham_luong": "Gói bột pha uống, tổng 17 g PEG/ngày (quy đổi theo chế phẩm trong nước: không có trong tài liệu đã tải)",
+      "lieu": "17 g × 1 lần/ngày",
+      "duong": "Uống, hòa với nước",
+      "thoi_diem": "Giờ ông ở gần nhà vệ sinh (chiều, sau khi dọn sạp)",
+      "so_ngay": "Dùng đều, đánh giá sau 2 tuần",
+      "ghi_chu": "AGA-ACG 2023 KC 2 (mạnh), Bảng 4; WGO 2025 Bảng 9. Đầy hơi, phân lỏng thì giảm liều theo đáp ứng, đừng bỏ hẳn."
+     },
+     {
+      "thuoc": "Bisacodyl",
+      "ham_luong": "Viên 5 mg",
+      "lieu": "5 mg khi 2 ngày liền không đi; tối đa 10 mg/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối",
+      "so_ngay": "Chỉ khi cần, không quá 4 tuần",
+      "ghi_chu": "AGA-ACG 2023 KC 5, Bảng 4. Ngưng nếu đau quặn hay tiêu chảy."
+     }
+    ],
+    "dan_do": [
+     "Ngừng vỉ thuốc tránh thai; cất thuốc người nhà chỗ riêng.",
+     "Mang chai nước ra sạp, uống từng ít cả ngày; che dù, đội nón lúc nắng gắt.",
+     "Mắc đi cầu là đi, kê chân khi ngồi bồn.",
+     "Thêm rau, trái cây từ từ, không dồn một lúc.",
+     "Đi khám ngay nếu ra máu, phân đen, sụt cân, nôn, chướng, không xì hơi, đau quặn.",
+     "Kể với con trai nỗi buồn; có ý nghĩ tự làm hại mình thì nói ngay với người nhà, đến cơ sở y tế.",
+     "Hẹn tái khám đúng ngày, mang sổ ghi đi cầu và các vỉ thuốc."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 2 tuần",
+   "tiep_don": "Tái khám sau 2 tuần, con trai đi cùng. Ông nói thuốc không ăn thua.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Ông mới uống PEG vài ngày nên chưa thể gọi là kháng trị (AGA CPU 2026 BPA 1); chuyển đi đo áp lực, nội soi lúc này vừa tốn vừa không giải quyết khối phân đang nằm ở trực tràng. Ông dễ bỏ hẹn vì thiếu tiền, về tiếp tục uống trà ngoài chợ.",
+    "nhap_vien": "Ứ phân trực tràng không kèm tắc ruột xử trí được tại phòng khám trong một buổi (AGA CPU 2026 BPA 7; WSES Bologna 2018, mục History taking). Nhập viện làm ông mất sạp nhiều ngày, con nghỉ làm chăm, ông càng thấy mình là gánh nặng."
+   },
+   "loi_mo": "Thuốc bác sĩ cho tôi uống rồi mà vẫn vậy, năm ngày nay chưa đi được.",
+   "sinh_hieu": {
+    "mach": 86,
+    "ha": "130/76",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "khong_do",
+     "noi_dung": "Vẫn 4–5 ngày mới đi một lần, phân cứng, rặn mệt. Hôm nay đã 5 ngày chưa đi.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đỡ sau 2 tuần"
+    },
+    {
+     "id": "thuoc_that",
+     "noi_dung": "Mua gói thuốc pha có 5 gói (tiếc tiền), uống được 4 hôm, toàn uống buổi sáng trước khi ra sạp cho khỏi quên, tới hôm thứ tư đi phân mềm ngay giữa buổi bán, tìm nhà vệ sinh không kịp nên bỏ luôn. Viên 5 mg chưa mua. Tự mua trà nhuận tràng ngoài chợ uống thay, lúc đi lúc không.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Không tuân thủ: chưa đủ liệu trình",
+     "dieu_kien_lo": "Hỏi 'thuốc uống đều không' thì ông nói 'có uống'. Chỉ kể khi bác sĩ hỏi mua mấy gói, uống được mấy ngày, sao ngưng, còn uống gì khác."
+    },
+    {
+     "id": "nuoc",
+     "noi_dung": "Vẫn uống rất ít nước vì không ai trông sạp. Nắng đợt này còn gắt hơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố khởi phát chưa sửa"
+    },
+    {
+     "id": "vien_bo2",
+     "noi_dung": "Đã trả vỉ thuốc tránh thai cho con dâu, không uống nữa.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Đã ngừng"
+    },
+    {
+     "id": "bao_dong2",
+     "noi_dung": "Không máu, phân không đen, không sụt cân; vẫn xì hơi được, không nôn, không đau quặn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc lại báo động và tắc ruột"
+    },
+    {
+     "id": "ri_phan",
+     "noi_dung": "Không són phân, không tiêu chảy rỉ.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Không tràn phân"
+    },
+    {
+     "id": "buon2",
+     "noi_dung": "Tối nằm nhớ bà, ngủ chừng 3–4 giờ. Chưa nói với con vì sợ nó lo tiền. Không có ý định tự làm hại mình.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Trầm cảm chưa được hỗ trợ, ảnh hưởng tuân thủ"
+    },
+    {
+     "id": "tien2",
+     "noi_dung": "Hôm nay con trai đưa thêm tiền, bảo cha muốn xét nghiệm gì cần thiết thì cứ làm.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Có thể làm xét nghiệm đã hoãn"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, môi khô nhẹ, cân 52 kg không đổi. Niêm mạc hồng.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, hơi đầy hố chậu trái, sờ được phân cục; không phản ứng, không chướng, nhu động bình thường.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Khối phân cứng to lấp bóng trực tràng, không máu, không u. Không nứt kẽ. Bảo rặn thì cơ thắt giãn đúng.",
+     "k": 1
+    },
+    "tam_than": {
+     "a": "Buồn, chậm, tự trách, ngủ ít, mất hứng thú trên 2 tuần. Không loạn thần, không kế hoạch tự sát.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 130/76, mạch 86; đứng 126/74, mạch 92, không choáng.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 86 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 86 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "tsh": {
+     "v": "u",
+     "r": "TSH 2,3 mIU/L · FT4 14 pmol/L",
+     "n": "Không đáp ứng và có khí sắc trầm: loại suy giáp (WGO 2025 mục 3.3, Bảng 3; QĐ 2058/2020 Bài 20 mục 3.2)."
+    },
+    "canxi": {
+     "v": "u",
+     "r": "Canxi toàn phần 2,30 mmol/L",
+     "n": "Tăng canxi máu gây táo bón (WGO 2025 Bảng 3; mục 3.3)."
+    },
+    "fit": {
+     "v": "u",
+     "r": "FIT âm tính (< 10 µg Hb/g)",
+     "n": "Triệu chứng dai dẳng ở người 79 tuổi; FIT ≥ 10 µg Hb/g mới chuyển khẩn (ACPGBI/BSG 2022 KC 2). Âm tính thì theo dõi tại chỗ kèm lưới an toàn (KC 8); còn dai dẳng, không giải thích được thì vẫn chuyển (KC 9)."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 139 · K 3,8 · Cl 102 mmol/L",
+     "n": "Trà nhuận tràng không rõ liều; kiểm kali (WGO 2025 Bảng 3, 9).",
+     "bang": {
+      "na": 139,
+      "k": 3.8,
+      "cl": 102
+     }
+    },
+    "creat": {
+     "v": "a",
+     "r": "Ure 8,0 · Creatinin 104 · eGFR 61",
+     "n": "Gần như lần trước.",
+     "bang": {
+      "ure": 8.0,
+      "creat": 104,
+      "egfr": 61
+     }
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Hb 131 g/L",
+     "n": "Mới làm 2 tuần trước, không dấu chảy máu.",
+     "bang": {
+      "hgb": 131
+     }
+    },
+    "glu": {
+     "v": "n",
+     "r": "6,0 mmol/L",
+     "n": "Mới làm 2 tuần trước, bình thường; không cần lặp lại.",
+     "bang": {
+      "glu": 6.0
+     }
+    },
+    "noi_soi_dt": {
+     "v": "a",
+     "r": "(Chưa làm.)",
+     "n": "Chưa cần khẩn: không dấu báo động, FIT âm, đã rõ lý do thất bại. Cân nhắc nếu vẫn không đỡ sau điều trị đúng."
+    },
+    "xq_bung": {
+     "v": "a",
+     "r": "Nhiều phân ở đại tràng trái và trực tràng, không mức nước hơi.",
+     "n": "Phân ứ đã thấy rõ khi thăm trực tràng; chỉ cần nếu nghi tắc ruột."
+    },
+    "ct_bung": {
+     "v": "n",
+     "n": "Không nghi tắc ruột hay khối u; tốn kém, thuốc cản quang ở người 79 tuổi."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Táo bón chức năng chưa đáp ứng vì chưa được điều trị đủ (bỏ PEG sau 4 ngày, uống ít nước, nín đi cầu), ứ phân trực tràng; kèm nghi giai đoạn trầm cảm",
+     "n": "Chưa phải táo bón kháng trị: kháng trị đòi đã thử đủ liệu pháp (AGA CPU 2026 BPA 1). Trầm cảm: khí sắc trầm, mất hứng thú, mệt, ≥ 2 tuần (QĐ 2058/2020 Bài 20 mục 3.1.1).",
+     "ok": 1
+    },
+    {
+     "t": "Ung thư đại trực tràng",
+     "n": "FIT âm, không máu, không sụt cân, không thiếu máu; chưa loại tuyệt đối, còn dai dẳng sau điều trị đúng thì chuyển (ACPGBI/BSG 2022 KC 9)."
+    },
+    {
+     "t": "Tắc ruột",
+     "n": "Còn trung tiện, không nôn, không chướng, nhu động bình thường: chỉ là ứ phân trực tràng (WSES Bologna 2018, mục History taking)."
+    },
+    {
+     "t": "Táo bón kháng trị / rối loạn đại tiện",
+     "n": "Chưa dùng đủ thuốc; cơ thắt giãn đúng. Chỉ đo áp lực hậu môn–trực tràng khi thất bại dù đã đủ liệu pháp (AGA CPU 2026 BPA 2; WGO 2025 mục 3.5)."
+    },
+    {
+     "t": "Suy giáp, tăng canxi máu, hạ kali",
+     "n": "TSH, canxi, kali bình thường."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi lại tuân thủ cụ thể (mua mấy gói, uống mấy ngày, vì sao ngưng, uống gì khác), không trách",
+     "v": "c",
+     "n": "Trước khi kết luận không đáp ứng phải chắc đã thử đủ, và tìm nguyên nhân thứ phát (AGA CPU 2026 BPA 1, 3)."
+    },
+    {
+     "t": "Làm trống trực tràng tại phòng khám: đạn bisacodyl 10 mg, hoặc thụt; chờ đi được mới về",
+     "v": "c",
+     "n": "Đạn, thụt có ích; làm sạch trước khi bắt đầu lại thuốc duy trì khi nhiều phân (AGA CPU 2026 BPA 7). Đạn 10 mg tác dụng 30–60 phút (AGA-ACG 2023, phần bisacodyl). Không lặp lại thường xuyên."
+    },
+    {
+     "t": "Dùng lại PEG 17 g/ngày, uống chiều tối ở nhà, chỉnh liều theo độ phân thay vì bỏ; bisacodyl 5 mg cứu; bỏ trà nhuận tràng",
+     "v": "c",
+     "n": "PEG KC 2 (mạnh), hiệu quả bền 6 tháng (AGA-ACG 2023 Bảng 4). Trà chứa senna khó tính liều (cùng Bảng 4). Đây là chỉnh cách dùng, chưa phải đổi thuốc."
+    },
+    {
+     "t": "Cùng con trai sắp xếp: có người trông sạp vài phút, mang nước, nghỉ bóng râm giờ nắng gắt, giờ đi cầu cố định sau ăn",
+     "v": "c",
+     "n": "Đáp ứng ngay khi mắc, uống đủ nước (WGO 2025 mục 4.6). Gỡ đúng rào cản khiến lần trước thất bại."
+    },
+    {
+     "t": "Đánh giá trầm cảm bằng GDS hoặc PHQ-9, hỏi ý nghĩ tự hại; xin phép ông cho con trai cùng biết; giới thiệu tư vấn tâm lý hoặc chuyên khoa tâm thần theo mức độ",
+     "v": "c",
+     "n": "QĐ 2058/2020 Bài 20 mục 3.1.5, 4.2.4 (liệu pháp tâm lý). Trầm cảm làm nặng táo bón; can thiệp tâm lý có ích (WGO 2025 mục 4.7). Có ý tưởng tự sát thì chuyển khám chuyên khoa ngay (lựa chọn an toàn của ca; QĐ 2058/2020 Bài 20 mục 4.1 đòi đánh giá nguy cơ tự sát; mốc chuyển chi tiết cho ngoại trú: không có trong tài liệu đã tải)."
+    },
+    {
+     "t": "Hẹn 2 tuần, mang vỏ gói thuốc và sổ đi cầu; nói trước táo bón mạn dễ tái phát nếu ngưng thuốc và nếp sống",
+     "v": "c",
+     "n": "Đặt kỳ vọng: bệnh mạn, có thể cần điều trị suốt đời (AGA CPU 2026 BPA 4). Mốc 2 tuần là lựa chọn của ca."
+    },
+    {
+     "t": "Thêm psyllium khi phân đã đều và ông uống đủ nước",
+     "v": "a",
+     "n": "BDA 2025 khuyến cáo 1; tránh tăng xơ khi còn ứ phân hoặc nghi tắc (WGO 2025 mục 4.2)."
+    },
+    {
+     "t": "Sertralin liều thấp nếu xác định trầm cảm mức vừa trở lên và có người theo dõi",
+     "v": "a",
+     "n": "QĐ 2058/2020 Bài 20 mục 4.2.1 nêu nhóm SSRI; WGO 2025 mục 4.7: SSRI ít gây táo bón hơn ba vòng. Thường để sau khi đánh giá đủ; liều riêng cho người cao tuổi: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Đổi ngay sang prucalopride hoặc linaclotide vì 'PEG không ăn thua'",
+     "v": "w",
+     "n": "Chỉ dành cho người không đáp ứng thuốc không kê đơn (AGA-ACG 2023 KC 8, 10); ông mới uống PEG 4 ngày, lại tốn tiền."
+    },
+    {
+     "t": "Chuyển tuyến nội soi, đo áp lực khẩn hôm nay",
+     "v": "w",
+     "n": "FIT âm, không dấu báo động, thất bại do chưa dùng đủ thuốc (WGO 2025 mục 3.5; AGA CPU 2026 BPA 1–2)."
+    },
+    {
+     "t": "Kê amitriptylin vì mất ngủ và buồn",
+     "v": "w",
+     "n": "Làm táo bón nặng thêm, nên tránh (WGO 2025 mục 4.7)."
+    },
+    {
+     "t": "Uống thêm trà nhuận tràng và bisacodyl nhiều viên mỗi ngày đến khi đi được",
+     "v": "h",
+     "n": "Vượt liều bisacodyl 10 mg/ngày, cộng trà không rõ liều (AGA-ACG 2023 Bảng 4): nguy cơ mất nước, rối loạn điện giải ở người 79 tuổi."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Táo bón chức năng chưa đáp ứng do không tuân thủ và yếu tố khởi phát chưa sửa; ứ phân trực tràng.",
+     "Chưa phải táo bón kháng trị.",
+     "Đi kèm: nghi giai đoạn trầm cảm sau mất vợ, chưa có ý định tự sát."
+    ],
+    "phan_tich_chan_doan": [
+     "Quy trình 'không đỡ': uống đúng chưa → yếu tố làm nặng còn không → có nguyên nhân thứ phát chưa tìm (TSH, canxi, kali, thuốc) → có rối loạn đại tiện không → mới nghĩ sai chẩn đoán hoặc kháng trị.",
+     "Hỏi lại báo động và tắc ruột, thăm trực tràng lại. FIT, TSH, canxi, kali làm được vì nay có tiền; không CT, không nội soi khẩn.",
+     "Buồn chưa được giúp là lý do ông không nhờ con, không lo cho bản thân."
+    ],
+    "phan_tich_xu_tri": [
+     "Gỡ phân ứ trước, rồi duy trì PEG; chỉnh liều chứ không bỏ.",
+     "Giải quyết nhà vệ sinh, người trông sạp, tiền thuốc cùng con trai.",
+     "Cho về, hẹn gần; chuyển nếu còn dai dẳng dù đã đủ liệu pháp (WGO 2025 mục 3.5) hoặc xuất hiện dấu báo động."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Bisacodyl đạn đặt trực tràng",
+      "ham_luong": "10 mg",
+      "lieu": "1 viên, một lần",
+      "duong": "Đặt hậu môn",
+      "thoi_diem": "Tại phòng khám",
+      "so_ngay": "1 lần",
+      "ghi_chu": "AGA-ACG 2023 (phần bisacodyl): đạn 10 mg tác dụng 30–60 phút. Hôm đó không uống thêm bisacodyl."
+     },
+     {
+      "thuoc": "Polyethylene glycol (macrogol)",
+      "ham_luong": "Gói bột, tổng 17 g PEG/ngày",
+      "lieu": "17 g × 1 lần/ngày; phân lỏng thì giảm, không bỏ",
+      "duong": "Uống, hòa với nước",
+      "thoi_diem": "Chiều tối ở nhà",
+      "so_ngay": "Duy trì, đánh giá sau 2 tuần; đáp ứng bền tới 6 tháng",
+      "ghi_chu": "AGA-ACG 2023 KC 2, Bảng 4. Mua đủ cho đến ngày hẹn."
+     },
+     {
+      "thuoc": "Bisacodyl",
+      "ham_luong": "Viên 5 mg",
+      "lieu": "5 mg khi 2 ngày liền không đi, tối đa 10 mg/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối, từ hôm sau",
+      "so_ngay": "Khi cần, không quá 4 tuần",
+      "ghi_chu": "AGA-ACG 2023 KC 5, Bảng 4."
+     }
+    ],
+    "dan_do": [
+     "Không mua trà nhuận tràng ngoài chợ.",
+     "Đi phân lỏng: giảm lượng PEG, đừng bỏ.",
+     "Nhờ người trông sạp để đi cầu; uống nước đều.",
+     "Nói chuyện với con trai; có ý nghĩ tự làm hại mình thì báo ngay, đến cơ sở y tế.",
+     "Quay lại ngay nếu ra máu, sụt cân, nôn, chướng, không trung tiện.",
+     "Đến đúng ngày hẹn."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Đặt thuốc đạn xong ông đi được nhiều phân cứng. Anh Hậu nhờ sạp bên cạnh trông giúp và mua đủ thuốc; sau 2 tuần ông đi 4–5 lần/tuần, phân mềm, chịu nói chuyện với tư vấn viên. Bốn tháng sau vào mùa nắng, ông thấy đỡ nên bỏ PEG, lại ra sạp cả ngày không uống nước, nhịn đi: táo bón tái phát. Quay lại, không có dấu báo động, được dùng lại PEG và sửa nếp sống.",
+ "nhieu": [
+  "Không đủ tiền: chọn công thức máu, đường, thận trước; TSH, FIT, canxi để khi không đỡ; không CT.",
+  "Vỉ thuốc tránh thai uống nhầm: phải ngừng nhưng không phải nguyên nhân chính của bệnh hơn 2 năm.",
+  "Vợ mất vì ung thư gan: làm ông sợ ung thư và buồn, không phải tiền sử gia đình ung thư ruột."
+ ],
+ "bai_hoc_bien": [
+  "Phơi nắng lâu: uống ít và nín đi cầu vì không có chỗ, không người trông sạp.",
+  "Không đỡ: hỏi tuân thủ bằng câu cụ thể trước khi đổi thuốc hay chuyển tuyến.",
+  "Tái phát: nguyên nhân nền (nắng, nước, nín, bỏ thuốc) chưa được giải quyết bền.",
+  "Sau triệu chứng ruột ở người rất già có thể là nỗi buồn: hỏi riêng và hỏi ý nghĩ tự hại."
+ ],
+ "diem_nho": [
+  "Rome IV: ≥ 2 tiêu chí, 3 tháng, khởi phát ≥ 6 tháng, chưa đủ tiêu chuẩn IBS (WGO 2025 Bảng 5).",
+  "Thăm trực tràng mọi người táo bón mạn (AGA CPU 2026 BPA 2).",
+  "PEG 17 g/ngày là nền; bisacodyl cứu, tối đa 10 mg/ngày (AGA-ACG 2023 Bảng 4).",
+  "Hỏi cả 'thuốc bổ' và thuốc người nhà: thuốc tránh thai nằm trong nhóm gây táo bón (WGO 2025 Bảng 4)."
+ ],
+ "nguon": [
+  "WGO 2025 – Chronic Constipation (kho cũ tltk-10000-ca, 02 Tiêu hóa – gan mật/Quốc tế) – Bảng 2–6, 9; mục 3.3, 3.5, 4.2, 4.6, 4.7",
+  "AGA-ACG 2023 – CIC dược lý – TL-0208 – KC 1–3, 5, 8, 10; Bảng 4; phần bisacodyl",
+  "AGA Clinical Practice Update 2026 – táo bón kháng trị – TL-0184 – BPA 1–4, 7",
+  "BDA 2025 – dinh dưỡng táo bón mạn (kho cũ) – khuyến cáo 1 (psyllium)",
+  "ACPGBI/BSG 2022 – FIT – TL-0214 – KC 1, 2, 8, 9, 11",
+  "USPSTF 2021 – TL-0221 – 76–85 tuổi (Grade C)",
+  "WSES Bologna 2018 – TL-0093 – mục History taking and physical examination; Plain X-rays",
+  "BYT QĐ 2058/2020 – rối loạn tâm thần thường gặp (kho cũ) – Bài 20 mục 3.1.1, 3.1.5, 3.2, 4.2.1, 4.2.4; 4.1"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-22. Đã đọc: WGO 2025 (mục 3–4.9), TL-0208, TL-0184, TL-0214, TL-0221, TL-0093, QĐ 2058 Bài 20, BDA 2025 (tra từ khóa).",
+  "Không có trong tài liệu đã tải: tiêu chuẩn Rome V người lớn; khuyến cáo riêng cho ≥ 75 tuổi; lượng nước mỗi ngày; quy đổi gói PEG; mốc tái khám; tác hại thuốc tránh thai ở nam cao tuổi; liều sertralin ở người cao tuổi; điểm cắt GDS/PHQ-9.",
+  "Biến 'thuốc tránh thai đang dùng' ở nam: uống nhầm vỉ của con dâu (cách đã dùng ở các ca trước).",
+  "Theo sổ mâu thuẫn TH-0870 mục 1–2 (Rome IV; bisacodyl)."
+ ]
+}
