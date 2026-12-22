@@ -1,0 +1,952 @@
+{
+ "ma_ca": "TH-1139",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TH_gan_nhiem_mo_khong_do_ruou_nafld_masld",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Gan nhiễm mỡ không do rượu (NAFLD)",
+  "chan_doan_phai_loai_tru": [
+   "Viêm gan virus",
+   "Viêm gan do rượu"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "loai_ket_cuc": "Xử trí đúng nhưng diễn tiến xấu",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Nội trợ",
+  "yeu_to_khoi_phat": "Sau sinh",
+  "thuoc_dang_dung": "Thuốc giảm đau khớp tự mua",
+  "ly_do_that_su_den_kham": "Xin giấy nghỉ ốm"
+ },
+ "benh_nhan": {
+  "ten": "Nguyễn Thị Xuyến",
+  "tuoi": 67,
+  "gioi": "Nữ",
+  "nghe": "Nội trợ (quê ở xa, hiện đang ở nhà con trai)",
+  "can_nang": 63,
+  "chieu_cao": 152,
+  "xung_ho": "Bác sĩ gọi bà là 'bác' hoặc 'bà'. Bà tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Người quê đồng bằng Bắc Bộ, chịu khó, hay nhận phần thiệt, tiếc của. Nói từ tốn, gạt chuyện của mình đi nhanh ('già thì nó thế'). Thương con cháu, sợ con dâu phật lòng.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: cứ nghe đến thử máu, chụp chiếu là hỏi giá rồi xua tay, không nói ngay là do bảo hiểm ở quê và không muốn xin tiền con. Chỉ nói khi được hỏi nhẹ nhàng vì sao ngại.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#d8aa87",
+   "toc": "#8d8782",
+   "kieuToc": "bui",
+   "ao": "#6f5a7e",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Mệt, đầy bụng, tức bên sườn phải, đau hai đầu gối",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bà Nguyễn Thị Xuyến, 67 tuổi, nội trợ, đi một mình. Mệt, đầy bụng, tức bên sườn phải, đau hai đầu gối. Sinh hiệu: HA 146/88 mmHg, mạch 82 l/p, SpO₂ 97%, nhiệt độ 36,7 °C. Cân 63 kg, cao 152 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Bà Xuyến được gửi thẳng lên khoa gan mật để \"chụp gan cho chắc\" khi chưa có FIB-4, trong khi trình tự là xét nghiệm máu đơn giản trước, đo đàn hồi là bước hai (EASL-EASD-EASO 2024, Hình 2, tr. 501). Bà đang nghĩ đi viện trên này phải trả hết, lại phải bỏ cháu cả ngày, nhiều khả năng cất giấy vào túi rồi không đi. Viên diclofenac vẫn uống mỗi ngày (AGS Beers 2023, Bảng 2) và điều bà thật sự cần chưa ai hỏi tới.",
+    "nhap_vien": "Bà Xuyến nhập viện để \"làm cho đủ xét nghiệm và truyền bổ gan\", dù không vàng da, không báng bụng, sinh hiệu ổn, và các hướng dẫn đã dùng không nêu chỉ định nội trú nào cho tình trạng này. Viện phí đổ lên con trai đúng lúc bà sợ tốn kém nhất, nhà thêm một người ốm cần chăm. Ép nằm viện khi bà không muốn còn đụng quyền được lựa chọn của người bệnh (Luật 15/2023/QH15, Điều 11 khoản 1)."
+   },
+   "loi_mo": "Chào bác sĩ. Dạo này người tôi cứ rũ ra, ăn vào là đầy, bên mạn sườn phải này thỉnh thoảng tức tức. Hai cái đầu gối thì đau, bác sĩ xem giúp tôi.",
+   "sinh_hieu": {
+    "mach": 82,
+    "ha": "146/88",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám và thời gian",
+     "noi_dung": "Mệt và đầy bụng sau ăn khoảng hai tháng, tức nặng nhẹ dưới sườn phải chừng một tháng, rõ hơn lúc ngồi gập bế cháu. Hai gối đau mấy năm, dạo này đau hơn."
+    },
+    {
+     "id": "hoan_canh",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát gắn với đợt chăm con dâu sau sinh: đổi nơi ở, nếp sống",
+     "noi_dung": "Con dâu tên Trang sinh mổ được mười tuần. Bà lên đây ba tháng nay lo cơm nước, giặt giũ, bế cháu; con trai tên Hùng đi làm cả ngày. Từ đận ấy bà mới thấy mệt dần."
+    },
+    {
+     "id": "giay_cu",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kết quả khám cũ: gan nhiễm mỡ trên siêu âm, đường máu, huyết áp, cân nặng",
+     "noi_dung": "Năm tháng trước trạm y tế xã khám người cao tuổi, còn tờ giấy trong túi: siêu âm \"gan nhiễm mỡ độ I, túi mật không sỏi\", đường máu đầu ngón tay lúc đói 6,3, huyết áp 134/84, cân 58,5 kg. Chưa đi khám lại."
+    },
+    {
+     "id": "am_gan",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc vàng da, tắc mật, xuất huyết, sụt cân",
+     "noi_dung": "Không sốt, không vàng da vàng mắt, nước tiểu vàng trong, không ngứa. Không đau quặn từng cơn, không nôn. Đi ngoài bình thường, phân không đen. Không sụt cân."
+    },
+    {
+     "id": "am_tim",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc tim mạch khi tức sườn phải và mệt",
+     "noi_dung": "Không đau ngực, không khó thở khi nằm, không phù chân. Leo lên tầng 4 thì dừng một nhịp vì đau gối, thở hơi mệt rồi hết."
+    },
+    {
+     "id": "tang_can",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tăng cân nhanh trong ba tháng",
+     "noi_dung": "Từ khi lên đây người nặng ra, cạp quần chật. Cân ở nhà con thấy 63 kg, hồi ở quê chừng 58."
+    },
+    {
+     "id": "an_uong",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Ăn đồ cữ, ăn vét, ăn đêm; ít vận động",
+     "dieu_kien_lo": "Hỏi cụ thể từ sáng đến tối bà ăn gì, hoặc từ khi lên thành phố ăn uống, đi lại khác ở quê thế nào. Hỏi chung 'ăn được không' thì đáp 'bình thường'.",
+     "noi_dung": "Nấu móng giò, xôi, chè vừng cho con dâu, nó ăn không hết thì bà vét, bỏ phí. Tối uống nốt cốc sữa bà bầu, thức dỗ cháu lại ăn thêm. Rau ít vì nhà đang kiêng. Ở quê ngày nào cũng đi chợ, làm vườn; giờ cả ngày trong căn hộ."
+    },
+    {
+     "id": "ruou",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rượu: gần như không",
+     "noi_dung": "Không uống rượu bia, rượu thuốc bao giờ. Vài hôm một lần ăn hai ba thìa cơm rượu nếp cẩm nấu cho con dâu."
+    },
+    {
+     "id": "nguy_co_vg",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa từng xét nghiệm viêm gan B, C; yếu tố phơi nhiễm",
+     "noi_dung": "Chưa thử viêm gan bao giờ, không biết đã tiêm phòng chưa. Không truyền máu, không xăm; trước có nhổ răng, châm cứu vài lần ở quê. Trong nhà chưa ai bị xơ gan, ung thư gan."
+    },
+    {
+     "id": "thuoc",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tự mua diclofenac uống hằng ngày gần 2 tháng",
+     "noi_dung": "Mua ở hiệu thuốc dưới chung cư \"thuốc khớp\", đưa vỉ ra là diclofenac 50 mg, ngày hai viên, gần hai tháng nay, có hôm uống lúc bụng đói. Thỉnh thoảng thêm một viên paracetamol 500 mg."
+    },
+    {
+     "id": "thuoc_khac",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "noi_dung": "Không thuốc nam, không thực phẩm chức năng, không tiêm khớp, không thuốc bệnh mạn nào khác."
+    },
+    {
+     "id": "goi",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kiểu đau khớp gối cơ học, cứng sáng ngắn",
+     "noi_dung": "Đau hai gối ba năm, phải hơn trái, đau khi lên xuống cầu thang, ngồi xổm, nghỉ thì đỡ. Sáng dậy cứng chừng mười phút. Không sưng nóng đỏ, không ngã."
+    },
+    {
+     "id": "da_day",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ợ nóng nhẹ khi dùng NSAID, không dấu báo động",
+     "noi_dung": "Thỉnh thoảng nóng rát sau xương ức. Chưa từng loét dạ dày, không đau thượng vị dữ, không nôn ra máu."
+    },
+    {
+     "id": "ngu",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thiếu ngủ do chăm cháu đêm",
+     "noi_dung": "Cháu quấy đêm, bà bế ngủ ngoài phòng khách, mỗi đêm được bốn năm tiếng, đứt quãng. Ban ngày díp mắt."
+    },
+    {
+     "id": "tien_su",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh nền, tiền sử gia đình, mãn kinh",
+     "noi_dung": "Chưa ai bảo bị tiểu đường hay huyết áp. Mẹ bị tiểu đường. Mãn kinh năm 50 tuổi. Không hút thuốc."
+    },
+    {
+     "id": "tien_xn",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do từ chối xét nghiệm: tiền và bảo hiểm ở quê",
+     "dieu_kien_lo": "Khi bác sĩ đề nghị xét nghiệm, hỏi vì sao ngại, hoặc hỏi về bảo hiểm y tế.",
+     "noi_dung": "Thẻ bảo hiểm đăng ký ở quê, bà nghĩ khám trên này là phải trả hết. Tiền của con mới đổ vào ca mổ đẻ, bà không muốn ngửa tay xin. Về quê thì làm được."
+    },
+    {
+     "id": "xin_giay",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật: muốn có giấy nghỉ ốm để được về nghỉ mà không mang tiếng",
+     "dieu_kien_lo": "Hỏi hôm nay bà mong bác sĩ giúp gì, ai đỡ việc cho bà, hoặc bà có muốn nghỉ ngơi không.",
+     "noi_dung": "Bà muốn xin \"giấy nghỉ ốm\" đưa cho con trai, để về quê nghỉ ít lâu. Nói miệng mệt thì sợ con dâu nghĩ bà kiếm cớ. Bà không đi làm ở đâu, không đóng bảo hiểm xã hội."
+    },
+    {
+     "id": "buon",
+     "che_do": "giau",
+     "k": 0,
+     "dieu_kien_lo": "Hỏi về tâm trạng, có buồn chán không, một cách nhẹ nhàng.",
+     "noi_dung": "Có đêm tủi thân, nhớ nhà. Vẫn thích bế cháu, không nghĩ gì dại dột."
+    },
+    {
+     "id": "chau_vang",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "noi_dung": "Cháu vàng da tuần đầu, bác sĩ sản bảo sinh lý, giờ hết rồi. Bà cứ lo mình bế nhiều có lây gì cho cháu không."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, vẻ mệt, mắt trũng. Da niêm không vàng, không sao mạch, không lòng bàn tay son, không phù. BMI 27,3 kg/m², vòng eo 90 cm.",
+     "k": 1
+    },
+    "ha_hai_tay": {
+     "a": "Nghỉ 5 phút đo lại: tay phải 144/86, tay trái 142/86 mmHg.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng béo, mềm, không tuần hoàn bàng hệ. Bờ gan mấp mé dưới bờ sườn phải 1 cm, mềm, nhẵn, ấn tức nhẹ. Murphy âm tính. Lách không sờ thấy, không gõ đục vùng thấp.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Hai gối không sưng nóng đỏ, không tràn dịch, lạo xạo khi gấp duỗi, ấn đau khe khớp trong (phải hơn trái). Gấp duỗi gần hết tầm, khớp vững.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 82 l/p, T1, T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 82 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân mềm, không đau.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, tĩnh mạch cổ không nổi.",
+     "k": 0
+    },
+    "mat": {
+     "a": "Củng mạc không vàng, kết mạc hồng.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Nói năng mạch lạc, khí sắc hơi trầm khi nhắc chuyện nhà, còn hứng thú bế cháu, không ý nghĩ tự hại.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "liver": {
+     "v": "e",
+     "r": "Bà xua tay: \"Thôi bác sĩ, thử máu là tốn tiền, để bữa khác.\" Nghe giải thích xong bà vẫn chưa lấy máu hôm nay.",
+     "n": "AST, ALT cùng tiểu cầu cho FIB-4, bước đầu phân tầng xơ hóa (EASL-EASD-EASO 2024, Hình 2, tr. 501). Đang uống thuốc mua ngoài có thể gây tổn thương gan càng cần men gan (ACG 2017, khuyến cáo 11)."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Bà chưa đồng ý lấy máu hôm nay vì tiền. Không có mẫu.",
+     "n": "Tiểu cầu cần cho FIB-4; thêm Hb vì mệt và dùng NSAID."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Bà chưa đồng ý lấy máu hôm nay vì tiền. Không có mẫu.",
+     "n": "67 tuổi uống diclofenac gần 2 tháng: NSAID gây tăng huyết áp và tổn thương thận (AGS Beers 2023, Bảng 2)."
+    },
+    "virus_mau": {
+     "v": "e",
+     "r": "Bà chưa đồng ý lấy máu hôm nay vì tiền. Không có mẫu.",
+     "n": "Phải loại viêm gan virus: HBsAg khi đánh giá bệnh gan (ACG 2017, khuyến cáo 3); anti-HCV ít nhất một lần cho người 18–79 tuổi (USPSTF 2020)."
+    },
+    "glu": {
+     "v": "u",
+     "r": "Bà chưa đồng ý lấy máu hôm nay vì tiền. Không có mẫu.",
+     "n": "Đường huyết là tiêu chí chuyển hóa (EASL-EASD-EASO 2024, Bảng 3, tr. 495); lần trước 6,3 mmol/L."
+    },
+    "hba1c": {
+     "v": "a",
+     "r": "Bà chưa đồng ý lấy máu hôm nay vì tiền. Không có mẫu.",
+     "n": "Thay được đường huyết đói; làm một trong hai là đủ cho quyết định bước đầu."
+    },
+    "lipid": {
+     "v": "u",
+     "r": "Bà chưa đồng ý lấy máu hôm nay vì tiền. Không có mẫu.",
+     "n": "Cần cho đánh giá bệnh kèm và nguy cơ tim mạch (EASL-EASD-EASO 2024, Bảng 7); xếp sau gói phân tầng gan."
+    },
+    "test_nhanh_virus": {
+     "v": "a",
+     "r": "Bà hỏi giá rồi lắc đầu: \"Để về quê làm một thể.\"",
+     "n": "Nếu bà chịu chích đầu ngón tay thì làm được phần loại trừ viêm gan B, C ngay."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "Bà đồng ý vì rẻ: 7,9 mmol/L, khoảng 2 giờ sau bát xôi.",
+     "ab": 1,
+     "n": "Không phải đường huyết đói hay nghiệm pháp dung nạp nên không dùng để chẩn đoán; chỉ nhắc phải kiểm đường huyết đói."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Glucose, protein, bilirubin, ceton, hồng cầu, bạch cầu âm tính; urobilinogen bình thường.",
+     "n": "Rẻ, không lấy máu. Không thay được men gan hay đường máu."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Bà xin thôi vì mới làm 5 tháng trước. Tờ cũ: gan nhiễm mỡ độ I, không khối, đường mật không giãn, túi mật không sỏi.",
+     "n": "Đã có hình ảnh nhiễm mỡ. Làm lại được nếu bà chịu, nhất là để xem đường mật vì tức sườn phải; không bắt buộc hôm nay."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Bà chịu làm vì không phải lấy máu: nhịp xoang 82 l/p, không sóng Q, không biến đổi ST–T."
+    },
+    "fibroscan": {
+     "n": "Chưa đến bước này: đàn hồi gan làm sau FIB-4 (EASL-EASD-EASO 2024, Hình 2, tr. 501; AASLD 2023, Hình 2)."
+    },
+    "xq_khop": {
+     "n": "Thoái hóa khớp chẩn đoán được trên lâm sàng ở người ≥ 45 tuổi, đau khi vận động, cứng sáng ≤ 30 phút; không chụp thường quy (NICE NG226 2022, mục 1.1.1–1.1.2)."
+    },
+    "tsh": {
+     "n": "Chỉ làm khi nghi suy giáp (EASL-EASD-EASO 2024, Bảng 7); không có dấu gợi ý."
+    },
+    "noi_soi": {
+     "n": "Ợ nóng nhẹ, không nôn máu, không phân đen, không sụt cân: ngưng NSAID rồi theo dõi."
+    },
+    "ct_bung": {
+     "n": "Không có chỉ định: siêu âm cũ không thấy khối, khám không có dấu báo động."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Gan nhiễm mỡ liên quan rối loạn chuyển hóa (MASLD, trước gọi NAFLD), chưa phân tầng xơ hóa",
+     "ok": 1,
+     "n": "Siêu âm có mỡ + BMI 27,3, vòng eo 90 cm, không uống rượu đáng kể (EASL-EASD-EASO 2024, Hình 1 tr. 493, Bảng 3 tr. 495). Là chẩn đoán làm việc: viêm gan virus chưa loại được bằng xét nghiệm."
+    },
+    {
+     "t": "Thoái hóa khớp gối hai bên",
+     "ok": 1,
+     "n": "Tuổi ≥ 45, đau khi vận động, cứng sáng ≤ 30 phút (NICE NG226 2022, mục 1.1.1)."
+    },
+    {
+     "t": "Viêm gan virus B, C mạn",
+     "n": "Chưa loại được: chưa xét nghiệm bao giờ, có nhổ răng, châm cứu. Phải làm HBsAg, anti-HCV."
+    },
+    {
+     "t": "Viêm gan do rượu",
+     "n": "Loại theo bệnh sử: chỉ vài thìa cơm rượu. Viêm gan rượu cấp đòi uống nhiều kéo dài và vàng da (ACG 2024, Bảng 5)."
+    },
+    {
+     "t": "Tổn thương gan do diclofenac",
+     "n": "Chưa loại được khi chưa có men gan; không vàng da. Ngưng thuốc và xét nghiệm."
+    },
+    {
+     "t": "Sỏi mật, bệnh đường mật",
+     "n": "Không cơn đau quặn, không sốt, Murphy âm tính, siêu âm 5 tháng trước không sỏi."
+    },
+    {
+     "t": "Đái tháo đường típ 2",
+     "n": "Chưa đủ dữ kiện: đường đầu ngón tay không chuẩn để chẩn đoán."
+    },
+    {
+     "t": "Tăng huyết áp",
+     "n": "Một lần khám, đang đau, đang uống NSAID; 5 tháng trước 134/84. Đo tại nhà rồi kết luận."
+    },
+    {
+     "t": "Suy tim gây gan ứ huyết",
+     "n": "Không khó thở khi nằm, không phù, tĩnh mạch cổ không nổi, phổi không ran."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Tôn trọng việc chưa lấy máu: nói rõ xét nghiệm nào đổi quyết định, trả lời nỗi lo tiền, ghi vào hồ sơ lời từ chối sau tư vấn (mời bà ký)",
+     "v": "c",
+     "n": "Người bệnh không bị ép buộc, được lựa chọn sau khi được giải thích; từ chối thì cam kết bằng văn bản sau tư vấn (Luật 15/2023/QH15, Điều 10 khoản 4, Điều 11 khoản 1, Điều 13 khoản 1)."
+    },
+    {
+     "t": "Hẹn làm gói tối thiểu ở nơi bà yên tâm dùng bảo hiểm, chẳng hạn khi về quê (chậm nhất 8 tuần), mang kết quả lại: công thức máu, AST, ALT, creatinin, HBsAg, anti-HCV, đường huyết đói, mỡ máu",
+     "v": "c",
+     "n": "Đủ để tính FIB-4 (EASL-EASD-EASO 2024, Hình 2), loại viêm gan B, C (ACG 2017, khuyến cáo 3; USPSTF 2020), kiểm thận và bệnh kèm (EASL Bảng 7). Nên xem lại quyền lợi thẻ của bà khi khám ngoài nơi đăng ký trước khi nghĩ là phải trả hết. Mốc 8 tuần là lựa chọn của ca; quy định bảo hiểm y tế không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ngưng diclofenac uống, không đổi sang NSAID uống khác",
+     "v": "c",
+     "n": "Người ≥ 65 tuổi tránh dùng NSAID uống kéo dài: loét, xuất huyết tiêu hóa, tăng huyết áp, tổn thương thận (AGS Beers 2023, Bảng 2). Bà đã ợ nóng, HA đang cao."
+    },
+    {
+     "t": "Giảm đau gối bằng gel NSAID bôi; paracetamol liều thấp khi đau nhiều (QĐ 361) hoặc không dùng thường quy (NICE); chườm nóng, tập cơ đùi",
+     "v": "c",
+     "n": "Gel NSAID ưu tiên trước đường uống cho gối (ACR/AF 2019, khuyến cáo mạnh; NICE NG226 2022, mục 1.4.2; QĐ 361/2014, Thoái hóa khớp gối 4.2.2: bôi 2–3 lần/ngày). Paracetamol: QĐ 361 4.2.2 ghi 1–2 g/ngày, NICE 1.4.5 không dùng thường quy. Tập luyện: ACR/AF 2019 khuyến cáo mạnh."
+    },
+    {
+     "t": "Ăn phần riêng đủ rau, bỏ ăn vét, sữa bà bầu, chè, ăn đêm; đi bộ chia nhỏ tăng dần tới khoảng 150 phút/tuần; bước đầu giảm khoảng 2–3 kg rồi tiến tới ≥ 5%",
+     "v": "c",
+     "n": "Ăn kiểu Địa Trung Hải, bớt đồ siêu chế biến và đường; > 150 phút/tuần cường độ vừa (EASL-EASD-EASO 2024, tr. 511–512). Giảm ≥ 5% để giảm mỡ gan (EASL, tr. 511) hoặc 3–5% (AASLD 2023, mục Weight loss). Giảm ≥ 5% cũng đỡ đau gối (ACR/AF 2019)."
+    },
+    {
+     "t": "Bàn chia việc chăm cháu và giữ giấc ngủ; xin phép bà rồi mới nói chuyện với con trai",
+     "v": "c",
+     "n": "Không ngủ, không đi lại được thì lời dặn ăn uống, vận động khó làm. Chỉ chia sẻ thông tin khi người bệnh đồng ý (Luật 15/2023/QH15, Điều 10 khoản 2)."
+    },
+    {
+     "t": "Trả lời thật về giấy: bà không được cấp giấy nghỉ hưởng bảo hiểm xã hội; đưa phiếu khám ghi đúng chẩn đoán và lời dặn nghỉ, hạn chế bế nặng, leo cầu thang",
+     "v": "c",
+     "n": "Chế độ ốm đau dành cho người lao động tham gia BHXH (Luật BHXH 41/2024/QH15, Điều 42; TT 25/2025/TT-BYT, Điều 2, Điều 10 – nguồn bổ sung tự tìm). Bà được cung cấp tóm tắt hồ sơ bệnh án khi yêu cầu bằng văn bản (Luật 15/2023/QH15, Điều 69)."
+    },
+    {
+     "t": "Đo huyết áp tại nhà bằng máy bắp tay, ghi sổ, mang theo lần tái khám",
+     "v": "c",
+     "n": "HA tại nhà ≥ 135/85 mmHg mới tương đương 140/90 tại phòng khám (ESH 2023, mục 4.7). Một lần đo lúc đang đau, đang uống NSAID chưa đủ để gắn chẩn đoán."
+    },
+    {
+     "t": "Dặn đi khám ngay nếu vàng da, bụng to nhanh, nôn máu, phân đen, đau bụng dữ dội, đau ngực, yếu liệt",
+     "v": "c",
+     "n": "Phân đen, nôn máu: biến chứng tiêu hóa của NSAID (AGS Beers 2023, Bảng 2). Danh sách này là dặn an toàn của ca."
+    },
+    {
+     "t": "Thêm thuốc ức chế bơm proton ngắn ngày vì ợ nóng",
+     "v": "a",
+     "n": "Có thể chấp nhận; đã ngưng NSAID và không có dấu báo động nên chưa bắt buộc."
+    },
+    {
+     "t": "Gửi đo đàn hồi gan ngay hôm nay dù chưa có FIB-4",
+     "v": "a",
+     "n": "Đàn hồi gan là bước hai (EASL-EASD-EASO 2024, Hình 2; AASLD 2023, Hình 2). Không hại nhưng tốn tiền bà đang dè."
+    },
+    {
+     "t": "Kê silymarin hoặc thuốc \"bổ gan\"",
+     "v": "a",
+     "n": "Không khuyến cáo vì thiếu bằng chứng (EASL-EASD-EASO 2024, tr. 513); silymarin không nên dùng để điều trị viêm gan mỡ vì không cải thiện mô học (AASLD 2023, Bảng 7). Tốn thêm tiền."
+    },
+    {
+     "t": "Kê tiếp NSAID uống dài ngày cho đỡ đau để bà bế cháu",
+     "v": "w",
+     "n": "Trái AGS Beers 2023 (Bảng 2) và bỏ qua thuốc bôi (NICE NG226 2022, mục 1.4.4: NSAID uống chỉ khi thuốc bôi không hiệu quả hoặc không phù hợp)."
+    },
+    {
+     "t": "Bảo \"gan nhiễm mỡ người béo ai cũng có, không cần thử gì\"",
+     "v": "w",
+     "n": "Phát hiện nhiễm mỡ phải tìm căn nguyên và đánh giá xơ hóa (EASL-EASD-EASO 2024, tr. 494, khuyến cáo mạnh)."
+    },
+    {
+     "t": "Ghi giấy \"viêm gan, cần nghỉ một tháng, tránh tiếp xúc cháu\" cho bà dễ xin con",
+     "v": "w",
+     "n": "Cấm lập giấy tờ khống về kết quả khám (Luật 15/2023/QH15, Điều 7 khoản 10). Cả nhà sẽ tưởng bà lây bệnh cho cháu."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "MASLD (NAFLD) theo siêu âm 5 tháng trước và yếu tố chuyển hóa; chưa phân tầng xơ hóa",
+     "Chưa loại trừ viêm gan B, C bằng xét nghiệm; không có rượu đáng kể",
+     "Thừa cân, béo bụng (BMI 27,3; vòng eo 90 cm), tăng khoảng 4,5 kg trong 5 tháng",
+     "Thoái hóa khớp gối hai bên, tự dùng diclofenac hằng ngày",
+     "Huyết áp 146/88 mmHg một lần khám, chưa kết luận tăng huyết áp",
+     "Mệt có phần do thiếu ngủ, quá tải chăm cháu; người bệnh chưa đồng ý xét nghiệm máu"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh theo thứ tự: than phiền → báo động gan mật, tim → giấy cũ → rượu, phơi nhiễm viêm gan → thuốc (hỏi cả thuốc mua ngoài) → ăn, ngủ, hoàn cảnh sau sinh → điều bà mong. Khám: thể trạng, vòng eo, HA, bụng, gối, tim phổi.",
+     "Vì sao MASLD: siêu âm thấy mỡ, cộng BMI ≥ 23 (người châu Á), vòng eo ≥ 80 cm ở nữ, không nguyên nhân khác rõ (EASL-EASD-EASO 2024, Hình 1 tr. 493, Bảng 3 tr. 495).",
+     "Vì sao chưa gọi là chắc: MASLD đòi loại nguyên nhân khác. Rượu loại được bằng hỏi (phụ nữ > 20 g/ngày đã sang nhóm MetALD, EASL Hình 1; lượng cồn trong vài thìa cơm rượu không có trong tài liệu đã tải, ca coi là không đáng kể). Viêm gan virus không loại được bằng hỏi bệnh.",
+     "Sau sinh ở người 67 tuổi là chuyện của cả nhà: ăn đồ cữ còn thừa, thức đêm, bỏ đi chợ, làm vườn. Đó là lời giải cho tăng cân và mệt, không phải bệnh mới.",
+     "Dừng lại kiểm tra: còn gì gây tức sườn phải? Sỏi mật (không cơn, siêu âm cũ sạch), gan do thuốc (chờ men gan), gan ứ huyết (không dấu suy tim)."
+    ],
+    "phan_tich_xu_tri": [
+     "Không đủ tiền thì xếp ưu tiên theo quyết định: công thức máu + AST, ALT (FIB-4), HBsAg, anti-HCV, creatinin trước; đường và mỡ máu cùng đợt; siêu âm lại, đàn hồi gan để sau.",
+     "Từ chối xét nghiệm không phải là hết việc: ghi hồ sơ, sửa ngay những gì không cần xét nghiệm (ngưng NSAID, ăn, đi lại, ngủ) và đặt hẹn cụ thể để làm ở nơi bà trả được.",
+     "Xin giấy: tìm ra nhu cầu thật (được nghỉ mà không mang tiếng) rồi giúp bằng giấy đúng sự thật và một cuộc nói chuyện với con, thay vì hoặc từ chối cụt, hoặc viết nặng lên.",
+     "Chưa dùng thuốc cho gan: chưa có thuốc nào được chỉ định khi chưa biết giai đoạn xơ hóa; thuốc nhắm MASH chỉ cho xơ hóa đáng kể theo xét nghiệm không xâm lấn (EASL-EASD-EASO 2026; AASLD 2025)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Diclofenac gel bôi ngoài",
+      "ham_luong": "Theo tuýp hiện có",
+      "lieu": "Xoa lớp mỏng quanh gối đau, 2–3 lần/ngày",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Sáng, tối; thêm trước lúc leo cầu thang nhiều",
+      "so_ngay": "4 tuần rồi đánh giá",
+      "ghi_chu": "QĐ 361/2014, Thoái hóa khớp gối 4.2.2 (2–3 lần/ngày); ACR/AF 2019; NICE NG226 2022 mục 1.4.2. Nồng độ, lượng mỗi lần và số tuần: không có trong tài liệu đã tải. Không bôi lên da trầy, rửa tay sau bôi."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên khi đau nhiều, cách nhau ít nhất 6 giờ, tối đa 3 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau",
+      "so_ngay": "Ngắn ngày, dừng khi đỡ",
+      "ghi_chu": "Khoảng cách 6–8 giờ (QĐ 361/2014, Phụ lục 3.1). 1,5 g/ngày, trong khoảng 1–2 g của mục 4.2.2, dưới trần 3 g cho người cao tuổi (Phụ lục NSAID 3.3); QĐ 361 Phụ lục giảm đau 3.1 chống chỉ định khi đang tăng men gan (chưa biết). NICE NG226 mục 1.4.5 không dùng thường quy: không uống cũng đúng."
+     }
+    ],
+    "dan_do": [
+     "Bỏ viên thuốc khớp. Đau gối thì bôi gel; thật đau mới uống paracetamol, không quá 3 viên 500 mg một ngày (QĐ 361/2014).",
+     "Không mua thêm thuốc khớp, thuốc nam, thuốc bổ gan.",
+     "Ăn phần của mình trong bát riêng, nửa là rau; không vét đồ cữ, không uống nốt sữa, không ăn đêm.",
+     "Đi bộ mỗi ngày vài đợt ngắn, tăng dần tới khoảng 30 phút/ngày, 5 ngày/tuần (EASL-EASD-EASO 2024, tr. 512); tập duỗi gối khi ngồi.",
+     "Đo huyết áp sáng, tối trong một tuần trước hẹn, ghi vào sổ.",
+     "Về quê thì làm ngay các xét nghiệm đã ghi trong phiếu, trong vòng hai tháng mang kết quả lại.",
+     "Vàng da, bụng to nhanh, nôn máu, phân đen, đau bụng dữ dội, đau ngực, yếu liệt: đi viện ngay."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 8 tuần",
+   "tiep_don": "Bà Xuyến tái khám sau 8 tuần, mang theo tờ kết quả làm ở bệnh viện gần nhà ở quê và sổ ghi huyết áp. Nói có đỡ nhưng chưa hết. Sinh hiệu: HA 128/78 mmHg, mạch 76 l/p, SpO₂ 98%, nhiệt độ 36,6 °C. Cân 61,5 kg.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Bà Xuyến chỉ được hẹn một năm sau quay lại, không có giấy đo đàn hồi gan. FIB-4 2,45 ở người 67 tuổi đã vượt ngưỡng 2,0: AASLD 2023 (Hình 2) yêu cầu đánh giá bước hai; EASL-EASD-EASO 2024 (tr. 501–502) cho phép một năm lối sống rồi tính lại nhưng gợi ý đo ngay khi gần 2,67 hoặc nguy cơ cao. Nếu đã có xơ hóa nặng, một năm đó trôi qua không ai theo dõi biến chứng, mà bà lại hay đi về giữa hai nơi.",
+    "nhap_vien": "Bà Xuyến nhập viện để \"sinh thiết gan xem xơ đến đâu\". Phần lớn người MASLD không cần sinh thiết để xử trí (EASL-EASD-EASO 2024, bảng tổng hợp khuyến cáo), đo đàn hồi ngoại trú trả lời được câu hỏi này. Bà chịu thủ thuật xâm lấn, viện phí và những ngày nằm viện không cần thiết, đúng lúc vẫn còn ngại tốn tiền."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi làm thử máu ở quê rồi, giấy đây. Người nhẹ hơn, đỡ mệt, nhưng cái sườn thỉnh thoảng vẫn tức, gối leo cầu thang còn đau.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "128/78",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ve_que",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đã làm gói xét nghiệm ở quê",
+     "noi_dung": "Đưa phiếu khám cho con trai xong, được về quê ba tuần. Tuần thứ hai sau lần khám trước, lấy máu buổi sáng nhịn ăn ở bệnh viện gần nhà, có bảo hiểm. Lên lại được gần một tháng."
+    },
+    {
+     "id": "do_mot_phan",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đỡ một phần: mệt, đầy bụng, tức sườn, đau gối",
+     "noi_dung": "Mệt đỡ quá nửa, đầy bụng bớt, sườn phải tuần còn tức một hai lần lúc ngồi lâu. Gối đỡ một nửa, lên tầng 4 vẫn đau."
+    },
+    {
+     "id": "thuoc_l2",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Thỉnh thoảng vẫn uống lại diclofenac; bôi gel không đều",
+     "dieu_kien_lo": "Hỏi cụ thể hôm nào đau nhiều thì uống gì, vỉ thuốc cũ còn không.",
+     "noi_dung": "Tuần rồi leo cầu thang nhiều, đau quá, bà uống ba viên diclofenac còn sót. Gel tiếc tiền, ngày bôi một lần. Paracetamol một tuần vài viên."
+    },
+    {
+     "id": "an_l2",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lối sống đã đổi một phần",
+     "noi_dung": "Bỏ được sữa bà bầu, chè, ăn đêm; cơm thừa thỉnh thoảng còn tiếc mà ăn. Tuần đi bộ ba bốn buổi, mỗi buổi nửa tiếng."
+    },
+    {
+     "id": "ngu_l2",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "noi_dung": "Con thuê người phụ buổi chiều, đêm con trai bế đỡ hai hôm một tuần. Ngủ được chừng sáu tiếng, tinh thần khá hơn."
+    },
+    {
+     "id": "ha_nha",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Huyết áp tại nhà bình thường",
+     "noi_dung": "Sổ đo bằng máy của con, một tuần sáng tối: quanh 122–130/74–82, trung bình 126/78."
+    },
+    {
+     "id": "am_l2",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có triệu chứng tim mạch, không dấu mất bù gan",
+     "noi_dung": "Không đau ngực, không khó thở, không tê yếu. Không vàng da, không phân đen, bụng không to. Vẫn không rượu bia, không hút thuốc."
+    },
+    {
+     "id": "tien_l2",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Còn ngại tiền đo đàn hồi gan; đi được nếu làm ở tỉnh quê",
+     "dieu_kien_lo": "Khi bác sĩ đề nghị làm thêm thăm dò hoặc hỏi bà còn lo gì.",
+     "noi_dung": "Nghe \"chụp gan\" là bà ngại tốn. Tháng sau về quê giỗ, nếu bệnh viện tỉnh quê làm được thì bà đi, miễn biết trước giá và giấy tờ."
+    },
+    {
+     "id": "so_thuoc_mo",
+     "che_do": "giau",
+     "k": 0,
+     "nhieu": 1,
+     "dieu_kien_lo": "Khi bác sĩ nói đến thuốc mỡ máu hoặc hỏi bà ngại gì.",
+     "noi_dung": "Bà Tư cạnh nhà bảo thuốc mỡ máu uống vào là hỏng gan, người gan mỡ càng không được uống."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tươi hơn lần trước. Không vàng da, không sao mạch, không phù. Cân 61,5 kg (giảm 1,5 kg, khoảng 2,4%), BMI 26,6 kg/m², vòng eo 88 cm.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, gan không sờ thấy rõ dưới bờ sườn, ấn hạ sườn phải không đau. Lách không to, không dịch ổ bụng.",
+     "k": 1
+    },
+    "ha_hai_tay": {
+     "a": "Tay phải 128/78, tay trái 126/78 mmHg.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Hai gối không sưng, còn lạo xạo, ấn đau nhẹ khe khớp trong bên phải.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, T1, T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Không phù.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "liver": {
+     "v": "e",
+     "r": "Bệnh viện ở quê: AST 40 U/L · ALT 36 U/L (phiếu ghi bình thường < 40).",
+     "n": "ALT bình thường thật ở nữ chỉ 19–25 U/L, trên 30 U/L nên coi là bất thường; men gan không dùng một mình để loại xơ hóa (AASLD 2023, mục ALT bình thường và Bảng 7)."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Bệnh viện ở quê.",
+     "bang": {
+      "wbc": "6,4",
+      "neu_pct": 58,
+      "neu": "3,71",
+      "lym_pct": 32,
+      "lym": "2,05",
+      "mono_pct": 6,
+      "mono": "0,38",
+      "eos_pct": 3,
+      "eos": "0,19",
+      "baso_pct": 1,
+      "baso": "0,06",
+      "rbc": "4,35",
+      "hgb": 128,
+      "hct": "0,39",
+      "mcv": "89,7",
+      "mch": "29,4",
+      "mchc": 328,
+      "rdw": "13,2",
+      "plt": 182
+     }
+    },
+    "creat": {
+     "v": "e",
+     "r": "Bệnh viện ở quê.",
+     "bang": {
+      "ure": "5,4",
+      "creat": 82,
+      "egfr": 68
+     },
+     "n": "eGFR 68 mL/ph/1,73 m² (CKD-EPI 2021) ở người 67 tuổi: thêm một lý do không quay lại NSAID uống."
+    },
+    "virus_mau": {
+     "v": "e",
+     "r": "HBsAg âm tính · anti-HCV âm tính (bệnh viện ở quê).",
+     "n": "Loại viêm gan B, C mạn (ACG 2017, khuyến cáo 2, 3)."
+    },
+    "glu": {
+     "v": "u",
+     "r": "Lúc đói, bệnh viện ở quê.",
+     "bang": {
+      "glu": "6,5"
+     },
+     "ab": 1,
+     "n": "5,6–6,9 mmol/L: tiền đái tháo đường (EASL-EASD-EASO 2024, Bảng 3; ADA 2026, Bảng 2.2)."
+    },
+    "lipid": {
+     "v": "e",
+     "r": "Cholesterol toàn phần 6,1 · LDL-C 4,0 · HDL-C 1,1 · triglycerid 2,2 mmol/L.",
+     "ab": 1,
+     "n": "LDL-C 4,0 mmol/L (155 mg/dL), non-HDL 5,0 mmol/L."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Bệnh viện ở quê làm cùng đợt: gan nhiễm mỡ độ I–II, bờ đều, không khối, tĩnh mạch cửa 10 mm, lách 9,5 cm, không dịch; túi mật không sỏi.",
+     "n": "Độ nhiễm mỡ trên siêu âm không cho biết độ xơ; FIB-4 và đàn hồi gan mới trả lời (AASLD 2023, Hình 2)."
+    },
+    "hba1c": {
+     "v": "a",
+     "r": "Tờ kết quả ở quê không có. Bà xin không chích thêm hôm nay.",
+     "n": "Đã có đường huyết đói; không đổi quyết định hôm nay."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 76 l/p, không sóng Q, không biến đổi ST–T."
+    },
+    "fibroscan": {
+     "v": "e",
+     "r": "Phòng khám không có máy. Sau khi nghe giải thích, bà đồng ý đi bệnh viện tỉnh quê trong đợt về giỗ, mang giấy chuyển. Chưa có kết quả hôm nay.",
+     "n": "Bước hai khi FIB-4 vượt ngưỡng (EASL-EASD-EASO 2024, Hình 2; AASLD 2023, Hình 2). FIB-4 = 67 × 40 / (182 × √36) = 2,45."
+    },
+    "test_nhanh_virus": {
+     "n": "Đã có HBsAg, anti-HCV."
+    },
+    "ct_bung": {
+     "n": "Không có khối trên siêu âm, không có chỉ định."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "MASLD (NAFLD), FIB-4 2,45: chưa loại được xơ hóa tiến triển, cần đo đàn hồi gan",
+     "ok": 1,
+     "n": "67 tuổi nên ngưỡng thấp là 2,0 (EASL-EASD-EASO 2024, Hình 2; AASLD 2023, Hình 2). 2,45 nằm giữa 2,0 và 2,67."
+    },
+    {
+     "t": "Tiền đái tháo đường và rối loạn lipid máu",
+     "ok": 1,
+     "n": "Đường đói 6,5; LDL-C 4,0; triglycerid 2,2 mmol/L."
+    },
+    {
+     "t": "Thoái hóa khớp gối hai bên, đỡ một phần",
+     "ok": 1,
+     "n": "Còn đau khi leo cầu thang, giảm đau không đều."
+    },
+    {
+     "t": "Xơ gan",
+     "n": "Chưa có cơ sở: không dấu mất bù, lách không to, tiểu cầu 182. FIB-4 chưa quá 2,67. Chờ đàn hồi gan."
+    },
+    {
+     "t": "Viêm gan virus B, C",
+     "n": "Loại: HBsAg, anti-HCV âm tính."
+    },
+    {
+     "t": "Viêm gan do rượu",
+     "n": "Loại: không uống rượu, không vàng da."
+    },
+    {
+     "t": "Đái tháo đường típ 2",
+     "n": "Chưa đủ: đường đói < 7,0 mmol/L."
+    },
+    {
+     "t": "Tăng huyết áp",
+     "n": "Sau ngưng NSAID, HA phòng khám 128/78, tại nhà 126/78, dưới 135/85 (ESH 2023). Tiếp tục đo định kỳ."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích FIB-4: chưa phải xơ gan nhưng không được coi là yên tâm; chuyển đo đàn hồi gan và khám gan mật (VCTE/SWE) HOẶC một năm lối sống rồi tính lại FIB-4",
+     "v": "c",
+     "n": "EASL-EASD-EASO 2024, tr. 501–502: FIB-4 giữa ngưỡng thấp và 2,67 có hai phương án; AASLD 2023, Hình 2: làm đánh giá bước hai. Ca đi theo phương án đo ngay vì bà nhiều yếu tố nguy cơ."
+    },
+    {
+     "t": "Bàn chuyện tiền cụ thể: chọn nơi đo đúng nơi bà về quê, giấy chuyển ghi đủ kết quả, dặn hỏi giá và mức bảo hiểm trước",
+     "v": "c",
+     "n": "Mức chi trả cho đo đàn hồi gan: không có trong tài liệu đã tải. Chỉ xin đúng một thăm dò đổi được quyết định."
+    },
+    {
+     "t": "Bắt đầu atorvastatin 10 mg/ngày sau khi bàn lợi hại HOẶC lối sống 2–3 tháng rồi mới dùng nếu mỡ máu chưa đạt",
+     "v": "c",
+     "n": "Nguy cơ tim mạch xơ vữa 10 năm khoảng 6% (PREVENT, nguồn bổ sung tự tìm): ACC/AHA 2026, mục 4.2.3.7 khuyến cáo ít nhất statin cường độ vừa ở mức 5 đến < 10% (COR 1), đích LDL-C < 2,6 mmol/L; người Đông Á nên khởi đầu liều thấp. QĐ 3879/2014 (mục IV.4): lối sống 2–3 tháng không đạt mới dùng thuốc. Statin an toàn ở MASLD (EASL-EASD-EASO 2024, tr. 519; AASLD 2023, Bảng 7)."
+    },
+    {
+     "t": "Bỏ hẳn diclofenac còn sót (bảo bà vứt hoặc mang nộp), bôi gel đủ 2–3 lần/ngày, tập cơ đùi",
+     "v": "c",
+     "n": "AGS Beers 2023, Bảng 2; ACR/AF 2019; NICE NG226 2022, mục 1.3–1.4; QĐ 361/2014 mục 4.2.2."
+    },
+    {
+     "t": "Ghi nhận tiến bộ, đặt tiếp đích: giảm thêm để tổng đạt khoảng 3 kg trở lên, đi bộ đủ 150 phút/tuần, không ăn cơm thừa",
+     "v": "c",
+     "n": "≥ 5% để giảm mỡ gan, 7–10% để giảm viêm (EASL-EASD-EASO 2024, tr. 511) hoặc 3–5% cải thiện nhiễm mỡ (AASLD 2023). Tiền đái tháo đường: giảm 5–7% (ADA 2026, mục 3)."
+    },
+    {
+     "t": "Báo tiền đái tháo đường, hẹn thử đường huyết hoặc HbA1c mỗi năm",
+     "v": "c",
+     "n": "ADA 2026, mục 2: người tiền đái tháo đường xét nghiệm lại hằng năm."
+    },
+    {
+     "t": "Dặn đau ngực khi gắng sức hoặc kéo dài, khó thở, yếu liệt, nói khó: gọi 115 ngay, kể cả khi đang uống thuốc mỡ",
+     "v": "c",
+     "n": "Tim mạch là nguyên nhân tử vong hàng đầu ở người NAFLD (AASLD 2023, phần mở đầu); statin giảm nguy cơ, không xóa nguy cơ."
+    },
+    {
+     "t": "Hẹn lại sau khi đo đàn hồi (mang kết quả), và kiểm mỡ máu, ALT sau 4–12 tuần dùng statin",
+     "v": "c",
+     "n": "Lipid 4–12 tuần sau khi khởi hoặc đổi thuốc (ACC/AHA 2026, mục theo dõi đáp ứng). Kiểm ALT kèm là lựa chọn của ca."
+    },
+    {
+     "t": "Thử thêm HbA1c hôm nay",
+     "v": "a",
+     "n": "Được nếu bà đồng ý; đường huyết đói đã đủ cho quyết định."
+    },
+    {
+     "t": "Thêm vitamin E hoặc silymarin \"cho gan đỡ\"",
+     "v": "a",
+     "n": "Không khuyến cáo do thiếu bằng chứng (EASL-EASD-EASO 2024, tr. 513). AASLD 2023 (Bảng 7): vitamin E chỉ cân nhắc chọn lọc, silymarin không nên dùng. Không phải ưu tiên khi tiền eo hẹp."
+    },
+    {
+     "t": "Kê semaglutide hoặc resmetirom điều trị MASH ngay",
+     "v": "w",
+     "n": "Chỉ cho người có xơ hóa đáng kể đã xác định bằng xét nghiệm không xâm lấn: VCTE 10–20 kPa (EASL-EASD-EASO 2026) hoặc 8–15 kPa (AASLD 2025). Bà chưa đo."
+    },
+    {
+     "t": "Chưa cho statin vì gan nhiễm mỡ, sợ hại gan",
+     "v": "w",
+     "n": "Statin an toàn và được khuyến cáo để giảm nguy cơ tim mạch ở NAFLD (AASLD 2023, Bảng 7; EASL-EASD-EASO 2024, tr. 519). Khác với việc chủ động chọn lối sống trước vài tháng."
+    },
+    {
+     "t": "Thấy men gan trong giới hạn, HBsAg âm thì báo \"gan khỏi rồi\", không hẹn nữa",
+     "v": "w",
+     "n": "FIB-4 2,45 vượt ngưỡng 2,0 (EASL-EASD-EASO 2024, Hình 2); siêu âm vẫn còn mỡ."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "MASLD (NAFLD), FIB-4 2,45 (không xác định), chưa loại được xơ hóa tiến triển",
+     "Đã loại viêm gan B, C; không do rượu",
+     "Tiền đái tháo đường; LDL-C 4,0 mmol/L, triglycerid 2,2 mmol/L; thừa cân (BMI 26,6)",
+     "Nguy cơ tim mạch 10 năm mức trung bình (khoảng 6%)",
+     "Thoái hóa khớp gối đỡ một phần; huyết áp về bình thường sau ngưng NSAID"
+    ],
+    "phan_tich_chan_doan": [
+     "Đỡ một phần là hợp lý sau 8 tuần: cân mới giảm 2,4% (đích ≥ 5%, EASL-EASD-EASO 2024, tr. 511), ngủ còn thiếu, gối còn chịu cầu thang. Không phải thất bại; rà lại thuốc (diclofenac uống lại), tuân thủ và chẩn đoán.",
+     "FIB-4 tính từ tuổi, AST, ALT, tiểu cầu: 67 × 40 / (182 × √36) = 2,45. Trên 65 tuổi dùng ngưỡng thấp 2,0 (EASL-EASD-EASO 2024, Hình 2; AASLD 2023, Hình 2). Dùng 1,3 thì cũng phải đo tiếp.",
+     "FIB-4 cao hơn ngưỡng không đồng nghĩa xơ hóa: giá trị dự đoán dương thấp, nhiều dương tính giả (EASL-EASD-EASO 2024, tr. 501). Phải nói đúng mức để bà không hoảng và không bỏ.",
+     "Men gan \"trong giới hạn\" và siêu âm không khối không nói được gì về độ xơ.",
+     "Nhìn ra ngoài lá gan: đường, mỡ, huyết áp, thận, tim. Ở người MASLD, đây thường là nguy cơ lớn hơn chính lá gan (AASLD 2023)."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển tuyến vì một câu hỏi phòng khám không trả lời được: độ đàn hồi. VCTE < 8 kPa thì loại xơ hóa tiến triển, về theo dõi; ≥ 8 kPa thì theo gan mật (EASL-EASD-EASO 2024, Hình 2; AASLD 2023: ≥ 12 kPa gợi ý mạnh).",
+     "Cả hai phương án của EASL đều đúng; chọn đo ngay vì FIB-4 2,45 kèm nhiều yếu tố nguy cơ. Khoảng tính lại FIB-4: 1–3 năm (EASL) hoặc 1–2 năm (AASLD) khi thấp.",
+     "Statin: tính nguy cơ rồi mới quyết, không để men gan quyết định. PREVENT tính bằng mã nguồn bên thứ ba, chưa hiệu chỉnh cho người Việt, chỉ là ước lượng.",
+     "Tiền vẫn là ràng buộc: bỏ HbA1c, không thuốc bổ; giữ đàn hồi gan và thuốc mỡ vì hai thứ này đổi được tiên lượng.",
+     "Xử trí đúng không bảo đảm kết cục tốt: vẫn phải dặn dấu hiệu tim mạch và hẹn theo dõi."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Atorvastatin",
+      "ham_luong": "10 mg",
+      "lieu": "10 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Một giờ cố định, buổi tối cho dễ nhớ",
+      "so_ngay": "Lâu dài; kiểm mỡ máu sau 4–12 tuần",
+      "ghi_chu": "Cường độ vừa (ACC/AHA 2026, Bảng 6); đích LDL-C < 2,6 mmol/L (mục 4.2.3.7). QĐ 3879/2014 ghi 10–20 mg sau 2–3 tháng lối sống: chờ rồi mới uống cũng đúng. Đau cơ nhiều thì báo lại."
+     },
+     {
+      "thuoc": "Diclofenac gel bôi ngoài",
+      "ham_luong": "Theo tuýp đang dùng",
+      "lieu": "2–3 lần/ngày quanh gối đau",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Sáng, chiều, tối",
+      "so_ngay": "Theo đợt đau",
+      "ghi_chu": "QĐ 361/2014 mục 4.2.2; ACR/AF 2019; NICE NG226 2022 mục 1.4.2. Thời gian tối đa: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên khi đau nhiều, tối đa 3 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau",
+      "so_ngay": "Không uống đều hằng ngày",
+      "ghi_chu": "Giữ 1,5 g/ngày (QĐ 361/2014 mục 4.2.2: 1–2 g); không dùng thường quy cũng đúng (NICE NG226 mục 1.4.5)."
+     }
+    ],
+    "dan_do": [
+     "Đi đo đàn hồi gan ở bệnh viện tỉnh đợt về giỗ, mang giấy chuyển và toàn bộ kết quả; hỏi giá, mức bảo hiểm trước.",
+     "Uống atorvastatin 10 mg mỗi tối, không tự bỏ vì nghe nói hại gan (statin an toàn ở gan nhiễm mỡ, AASLD 2023, Bảng 7); đau cơ, mệt lạ thì gọi lại.",
+     "Vứt vỉ diclofenac còn lại. Gối đau: bôi gel đủ lần, tập cơ đùi, hạn chế bế cháu leo cầu thang.",
+     "Đi bộ ít nhất 150 phút/tuần, giữ bát riêng, không rượu (EASL-EASD-EASO 2024, tr. 498, 512).",
+     "Đau tức ngực (nhất là khi gắng sức hoặc quá vài phút), vã mồ hôi, khó thở, méo miệng, yếu tay chân, nói khó: gọi 115, không tự đi xe máy.",
+     "Tái khám sau khi có kết quả đàn hồi; thử lại mỡ máu sau 4–12 tuần uống thuốc, đường máu mỗi năm (ACC/AHA 2026; ADA 2026)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bà Xuyến đo đàn hồi gan ở bệnh viện tỉnh đợt về giỗ: VCTE 7,4 kPa, dưới 8,0, nguy cơ xơ hóa tiến triển thấp (EASL-EASD-EASO 2024, Hình 2); hẹn tính lại FIB-4 sau một năm. Bà uống atorvastatin đều, bỏ hẳn diclofenac, sau ba tháng còn 60 kg, LDL-C 2,5 mmol/L, ALT 30 U/L. Mười tháng sau lượt 2, đang bế cháu lên tầng 4, bà đau thắt ngực, vã mồ hôi; nhớ lời dặn, bà bảo con gọi 115. Bệnh viện chẩn đoán nhồi máu cơ tim không ST chênh lên, đặt một stent; bà qua được nhưng sức yếu hẳn, phải thôi bế cháu và về quê tập phục hồi. Các quyết định trước đó vẫn đúng với dữ kiện lúc ấy: statin và kiểm soát yếu tố nguy cơ làm giảm chứ không xóa nguy cơ, và kết quả gan yên tâm không nói gì về mạch vành.",
+ "nhieu": [
+  "Không đủ tiền xét nghiệm: bà xua tay vì thẻ bảo hiểm ở quê và không muốn xin con. Cách gỡ: hỏi lý do, xếp ưu tiên xét nghiệm đổi được quyết định, hẹn làm ở nơi bà trả được.",
+  "Cháu vàng da tuần đầu và nỗi lo \"lây cho cháu\": câu chuyện dễ kéo bác sĩ đi lạc hoặc dễ bị gạt đi; trả lời ngắn, rồi dùng chính mối lo đó để giải thích vì sao nên thử HBsAg.",
+  "Lời hàng xóm \"gan mỡ uống thuốc mỡ máu là hỏng gan\": nếu không hỏi bà ngại gì, đơn statin sẽ nằm trong tủ."
+ ],
+ "bai_hoc_bien": [
+  "Điển hình không có nghĩa là làm qua loa: vẫn phải đủ các bước loại rượu, virus, thuốc, rồi phân tầng xơ hóa và nhìn ra nguy cơ tim mạch.",
+  "Sau sinh ở người 67 tuổi: người chịu tác động là bà nội đi chăm cữ. Hỏi nhà có gì thay đổi thì ra cả tăng cân, mất ngủ và đau gối.",
+  "Từ chối xét nghiệm: tôn trọng, ghi hồ sơ, có phương án B và một ngày hẹn cụ thể; không ép, cũng không buông.",
+  "Thuốc khớp tự mua: hỏi tên, số viên, số ngày và xem vỉ; lượt sau hỏi lại vì thuốc cũ còn trong nhà.",
+  "Xin giấy nghỉ ốm khi không đi làm: nhu cầu thật là được nghỉ mà không mang tiếng. Đáp bằng giấy đúng sự thật.",
+  "Đỡ một phần sau 8 tuần là bình thường khi cân mới giảm ít; chỉnh tuân thủ trước khi nghi ngờ chẩn đoán.",
+  "Xử trí đúng mà kết cục xấu: đánh giá quyết định theo dữ kiện lúc đó, không theo biến cố về sau."
+ ],
+ "diem_nho": [
+  "MASLD = nhiễm mỡ gan + ≥ 1 yếu tố chuyển hóa, không rượu đáng kể; người châu Á BMI ≥ 23, vòng eo nữ ≥ 80 cm (EASL-EASD-EASO 2024, Bảng 3).",
+  "FIB-4 trước, đàn hồi gan sau; trên 65 tuổi ngưỡng thấp là 2,0 (EASL-EASD-EASO 2024, Hình 2; AASLD 2023, Hình 2).",
+  "Người ≥ 65 tuổi: tránh NSAID uống kéo dài (AGS Beers 2023); gối thì bôi trước (NICE NG226).",
+  "Statin an toàn ở gan nhiễm mỡ; quyết định theo nguy cơ tim mạch, không theo men gan.",
+  "Tim mạch là nguyên nhân tử vong hàng đầu ở người gan nhiễm mỡ (AASLD 2023)."
+ ],
+ "nguon": [
+  "EASL-EASD-EASO 2024 – MASLD (TL-0204): Hình 1 (tr. 493), tr. 494, Bảng 3 (tr. 495), tr. 498–499, Hình 2 và phần giải thích (tr. 501–502), Bảng 7 (tr. 505–506), Hình 3 và tr. 511–513, tr. 519, bảng tổng hợp khuyến cáo (tr. 526–529)",
+  "AASLD 2023 – NAFLD (TL-0207): phần mở đầu, Bảng 1, Hình 2 và chú giải (> 65 tuổi: FIB-4 > 2,0), bảng ngưỡng VCTE, mục Weight loss, Bảng 7, mục ALT bình thường",
+  "EASL-EASD-EASO 2026 (TL-0188); AASLD 2025 semaglutide (TL-0201): ngưỡng VCTE chọn thuốc MASH",
+  "ACG 2017 – bất thường hóa sinh gan (TL-0231): khuyến cáo 2, 3, 11; ACG 2024 – bệnh gan do rượu (TL-0202): Bảng 5",
+  "USPSTF 2020 – sàng lọc viêm gan C (TL-0686)",
+  "AGS Beers 2023 (TL-0022), Bảng 2",
+  "ACR/Arthritis Foundation 2019 (TL-0374); NICE NG226 2022 (TL-0365): mục 1.1, 1.3, 1.4",
+  "QĐ 361/QĐ-BYT 2014 (TL-0286): Thoái hóa khớp gối mục 4.2; Phụ lục NSAID mục 3.3; Phụ lục thuốc giảm đau mục 3.1",
+  "QĐ 3879/QĐ-BYT 2014 (TL-0039): rối loạn lipid máu mục IV.4; ACC/AHA 2026 – rối loạn lipid (TL-0292): mục 4.2.1.1, 4.2.3.7, Bảng 6, theo dõi đáp ứng",
+  "ADA 2026 (TL-0296): mục 2 (Bảng 2.2), mục 3; ESH 2023 (TL-0312): ngưỡng HA tại nhà",
+  "Luật Khám bệnh, chữa bệnh 15/2023/QH15 (TL-0007): Điều 7, 10, 11, 13, 69",
+  "Nguồn bổ sung tự tìm: Luật BHXH 41/2024/QH15, Điều 42 – https://hethongphapluat.com/luat-bao-hiem-xa-hoi-2024/dieu-42 ; TT 25/2025/TT-BYT, Điều 2, 10 – https://cdn.thuvienphapluat.vn/uploads/tintuc/2025/07/01/tt-25-BYT.pdf",
+  "Nguồn bổ sung tự tìm: công thức PREVENT-ASCVD nữ (mã R của bên thứ ba, theo Khan, Circulation 2024) – https://rdrr.io/github/venkmurthy/vmtools/src/R/calcPREVENT.ASCVD.R",
+  "Không có trong tài liệu đã tải: lượng cồn trong cơm rượu; mức bảo hiểm chi trả đo đàn hồi gan; mốc hẹn 8 tuần; nồng độ và lượng gel diclofenac; hướng dẫn riêng cho người MASLD từ chối xét nghiệm."
+ ],
+ "ghi_chu_bien_tap": [
+  "23/12/2026: viết theo sổ cái TH-1139. Tài liệu đã mở: TL-0204, TL-0207, TL-0231, TL-0202, TL-0686, TL-0022, TL-0374, TL-0365, TL-0286, TL-0039, TL-0292, TL-0296, TL-0312, TL-0188, TL-0201, TL-0007.",
+  "Biến 'sau sinh' ở bà 67 tuổi: con dâu sinh mổ, bà lên chăm cữ. 'Nội trợ xin giấy nghỉ ốm': muốn giấy đưa con trai để được về quê nghỉ; không có BHXH.",
+  "Lượt 2 chuyển tuyến đo đàn hồi (theo mục sổ TH-1112); VCTE thấp ở kết cục, biến cố xấu là nhồi máu cơ tim.",
+  "Mâu thuẫn đã có trong sổ, ghi cả hai: ngưỡng FIB-4 người > 65 tuổi, bước hai khi FIB-4 trung gian, mức giảm cân, paracetamol (thoái hóa khớp gối; liều tối đa), thời điểm khởi statin, thuốc 'bổ gan', ngưỡng VCTE chọn thuốc MASH.",
+  "PREVENT ≈ 6% tính từ 67 tuổi, nữ, cholesterol 6,1, HDL 1,1, HA tâm thu 128, eGFR 68, không ĐTĐ, không hút thuốc, chưa dùng thuốc."
+ ]
+}
