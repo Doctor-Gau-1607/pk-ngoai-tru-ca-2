@@ -1,0 +1,886 @@
+{
+ "ma_ca": "TH-0607",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết mới (2026-12-23)",
+ "benh": "TH_tieu_chay_cap_nhiem_trung",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Tiêu chảy cấp nhiễm trùng",
+  "chan_doan_phai_loai_tru": [
+   "Tả",
+   "Lỵ trực trùng",
+   "Viêm ruột thừa"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Xuất hiện triệu chứng mới",
+  "nhieu_benh_nhan": "Đòi kháng sinh",
+  "rang_buoc_nguon_luc": "Không có xét nghiệm nào",
+  "nghe_nghiep": "Buôn bán nhỏ",
+  "yeu_to_khoi_phat": "Sau tự uống kháng sinh",
+  "thuoc_dang_dung": "Thuốc bôi ngoài da không rõ",
+  "ly_do_that_su_den_kham": "Tái khám theo hẹn",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến"
+ },
+ "benh_nhan": {
+  "ten": "Nguyễn Thị Lý",
+  "tuoi": 82,
+  "gioi": "Nữ",
+  "nghe": "Buôn bán nhỏ (bán trứng gà, trứng vịt ở chợ xã)",
+  "can_nang": 44,
+  "chieu_cao": 150,
+  "xung_ho": "Bác sĩ gọi bà là 'bà'. Bà tự xưng 'tui', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Người miền Tây, nói thẳng, còn minh mẫn, quen tự lo, tiếc của (trứng dập không bỏ). Nhớ hẹn rất kỹ, ghi trong sổ tay. Mệt nhưng sốt ruột muốn ra chợ; tin 'thuốc mạnh thì mau hết' và tin người bán thuốc.",
+  "kieu_nhieu": "Đòi kháng sinh: xin 'kháng sinh loại mạnh' ngay câu đầu, nhắc lại khi được giải thích ('tui già rồi, để lâu nó vô máu', 'tiệm thuốc người ta bán liền'). Không tự kể đã uống amoxicillin vì nghĩ đó là 'thuốc đau họng'. Chịu nghe nếu bác sĩ hỏi bà sợ điều gì, nói rõ khi nào sẽ dùng kháng sinh và hẹn khám lại cụ thể.",
+  "nguoi_nha": "Con gái út, chị Thắm, khoảng 50 tuổi, bán rau cạnh sạp mẹ, chở bà đi bằng xe máy, ở cùng nhà. Nhanh miệng, lo cho mẹ, hay mua đồ 'bồi bổ'.",
+  "ten_nguoi_nha": "Con gái (chị Thắm)",
+  "ngoai_hinh": {
+   "da": "#c99a72",
+   "toc": "#cfcac2",
+   "kieuToc": "bui",
+   "ao": "#6d5a7a",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#c9966b",
+    "toc": "#2f2a27",
+    "kieuToc": "bui",
+    "ao": "#5f8a6b",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Tái khám huyết áp theo hẹn; đi cầu lỏng mấy ngày nay, xin kháng sinh",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám không làm được xét nghiệm nào (máu, phân, cấy, test nhanh), không có máy thử đường huyết, không siêu âm, X-quang, CT, nội soi. Có ống nghe, huyết áp kế, nhiệt kế, máy đo SpO₂, máy điện tim, cân. Bệnh viện huyện cách khoảng 12 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bà Nguyễn Thị Lý, 82 tuổi, bán trứng ở chợ xã, đến đúng hẹn đo lại huyết áp, con gái chở. Sổ khám 2 tuần trước: HA 150/86 mmHg, cân 46,5 kg, chưa dùng thuốc huyết áp. Hôm nay bà mệt, nói đi cầu nhiều lần mấy ngày nay. Sinh hiệu: HA 118/70 mmHg, mạch 94 l/p, nhiệt độ 37,7 °C, nhịp thở 20 l/p, SpO₂ 97%. Cân nặng 44 kg.",
+   "ket_luan": "theo_doi",
+   "neu_sai": {
+    "ve_hen": "Cho bà Lý về ngay với mấy gói Oresol, không theo dõi: bà đang nhịn uống vì sợ đi cầu, đứng dậy còn choáng, tiểu rất ít; về nhà dễ tiếp tục uống ít, mất nước nặng lên và té khi ra nhà vệ sinh ban đêm. Người già là nhóm mất nước do tiêu chảy dễ nguy hiểm (IDSA 2017 khuyến cáo 5; QĐ 5642/2015, Tiêu chảy do vi khuẩn, mục 1). Bác sĩ cũng chưa biết bà có uống được mà không nôn hay không.",
+    "nhap_vien": "Bà tỉnh, uống được, mạch 94 l/p, HA 118/70 mmHg, mất nước độ 1: bù đường uống là đủ (QĐ 5642/2015 mục 4.2.3a; IDSA 2017 khuyến cáo 39). Truyền tĩnh mạch dành cho mất nước nặng, sốc, rối loạn tri giác hoặc uống thất bại (IDSA 2017 khuyến cáo 41). Nhập viện làm bà và chị Thắm mất mấy ngày buôn bán, tốn kém, trong khi việc cần làm làm được ngay tại đây.",
+    "chuyen_tuyen": "Chuyển hẳn bà lên bệnh viện huyện cách 12 km: chưa có phân máu, đau bụng khu trú, sốc hay lơ mơ. Ngồi xe khi đang đi cầu liên tục và chờ đợi dễ làm bà thiếu nước thêm, con gái phải bỏ sạp. Xét nghiệm phân được khuyên khi tiêu chảy có sốt (IDSA 2017 khuyến cáo 8) nhưng kết quả không về kịp để đổi việc bù dịch hôm nay; gửi đi khi có dấu nặng hoặc không đỡ."
+   },
+   "loi_mo": "Dạ chào bác sĩ, bữa nay tới hẹn đo lại áp huyết nên tui lên. Mà sẵn đây bác sĩ cho tui ít kháng sinh loại mạnh nghen, tui đi cầu mấy bữa nay chưa dứt, còn ra chợ bán nữa.",
+   "sinh_hieu": {
+    "mach": 94,
+    "ha": "118/70",
+    "nhiet": "37,7",
+    "nhip_tho": 20,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đi cầu lỏng mấy ngày, mệt; xin kháng sinh mạnh cho mau hết để ra chợ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Than phiền tiêu chảy và đòi kháng sinh"
+    },
+    {
+     "id": "hen",
+     "noi_dung": "Hôm nay đúng hẹn đo lại huyết áp, có ghi trong sổ tay. Không tới hẹn thì bà định ở nhà mua thuốc tiệm uống tiếp, không đi khám tiêu chảy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lý do thật đến khám: tái khám theo hẹn"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Đi lỏng từ sáng sớm hôm kia. Hôm kia và hôm qua mỗi ngày khoảng 8 lần, từ nửa đêm tới giờ 4 lần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thời gian và số lần"
+    },
+    {
+     "id": "phan",
+     "noi_dung": "Phân lỏng như nước, màu vàng, tanh, mỗi lần chừng nửa chén. Không máu, không nhầy, không trắng đục như nước vo gạo.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tính chất phân"
+    },
+    {
+     "id": "dau",
+     "noi_dung": "Đau quặn quanh rốn từng cơn trước khi đi, đi xong thì bớt. Không đau cố định bên phải phía dưới, không mót rặn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm đau bụng"
+    },
+    {
+     "id": "sot_non",
+     "noi_dung": "Tối qua con gái đo 38,1 độ, có ớn lạnh. Hôm kia ói 2 lần, hôm nay còn buồn ói nhưng uống được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt và nôn"
+    },
+    {
+     "id": "nuoc",
+     "noi_dung": "Miệng khô, khát ít. Từ tối qua đi tiểu 2 lần, nước vàng sậm. Sáng nay đứng dậy choáng, phải vịn tường một lúc; không ngất, không té.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu mất nước"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Sợ 'uống vô là đi ra' nên uống cầm chừng vài ngụm, nhịn cơm; con gái mua nước ngọt có ga cho uống cho 'khỏe'. Chưa uống Oresol.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi cụ thể từ hôm bệnh bà ăn gì, uống gì, bao nhiêu.",
+     "k": 1,
+     "y": "Uống ít, uống sai loại"
+    },
+    {
+     "id": "ks",
+     "noi_dung": "Cách đây 5 ngày rát họng, không ho, không sốt, ra tiệm thuốc mua amoxicillin viên 500 mg, ngày uống 2 viên. Uống tới ngày thứ 4 thì bắt đầu đi lỏng; sáng hôm qua ngưng, còn dư 4 viên, định đổi 'loại mạnh hơn'. Họng nay hết đau.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'đang uống thuốc gì' thì nói 'không uống gì'. Chỉ kể khi bác sĩ hỏi cụ thể trước khi đi cầu có uống kháng sinh, thuốc đau họng, thuốc mua ở tiệm không.",
+     "k": 1,
+     "y": "Tự uống amoxicillin trước khi tiêu chảy"
+    },
+    {
+     "id": "trung",
+     "noi_dung": "Tối trước hôm bị, bà luộc lòng đào mấy trứng vịt dập bán không được, hai bà cháu ăn. Thằng Bi (cháu ngoại 7 tuổi) cũng sốt, đi lỏng 2 ngày, nay đã hết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguồn lây từ thức ăn, người cùng ăn cũng bệnh"
+    },
+    {
+     "id": "boi",
+     "noi_dung": "Có hũ kem trắng không nhãn mua của người bán dạo ở chợ, bôi hai cẳng chân ngứa khoảng 3–4 tháng nay, ngày một lần, chỉ chỗ ngứa. Bôi thì đỡ ngứa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc bôi ngoài da không rõ"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không uống thuốc gì thường xuyên, không thuốc xổ, không thuốc dạ dày, không thuốc nam. Không dị ứng thuốc đã biết.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Chưa mổ bụng lần nào. Không tiểu đường, chưa nghe ai nói bệnh tim, bệnh thận. Lần khám trước huyết áp hơi cao, được dặn đo lại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử, ruột thừa còn"
+    },
+    {
+     "id": "dich_te",
+     "noi_dung": "Không đi xa, không ăn hải sản sống hay mắm tôm sống, uống nước đun sôi. Ngoài hai bà cháu, hàng xóm và chợ không ai tiêu chảy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dịch tễ tả"
+    },
+    {
+     "id": "cham_soc",
+     "noi_dung": "Con gái ở cùng nhà, hôm nay ở lại được cả buổi, tối canh mẹ được. Bệnh viện huyện cách 12 km, chạy xe 25 phút.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Có người theo dõi, đường đi tuyến trên"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, mệt, hỏi đáp đúng. Môi lưỡi hơi khô, mắt không trũng, da già nhăn khó đánh giá độ chun giãn. Tay chân ấm, không vàng da, không phù. Cân 44 kg (2 tuần trước 46,5 kg: giảm 2,5 kg, khoảng 5%).",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm: HA 120/72 mmHg, mạch 94 l/p. Đứng 1 phút: HA 104/66 mmHg, mạch 106 l/p, choáng nhẹ thoáng qua.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, ấn tức nhẹ quanh rốn, không điểm đau khu trú, hố chậu phải không đau, không phản ứng thành bụng, không đề kháng, không sờ thấy khối, không cầu bàng quang. Nhu động ruột tăng.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 94 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 94 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Phổi không ran (mốc trước khi bù dịch).",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "hong_tai_mui": {
+     "a": "Họng không đỏ, amidan không sưng, không giả mạc. Hạch cổ không sờ thấy.",
+     "k": 0
+    },
+    "sang_loc_sang": {
+     "a": "4AT = 0: tỉnh, định hướng đúng, chú ý được, không thay đổi cấp.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Không dấu thần kinh khu trú.",
+     "k": 0
+    },
+    "truc_trang": {
+     "a": "Không khối, không phân cứng ứ; găng dính phân lỏng vàng, không máu, không nhầy.",
+     "k": 0
+    },
+    "da": {
+     "a": "Hai cẳng chân da khô, bong vảy mịn, vài vết gãi cũ, da mỏng; không mụn mủ, không đỏ nóng. Không rạn da tím, mặt không tròn.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cay_phan": {
+     "v": "u",
+     "r": "Cơ sở không làm được. Gửi bệnh viện huyện thì vài ngày sau mới có kết quả.",
+     "n": "Tiêu chảy có sốt là chỉ định xét nghiệm phân (IDSA 2017 khuyến cáo 8). Ở đây không làm được và kết quả không về kịp: quyết định bằng lâm sàng, khám lại, gửi đi nếu có dấu nặng hay không đỡ."
+    },
+    "soi_phan": {
+     "v": "a",
+     "r": "Cơ sở không làm được.",
+     "n": "ACG 2016 khuyến cáo 2: xét nghiệm phân khi lỵ, bệnh vừa–nặng hoặc kéo dài trên 7 ngày. QĐ 5642/2015 mục 4.2.1 coi hồng cầu, bạch cầu trong phân là tiêu chí cân nhắc kháng sinh; IDSA 2017 khuyến cáo 20 không dùng bạch cầu phân để tìm nguyên nhân."
+    },
+    "cdiff": {
+     "v": "a",
+     "r": "Cơ sở không làm được.",
+     "n": "Tiêu chảy sau dùng kháng sinh: có thể cân nhắc xét nghiệm C. difficile (IDSA 2017 khuyến cáo 18, mức yếu). Hôm nay có nguồn thức ăn và cháu cùng bệnh nên chưa gửi; nêu mốc gửi đi."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Cơ sở không làm được.",
+     "n": "Người 82 tuổi mất nước: muốn biết natri, kali nhưng không có. Thay bằng theo dõi tri giác, mạch, HA nằm–đứng, nước tiểu, yếu cơ; có rối loạn thì chuyển."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Cơ sở không làm được.",
+     "n": "Không biết chức năng thận của bà: thận trọng khi chọn và chỉnh liều thuốc, theo dõi nước tiểu."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Cơ sở không làm được.",
+     "n": "Công thức máu không dùng để xác định nguyên nhân tiêu chảy, có thể giúp đánh giá lâm sàng (IDSA 2017 khuyến cáo 22)."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "(Phòng khám không có máy đo đường huyết mao mạch.)",
+     "n": "Người già ăn kém, choáng: theo dõi tri giác, vã mồ hôi; cho ăn uống sớm."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "(Phòng khám không có que thử nước tiểu.)",
+     "n": "Người già sốt nên hỏi triệu chứng tiết niệu; ở đây sốt đã có nguồn tiêu hóa rõ."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang đều 94 l/p, không ST chênh, không biến đổi ST–T đáng kể.",
+     "n": "Không bắt buộc; làm hay không đều không trừ điểm."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Cơ sở không có siêu âm.",
+     "n": "Không có điểm đau khu trú: chưa cần. Nếu đau chuyển xuống hố chậu phải thì chuyển; người lớn tuổi nghi viêm ruột thừa ưu tiên CT (WSES 2025 khuyến cáo 3.4)."
+    },
+    "ct_bung": {
+     "v": "n",
+     "r": "Cơ sở không có CT.",
+     "n": "Không có dấu hiệu bụng ngoại khoa."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tiêu chảy cấp nhiễm trùng (nghi vi khuẩn từ trứng vịt chưa chín), mất nước độ 1, ở người rất cao tuổi vừa tự uống amoxicillin",
+     "ok": 1,
+     "n": "Tiêu chảy phân nước 3 ngày, sốt, đau quặn, cháu ăn cùng cũng bệnh; IDSA 2017 Bảng 2: trứng chưa nấu chín gắn với Salmonella, Shigella. Mất nước độ 1 theo QĐ 5642/2015 mục 3.1 (mạch < 100, HA bình thường, tiểu ít, sụt khoảng 5% cân)."
+    },
+    {
+     "t": "Tả",
+     "n": "Phân vàng, mỗi lần ít, có sốt và đau quặn; tả điển hình toàn nước như nước vo gạo, khối lượng rất lớn, thường không sốt, ít đau (QĐ 4178/2007 mục II.1a). Không có yếu tố dịch tễ tả."
+    },
+    {
+     "t": "Lỵ trực trùng",
+     "n": "Không phân nhầy máu, không mót rặn, sốt nhẹ; thiếu hội chứng lỵ (QĐ 5642/2015, Lỵ trực khuẩn, mục 3.3). Shigella vẫn có thể khởi đầu bằng phân nước (mục 3.1b): dặn quay lại nếu có máu, mót rặn."
+    },
+    {
+     "t": "Viêm ruột thừa",
+     "n": "Đau quặn quanh rốn đi kèm đi cầu, không điểm đau hố chậu phải, không phản ứng thành bụng. Thang Alvarado không đủ đặc hiệu ở người lớn và khó phân biệt thể biến chứng ở người già (WSES 2020 Statement 1.3), lại cần công thức máu: khám lại bụng trước khi cho về."
+    },
+    {
+     "t": "Tiêu chảy do kháng sinh, gồm Clostridioides difficile",
+     "n": "Đi lỏng từ ngày uống thứ 4 nên không bỏ qua; nhưng có thức ăn nghi ngờ và người cùng ăn bị bệnh, người không uống thuốc. Không loại trừ được vì không có xét nghiệm: ngưng amoxicillin, theo dõi, gửi đi nếu không đỡ (IDSA 2017 khuyến cáo 18)."
+    },
+    {
+     "t": "Suy thượng thận do corticoid trong thuốc bôi không rõ",
+     "n": "Ít khả năng: bôi vùng nhỏ 3–4 tháng, không hình thái Cushing. Buồn nôn, choáng trùng với triệu chứng suy thượng thận nhưng giải thích được bằng mất nước. ESE/ES 2024 khuyến cáo 2.9: cảnh giác khi đang dùng corticoid không uống mà có triệu chứng gợi ý, bôi liều cao hoặc trên 1 năm; hết tiêu chảy mà còn mệt, tụt HA thì nghĩ lại."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Theo dõi tại phòng khám 3–4 giờ: cho uống Oresol từng ngụm, ghi lượng uống, số lần đi và tiểu, đếm mạch, đo HA nằm–đứng, nghe phổi lại; khám lại bụng trước khi cho về",
+     "v": "c",
+     "n": "Mất nước độ 1, uống được: bù đường uống bằng Oresol (QĐ 5642/2015 mục 4.2.3a; IDSA 2017 khuyến cáo 39, Bảng 7). Thời gian theo dõi 3–4 giờ là lựa chọn của ca vì tuổi và choáng khi đứng."
+    },
+    {
+     "t": "Pha đúng gói Oresol, ngày đầu khoảng 2 lít, sau mỗi lần đi lỏng uống thêm; đủ nước thì tiểu đều, miệng ẩm",
+     "v": "c",
+     "n": "Mất nước nhẹ–vừa người lớn: ORS 2–4 lít, rồi uống theo nhu cầu đến khoảng 2 lít/ngày và bù phần mất tiếp (IDSA 2017 Bảng 7, khuyến cáo 43). Chọn mức thấp và nghe phổi lại vì bà 82 tuổi là lựa chọn của ca. Người già tiêu chảy nặng nên ưu tiên dung dịch điện giải cân bằng (ACG 2016 khuyến cáo 5)."
+    },
+    {
+     "t": "Ăn lại ngay khi bù nước: cháo thịt, súp, cơm mềm; không nhịn ăn; bỏ nước ngọt thay nước",
+     "v": "c",
+     "n": "Ăn lại theo tuổi trong hoặc ngay sau bù dịch (IDSA 2017 khuyến cáo 45); nước ngọt có ga không dùng để bù nước (IDSA 2017 Bảng 7)."
+    },
+    {
+     "t": "Ngưng amoxicillin, không uống 4 viên còn lại, không tự mua thêm kháng sinh",
+     "v": "c",
+     "n": "Đau họng cấp thường tự khỏi, đa số không cần kháng sinh (NICE NG84 2018, mục 1.1.1, 1.1.6) và họng nay bình thường; kháng sinh gây tiêu chảy (NG84, phần bàn luận: khoảng 2–25% tùy thuốc), liên quan C. difficile và Salmonella đa kháng (IDSA 2017 Bảng 2)."
+    },
+    {
+     "t": "Hôm nay chưa kê kháng sinh, bù dịch và khám lại sớm; HOẶC cân nhắc kê vì người già có sốt (nếu kê thì ghi rõ lý do, theo dõi đáp ứng)",
+     "v": "c",
+     "n": "Hai cách đều đúng. IDSA 2017 khuyến cáo 36 (tiêu chảy phân nước, không đi nước ngoài: không kháng sinh kinh nghiệm), ACG 2016 khuyến cáo 9–10. QĐ 5642/2015 mục 4.2.1: cân nhắc kháng sinh khi người già hoặc có sốt; mục 4.2.2a: ciprofloxacin 0,5 g × 2 lần/ngày × 5 ngày, thay thế azithromycin 0,5 g/ngày × 5 ngày (ACG 2016 Bảng 4: azithromycin 500 mg × 3 ngày). Khác nhau vì QĐ 2015 coi tuổi là nguy cơ, hai hướng dẫn kia dựa trên người lớn miễn dịch bình thường."
+    },
+    {
+     "t": "Nói rõ với bà vì sao không đưa 'kháng sinh mạnh' theo yêu cầu, hỏi điều bà lo, và nêu mốc nào sẽ dùng kháng sinh",
+     "v": "c",
+     "n": "Lời mẫu: \"Bà sợ nó vô máu, tui hiểu. Bữa nay bà không đi cầu ra máu, bụng mềm, còn uống được; cái cứu bà là nước muối đường. Uống thêm thuốc mạnh có thể làm đi cầu nặng hơn. Mai bà lên, nếu còn sốt, có máu hay đuối hơn thì tui đổi cách liền.\""
+    },
+    {
+     "t": "Hỏi kỹ hũ thuốc bôi, dặn mang đến; tạm ngưng kem không nhãn, dùng kem dưỡng ẩm cho da khô; báo ngay nếu mệt lả, choáng kéo dài",
+     "v": "c",
+     "n": "Không rõ thành phần, có thể có corticoid: bôi kéo dài gây teo da (QĐ 4416/2023, Viêm da tiếp xúc mục 3.2.1); đang dùng mà có triệu chứng gợi ý, bôi liều cao hoặc trên 1 năm thì cảnh giác suy thượng thận (ESE/ES 2024 khuyến cáo 2.9). Ở bà nguy cơ thấp: vùng nhỏ, mới vài tháng, triệu chứng giải thích được bằng mất nước."
+    },
+    {
+     "t": "Dặn bà và chị Thắm đến ngay (hoặc đi thẳng bệnh viện huyện) khi: phân máu, sốt cao, đau bụng dồn xuống bên phải hay đau tăng, ói không uống được, tiểu rất ít, lơ mơ, choáng ngất",
+     "v": "c",
+     "n": "Mất nước độ 2 (mạch 100–120, HA < 90, thiểu niệu – QĐ 5642/2015 mục 3.1) hoặc không uống được thì truyền dịch (mục 4.2.3a); sốt từ 38,3 °C (ACG 2016 Hình 1) hoặc lỵ (khuyến cáo 2) thì cần tìm nguyên nhân."
+    },
+    {
+     "t": "Hẹn khám lại ngày mai, và thêm một lần sau khoảng 5–7 ngày",
+     "v": "c",
+     "n": "Đánh giá lại nước, điện giải, ăn uống và kháng sinh khi triệu chứng còn (IDSA 2017 khuyến cáo 29). Mốc ngày cụ thể cho người lớn không có trong tài liệu đã tải: lựa chọn của ca vì tuổi."
+    },
+    {
+     "t": "Rửa tay xà phòng sau đi cầu và trước khi chạm thức ăn; bỏ trứng dập, nấu trứng chín; nghỉ bán đến khi hết tiêu chảy",
+     "v": "c",
+     "n": "IDSA 2017 khuyến cáo 52, 54; QĐ 5642/2015, Tiêu chảy do vi khuẩn, mục 6. Thời gian nghỉ cụ thể cho người bán thực phẩm không có trong tài liệu đã tải (IDSA khuyến cáo 26: theo y tế địa phương)."
+    },
+    {
+     "t": "Chưa quyết thuốc huyết áp hôm nay; hẹn đo tại nhà khi đã khỏi, mang số đo đến",
+     "v": "c",
+     "n": "HA 140–159/90–99 cần xác nhận bằng HA ngoài phòng khám (ESC 2024, Bảng khuyến cáo 6); số hôm nay thấp do mất nước, không dùng để kết luận."
+    },
+    {
+     "t": "Paracetamol 500 mg khi sốt hoặc khó chịu, tổng dưới 3 g/ngày",
+     "v": "a",
+     "n": "Người cao tuổi: paracetamol < 3 g/ngày, tránh NSAID (QĐ 361/2014, Phụ lục NSAID mục 3.3)."
+    },
+    {
+     "t": "Men vi sinh ngắn ngày (hoặc không dùng)",
+     "v": "a",
+     "n": "IDSA 2017 khuyến cáo 49: có thể dùng (yếu); ACG 2016 khuyến cáo 6: không khuyến cáo, trừ bệnh sau kháng sinh. Chủng, liều không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Smecta (diosmectit) hỗ trợ",
+     "v": "a",
+     "n": "QĐ 5642/2015 mục 4.2.3b có nêu; liều không có trong tài liệu đã tải. Không thay được Oresol."
+    },
+    {
+     "t": "Gửi bệnh viện huyện cấy phân trong khi vẫn điều trị tại đây",
+     "v": "a",
+     "n": "Đúng chỉ định khi có sốt (IDSA 2017 khuyến cáo 8) nhưng kết quả chậm và đi lại khó cho bà; làm được thì tốt, không bắt buộc hôm nay."
+    },
+    {
+     "t": "Cho loperamid để cầm đi cầu ngay",
+     "v": "w",
+     "n": "Tránh khi tiêu chảy có sốt hoặc nghi tiêu chảy viêm (IDSA 2017 khuyến cáo 47); thuốc cầm không thay bù dịch (khuyến cáo 46); QĐ 5642/2015 mục 4.2.3b: không lạm dụng."
+    },
+    {
+     "t": "Kê theo ý bà: thêm một kháng sinh nữa chung với amoxicillin, hoặc tiêm ceftriaxon 'cho mạnh'",
+     "v": "w",
+     "n": "Kháng sinh đường truyền chỉ dùng khi nặng, nhiễm khuẩn toàn thân (QĐ 5642/2015 mục 4.2.2); phối hợp không có chỉ định, thêm nguy cơ C. difficile."
+    },
+    {
+     "t": "Cho uống tiếp amoxicillin đủ liệu trình vì 'đang uống dở'",
+     "v": "w",
+     "n": "Amoxicillin không nằm trong lựa chọn kinh nghiệm (IDSA 2017 khuyến cáo 31: fluoroquinolon hoặc azithromycin khi có chỉ định); họng đã hết đau."
+    },
+    {
+     "t": "Hạ sốt, giảm đau bụng bằng ibuprofen hay diclofenac",
+     "v": "w",
+     "n": "Người cao tuổi nên tránh NSAID (QĐ 361/2014, Phụ lục NSAID mục 3.3), nhất là khi đang thiếu nước."
+    },
+    {
+     "t": "Dặn nhịn uống, nhịn ăn cho đỡ đi cầu và uống thuốc cầm",
+     "v": "h",
+     "n": "Bù dịch và ăn lại sớm là nền tảng (IDSA 2017 khuyến cáo 39, 45); thuốc cầm không thay bù dịch (khuyến cáo 46). Ở người 82 tuổi đang mất nước, làm vậy có thể dẫn tới sốc."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tiêu chảy cấp (3 ngày, phân nước) nhiễm trùng, nghi vi khuẩn do trứng vịt chưa chín",
+     "Mất nước độ 1 (sụt khoảng 5% cân, choáng khi đứng)",
+     "Người rất cao tuổi (82), vừa tự uống amoxicillin 4 ngày: theo dõi khả năng tiêu chảy do kháng sinh/C. difficile",
+     "Chưa có dấu hiệu nguy hiểm; loại tả, lỵ trực trùng, viêm ruột thừa trên lâm sàng",
+     "HA cao chưa xác nhận (150/86 lần trước); đang dùng thuốc bôi không rõ thành phần"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: vì sao hôm nay đi khám → khởi phát, số lần, tính chất phân → đau bụng, sốt, nôn → dấu mất nước, ăn uống → thuốc đã uống (hỏi riêng kháng sinh) và thuốc bôi → thức ăn, người cùng ăn → tiền sử, người chăm. Bà đến vì hẹn đo huyết áp: nếu chỉ làm đúng việc hẹn thì bỏ sót mất nước; nếu chỉ nghe 'xin kháng sinh' thì bỏ sót amoxicillin.",
+     "Thứ tự khám: tri giác, niêm mạc, cân so với sổ cũ → mạch, HA nằm–đứng → bụng (tìm điểm đau khu trú) → phổi, tim trước khi bù dịch → da. HA 118/70 trông 'đẹp' nhưng thấp hơn mốc 150/86; cân giảm 2,5 kg là bằng chứng mất nước rõ nhất khi không có xét nghiệm (mất 5–6% cân là độ 1 – QĐ 5642/2015 mục 3.1). Mạch đứng 106 l/p không có trong bảng phân độ (bảng dùng mạch, HA thường): ca coi đó là thiếu dịch cần theo dõi.",
+     "Cận lâm sàng: không có gì để gửi ngay; liệt kê điều muốn làm (cấy phân, điện giải, creatinin) rồi thay bằng theo dõi lâm sàng và mốc chuyển.",
+     "Vì sao là nhiễm trùng: phân nước, sốt, đau quặn, trứng lòng đào (IDSA 2017 Bảng 2), cháu cùng ăn cùng bệnh. Amoxicillin có thể góp phần (làm dễ nhiễm Salmonella đa kháng, C. difficile – IDSA 2017 Bảng 2) nhưng không giải thích được cháu bị bệnh.",
+     "Tả, lỵ, viêm ruột thừa: xem phần chẩn đoán phân biệt. Dừng lại trước khi kết luận: người rất già có thể biểu hiện không rầm rộ (nhận định lâm sàng chung, không có trong tài liệu tiêu hóa đã tải); nếu lơ mơ, bụng đau khu trú hay ăn uống sụt nhanh thì mở lại chẩn đoán.",
+     "Áp dụng cho người ≥ 75 tuổi: các khuyến cáo kháng sinh, loperamid chủ yếu viết cho người lớn miễn dịch bình thường, không có ngưỡng riêng cho bà; hạ ngưỡng theo dõi và chuyển tuyến."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng đúng: theo dõi tại phòng khám vài giờ, đạt thì cho về (uống được, không nôn, có đi tiểu, mạch giảm, đứng bớt choáng, bụng không đau khu trú) và khám lại ngày mai.",
+     "Bù dịch là điều trị chính: Oresol; dịch thay thế khi hết gói: 8 thìa cà phê đường + 1 thìa cà phê muối trong 1 lít, hoặc nước cháo muối (QĐ 4178/2007 mục III.2a, viết cho bệnh tả).",
+     "Kháng sinh: ghi cả hai cách; ca chọn chưa kê vì phân không máu, sốt nhẹ, còn uống được và khám lại được ngay. Kê sau khi cân nhắc theo QĐ 5642 không sai; kê vì người bệnh đòi thì sai. Nếu kê cho người 82 tuổi chưa biết chức năng thận, ca nghiêng về azithromycin (fluoroquinolon có nguy cơ gân và C. difficile – ACG 2016 phần kháng sinh; AGS Beers 2023: giảm liều ciprofloxacin khi ClCr < 30).",
+     "Từ chối kê theo yêu cầu: công nhận nỗi lo → nói điều mình đã khám thấy → giải thích hại của thuốc thêm → đưa việc thay thế (Oresol, khám lại) → nêu mốc đổi quyết định.",
+     "Thuốc bôi: không dính tới tiêu chảy hôm nay nhưng phải ghi vào bệnh án, xem hũ thuốc.",
+     "Theo dõi đến đầu giờ chiều (đã xử trí đúng): uống được khoảng một lít, không nôn, đi một lần, có tiểu, mạch giảm còn tám mươi sáu, huyết áp nằm một trăm hai mươi tư trên bảy mươi tư, đứng không choáng – cho về."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oresol (muối bù nước)",
+      "ham_luong": "Gói pha đúng thể tích ghi trên gói (ưu tiên ORS áp lực thẩm thấu thấp; công thức QĐ 4178: NaCl 3,5 g, NaHCO₃ 2,5 g, KCl 1,5 g, glucose 20 g/1 lít)",
+      "lieu": "Khoảng 2 lít trong ngày đầu (khoảng 1 lít trong 3–4 giờ tại phòng khám), sau đó thêm sau mỗi lần đi lỏng, tổng tự do khoảng 2 lít/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Từng ngụm nhỏ, đều, ngay tại phòng khám; ói thì nghỉ rồi uống chậm lại",
+      "so_ngay": "Đến khi hết tiêu chảy",
+      "ghi_chu": "IDSA 2017 Bảng 7, khuyến cáo 39, 43; QĐ 4178/2007 mục III.2a; QĐ 5642/2015 mục 4.2.3a."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên/lần, cách ít nhất 6 giờ; tổng dưới 3 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt hoặc đau khó chịu",
+      "so_ngay": "1–3 ngày, khi cần",
+      "ghi_chu": "QĐ 361/2014, Phụ lục NSAID mục 3.3 (< 3 g/ngày); Phụ lục thuốc giảm đau mục 3.1 (cách 6–8 giờ)."
+     },
+     {
+      "thuoc": "Kháng sinh: chưa kê hôm nay (ngưng amoxicillin)",
+      "ham_luong": "—",
+      "lieu": "Cách thay thế nếu cân nhắc theo QĐ 5642: ciprofloxacin 0,5 g × 2 lần/ngày × 5 ngày hoặc azithromycin 0,5 g/ngày × 5 ngày (ACG 2016: azithromycin 500 mg × 3 ngày)",
+      "duong": "Uống (nếu kê)",
+      "thoi_diem": "Quyết định lại khi khám ngày mai",
+      "so_ngay": "3–5 ngày (nếu kê)",
+      "ghi_chu": "IDSA 2017 khuyến cáo 36; ACG 2016 khuyến cáo 9–10, Bảng 4; QĐ 5642/2015 mục 4.2.1, 4.2.2a."
+     },
+     {
+      "thuoc": "Kem dưỡng ẩm không mùi (thay kem không nhãn)",
+      "ham_luong": "Loại có nhãn",
+      "lieu": "Bôi mỏng 2 cẳng chân",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "1–2 lần/ngày, sau tắm",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "QĐ 4416/2023, Viêm da tiếp xúc mục 3.2.1 (dùng dưỡng ẩm, hạn chế corticoid bôi kéo dài). Số lần bôi là lựa chọn của ca."
+     }
+    ],
+    "dan_do": [
+     "Pha Oresol đúng lượng nước, uống từng ngụm cả ngày; pha rồi không dùng nước ngọt thay.",
+     "Ăn cháo, súp, cơm mềm ngay; đừng nhịn.",
+     "Ngưng amoxicillin, mang 4 viên còn lại và hũ kem đến lần sau.",
+     "Đứng dậy từ từ, đêm đi vệ sinh gọi con; không đi cầu thang, không chạy xe.",
+     "Đến ngay nếu: phân có máu hay nhầy máu, sốt cao, đau bụng dồn một chỗ, ói không uống được, cả buổi không tiểu, lơ mơ, ngất.",
+     "Rửa tay xà phòng; bỏ trứng dập; chưa ra sạp khi còn đi lỏng.",
+     "Mai lên khám lại, chừng một tuần nữa khám thêm lần nữa. Khi khỏi, đo huyết áp ở nhà hoặc tiệm thuốc và ghi lại."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 6 ngày",
+   "tiep_don": "Bà Lý tái khám theo hẹn, chị Thắm đi cùng. Lần khám lại hôm sau: đã hết sốt, đi 3 lần, uống ăn được, không cần thêm kháng sinh. Nay là ngày thứ 9 của bệnh. Bà nói ba bữa nay bụng sình và đi lỏng trở lại. Sinh hiệu: HA 138/80 mmHg, mạch 82 l/p, nhiệt độ 36,6 °C, nhịp thở 18 l/p, SpO₂ 98%. Cân nặng 45 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bà Lý đã hết sốt, lên cân lại (45 kg), HA 138/80 mmHg, ăn uống được, bụng mềm: không có lý do nằm viện. Nhập viện vì 'đi lỏng lại' tốn tiền, con gái phải nghỉ bán, dễ kéo theo truyền dịch và kháng sinh không cần. Việc cần làm là tìm thứ mới trong ăn uống và thử ngưng nó (IDSA 2017 khuyến cáo 27).",
+    "chuyen_tuyen": "Chuyển huyện ngay là sớm: mới ngày thứ 9, chưa tới mốc tiêu chảy kéo dài 14 ngày (ACG 2016), không sốt, không máu, triệu chứng đi theo bữa sữa. Bà phải đi 12 km, chờ đợi, trong khi có thể thử ngưng sữa vài ngày rồi đánh giá; chuyển khi không đỡ hoặc có dấu nặng.",
+    "theo_doi": "Giữ bà lại nhiều giờ để theo dõi, truyền dịch: bà không thiếu nước (tiểu tốt, niêm mạc ẩm, HA không tụt khi đứng), uống được (IDSA 2017 khuyến cáo 41 chỉ truyền khi mất nước nặng, sốc, rối loạn tri giác hoặc uống thất bại). Tốn cả buổi chợ mà không đổi được gì."
+   },
+   "loi_mo": "Bác sĩ ơi, bữa đó về đỡ thiệt, tưởng hết rồi. Mà ba bữa nay bụng nó sình, sôi ọc ọc, đi lỏng lại. Kỳ này bác sĩ cho tui kháng sinh cho nó dứt luôn đi.",
+   "sinh_hieu": {
+    "mach": 82,
+    "ha": "138/80",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "moi",
+     "noi_dung": "Ba ngày nay bụng chướng, sôi, đánh hơi nhiều, đi phân lỏng sủi bọt chua 3–4 lần/ngày. Đây là cái mới, hồi đầu không có.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Triệu chứng mới"
+    },
+    {
+     "id": "da_do",
+     "noi_dung": "Sau lần khám đầu 3–4 ngày, phân đã sệt, ngày 1–2 lần, hết sốt, hết choáng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã đỡ rồi mới nặng lại"
+    },
+    {
+     "id": "sua",
+     "noi_dung": "Chị Thắm mua sữa bột cho người già, pha đầy 2 ly mỗi ngày từ hôm bà đỡ để 'lại sức'; trước đó bà hầu như không uống sữa. Uống chừng một hai giờ là sôi bụng, đi lỏng. Hôm con bận, không pha thì bụng êm, chỉ đi 1 lần.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'ăn uống sao' thì nói 'ăn bình thường'. Chỉ kể khi bác sĩ hỏi từ hôm đỡ có ăn hay uống thêm thứ gì mới, có uống sữa không, đi lỏng sau món nào.",
+     "k": 1,
+     "y": "Sữa mới thêm, triệu chứng đi theo sữa"
+    },
+    {
+     "id": "co_do",
+     "noi_dung": "Không sốt, không máu, không nhầy, không đau bụng nhiều (chỉ tức, đánh hơi thì bớt), không ói, ăn được cơm, tiểu nhiều, không choáng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu hiệu nặng"
+    },
+    {
+     "id": "ks2",
+     "noi_dung": "Bốn viên amoxicillin còn cất trong tủ; tối qua định uống lại, con gái cản. Ở chợ người ta bảo 'đi cầu dây dưa là chưa đủ kháng sinh'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ý định tự dùng kháng sinh lại"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Không uống thuốc gì thêm, không thuốc xổ. Oresol uống được hai ngày đầu rồi thôi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có thuốc mới gây tiêu chảy"
+    },
+    {
+     "id": "boi2",
+     "noi_dung": "Đem theo hũ kem: hũ nhựa trắng, không nhãn, không hạn dùng. Ngưng bôi từ bữa đó, chân hơi ngứa lại; không mệt thêm, không choáng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã xem thuốc bôi, chưa có dấu hiệu sau ngưng"
+    },
+    {
+     "id": "ha_nha",
+     "noi_dung": "Đo ở tiệm thuốc hai lần trong tuần: 142/82 và 148/86.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Huyết áp ngoài phòng khám"
+    },
+    {
+     "id": "ban",
+     "noi_dung": "Hai hôm nay đã ra chợ ngồi bán nửa buổi; thằng Bi khỏe, trong nhà không ai bị thêm.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Lây lan, công việc"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh táo, niêm mạc ẩm, không vàng da, không phù. Cân 45 kg (lần trước 44 kg).",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, chướng hơi nhẹ, gõ vang, nhu động tăng, không điểm đau khu trú, không phản ứng, không khối.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm: 138/80 mmHg, mạch 82 l/p. Đứng 1 phút: 134/80 mmHg, mạch 86 l/p, không choáng.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Phân lỏng vàng, không máu, không nhầy; không khối.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 82 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 82 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Phổi không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "da": {
+     "a": "Hai cẳng chân da khô, ít vảy, vài vết gãi; không đỏ nóng, không mủ.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cay_phan": {
+     "v": "a",
+     "r": "Cơ sở không làm được.",
+     "n": "Hôm nay không sốt, không máu, chưa tới 14 ngày. Kéo dài 14–30 ngày thì phải cấy hoặc xét nghiệm vi sinh (ACG 2016 Hình 1)."
+    },
+    "cdiff": {
+     "v": "a",
+     "r": "Cơ sở không làm được.",
+     "n": "Đã dùng amoxicillin nên vẫn giữ trong đầu (IDSA 2017 khuyến cáo 18); triệu chứng đi theo sữa, không sốt, bụng không đau: chưa gửi. Không đỡ sau ngưng sữa thì gửi."
+    },
+    "soi_phan": {
+     "v": "a",
+     "r": "Cơ sở không làm được.",
+     "n": "Xét nghiệm phân khi bệnh kéo dài trên 7 ngày, nếu có điều kiện (ACG 2016 khuyến cáo 2). Ở đây thử ngưng sữa trước."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Cơ sở không làm được.",
+     "n": "Ăn uống được, không yếu cơ, không choáng."
+    },
+    "abdus": {
+     "v": "n",
+     "r": "Cơ sở không có siêu âm.",
+     "n": "Bụng mềm, không điểm đau: không có câu hỏi cho siêu âm."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tiêu chảy cấp nhiễm trùng đang hồi phục, kéo dài hơn dự kiến do không dung nạp lactose sau nhiễm trùng ruột (uống nhiều sữa mới)",
+     "ok": 1,
+     "n": "Đã đỡ rồi đi lỏng lại đúng từ lúc thêm sữa, chướng, sôi, đỡ khi không uống; không sốt, không máu. Người không đỡ cần xét cả nguyên nhân không nhiễm trùng như không dung nạp lactose (IDSA 2017 khuyến cáo 27)."
+    },
+    {
+     "t": "Nhiễm C. difficile sau amoxicillin",
+     "n": "Ít khả năng hôm nay: ngưng amoxicillin một tuần, không sốt, bụng không đau, triệu chứng đi theo sữa. Vẫn trong khoảng 28 ngày sau kháng sinh, khoảng mà phần lớn ca C. difficile từng tiếp xúc (IDSA 2017, phần bằng chứng của khuyến cáo 18): không đỡ sau ngưng sữa thì gửi xét nghiệm."
+    },
+    {
+     "t": "Nhiễm khuẩn còn hoạt động hoặc tái nhiễm, cần kháng sinh",
+     "n": "Đã hết sốt, phân không máu, đã lên cân, người nhà không ai bị thêm."
+    },
+    {
+     "t": "Tả",
+     "n": "Phân vàng sủi bọt, lượng ít, không mất nước, không dịch tễ (QĐ 4178/2007 mục II.1)."
+    },
+    {
+     "t": "Lỵ trực trùng",
+     "n": "Không sốt, không nhầy máu, không mót rặn (QĐ 5642/2015, Lỵ trực khuẩn, mục 3.3)."
+    },
+    {
+     "t": "Viêm ruột thừa",
+     "n": "Không đau khu trú, không phản ứng thành bụng, sinh hiệu bình thường, 9 ngày đang khá lên."
+    },
+    {
+     "t": "Bệnh ruột không nhiễm trùng (viêm ruột mạn, khối u đại tràng)",
+     "n": "Chưa nghĩ tới lúc này; nếu kéo dài từ 14 ngày phải xét viêm ruột mạn, hội chứng ruột kích thích sau nhiễm (IDSA 2017 khuyến cáo 28); viêm đại tràng mạn, ung thư đại tràng cũng nằm trong chẩn đoán phân biệt (QĐ 5642/2015 mục 3.5)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Tạm ngưng sữa bột và đồ nhiều sữa khoảng 1–2 tuần rồi thử lại từng ít một; bồi bổ bằng cháo, cá, thịt, trứng chín, đậu hũ",
+     "v": "c",
+     "n": "Người chưa đỡ cần đánh giá lại, kể cả không dung nạp lactose (IDSA 2017 khuyến cáo 27). Thời gian ngưng cho người lớn không có trong tài liệu đã tải: lựa chọn của ca."
+    },
+    {
+     "t": "Ăn đủ bữa, không kiêng khem chỉ cháo trắng",
+     "v": "c",
+     "n": "Trở lại chế độ ăn hợp tuổi (IDSA 2017 khuyến cáo 45); bà 82 tuổi, nhẹ cân, kiêng kéo dài sẽ suy kiệt."
+    },
+    {
+     "t": "Sau mỗi lần phân lỏng uống thêm Oresol đến khi hết tiêu chảy",
+     "v": "c",
+     "n": "IDSA 2017 khuyến cáo 43, Bảng 7."
+    },
+    {
+     "t": "Không kê kháng sinh; giải thích đợt này do sữa, ruột chưa tiêu kịp, kháng sinh không chữa được",
+     "v": "c",
+     "n": "Không sốt, không máu, đang hồi phục: không còn lý do dùng (IDSA 2017 khuyến cáo 36; ACG 2016 khuyến cáo 9–10). QĐ 5642/2015 mục 4.2.1 liệt kê người già là cơ địa để cân nhắc, nhưng không còn sốt hay phân máu. Lời mẫu: \"Lần này bụng sình là do sữa, hổng phải vi trùng. Uống thêm kháng sinh chỉ làm ruột lâu lành. Bà ngưng sữa ít bữa, không bớt thì tui gửi đi thử phân.\""
+    },
+    {
+     "t": "Thu lại 4 viên amoxicillin, dặn hai mẹ con không tự mua hay uống kháng sinh thừa",
+     "v": "c",
+     "n": "Kháng sinh gây tiêu chảy (NICE NG84 2018, phần bàn luận) và liên quan C. difficile, Salmonella đa kháng (IDSA 2017 Bảng 2)."
+    },
+    {
+     "t": "Hẹn lại sau khoảng 5–7 ngày; đến sớm và chuyển huyện xét nghiệm phân, C. difficile nếu sốt, phân máu, đau bụng tăng, mất nước, không đỡ sau ngưng sữa hoặc kéo dài tới 14 ngày",
+     "v": "c",
+     "n": "IDSA 2017 khuyến cáo 8, 18, 27–29; ACG 2016 Hình 1 (14–30 ngày: xét nghiệm vi sinh rồi điều trị theo nguyên nhân). Mốc 5–7 ngày là lựa chọn của ca."
+    },
+    {
+     "t": "Hoàn tất việc hẹn ban đầu: đo HA tại nhà sáng–tối sau khi hết bệnh, ghi sổ, hẹn khám huyết áp",
+     "v": "c",
+     "n": "HA 140–159/90–99: chẩn đoán dựa trên HA ngoài phòng khám (ESC 2024, Bảng khuyến cáo 6). Số đo tiệm thuốc 142/82, 148/86 cần đo lại có hệ thống."
+    },
+    {
+     "t": "Bỏ hẳn kem không nhãn, tiếp tục dưỡng ẩm; chân còn ngứa thì khám da, kê thuốc có nhãn, dùng ngắn ngày",
+     "v": "c",
+     "n": "Corticoid bôi kéo dài gây teo da (QĐ 4416/2023, Viêm da tiếp xúc mục 3.2.1)."
+    },
+    {
+     "t": "Loperamid ngắn ngày nếu phải ra chợ (4 mg rồi 2 mg sau mỗi lần lỏng, tối đa 8 mg/ngày, không quá 48 giờ), hoặc không dùng",
+     "v": "a",
+     "n": "IDSA 2017 khuyến cáo 47 (người lớn, phân nước, không sốt); ACG 2016 phần thuốc cầm tiêu chảy (≤ 8 mg/ngày, ≤ 48 giờ; Bảng 4 chú thích cho tới 16 mg/24 giờ khi dùng kèm kháng sinh – 8 mg là con số thận trọng hơn); QĐ 5642/2015 mục 4.2.3b: không lạm dụng."
+    },
+    {
+     "t": "Men vi sinh (hoặc không dùng)",
+     "v": "a",
+     "n": "IDSA 2017 khuyến cáo 49 so với ACG 2016 khuyến cáo 6 (ngoại lệ sau kháng sinh)."
+    },
+    {
+     "t": "Kê ciprofloxacin hoặc metronidazol theo kinh nghiệm 'cho dứt'",
+     "v": "w",
+     "n": "Không có chỉ định (IDSA 2017 khuyến cáo 36); thêm nguy cơ gân, C. difficile ở người già (ACG 2016 phần kháng sinh)."
+    },
+    {
+     "t": "Tiếp tục 2 ly sữa mỗi ngày vì bà gầy cần bổ",
+     "v": "w",
+     "n": "Triệu chứng đi theo sữa; đang làm đi lỏng lại, dễ thiếu nước (IDSA 2017 khuyến cáo 27)."
+    },
+    {
+     "t": "Dặn chỉ ăn cháo trắng muối đến khi phân thành khuôn",
+     "v": "w",
+     "n": "Trái khuyến cáo ăn lại sớm (IDSA 2017 khuyến cáo 45), dễ suy kiệt ở người 82 tuổi."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tiêu chảy cấp nhiễm trùng, ngày thứ 9, phần nhiễm trùng đã lui",
+     "Triệu chứng mới: không dung nạp lactose sau nhiễm trùng ruột do thêm sữa nên khỏi chậm",
+     "Không mất nước, không dấu hiệu nguy hiểm",
+     "Còn theo dõi: C. difficile (đã dùng amoxicillin), tiêu chảy kéo dài nếu tới 14 ngày",
+     "Việc còn lại: xác nhận huyết áp; bỏ thuốc bôi không nhãn"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: diễn tiến từ lần trước (đỡ rồi mới nặng lại) → cái gì mới xuất hiện → ăn uống, thuốc mới thêm → dấu nặng → ý định tự dùng kháng sinh → việc hẹn cũ (huyết áp, thuốc bôi).",
+     "Thứ tự khám: cân, niêm mạc, HA nằm–đứng (đã hết mất nước) → bụng (chướng hơi, không điểm đau) → trực tràng nếu cần xem phân.",
+     "Cận lâm sàng: không có; dùng phép thử ngưng sữa có mốc thời gian làm công cụ chẩn đoán.",
+     "Vì sao nghĩ tới sữa (IDSA 2017 khuyến cáo 27): sữa là thứ duy nhất mới thêm; triệu chứng sau uống 1–2 giờ, chướng, sôi; hôm không uống thì êm. Người già ít uống sữa mà bỗng uống 2 ly đầy là chi tiết dễ bị bỏ qua vì ai cũng coi sữa là 'thuốc bổ'.",
+     "Diễn tiến thường là đỡ dần; đỡ rồi nặng lại phải tìm lý do: tái nhiễm, thuốc, thức ăn, C. difficile – không mặc định 'thiếu kháng sinh'."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về, chỉ đổi một việc chính (ngưng sữa) để còn đọc được kết quả; thêm nhiều thuốc cùng lúc sẽ không biết cái gì có tác dụng.",
+     "Đòi kháng sinh lần hai: nhắc lại điều đã hứa ở lần đầu (mốc nào thì dùng) và cho bà thấy lần này chưa chạm mốc nào; nói thêm với chị Thắm để giữ 4 viên thuốc.",
+     "Khỏi chậm không đồng nghĩa nặng: mốc đáng lo là sốt, máu, đau khu trú, mất nước, sụt cân, quá 14 ngày (ACG 2016: 14–30 ngày là tiêu chảy kéo dài).",
+     "Quay lại việc bà thật sự đến vì nó: hẹn huyết áp. Ghi vào sổ của bà ngày khám và số cần đo."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oresol",
+      "ham_luong": "Gói pha đúng thể tích ghi trên gói",
+      "lieu": "Uống thêm sau mỗi lần phân lỏng (khoảng 1 ly nhỏ 150–250 mL)",
+      "duong": "Uống",
+      "thoi_diem": "Sau mỗi lần đi lỏng",
+      "so_ngay": "Đến khi hết tiêu chảy",
+      "ghi_chu": "IDSA 2017 khuyến cáo 43, Bảng 7 (trẻ > 10 kg: 120–240 mL mỗi lần; người lớn theo nhu cầu đến khoảng 2 lít/ngày). Lượng 1 ly là ca suy rộng."
+     },
+     {
+      "thuoc": "Không kê kháng sinh; không kê thuốc cầm tiêu chảy thường quy",
+      "ham_luong": "—",
+      "lieu": "—",
+      "duong": "—",
+      "thoi_diem": "—",
+      "so_ngay": "—",
+      "ghi_chu": "IDSA 2017 khuyến cáo 36, 46; ACG 2016 khuyến cáo 9–10."
+     },
+     {
+      "thuoc": "Kem dưỡng ẩm có nhãn",
+      "ham_luong": "—",
+      "lieu": "Bôi mỏng 2 cẳng chân",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "1–2 lần/ngày",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "Thay kem không nhãn (QĐ 4416/2023, Viêm da tiếp xúc mục 3.2.1). Số lần bôi là lựa chọn của ca."
+     }
+    ],
+    "dan_do": [
+     "Ngưng sữa bột, sữa đặc một đến hai tuần; sau đó thử lại nửa ly, sôi bụng thì ngưng.",
+     "Ăn đủ bữa, đủ đạm: cá, thịt, trứng nấu chín, đậu hũ.",
+     "Bỏ 4 viên amoxicillin; không mua kháng sinh ngoài tiệm.",
+     "Đến sớm nếu sốt, phân máu, đau bụng tăng, ói, tiểu ít, choáng, hoặc ngưng sữa chừng năm ngày mà vẫn đi lỏng.",
+     "Hết bệnh thì đo huyết áp sáng–tối vài ngày, ghi sổ, mang lên khám huyết áp."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bà ngưng sữa, sau hai ngày bụng hết sôi nhưng còn đi phân nát ngày 1–2 lần thêm vài hôm. Đến ngày thứ 13 kể từ khi bệnh, phân mới thành khuôn ngày 1 lần – chậm hơn mức vài ngày mà hai mẹ con chờ đợi. Bà không dùng thêm kháng sinh, không phải chuyển viện; một tháng sau cân 46 kg, uống lại được nửa ly sữa. Đợt đo huyết áp tại nhà trung bình khoảng 144/84 mmHg, được hẹn khám riêng về huyết áp. Kem không nhãn đã bỏ, chân đỡ ngứa nhờ dưỡng ẩm. Bà không còn luộc lòng đào trứng dập cho cháu ăn.",
+ "nhieu": [
+  "Amoxicillin tự mua trước khi đi lỏng: kéo về 'tiêu chảy do kháng sinh', nhưng sốt và cháu cùng ăn cùng bệnh cho thấy nhiễm trùng từ thức ăn; vẫn giữ C. difficile trong danh sách vì không có xét nghiệm.",
+  "Kem bôi không nhãn: không gây tiêu chảy, nhưng phải xem vì có thể chứa corticoid.",
+  "HA 118/70 trông bình thường nhưng là tụt so với 150/86 của bà.",
+  "Lời xin 'kháng sinh mạnh' và việc hẹn đo huyết áp dễ làm buổi khám trôi sang hướng khác trước khi đánh giá mất nước."
+ ],
+ "bai_hoc_bien": [
+  "Rất cao tuổi: sốt nhẹ, khát ít, da khó đánh giá; dựa vào cân so với sổ cũ, HA so với nền, HA tư thế, tri giác.",
+  "Ca điển hình: giá trị nằm ở quy trình – hỏi đủ, đánh giá mất nước trước, nghĩ tới ruột thừa và tả, lỵ dù thấy quen.",
+  "Không có xét nghiệm nào: thay bằng theo dõi vài giờ, khám lại, mốc chuyển tuyến viết rõ; phép thử ngưng sữa có hẹn.",
+  "Đòi kháng sinh: từ chối việc kê theo yêu cầu, không từ chối người bệnh; nói rõ mốc đổi quyết định.",
+  "Buôn bán nhỏ: trứng dập là nguồn lây cho cả bà và cháu; áp lực ra chợ làm bà muốn thuốc mạnh.",
+  "Tự uống kháng sinh và thuốc bôi không rõ: phải hỏi cụ thể mới lộ; mang hũ, vỉ thuốc đến.",
+  "Tái khám theo hẹn: người già có thể chỉ đến vì hẹn; bệnh cấp đi kèm phải được hỏi tới, việc hẹn cũ phải được hoàn tất.",
+  "Triệu chứng mới và khỏi chậm: hỏi 'từ lúc đỡ, có gì mới' trước khi nghĩ thiếu kháng sinh."
+ ],
+ "diem_nho": [
+  "Mất nước độ 1: khát ít, da bình thường, mạch < 100, HA bình thường, tiểu ít, mất 5–6% cân; độ 2: mạch 100–120, HA < 90, thiểu niệu (QĐ 5642/2015 mục 3.1).",
+  "Người lớn mất nước nhẹ–vừa: ORS 2–4 lít rồi uống theo nhu cầu đến khoảng 2 lít/ngày (IDSA 2017 Bảng 7).",
+  "Tiêu chảy phân nước: không kháng sinh kinh nghiệm (IDSA khuyến cáo 36); QĐ 5642 mục 4.2.1 cho cân nhắc ở người già – ghi cả hai.",
+  "Loperamid: tránh khi có sốt hoặc nghi tiêu chảy viêm (IDSA khuyến cáo 47).",
+  "Tiêu chảy sau kháng sinh: nghĩ tới C. difficile (IDSA khuyến cáo 18).",
+  "Đỡ rồi nặng lại: xét nguyên nhân không nhiễm trùng, trong đó có không dung nạp lactose (IDSA khuyến cáo 27)."
+ ],
+ "nguon": [
+  "BYT QĐ 5642/2015 – TL-0038 – Tiêu chảy do vi khuẩn mục 1, 3.1, 4.2.1, 4.2.2, 4.2.3, 6 (tr. 73–77); Lỵ trực khuẩn mục 3.1, 3.3",
+  "BYT QĐ 4178/2007 bệnh tả – TL-0176 – mục II.1, III.2a",
+  "IDSA 2017 Infectious Diarrhea – TL-0230 – khuyến cáo 5, 8, 18, 20, 22, 26–29, 31, 36, 39, 41, 43, 45–47, 49, 52, 54; Bảng 2, 7",
+  "ACG 2016 Acute Diarrheal Infections – TL-0233 – khuyến cáo 2, 5, 6, 9, 10; Hình 1; Bảng 4; phần loperamid và kháng sinh",
+  "WSES 2020 viêm ruột thừa – TL-0263 – Statement 1.3; WSES 2025 – TL-0053 – khuyến cáo 3.4",
+  "NICE NG84 2018 đau họng cấp – mục 1.1.1, 1.1.6 và phần bàn luận tác dụng phụ",
+  "BYT QĐ 361/2014 – TL-0286 – Phụ lục NSAID mục 3.3; Phụ lục thuốc giảm đau mục 3.1",
+  "BYT QĐ 4416/2023 da liễu – Viêm da tiếp xúc mục 3.2.1; ESE/ES 2024 – TL-0063 – khuyến cáo 2.9",
+  "AGS Beers 2023 – TL-0022 – Bảng 6 (ciprofloxacin); ESC 2024 tăng huyết áp – TL-0305 – Bảng khuyến cáo 6",
+  "Không có trong tài liệu đã tải: mốc ngày tái khám cho người lớn, thời gian ngưng sữa, thời gian nghỉ bán của người buôn thực phẩm, liều smecta và men vi sinh, ngưỡng riêng cho người ≥ 75 tuổi."
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-23: viết mới. Đã đọc lại bản chữ: TL-0038, TL-0176, TL-0230, TL-0233, TL-0263, TL-0053, TL-0286, TL-0063, TL-0305, TL-0022, QĐ 4416, NICE NG84.",
+  "Mâu thuẫn áp dụng theo sổ: kháng sinh kinh nghiệm ở người già (QĐ 5642 so với IDSA/ACG), azithromycin 3 hay 5 ngày, loperamid, men vi sinh, dạng dịch bù, bạch cầu phân, paracetamol người cao tuổi. Không phát sinh mục mới.",
+  "Ràng buộc: khoa_cls xn + sieu_am (kéo theo X-quang, CT, nội soi); máy điện tim có; không máy đường huyết, không que nước tiểu.",
+  "Chi tiết tự chọn: tên, tuổi, cân, sinh hiệu, số lần đi, khoảng cách 12 km, mốc khám lại, lượng 2 lít ngày đầu, kết cục."
+ ]
+}
