@@ -1,0 +1,830 @@
+{
+ "ma_ca": "TH-0992",
+ "phien_ban_kho": "0.3",
+ "benh": "Trĩ",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Trĩ",
+  "chan_doan_phai_loai_tru": [
+   "Ung thư trực tràng",
+   "Nứt hậu môn"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Đòi truyền dịch",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "nghe_nghiep": "Lập trình viên",
+  "yeu_to_khoi_phat": "Khởi phát âm thầm từ từ",
+  "thuoc_dang_dung": "Tự mua amoxicillin",
+  "ly_do_that_su_den_kham": "Mâu thuẫn gia đình",
+  "loai_ket_cuc": "Xử trí ẩu nhưng may mắn không sao"
+ },
+ "benh_nhan": {
+  "ten": "Phan Thị Quế Anh",
+  "tuoi": 46,
+  "gioi": "Nữ",
+  "nghe": "Lập trình viên công ty phần mềm, làm ở nhà 3 ngày mỗi tuần",
+  "can_nang": 56,
+  "chieu_cao": 158,
+  "xung_ho": "Bác sĩ gọi 'chị'. Chị xưng 'em', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Nhanh, gọn, quen làm việc với máy, muốn 'fix lỗi' cho nhanh: tự tra, tự mua thuốc. Mệt, dễ tủi thân khi nhắc chuyện nhà. Sống cùng chồng, hai con (15 và 9 tuổi) và mẹ chồng.",
+  "kieu_nhieu": "Đòi truyền dịch: xin truyền đạm ngay từ đầu và nhắc lại khi bác sĩ bàn việc khác ('mất máu vậy phải truyền chứ'). Được giải thích có lý lẽ, có cách thay thế và được lắng nghe thì chịu. Chuyện nhà chỉ nói khi bác sĩ hỏi nhẹ nhàng.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#e4b592",
+   "toc": "#1f1915",
+   "kieuToc": "buoc",
+   "ao": "#6b7f99",
+   "aoKieu": "thun",
+   "kinh": true,
+   "nep": 1,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Đi cầu ra máu đỏ, người mệt, xin truyền đạm",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Phòng khám không có máy CT."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Phan Thị Quế Anh, 46 tuổi, lập trình viên. Đến vì đi cầu ra máu đỏ, người mệt, xin truyền dịch. Sinh hiệu: HA 116/74 mmHg, mạch 80 l/p, nhiệt 36,7 °C, nhịp thở 16 l/p, SpO₂ 98%. Cân nặng 56 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Chị Quế Anh được nằm viện truyền dịch trong khi mạch, huyết áp bình thường, không hạ huyết áp tư thế, Hb 126 g/L và uống được: đường tiêm chỉ dùng khi không dùng được đường khác, đó là một nguyên tắc dự phòng phản vệ (TT 51/2017, Điều 4 khoản 1). Chị mất ngày làm, tốn tiền, và tin rằng cứ mệt là phải truyền. Phân cứng, thói quen ngồi lâu và việc tìm nguyên nhân chảy máu vẫn còn nguyên.",
+    "chuyen_tuyen": "Chuyển chị sang ngoại khoa để cắt trĩ ngay là quá tay: trĩ nội sa tự co lại, chưa thử điều chỉnh ăn uống và thói quen là bước đầu tay (ASCRS 2024, khuyến cáo 3); phẫu thuật cắt trĩ dành chủ yếu cho trĩ ngoại hoặc trĩ hỗn hợp độ III–IV (khuyến cáo 7). Chị có thể chịu đau sau mổ, nguy cơ bí tiểu, chảy máu và phải nghỉ làm giữa đợt chạy dự án, trong khi đại tràng vẫn chưa được soi.",
+    "cap_cuu": "Gọi cấp cứu, đặt đường truyền cho chị là quá mức: chị tỉnh, mạch 80, HA 116/74, đứng dậy không choáng, máu chỉ ra theo lần đi cầu. Chị tốn chi phí, có thể phải chờ lâu ở khoa cấp cứu rồi về với đơn thuốc trĩ, không ai lên lịch soi đại tràng, và lần sau chảy máu chị càng ngại đi khám."
+   },
+   "loi_mo": "Bác sĩ ơi, em đi cầu ra máu đỏ lòm, người mệt rã rời. Bác sĩ truyền cho em chai đạm được không?",
+   "sinh_hieu": {
+    "mach": 80,
+    "ha": "116/74",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đi cầu ra máu đỏ, hai tuần nay gần như lần nào đi cầu cũng ra. Người mệt, muốn được truyền đạm cho lại sức.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "dac_diem_mau",
+     "noi_dung": "Máu đỏ tươi, ra sau khi phân đã ra: dính giấy, nhỏ giọt, có lần thành tia vào bồn làm đỏ nước. Không lẫn trong phân, không máu cục, không nhầy, phân không đen. Hai tuần nay gần như lần nào đi cầu cũng có, khoảng 3 lần mỗi tuần; trước đó thỉnh thoảng mới ra.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Máu đỏ tươi, tách khỏi phân"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Bắt đầu khoảng 8 tháng trước, chỉ thấy vệt máu trên giấy, lâu lâu một lần. Cứ tăng dần, không nhớ ngày nào rõ, không có đợt nào đột ngột.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát âm thầm, tăng dần"
+    },
+    {
+     "id": "sa_bui",
+     "noi_dung": "Khoảng 3 tháng nay khi rặn có cục mềm lòi ra ở hậu môn, đứng dậy một lát thì tự thụt vào, chưa bao giờ phải lấy tay đẩy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Búi sa tự co"
+    },
+    {
+     "id": "dau",
+     "noi_dung": "Vướng, ngứa, rát âm ỉ. Không đau nhói như dao cắt hay như mảnh kính khi phân đi qua, không đau kéo dài hàng giờ sau đi cầu. Bốn, năm hôm nay rát hơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có kiểu đau của nứt hậu môn"
+    },
+    {
+     "id": "tao_bon",
+     "noi_dung": "Khoảng một năm nay táo bón nặng dần: trước ngày nào cũng đi, giờ 2–3 ngày mới đi, phân cứng thành cục, phải rặn nhiều, đi xong vẫn thấy chưa hết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Táo bón tiến triển"
+    },
+    {
+     "id": "sinh_hoat",
+     "noi_dung": "Ngồi máy 11–12 giờ mỗi ngày. Đi cầu mang điện thoại hoặc laptop vào đọc log, ngồi 20–30 phút. Đang họp thì nhịn. Uống cà phê 3–4 ly, nước lọc chừng 1 lít, hay ăn mì gói, bánh mì, ít rau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố thúc đẩy trĩ"
+    },
+    {
+     "id": "thuoc_tu_mua",
+     "noi_dung": "Năm ngày trước ra nhà thuốc, tả là 'đau rát ở dưới, ra máu'; không ai khám, được bán amoxicillin 500 mg và một tuýp kem bôi trĩ. Nghĩ là 'bị viêm' nên uống amoxicillin ngày 2 lần, hôm nhớ hôm quên, còn nửa vỉ. Kem bôi ngày 2 lần, trên hộp ghi có hydrocortison. Hai hôm nay phân nát, mỗi ngày 1–2 lần, chùi nhiều nên rát hơn.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'đang uống thuốc gì' thì chỉ nói có bôi kem trĩ. Chỉ kể amoxicillin khi bác sĩ hỏi cụ thể thuốc kháng sinh, thuốc mua ở nhà thuốc, hoặc hỏi phân nát, rát tăng sau uống gì.",
+     "k": 1,
+     "y": "Tự mua amoxicillin và kem bôi có corticoid"
+    },
+    {
+     "id": "di_ung",
+     "noi_dung": "Chưa từng bị dị ứng thuốc nào. Không bệnh mạn tính, không uống aspirin, thuốc giảm đau hay thuốc chống đông.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử dị ứng, thuốc gây chảy máu"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Cân vẫn 56 kg như năm ngoái. Không đau bụng quặn, không sốt, không đi cầu ban đêm, không mót rặn liên tục, khuôn phân không nhỏ dẹt đi. Bụng hơi chướng những ngày không đi cầu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc dấu báo động"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Gia đình không ai bị ung thư đại tràng hay polyp; mẹ ruột có trĩ. Chưa từng nội soi đại tràng, chưa từng thử phân tìm máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử gia đình, chưa tầm soát"
+    },
+    {
+     "id": "met",
+     "noi_dung": "Mệt từ hai tuần nay, đúng đợt chạy dự án: ngủ 4–5 tiếng mỗi đêm. Ăn uống được, không nôn, không chóng mặt khi đứng lên, không ngất, leo cầu thang không hụt hơi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mệt do thiếu ngủ, uống được"
+    },
+    {
+     "id": "truyen_cu",
+     "noi_dung": "Tháng trước mệt quá, gọi chị Đào hàng xóm (trước làm điều dưỡng) sang truyền tại nhà một chai đạm. Chị ấy bảo 'ra máu chắc trĩ thôi, thiếu chất', không đo huyết áp. Truyền xong ngủ được một giấc nên nghĩ là nhờ đạm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã tự truyền tại nhà, không thăm khám"
+    },
+    {
+     "id": "kinh",
+     "noi_dung": "Kinh nguyệt đều, lượng vừa, kỳ cuối cách đây 10 ngày.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "chuyen_nha",
+     "noi_dung": "Tối qua cãi nhau to: mẹ chồng nói 'ngồi máy cả ngày, đau chỗ đó mà cũng làm quá', anh Khải (chồng) nói 'lúc nào em cũng kêu mệt, con cái ai lo'. Muốn được nằm truyền vài tiếng để chồng phải đến đón, cả nhà thấy em bệnh thật, và được yên một lúc.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi nhẹ nhàng vì sao chị muốn truyền, ở nhà dạo này thế nào, hay có ai đỡ đần không. Bác sĩ gạt ngang việc truyền thì chị không kể.",
+     "k": 1,
+     "y": "Động cơ thật: mâu thuẫn gia đình"
+    },
+    {
+     "id": "an_toan",
+     "noi_dung": "Chồng không đánh, không dọa nạt; chị không sợ về nhà. Buồn, hay khóc nhưng không có ý nghĩ làm hại mình.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, quầng mắt thâm, vẻ thiếu ngủ. Môi, lưỡi ẩm, da véo không lâu mất. Niêm mạc mắt và lòng bàn tay hồng. Không vàng da, không hạch thượng đòn, hạch bẹn.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 116/74 mmHg, mạch 80 l/p; đứng 1 phút 114/76 mmHg, mạch 88 l/p, không choáng.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, hơi chướng. Không đau, không sờ thấy khối, gan lách không to.",
+     "k": 1
+    },
+    "quan_sat_hau_mon": {
+     "a": "Da quanh hậu môn đỏ nhẹ, vài vết xước do lau. Banh nhẹ nếp hậu môn: không vết nứt ở đường giữa sau và trước. Khi rặn có ba búi niêm mạc hồng tím lòi ra ở 3, 7 và 11 giờ, hết rặn thì tự thụt vào. Không khối cứng tím đau ở rìa hậu môn, không lỗ dò, không sưng nóng.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Cơ thắt trương lực bình thường, thăm không đau nhói. Không sờ thấy khối hay chỗ cứng. Lòng trực tràng còn ít phân mềm, găng dính máu đỏ tươi.",
+     "k": 1
+    },
+    "soi_hau_mon": {
+     "a": "Trên đường lược có ba búi trĩ nội ở 3, 7, 11 giờ, sung huyết, búi 7 giờ có điểm rỉ máu. Không vết nứt, không loét, không sùi, không khối u.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 80 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 80 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, phổi không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tam_than": {
+     "a": "Tỉnh, nói nhanh, rơm rớm nước mắt khi nhắc chuyện nhà. Khí sắc hơi trầm, ngủ ít do làm việc khuya. Không ý nghĩ tự hại.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "Hb 126 g/L · MCV 88 fL · bạch cầu 6,8 G/L · tiểu cầu 286 G/L",
+     "n": "Chảy máu nhiều tháng kèm mệt: cần biết có thiếu máu không trước khi trả lời chuyện truyền. Kết quả bình thường là bằng chứng để giải thích cho chị. Ngưỡng Hb cần chuyển tuyến do trĩ: không có trong tài liệu đã tải.",
+     "bang": {
+      "wbc": 6.8,
+      "neu_pct": 58.0,
+      "neu": 3.94,
+      "lym_pct": 33.0,
+      "lym": 2.24,
+      "mono_pct": 6.0,
+      "mono": 0.41,
+      "eos_pct": 2.5,
+      "eos": 0.17,
+      "baso_pct": 0.5,
+      "baso": 0.04,
+      "rbc": 4.3,
+      "hgb": 126,
+      "hct": 0.38,
+      "mcv": 88.4,
+      "mch": 29.3,
+      "mchc": 332,
+      "rdw": 13.2,
+      "plt": 286
+     }
+    },
+    "ferritin_sat": {
+     "v": "a",
+     "r": "Ferritin 41 ng/mL · sắt huyết thanh 13 µmol/L · bão hòa transferrin 23%",
+     "n": "Xem dự trữ sắt khi chảy máu kéo dài. Hb và MCV bình thường nên không bắt buộc."
+    },
+    "noi_soi_dt": {
+     "v": "e",
+     "r": "(Cần chuẩn bị ruột nên chưa làm được hôm nay; phòng khám xếp được lịch trong 2 tuần tới.)",
+     "n": "Có chỉ định, không cấp cứu: chảy máu không tự quy cho trĩ; táo bón tiến triển là lý do nội soi (ASCRS 2024, khuyến cáo 2); 46 tuổi, đã đến tuổi tầm soát theo USPSTF 2021 (từ 45)."
+    },
+    "fit": {
+     "v": "a",
+     "r": "fHb 72 µg Hb/g phân (từ 10 trở lên là dương tính)",
+     "n": "Đang chảy máu nhìn thấy nên dương tính không nói được nguồn từ đâu. FIT ≥ 10 µg Hb/g thì ưu tiên chuyển soi (ACPGBI/BSG 2022, khuyến cáo 2), còn FIT âm cũng không được dùng một mình để loại khỏi chuyển khám (khuyến cáo 3). Ở chị đã có chỉ định soi."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH 2,1 mUI/L · FT4 13 pmol/L",
+     "n": "Táo bón nặng dần: suy giáp là một nguyên nhân thứ phát (WGO 2025, danh mục nguyên nhân thứ phát)."
+    },
+    "cdiff": {
+     "v": "n",
+     "n": "Phân chỉ hơi nát 1–2 lần/ngày sau uống amoxicillin, không phải tiêu chảy đáng kể: ngừng kháng sinh và theo dõi."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Trĩ nội độ II (Goligher) đang chảy máu, trên nền táo bón mạn nặng dần và ngồi bồn cầu lâu; chưa thiếu máu; cần nội soi đại tràng để loại trừ ung thư trực tràng",
+     "ok": 1,
+     "n": "Máu đỏ tươi sau phân, búi sa khi rặn rồi tự co (AGA 2026, Bảng 1); soi hậu môn thấy ba búi trĩ nội, một búi rỉ máu."
+    },
+    {
+     "t": "Ung thư trực tràng",
+     "n": "Không sụt cân, thăm trực tràng không khối, soi hậu môn không u, Hb bình thường. Nhưng 46 tuổi, táo bón tiến triển, chưa từng soi: phải nội soi đại tràng mới loại được (ASCRS 2024, khuyến cáo 2)."
+    },
+    {
+     "t": "Nứt hậu môn",
+     "n": "Không đau sắc như xé khi đi cầu và kéo dài sau đó; không vết nứt ở đường giữa sau hay trước; thăm trực tràng không đau nhói (ASCRS 2023 nứt hậu môn, mục mở đầu; AGA 2026, BPA 1). Hai bệnh có thể đi cùng nên vẫn phải nhìn."
+    },
+    {
+     "t": "Thiếu máu do mất máu mạn là nguyên nhân gây mệt",
+     "n": "Hb 126 g/L, MCV bình thường, mạch và huyết áp tư thế ổn. Mệt khớp với ngủ 4–5 giờ mỗi đêm."
+    },
+    {
+     "t": "Viêm đại trực tràng (viêm loét, nhiễm trùng, tiêu chảy do kháng sinh)",
+     "n": "Táo bón là chính, không nhầy máu, không sốt, không đau quặn; phân nát mới 2 hôm sau amoxicillin."
+    },
+    {
+     "t": "Nhiễm trùng hậu môn – áp xe cần kháng sinh",
+     "n": "Không sốt, không sưng nóng đỏ đau, bạch cầu bình thường: không có chỉ định kháng sinh."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích hôm nay chưa cần truyền dịch, truyền đạm: kết quả khám và máu cho thấy chị không mất nước, không thiếu máu; thay bằng ăn đủ bữa, uống nước, ngủ bù và giải quyết chỗ chảy máu",
+     "v": "c",
+     "n": "Chỉ tiêm truyền khi không dùng được đường khác (TT 51/2017, Điều 4 khoản 1). Chị ăn uống được, không hạ huyết áp tư thế, Hb 126 g/L. Nói kèm việc sẽ làm để chị không thấy bị từ chối suông."
+    },
+    {
+     "t": "Ngừng amoxicillin, không đổi sang kháng sinh khác",
+     "v": "c",
+     "n": "Trĩ chưa biến chứng, không dấu nhiễm trùng. Kháng sinh không cần thiết vẫn mang nguy cơ tác dụng phụ, dị ứng, C. difficile và chọn lọc vi khuẩn kháng thuốc (WHO AWaRe 2022, mục 'No antibiotic care', tr. 6). Kháng sinh riêng cho trĩ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tăng chất xơ tới 20–30 g/ngày (tăng dần), uống đủ nước, dùng thêm thuốc làm mềm phân: macrogol 17 g/ngày hoặc psyllium",
+     "v": "c",
+     "n": "Điều chỉnh ăn uống là đầu tay (ASCRS 2024, khuyến cáo 3, mạnh); xơ và nước cho mọi người bị trĩ (bàn luận khuyến cáo 3). Mốc 20–30 g (AGA 2026, bàn luận BPA 2; AGA-ACG 2023, Bảng 4). Macrogol khởi đầu 17 g/ngày (AGA-ACG 2023, Bảng 4; WGO 2025, Bảng 9)."
+    },
+    {
+     "t": "Sửa thói quen đi cầu: không mang điện thoại, laptop vào nhà vệ sinh, ngồi không quá 3 phút, không rặn, không nhịn khi mắc",
+     "v": "c",
+     "n": "Rặn và ngồi lâu liên quan triệu chứng trĩ (ASCRS 2024, khuyến cáo 3; AGA 2026, BPA 2; mốc 3 phút trong bàn luận BPA 2)."
+    },
+    {
+     "t": "Hẹn nội soi đại tràng trong những tuần tới (không cấp cứu), hướng dẫn chuẩn bị ruột",
+     "v": "c",
+     "n": "Ba mức nguồn: ASCRS 2024 (khuyến cáo 2, có điều kiện) soi ở người chọn lọc, gồm táo bón mới hoặc tiến triển, đến tuổi tầm soát; AGA 2026 (bàn luận BPA 1) nên cân nhắc soi toàn bộ đại tràng khi chảy máu trực tràng; ACPGBI/BSG 2022 (khuyến cáo 3, 13) không loại chỉ bằng FIT, FIT thấp mà còn chảy máu thì soi sigma. Tuổi tầm soát: USPSTF 2021 từ 45; Asia-Pacific 2022 ưu tiên từ 50 (Statement 6)."
+    },
+    {
+     "t": "Hỏi riêng và lắng nghe chuyện nhà, hỏi về an toàn, giấc ngủ; đề nghị (nếu chị đồng ý) giải thích bệnh cho chồng, gợi ý phân lại việc nhà; hỗ trợ tâm lý nếu buồn, mất ngủ kéo dài",
+     "v": "c",
+     "n": "Đây là lý do thật của việc xin truyền; không giải quyết thì chị sẽ đi truyền ở nơi khác. Kỹ năng giao tiếp; hướng dẫn riêng cho tình huống này không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn dấu hiệu phải quay lại ngay và hẹn tái khám sau 4–6 tuần mang kết quả nội soi",
+     "v": "c",
+     "n": "Lưới an toàn (ACPGBI/BSG 2022, khuyến cáo 10). Khám lại sau 4–6 tuần khi còn triệu chứng là gợi ý thường gặp trong y văn được hướng dẫn này nhắc tới (mục Safety netting, bối cảnh FIT âm)."
+    },
+    {
+     "t": "Ngừng kem có hydrocortison hoặc chỉ dùng đợt ngắn không quá 2 tuần; rát thì bôi kem bảo vệ da (kẽm oxit)",
+     "v": "a",
+     "n": "Thuốc bôi làm dịu triệu chứng, bằng chứng ít; corticoid bôi không quá 2 tuần mỗi đợt (AGA 2026, BPA 3)."
+    },
+    {
+     "t": "Thêm thuốc trợ tĩnh mạch (flavonoid) một đợt ngắn để giảm chảy máu, ngứa",
+     "v": "a",
+     "n": "ASCRS 2024, khuyến cáo 4 (có điều kiện, bằng chứng thấp): phlebotonic giảm chảy máu và ngứa. Liều biệt dược: không có trong tài liệu đã tải, theo tờ hướng dẫn."
+    },
+    {
+     "t": "Ngâm hậu môn nước ấm cho dễ chịu",
+     "v": "a",
+     "n": "Hay được khuyên nhưng bằng chứng hạn chế (AGA 2026, BPA 2)."
+    },
+    {
+     "t": "Truyền dịch, truyền đạm theo yêu cầu 'cho lại sức'",
+     "v": "w",
+     "n": "Không có chỉ định: uống được, huyết động ổn, không thiếu máu. Thêm nguy cơ phản vệ và không đụng tới nguyên nhân (TT 51/2017, Điều 4 khoản 1). Tài liệu đã tải không có chỉ định truyền cho trĩ chảy máu nhẹ."
+    },
+    {
+     "t": "Cho uống tiếp amoxicillin cho đủ liều hoặc đổi kháng sinh mạnh hơn",
+     "v": "w",
+     "n": "Không có nhiễm trùng để điều trị; kéo dài hay đổi chỉ thêm nguy cơ (WHO AWaRe 2022, tr. 6)."
+    },
+    {
+     "t": "Kê kem corticoid bôi hậu môn dùng liên tục nhiều tuần",
+     "v": "w",
+     "n": "Corticoid bôi kéo dài làm mỏng da, tăng nhạy cảm (AGA 2026, BPA 3); dùng lâu có thể gây dị ứng, không có bằng chứng lợi ích lâu dài (ASCRS 2024, khuyến cáo 4)."
+    },
+    {
+     "t": "Chuyển ngoại khoa mổ cắt trĩ ngay",
+     "v": "w",
+     "n": "Trĩ độ II chưa điều trị bảo tồn. Cắt trĩ dành cho trĩ ngoại hoặc hỗn hợp độ III–IV (ASCRS 2024, khuyến cáo 7); thủ thuật phòng khám được làm trước mổ (AGA 2026, BPA 5)."
+    },
+    {
+     "t": "Gửi đi chụp CT bụng để loại ung thư thay cho nội soi",
+     "v": "w",
+     "n": "Nội soi đại tràng là phương pháp chuẩn; chỉ CT đại tràng (CT colonography) được nêu là tương đương (ACPGBI/BSG 2022, khuyến cáo 18–19), CT bụng thường không thay được. Phòng khám cũng không có CT."
+    },
+    {
+     "t": "Nói 'trĩ thôi', cho thuốc về, không soi đại tràng và không hẹn lại",
+     "v": "h",
+     "n": "Chảy máu quy cho trĩ là cơ hội bỏ sót ung thư thường gặp nhất (ASCRS 2024, khuyến cáo 2); chị 46 tuổi, táo bón tiến triển."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Trĩ nội độ II (Goligher), đang chảy máu, búi ở 3, 7, 11 giờ",
+     "Yếu tố thúc đẩy: táo bón mạn nặng dần, rặn, ngồi bồn cầu lâu, ngồi máy cả ngày, ít nước và rau",
+     "Chưa thiếu máu; mệt do thiếu ngủ",
+     "Ung thư trực tràng chưa loại trừ: cần nội soi đại tràng; không phải nứt hậu môn",
+     "Đang tự uống amoxicillin không có chỉ định, bôi kem có hydrocortison",
+     "Lý do thật của việc xin truyền: mâu thuẫn gia đình"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi kiểu chảy máu, diễn tiến, sa búi, đau, táo bón, thói quen; hỏi thuốc tự mua, dị ứng, dấu báo động, tiền sử gia đình; khám toàn thân, huyết áp tư thế, bụng, quan sát hậu môn, thăm trực tràng, soi hậu môn; rồi công thức máu và lên lịch nội soi.",
+     "Nghĩ tới trĩ nội: chảy máu đỏ tươi không đau khi đi cầu là dấu hiệu chính, có thể kèm mô sa từng lúc (ASCRS 2024, bàn luận khuyến cáo 1). Phân độ theo bệnh sử: sa rồi tự co là độ II (AGA 2026, Bảng 1).",
+     "Soi hậu môn cho mọi người mới nghi trĩ trước khi điều trị nếu làm được (AGA 2026, BPA 4); ASCRS 2024 (khuyến cáo 1) ghi có thể cân nhắc. Thăm trực tràng loại bệnh hậu môn trực tràng khác và đánh giá cơ thắt (khuyến cáo 1).",
+     "Loại nứt hậu môn: đau nứt thường sắc như xé, do đi cầu gây ra, có thể kéo dài hàng giờ; vết nứt đa số ở đường giữa sau (ASCRS 2023, mục mở đầu). Đau nhói khi đi cầu hoặc khi thăm thì nghĩ nứt; hai bệnh có thể cùng có (AGA 2026, bàn luận BPA 1).",
+     "Ung thư trực tràng: khám không thấy khối, không sụt cân, không thiếu máu. Các dữ kiện này làm khả năng thấp đi chứ không loại được; chị 46 tuổi, táo bón tiến triển nên phải soi (ASCRS 2024, khuyến cáo 2).",
+     "Trước khi trả lời chuyện truyền dịch, kiểm ba thứ: có mất nước không, huyết động và tư thế ra sao, có thiếu máu không. Cả ba bình thường.",
+     "Phân biệt với táo bón chức năng đơn thuần: ở chị có máu đỏ tươi và búi sa, soi thấy trĩ; táo bón là yếu tố thúc đẩy cần điều trị cùng."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về, điều trị ngoại trú, hẹn nội soi: trĩ độ II chưa thiếu máu, huyết động ổn. Nền tảng là sửa phân và thói quen đi cầu (ASCRS 2024, khuyến cáo 3; AGA 2026, BPA 2). Xơ giảm chảy máu (RR 0,50) nhưng ít cải thiện sa búi (ASCRS 2024, khuyến cáo 3): nói trước để chị không nản.",
+     "Chuyện truyền dịch: không nói 'không' trống không. Nói ba ý: chị không thiếu máu, không thiếu nước; chai truyền không cầm được máu và có nguy cơ phản ứng; việc làm chị khỏe lại là ngủ, ăn, làm mềm phân. Rồi hỏi chuyện gì làm chị cần được nằm truyền.",
+     "Ngừng amoxicillin và ghi vào hồ sơ đã dùng (WHO AWaRe 2022, tr. 6). Hỏi dị ứng trước khi kê bất kỳ thuốc gì (TT 51/2017, Điều 4 khoản 5).",
+     "Kem có corticoid: không quá 2 tuần mỗi đợt (AGA 2026, BPA 3).",
+     "Nội soi: ba nguồn khác nhau về mức mạnh và bối cảnh (hội phẫu thuật trực tràng Mỹ, hội tiêu hóa Mỹ, hướng dẫn tuyến cơ sở Anh) nhưng ở chị đều đi về phía soi.",
+     "Thắt vòng cao su là lựa chọn nếu triệu chứng còn sau điều chỉnh (ASCRS 2024, khuyến cáo 5; AGA 2026, BPA 5). Chưa cần bàn làm ngay hôm nay. Thời gian thử bảo tồn trước thủ thuật: không có trong tài liệu đã tải.",
+     "Mâu thuẫn gia đình: lắng nghe, không phán xét người nhà, hỏi an toàn, xin phép trước khi nói với chồng. Đây không phải việc ngoài lề: nó quyết định chị có ngủ, có làm theo lời dặn hay không."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Macrogol (polyethylene glycol) bột pha",
+      "ham_luong": "Gói hoặc muỗng đong 17 g",
+      "lieu": "17 g × 1 lần/ngày, pha nước; phân lỏng thì giảm liều, không ngưng hẳn",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Đến lần tái khám",
+      "ghi_chu": "Khởi đầu 17 g/ngày, chỉnh theo đáp ứng (AGA-ACG 2023, Bảng 4; WGO 2025, Bảng 9). Có thể gây chướng bụng, đi lỏng."
+     },
+     {
+      "thuoc": "Psyllium (thay thế hoặc phối hợp khi xơ trong bữa ăn chưa đủ)",
+      "ham_luong": "Gói theo nhãn",
+      "lieu": "Bắt đầu lượng nhỏ, tăng dần tới khi tổng xơ 20–30 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Cùng bữa ăn, kèm nhiều nước",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "AGA-ACG 2023, Bảng 4; WGO 2025, mục chất xơ (tăng dần trong vài tuần). Liều 5 g × 2 lần/ngày là liều của một thử nghiệm được AGA-ACG 2023 nêu."
+     },
+     {
+      "thuoc": "Kem bảo vệ da quanh hậu môn (kẽm oxit)",
+      "ham_luong": "Tuýp bôi ngoài",
+      "lieu": "Bôi lớp mỏng khi rát",
+      "duong": "Bôi ngoài",
+      "thoi_diem": "Sau đi cầu, sau khi thấm khô",
+      "so_ngay": "Ngắn ngày",
+      "ghi_chu": "AGA 2026, BPA 3 (chất bảo vệ kẽm oxit, petrolatum). Nồng độ, số lần bôi: không có trong tài liệu đã tải, theo nhãn."
+     }
+    ],
+    "dan_do": [
+     "Ngừng amoxicillin, không tự mua kháng sinh. Tốt nhất ngừng kem có hydrocortison; nếu vẫn bôi thì tổng cộng không quá 2 tuần tính từ ngày đầu (AGA 2026, BPA 3).",
+     "Ăn thêm rau, trái cây, ngũ cốc nguyên hạt, tăng từ từ tới 20–30 g xơ mỗi ngày (AGA 2026, bàn luận BPA 2); để chai nước trên bàn làm việc.",
+     "Không mang điện thoại, laptop vào nhà vệ sinh; ngồi không quá 3 phút; không rặn; mắc là đi (AGA 2026, BPA 2).",
+     "Đứng dậy đi lại giữa các giờ làm, đặt giờ ngủ cố định; giảm cà phê buổi tối.",
+     "Làm nội soi đại tràng đúng lịch, uống thuốc chuẩn bị ruột theo tờ hướng dẫn, nhờ người đưa đón.",
+     "Đến ngay nếu máu chảy nhiều không cầm, chóng mặt, ngất, phân đen, đau bụng, sụt cân, hậu môn có cục cứng đau hoặc sốt (lưới an toàn của ca; ngưỡng cụ thể không có trong tài liệu đã tải).",
+     "Không tự truyền dịch ở nhà. Tái khám sau 4–6 tuần, mang phiếu nội soi (mốc do ca chọn; mốc riêng cho trĩ không có trong tài liệu đã tải)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · tái khám sau 5 tuần",
+   "tiep_don": "Chị Quế Anh tái khám sau 5 tuần, mang theo phiếu nội soi đại tràng làm cách đây 3 tuần. Đã ngưng amoxicillin. Sinh hiệu: HA 114/72 mmHg, mạch 76 l/p, nhiệt 36,6 °C, nhịp thở 16 l/p, SpO₂ 99%. Cân nặng 56 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Gửi chị Quế Anh đi mổ cắt trĩ lúc này là quá tay: máu đã giảm từ gần như mọi lần đi cầu còn 1–2 lần mỗi tuần, búi vẫn tự co, và lý do chưa đỡ hết còn sửa được (ngưng thuốc làm mềm phân, ngồi lâu lại). Cắt trĩ dành chủ yếu cho trĩ ngoại, hỗn hợp độ III–IV (ASCRS 2024, khuyến cáo 7), kèm đau sau mổ, nguy cơ bí tiểu, chảy máu. Nếu ý định là thắt vòng cao su thì đó là thủ thuật hẹn lịch, chị vẫn về nhà hôm nay.",
+    "nhap_vien": "Cho chị nhập viện để truyền dịch và 'theo dõi cho chắc' khi sinh hiệu bình thường, Hb 128 g/L và nội soi vừa không thấy u là không có chỉ định; tiêm truyền chỉ dùng khi không dùng được đường khác (TT 51/2017, Điều 4 khoản 1), mà chị vừa có phản ứng khi truyền ở nhà. Chị thêm một lần tiếp xúc với nguy cơ, mất ngày làm, còn thói quen gây chảy máu thì giữ nguyên."
+   },
+   "loi_mo": "Bác sĩ ơi, đỡ được chừng một nửa thôi, lâu lâu vẫn ra máu, cục đó vẫn thò ra. Em vẫn mệt. Lần này truyền ở phòng khám cho an toàn nha bác sĩ?",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "114/72",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Máu bớt nhiều nhưng chưa hết, cục vẫn thò ra khi đi cầu, chỗ đó ngứa rát. Vẫn mệt, xin được truyền.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đỡ một phần"
+    },
+    {
+     "id": "mau_2",
+     "noi_dung": "Còn ra máu 1–2 lần mỗi tuần, dính giấy hoặc vài giọt, đỏ tươi; trước đây gần như lần nào đi cầu cũng ra, có lần thành tia. Giờ ngày nào hay cách ngày là đi được. Búi vẫn lòi khi đi cầu rồi tự thụt, không phải đẩy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mức đáp ứng"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Hai tuần đầu uống macrogol đều, phân mềm, gần như hết máu. Tuần thứ ba đi lỏng một hôm nên ngưng luôn; đúng đợt phát hành, phân cứng lại, lại mang điện thoại vào toilet ngồi 10–15 phút. Rau thì bữa có bữa không.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vì sao chưa đỡ hết"
+    },
+    {
+     "id": "kem_2",
+     "noi_dung": "Thấy ngứa nên vẫn bôi tuýp kem có hydrocortison ngày 2–3 lần, liền từ lần khám trước tới giờ. Bôi thì đỡ một lát, mấy tuần nay da chỗ đó rát và đỏ hơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Corticoid bôi kéo dài"
+    },
+    {
+     "id": "noi_soi",
+     "noi_dung": "Phiếu nội soi đại tràng: soi đến manh tràng, ruột sạch; không polyp, không u, không viêm loét; trĩ nội độ II. Chồng đưa đi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kết quả nội soi"
+    },
+    {
+     "id": "truyen_lai",
+     "noi_dung": "Mười ngày trước cãi nhau với mẹ chồng, lại gọi chị Đào sang truyền đạm ở nhà. Được nửa chai thì rét run, nổi mẩn ngứa hai cẳng tay; chị Đào rút kim, cho uống một viên thuốc dị ứng, hơn một tiếng thì hết. Không khó thở, không choáng, không phù môi. Không giữ vỏ chai.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi từ lần trước có truyền hay tiêm gì không, hoặc khi bác sĩ hỏi đã từng bị phản ứng khi truyền chưa.",
+     "k": 1,
+     "y": "Phản ứng khi tự truyền tại nhà"
+    },
+    {
+     "id": "bao_dong_2",
+     "noi_dung": "Không sụt cân, không đau bụng, phân không đen, không nhầy, không sốt, không chóng mặt. Không uống thêm kháng sinh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc dấu báo động"
+    },
+    {
+     "id": "nha_2",
+     "noi_dung": "Sau hôm nội soi hai vợ chồng nói chuyện được một lần, anh nhận đón con ba buổi chiều mỗi tuần. Với mẹ chồng thì vẫn căng.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "mong_muon",
+     "noi_dung": "Hỏi có phải cắt không; ngại nghỉ làm. Nếu có cách nhẹ hơn mổ thì muốn nghe.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mong muốn, cùng quyết định"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tươi hơn lần trước. Niêm mạc hồng. Không mề đay, không phù mặt.",
+     "k": 0
+    },
+    "quan_sat_hau_mon": {
+     "a": "Da quanh hậu môn đỏ, hơi mỏng và bóng ở vùng hay bôi thuốc, vài vết gãi. Không mụn mủ, không vết nứt. Khi rặn còn thấy búi niêm mạc thập thò rồi tự thụt vào.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Cơ thắt bình thường, không đau nhói, không khối. Găng dính phân vàng mềm vừa, không máu.",
+     "k": 0
+    },
+    "soi_hau_mon": {
+     "a": "Ba búi trĩ nội 3, 7, 11 giờ còn đó, bớt sung huyết, hôm nay không rỉ máu. Không tổn thương khác.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không đau, không khối.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, phổi không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tam_than": {
+     "a": "Tỉnh, nói chuyện thoải mái hơn, còn buồn khi nhắc mẹ chồng. Ngủ khoảng 6 giờ. Không ý nghĩ tự hại.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "noi_soi_dt": {
+     "v": "a",
+     "r": "Phiếu làm cách đây 3 tuần: soi đến manh tràng, chuẩn bị ruột tốt; không polyp, không u, niêm mạc bình thường; trĩ nội độ II.",
+     "n": "Đọc phiếu, không soi lại. Tầm soát tiếp ở người không có nguy cơ khác: nội soi mỗi 10 năm là một lựa chọn (USPSTF 2021)."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Hb 128 g/L · MCV 88 fL · bạch cầu 6,4 G/L · tiểu cầu 270 G/L",
+     "n": "Máu đã giảm, khám ổn: làm lại chỉ để yên tâm.",
+     "bang": {
+      "wbc": 6.4,
+      "neu_pct": 57.0,
+      "neu": 3.65,
+      "lym_pct": 34.0,
+      "lym": 2.18,
+      "mono_pct": 6.0,
+      "mono": 0.38,
+      "eos_pct": 2.5,
+      "eos": 0.16,
+      "baso_pct": 0.5,
+      "baso": 0.03,
+      "rbc": 4.36,
+      "hgb": 128,
+      "hct": 0.385,
+      "mcv": 88.3,
+      "mch": 29.4,
+      "mchc": 332,
+      "rdw": 13.1,
+      "plt": 270
+     }
+    },
+    "fit": {
+     "v": "n",
+     "n": "Đã nội soi toàn bộ 3 tuần trước không thấy tổn thương; FIT lúc này không thêm gì."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Trĩ nội độ II đáp ứng một phần vì ngưng thuốc làm mềm phân và ngồi lâu trở lại; da quanh hậu môn kích ứng, mỏng do bôi corticoid kéo dài; mới có phản ứng khi tự truyền dịch ở nhà, đã hết",
+     "ok": 1,
+     "n": "Máu giảm rõ khi làm đúng, tăng lại khi bỏ; soi còn búi trĩ không rỉ máu; nội soi không có tổn thương khác."
+    },
+    {
+     "t": "Thất bại điều trị bảo tồn, phải phẫu thuật",
+     "n": "Chưa làm bảo tồn đủ và đều; búi vẫn tự co; còn lựa chọn thủ thuật phòng khám."
+    },
+    {
+     "t": "Ung thư trực tràng",
+     "n": "Nội soi toàn bộ đại tràng cách đây 3 tuần không thấy u, polyp; không dấu báo động."
+    },
+    {
+     "t": "Nứt hậu môn",
+     "n": "Không đau sắc khi đi cầu, không vết nứt khi banh và soi."
+    },
+    {
+     "t": "Áp xe hoặc nhiễm trùng quanh hậu môn",
+     "n": "Không sốt, không sưng nóng đau, không mủ."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chưa cần mổ: tối ưu bảo tồn thêm 4–6 tuần rồi đánh giá lại, hoặc cùng chị quyết định giới thiệu thắt vòng cao su theo lịch hẹn",
+     "v": "c",
+     "n": "Cả hai cách đều được: ăn uống, thói quen là đầu tay (ASCRS 2024, khuyến cáo 3); đa số trĩ độ I–II còn triệu chứng làm được thủ thuật phòng khám, thắt vòng hiệu quả nhất (khuyến cáo 5; AGA 2026, BPA 5). Ở chị, lần này bảo tồn chưa đều nên chọn tối ưu trước là hợp lý. Mốc 4–6 tuần do ca chọn, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dùng lại macrogol, chỉnh liều theo độ mềm phân (đi lỏng thì giảm, không ngưng hẳn), giữ xơ 20–30 g/ngày, bỏ điện thoại trong nhà vệ sinh",
+     "v": "c",
+     "n": "Macrogol 17 g/ngày, chỉnh theo đáp ứng và tác dụng phụ (AGA-ACG 2023, Bảng 4); xơ 20–30 g, ngồi không quá 3 phút, không rặn (AGA 2026, bàn luận BPA 2)."
+    },
+    {
+     "t": "Ngưng hẳn kem có hydrocortison; rửa nhẹ, thấm khô, bôi kem bảo vệ kẽm oxit; khám lại nếu da không đỡ",
+     "v": "c",
+     "n": "Đã bôi 5 tuần: quá mốc 2 tuần, corticoid kéo dài làm mỏng và nhạy cảm da (AGA 2026, BPA 3; ASCRS 2024, khuyến cáo 4)."
+    },
+    {
+     "t": "Không truyền dịch; ghi phản ứng khi truyền ở nhà vào sổ khám, dặn không tự truyền nữa và đi cấp cứu ngay nếu lại nổi mề đay kèm khó thở, choáng, phù môi",
+     "v": "c",
+     "n": "Chỉ tiêm truyền khi không dùng được đường khác; thông tin dị ứng phải ghi vào sổ (TT 51/2017, Điều 4 khoản 1, 5). Mề đay, ngứa là phản vệ độ I, có thể nặng lên rất nhanh; từ hai cơ quan trở lên là độ II (Phụ lục II)."
+    },
+    {
+     "t": "Giải thích kết quả nội soi, yên tâm nhưng vẫn quay lại nếu còn máu dù đã làm đúng, hoặc đổi thói quen đi cầu, sụt cân",
+     "v": "c",
+     "n": "Còn chảy máu sau khi điều trị trĩ thành công thì phải tìm nguồn khác (ASCRS 2024, khuyến cáo 2)."
+    },
+    {
+     "t": "Tiếp tục hỏi chuyện nhà, ghi nhận tiến bộ; gợi ý nói chuyện cả hai vợ chồng, giữ giấc ngủ; giới thiệu tư vấn tâm lý nếu căng thẳng kéo dài",
+     "v": "c",
+     "n": "Lần tự truyền gần nhất ngay sau một trận cãi với mẹ chồng: chuyện nhà còn thì việc đòi truyền còn. Hướng dẫn riêng cho tư vấn này không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Nếu chị chọn thắt vòng: nói trước nguy cơ chảy máu khi vòng rụng (khoảng ngày 10–14) và nhiễm trùng vùng chậu hiếm gặp; sốt, đau tăng nhiều, khó tiểu thì đi cấp cứu",
+     "v": "a",
+     "n": "ASCRS 2024, mục Rubber band ligation; AGA 2026, BPA 6 (phải tư vấn khi xin đồng thuận)."
+    },
+    {
+     "t": "Thuốc trợ tĩnh mạch đợt ngắn khi còn chảy máu",
+     "v": "a",
+     "n": "ASCRS 2024, khuyến cáo 4 (bằng chứng thấp). Liều: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Truyền một chai ở phòng khám 'cho an toàn' để chị khỏi truyền ở nhà",
+     "v": "w",
+     "n": "Truyền ở đâu cũng cần chỉ định; chị không có, lại vừa phản ứng (TT 51/2017, Điều 4 khoản 1)."
+    },
+    {
+     "t": "Chuyển mổ cắt trĩ vì 'chưa khỏi hẳn'",
+     "v": "w",
+     "n": "Đỡ một phần không phải thất bại; cắt trĩ dành chủ yếu cho độ III–IV (ASCRS 2024, khuyến cáo 7)."
+    },
+    {
+     "t": "Đổi sang kem corticoid mạnh hơn vì còn ngứa rát",
+     "v": "w",
+     "n": "Làm da mỏng thêm (AGA 2026, BPA 3)."
+    },
+    {
+     "t": "Kê thêm kháng sinh uống cho da quanh hậu môn đỏ",
+     "v": "w",
+     "n": "Không có dấu nhiễm trùng; kháng sinh không cần thiết gây hại (WHO AWaRe 2022, tr. 6)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Trĩ nội độ II, đáp ứng một phần sau 5 tuần",
+     "Chưa đỡ hết do ngưng macrogol, ngồi bồn cầu lâu trở lại",
+     "Da quanh hậu môn kích ứng, mỏng do bôi corticoid quá lâu",
+     "Phản ứng da kèm rét run khi tự truyền dịch ở nhà (đã hết, cần ghi hồ sơ)",
+     "Ung thư trực tràng đã loại bằng nội soi; không nứt hậu môn",
+     "Mâu thuẫn gia đình cải thiện một phần"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: đo mức đỡ bằng con số (số lần ra máu, búi sa), hỏi làm được gì và bỏ gì, hỏi thuốc đang bôi và đã truyền, đọc phiếu nội soi, khám lại hậu môn.",
+     "Đỡ một phần cần phân biệt: điều trị chưa đúng, chưa đủ, hay sai chẩn đoán. Ở chị: làm đúng hai tuần đầu thì gần hết máu, bỏ thì tái lại; nội soi loại nguồn khác.",
+     "Ngứa rát không giảm mà tăng: nhìn da, hỏi thuốc bôi. Corticoid bôi quá 2 tuần làm da mỏng, nhạy cảm (AGA 2026, BPA 3).",
+     "Nhiều người không tự kể việc truyền ở nhà. Hỏi thẳng, không trách: mẩn ngứa khi truyền là phản vệ độ I theo phân độ (TT 51/2017, Phụ lục II); rét run cũng có thể là phản ứng với dịch truyền. Không có vỏ chai nên không xác định được chất gây phản ứng."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về, hẹn lại: đáp ứng rõ, lý do chưa đỡ sửa được, không dấu báo động, đã soi.",
+     "Thắt vòng cao su không sai ở thời điểm này (ASCRS 2024, khuyến cáo 5; AGA 2026, BPA 5); hỏi mong muốn của chị. Thắt vòng hiệu quả hơn lâu dài so với quang đông hồng ngoại cho búi sa và chảy máu tái phát (AGA 2026, BPA 5). Thời gian bảo tồn tối thiểu trước thủ thuật và mốc 4–6 tuần cho trĩ: không có trong tài liệu đã tải.",
+     "Đi lỏng khi dùng macrogol là tác dụng phụ đã biết (AGA-ACG 2023, mục Polyethylene glycol): chỉnh liều theo đáp ứng chứ không bỏ (Bảng 4).",
+     "Việc truyền ở nhà lần này may mắn chỉ là phản ứng nhẹ. Nói rõ cho chị: phản vệ có thể xảy ra từ vài giây đến vài giờ và gây tử vong (TT 51/2017, Điều 2); nơi tiêm truyền phải sẵn hộp thuốc cấp cứu phản vệ (Điều 5 khoản 2), ở nhà thì không.",
+     "Giữ mạch chuyện nhà: khen phần đã làm được, đề nghị bước tiếp, không làm quan tòa giữa vợ chồng, mẹ chồng."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Macrogol (polyethylene glycol) bột pha",
+      "ham_luong": "Gói hoặc muỗng đong 17 g",
+      "lieu": "17 g/ngày; phân lỏng thì giảm lượng, mục tiêu phân mềm thành khuôn",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "4–6 tuần tới, đánh giá lại",
+      "ghi_chu": "AGA-ACG 2023, Bảng 4; WGO 2025, Bảng 9."
+     },
+     {
+      "thuoc": "Kem bảo vệ da quanh hậu môn (kẽm oxit)",
+      "ham_luong": "Tuýp bôi ngoài",
+      "lieu": "Bôi lớp mỏng sau đi cầu và trước ngủ",
+      "duong": "Bôi ngoài",
+      "thoi_diem": "Sau khi rửa nhẹ, thấm khô",
+      "so_ngay": "Đến khi hết rát",
+      "ghi_chu": "Thay kem có hydrocortison (AGA 2026, BPA 3). Số lần bôi theo nhãn; không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Ngưng kem có hydrocortison từ hôm nay (đã quá mốc 2 tuần, AGA 2026, BPA 3).",
+     "Đi lỏng thì giảm macrogol còn nửa gói, đừng ngưng hẳn; ngay cả tuần chạy dự án.",
+     "Giữ xơ 20–30 g/ngày, uống đủ nước, ngồi toilet không quá 3 phút, không điện thoại (AGA 2026, bàn luận BPA 2).",
+     "Không truyền dịch ở nhà. Nhớ báo mọi nơi khám là đã từng nổi mẩn, rét run khi truyền đạm; nổi mề đay kèm khó thở, choáng, phù môi thì gọi cấp cứu ngay (TT 51/2017, Phụ lục II).",
+     "Quay lại nếu còn máu dù đã làm đúng (cần tìm thêm nguồn, ASCRS 2024, khuyến cáo 2); cũng quay lại nếu búi phải đẩy mới vào, đổi thói quen đi cầu hoặc sụt cân. Máu chảy nhiều, ngất thì đi cấp cứu.",
+     "Hẹn lại sau 4–6 tuần để quyết định có thắt vòng hay không; nếu muốn, đi cùng chồng (mốc do ca chọn, không có trong tài liệu đã tải)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Sáu tuần sau, chị Quế Anh uống macrogol đều, để điện thoại ngoài cửa toilet: hết ra máu, búi chỉ thỉnh thoảng thập thò, da quanh hậu môn lành sau khi bỏ kem. Chưa cần thắt vòng. Nhìn lại, chị đã xử trí ẩu: tám tháng ra máu không đi khám, mua kem và kháng sinh ở quầy khi không ai nhìn hậu môn, hai lần truyền đạm ở nhà, lần sau đã nổi mẩn, rét run. Chị may mắn: phản ứng tự qua mà không thành phản vệ nặng, và nội soi không có u. Nếu máu đó đến từ một khối u thì tám tháng ấy là thời gian mất đi. Kết cục tốt không làm những việc ấy thành đúng. Ở nhà, anh Khải giữ lịch đón con; chị hẹn một buổi tư vấn tâm lý cho chuyện với mẹ chồng.",
+ "nhieu": [
+  "Đòi truyền đạm: hỏi ra mới biết là muốn cả nhà thấy mình ốm và được nằm yên; khám và công thức máu cho bằng chứng để từ chối mà không làm mất lòng.",
+  "Mệt: dễ quy cho mất máu; Hb bình thường, nguyên nhân hợp lý hơn là thiếu ngủ và căng thẳng.",
+  "Amoxicillin tự mua: không chữa được trĩ, còn làm phân nát, rát thêm.",
+  "Lượt 2 ngứa rát tăng dù máu giảm: do bôi corticoid kéo dài, không phải trĩ nặng lên.",
+  "Không có CT: không cần cho bài toán này; việc loại ung thư trực tràng là của nội soi."
+ ],
+ "bai_hoc_bien": [
+  "Đòi truyền dịch: kiểm mất nước, huyết động, thiếu máu rồi trả lời bằng bằng chứng, kèm việc thay thế và câu hỏi 'vì sao chị cần truyền'.",
+  "Mâu thuẫn gia đình: lý do thật nằm sau yêu cầu y khoa; hỏi nhẹ, hỏi an toàn, xin phép trước khi nói với người nhà.",
+  "Lập trình viên: ngồi lâu cả ở bàn lẫn trên bồn cầu; lời dặn phải gắn vào nếp làm việc (chai nước, hẹn giờ, để điện thoại ngoài).",
+  "Khởi phát âm thầm: người bệnh quen dần với máu, hỏi diễn tiến theo tháng và thói quen đi cầu thay đổi.",
+  "Đỡ một phần: xem tuân thủ và thuốc đang bôi trước khi kết luận thất bại.",
+  "Xử trí ẩu mà không sao: truyền tại nhà, kháng sinh bán không khám, là suýt-sự-cố phải nói thẳng, không trách móc."
+ ],
+ "diem_nho": [
+  "Máu đỏ tươi không đau, búi sa tự co: trĩ nội độ II (AGA 2026, Bảng 1). Đau sắc khi đi cầu: nghĩ nứt hậu môn (BPA 1).",
+  "Chảy máu hậu môn không tự quy cho trĩ: táo bón tiến triển, đến tuổi tầm soát, không thấy nguồn, còn máu sau điều trị thì soi đại tràng (ASCRS 2024, khuyến cáo 2).",
+  "Đầu tay: xơ, nước, không rặn, không ngồi lâu (ASCRS 2024, khuyến cáo 3; AGA 2026, BPA 2).",
+  "Corticoid bôi không quá 2 tuần (AGA 2026, BPA 3).",
+  "Chỉ tiêm truyền khi không dùng được đường khác (TT 51/2017, Điều 4).",
+  "Cặp tương phản: táo bón chức năng không có máu, không búi sa; trĩ có, và táo bón là thứ phải chữa cùng."
+ ],
+ "nguon": [
+  "ASCRS 2024 – Management of Hemorrhoids – TL-0205 (Dis Colon Rectum 2024;67:614–623) – khuyến cáo 1–5, 7, mục Rubber band ligation",
+  "AGA 2026 – Clinical Practice Update on Hemorrhoids – TL-0183 (Clin Gastroenterol Hepatol 2026;24:1773–1781) – BPA 1–6, Bảng 1",
+  "ASCRS 2023 – Management of Anal Fissures – TL-0210 (tr. 190–191)",
+  "ACPGBI/BSG 2022 – FIT ở người có triệu chứng – TL-0214 – khuyến cáo 2, 3, 10, 13, 18, 19; mục Safety netting",
+  "AGA-ACG 2023 – táo bón mạn, dược lý – TL-0208 – Bảng 4, mục Fiber",
+  "WGO 2025 – Chronic Constipation global guideline (tltk-10000-ca) – danh mục nguyên nhân thứ phát, mục chất xơ, Bảng 9",
+  "USPSTF 2021 – Colorectal cancer screening – TL-0221; Asia-Pacific 2022 – TL-0217 – Statement 6",
+  "BYT Thông tư 51/2017 – phòng, chẩn đoán, xử trí phản vệ – TL-0014 – Điều 2, Điều 4, Phụ lục II, III",
+  "WHO AWaRe antibiotic book 2022 – TL-0018 – mục 'No antibiotic care' (tr. 6)",
+  "Không có trong tài liệu đã tải: ngưỡng Hb chuyển tuyến do trĩ; kháng sinh riêng cho trĩ; thời gian bảo tồn trước thủ thuật; mốc tái khám riêng cho trĩ; liều phlebotonic, số lần bôi kẽm oxit; hướng dẫn tư vấn mâu thuẫn gia đình."
+ ],
+ "phien_ban_ca": "1",
+ "ghi_chu_bien_tap": [
+  "23/12/2026: viết bản 1. Đọc TL-0205, TL-0183 toàn văn; TL-0214, TL-0210, TL-0208, TL-0217, TL-0221, TL-0014, TL-0018 theo đoạn; WGO 2025.",
+  "Mâu thuẫn: theo mục sổ 'Soi hậu môn và nội soi đại tràng ở người nghi trĩ có chảy máu' (TH-0970), tuổi tầm soát 45/50 (TH-0859). Chất xơ 20–30 g theo TH-0993 (không dùng mốc 30 g của hướng dẫn nứt hậu môn). Không có mâu thuẫn mới.",
+  "Thiết kế: 2 lượt đều ve_hen. Phòng khám có nội soi đại tràng theo hẹn (ràng buộc chỉ là CT). Lượt 2 gộp 'tối ưu bảo tồn hoặc thắt vòng' một mục c. Xử trí ẩu (quầy thuốc, truyền tại nhà) là của người bệnh và nơi khác. Không dùng ảnh da: tổn thương quanh hậu môn không phải lý do đến khám."
+ ]
+}
