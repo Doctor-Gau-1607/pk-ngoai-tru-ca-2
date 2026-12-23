@@ -1,0 +1,538 @@
+{
+ "ma_ca": "TH-1483",
+ "phien_ban_kho": "0.3",
+ "benh": "TH_nut_ke_hau_mon",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Nứt kẽ hậu môn",
+  "chan_doan_phai_loai_tru": [
+   "Trĩ",
+   "Ung thư ống hậu môn"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Sợ hãi quá mức",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "nghe_nghiep": "Nông dân",
+  "yeu_to_khoi_phat": "Khiêng vật nặng",
+  "thuoc_dang_dung": "Thuốc xịt hen đang dùng",
+  "ly_do_that_su_den_kham": "Muốn được kê kháng sinh",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Phan Văn Nhẫn",
+  "tuoi": 66,
+  "gioi": "Nam",
+  "nghe": "Nông dân (làm 8 công ruộng, nuôi thêm bầy vịt)",
+  "can_nang": 55,
+  "chieu_cao": 162,
+  "xung_ho": "Bác sĩ gọi ông là 'bác'. Ông tự xưng 'tui', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Quen chịu cực, ít đi khám, nhưng hễ đau chỗ lạ là nghĩ tới chuyện xấu nhất. Nói dồn, hay hỏi 'có chết không bác sĩ'. Tin trụ sinh là thuốc 'trị tận gốc' mọi vết thương. Mắc cỡ khi nói chuyện đi cầu.",
+  "kieu_nhieu": "Sợ hãi quá mức: run, vã mồ hôi tay, nói chen ngang, hỏi đi hỏi lại 'rách ruột hả bác sĩ'; lúc đầu co người không cho khám chỗ đau. Chỉ bình tĩnh và trả lời đúng khi bác sĩ nói chậm, giải thích từng bước sắp làm và hỏi ông sợ điều gì. Vợ nhắc khi ông quên mốc ngày.",
+  "nguoi_nha": "Vợ, bà Thắm, 61 tuổi, chở ông tới bằng xe máy. Thực tế, ít lời, biết rõ chuyện ăn uống và đi cầu của chồng.",
+  "ten_nguoi_nha": "Vợ (bà Thắm)",
+  "ngoai_hinh": {
+   "da": "#b98260",
+   "toc": "#8d8882",
+   "kieuToc": "ngan",
+   "ao": "#6e5a45",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#c8926d",
+    "toc": "#4a423d",
+    "kieuToc": "bui",
+    "ao": "#8a7a9c",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 2,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Đau tức, nóng rát vùng hậu môn – xương cụt sau mùa khiêng lúa, sợ bị rách ruột",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Ngoài giờ (gần 20 giờ): kỹ thuật viên xét nghiệm và chẩn đoán hình ảnh đã về, không làm được xét nghiệm máu, nước tiểu, phân, X-quang, siêu âm (kéo theo không có CT, nội soi). Còn dùng được: khám, thăm trực tràng, đo huyết áp, nhiệt độ, SpO₂. Nội soi đại tràng làm ở bệnh viện tỉnh, giờ hành chính."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Ông Phan Văn Nhẫn, 66 tuổi, nông dân, có bệnh hen, vợ chở tới lúc gần 20 giờ. Kêu đau tức vùng hậu môn – xương cụt sau mùa vác lúa, rất hoảng, không dám ngồi thẳng. Sinh hiệu: HA 146/86 mmHg, mạch 96 l/p, nhiệt độ 36,7 °C, nhịp thở 20 l/p, SpO₂ 97%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Ông Nhẫn không sốt, không khối sưng, không chảy máu nhiều, sinh hiệu ổn sau khi bình tĩnh: nứt cấp điều trị bảo tồn tại nhà là bước đầu (ASCRS 2023 khuyến cáo 1). Nằm viện giữa vụ gặt tốn tiền, tốn công vợ chăm, và càng làm ông tin mình 'rách ruột' thật, trong khi việc cần làm chỉ là phân mềm, giảm đau và theo dõi lành.",
+    "chuyen_tuyen": "Gửi ông lên khoa ngoại để mổ cắt cơ thắt hay làm thủ thuật lúc mới 12 ngày là quá tay: cắt cơ thắt dành cho nứt mạn, nguy cơ không tự chủ 8–30% (ASCRS 2023 khuyến cáo 5), còn ACPGBI 2023 chuyển tuyến khi điều trị ban đầu không thành công sau 6–8 tuần. Ông mất ngày làm và thêm sợ; việc chuyển chuyên khoa để nội soi đại tràng thì làm theo hẹn là đủ.",
+    "cap_cuu": "Chuyển cấp cứu lên tỉnh ngay trong đêm để chụp CT tìm 'rách ruột' không có cơ sở: bụng mềm, không sốt, mạch và huyết áp về gần bình thường khi được trấn an, vết nứt nhìn thấy được (ACPGBI 2023 khuyến cáo 1). Ông tốn tiền xe, có thể bị làm thêm xét nghiệm và truyền kháng sinh không cần, nỗi sợ còn nguyên mà chưa ai dặn cách làm mềm phân."
+   },
+   "loi_mo": "Bác sĩ ơi, coi giùm tui, chắc tui rách ruột rồi! Hổm rày khiêng lúa xong cái chỗ đi cầu với xương cụt nó tức, nóng rát, ngồi không được. Có chết không bác sĩ?",
+   "sinh_hieu": {
+    "mach": 96,
+    "ha": "146/86",
+    "nhiet": "36,7",
+    "nhip_tho": 20,
+    "spo2": 97,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám",
+     "noi_dung": "Chừng 12 ngày nay tức, nóng rát ở chỗ đi cầu, lan ê ra xương cụt với mông, ngồi ghế cứng hay ngồi xe máy chịu không nổi. Ông cho là bị từ hôm khiêng lúa nên 'rách ruột bên trong'."
+    },
+    {
+     "id": "khoi_phat",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố khởi phát: khiêng vật nặng mùa gặt, kèm uống ít nước, nhịn đi cầu",
+     "noi_dung": "Đợt gặt vừa rồi vác bao lúa chừng 50 ký, mỗi ngày mấy chục bao. Ăn cơm với cá khô, ít rau; ngoài đồng ngại uống nước, mắc đi cầu cũng nín tới tối. Vác xong tối đó ê cả mông; sáng hôm sau đi cầu ra cục phân cứng, rát một cái, rồi từ đó đau hoài."
+    },
+    {
+     "id": "dau_va_di_cau",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau gắn với đi cầu, kéo dài nhiều giờ sau đó (không điển hình: tức âm ỉ, không 'dao cắt')",
+     "noi_dung": "Lúc đi cầu chỉ rát như xát muối, không tới mức như dao cắt. Đi xong chừng nửa tiếng thì tức, nhức âm ỉ 2–3 tiếng, lan ra xương cụt; lúc đó đang ngoài ruộng nên tưởng do khiêng. Ngày nào không đi cầu thì êm hơn hẳn, đêm ngủ được."
+    },
+    {
+     "id": "thoi_quen_cau",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Táo bón mới theo sinh hoạt mùa gặt và do sợ đau",
+     "noi_dung": "Trước ngày mùa đi cầu mỗi sáng, phân mềm. Hơn hai tuần nay 2–3 ngày mới đi, phân cứng từng cục, phải rặn; sợ đau nên càng nín."
+    },
+    {
+     "id": "mau",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Có chảy máu đỏ tươi nhưng ông không thấy/giấu vì sợ",
+     "dieu_kien_lo": "Hỏi chung 'đi cầu có ra máu không' thì đáp 'tui rửa nước đâu có dòm'. Chỉ kể khi bác sĩ hỏi cụ thể lúc rửa có thấy nước hồng, quần lót có dính máu không, hoặc trấn an rồi hỏi lại.",
+     "noi_dung": "Ông rửa bằng nước, không chùi giấy nên ít để ý. Ba bốn bữa nay có hai lần thấy nước rửa hơi hồng và một vệt máu đỏ tươi dính quần lót. Không dám nói vì sợ 'ra máu là ruột rách thiệt'."
+    },
+    {
+     "id": "bao_dong_am",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu báo động: không sụt cân, không u, không phân đen, không sốt",
+     "noi_dung": "Không sụt cân (55 ký mấy năm nay), không đau bụng, không sốt, không ớn lạnh, không chảy mủ, không sờ thấy cục gì ở hậu môn, không phân đen, phân không nhỏ dẹt từ trước đợt này."
+    },
+    {
+     "id": "than_kinh_tieu",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ chèn ép thần kinh sau khiêng nặng",
+     "noi_dung": "Tiểu được như mọi khi (đêm dậy một lần, tia hơi yếu từ vài năm nay, không nặng thêm), không bí tiểu, không tê vùng ngồi yên xe, chân không yếu, không đau lan xuống chân, đại tiện vẫn biết và giữ được."
+    },
+    {
+     "id": "hen",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng: bình xịt hen; mức kiểm soát",
+     "noi_dung": "Bị hen hơn 10 năm, bệnh viện huyện cấp bình xịt budesonide/formoterol 160/4,5: xịt 1 nhát sáng, 1 nhát tối, khò khè thì xịt thêm. Mùa gặt bụi lúa khò khè chừng 1 lần/tuần, đêm không phải dậy vì hen. Không uống thuốc nào khác."
+    },
+    {
+     "id": "nsaid",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử lên cơn hen sau thuốc đau nhức (tránh NSAID)",
+     "noi_dung": "Năm ngoái mua gói thuốc đau lưng ở tiệm uống, tối đó khò khè dữ, phải xịt nhiều lần rồi ra trạm y tế. Người ở trạm dặn đừng uống thuốc đau nhức loại đó nữa. Paracetamol uống được."
+    },
+    {
+     "id": "khang_sinh",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật: muốn được kê kháng sinh",
+     "dieu_kien_lo": "Chỉ nói thẳng khi bác sĩ hỏi ông lo nhất điều gì, hoặc ông mong bác sĩ làm/cho thuốc gì tối nay.",
+     "noi_dung": "Muốn được kê trụ sinh loại mạnh. Ngoài tiệm không bán, biểu đi bác sĩ. Anh ruột ông từng đạp đinh, để lâu rồi nhiễm trùng nặng phải nằm viện dài; ông nghĩ chỗ rách mà lội nước ruộng thì sẽ 'nhiễm trùng ruột'."
+    },
+    {
+     "id": "so_ung_thu",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nỗi sợ thêm",
+     "noi_dung": "Xem ti vi nói đi cầu ra máu là ung thư nên đêm nằm lo. Sợ bị 'soi, mổ' rồi nghỉ làm giữa vụ."
+    },
+    {
+     "id": "tam_soat",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa từng tầm soát đại trực tràng; không tiền sử gia đình",
+     "noi_dung": "Chưa nội soi đại tràng, chưa thử phân tìm máu lần nào. Cha mẹ, anh chị em không ai bị ung thư ruột hay bệnh viêm ruột."
+    },
+    {
+     "id": "nguy_co",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Yếu tố nguy cơ ung thư ống hậu môn, nguyên nhân thứ phát",
+     "noi_dung": "Hút thuốc rê hơn 20 năm, bỏ từ ngày bị hen. Chưa từng bị mụn cóc hậu môn, chưa từng được báo nhiễm HIV hay dùng thuốc ức chế miễn dịch, không quan hệ qua hậu môn, không tiêu chảy kéo dài."
+    },
+    {
+     "id": "da_lam_gi",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tự xử trí",
+     "noi_dung": "Mới xoa dầu nóng lên mông và xương cụt, ngồi thau nước lá trầu một lần thấy rát thêm. Chưa bôi, đặt hay uống thuốc gì cho chỗ đó."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "k": 1,
+     "a": "Tỉnh, tiếp xúc tốt nhưng rất lo: tay vã mồ hôi, nói dồn, ngồi nghiêng một bên mông. 55 kg, 1,62 m (BMI 21). Không sốt, niêm mạc mắt hồng, không vàng da. Hạch bẹn hai bên không sờ thấy. Sau khi được giải thích và nghỉ 10 phút: mạch 84 l/p, HA 134/82 mmHg."
+    },
+    "bung": {
+     "k": 0,
+     "a": "Bụng mềm, không chướng, không điểm đau, không phản ứng thành bụng, không khối. Hố chậu trái sờ được khúc đại tràng chứa phân chắc, không đau. Hai bên bẹn – bìu không có khối phồng khi ho."
+    },
+    "quan_sat_hau_mon": {
+     "k": 1,
+     "a": "Nằm nghiêng trái, gối co, báo trước từng bước rồi banh nhẹ hai mông: một vết rách dọc nông ở đường giữa TRƯỚC (vị trí 12 giờ theo quy ước nằm ngửa), dài khoảng 0,8 cm, bờ mỏng gọn, đáy đỏ tươi còn rớm máu; chưa thấy thớ cơ trắng ở đáy, không mẩu da thừa. Không búi trĩ sa hay cục tắc mạch, không sưng đỏ, không nóng, không lỗ rò, không chảy mủ, không sùi, không loét nào khác."
+    },
+    "truc_trang": {
+     "k": 1,
+     "a": "Bôi gel lidocain, chờ vài phút rồi thăm một ngón thật nhẹ, ông đau nhưng chịu được: trương lực cơ thắt hơi tăng; không khối, không vùng cứng, không điểm phập phều hay ấn đau khu trú quanh ống hậu môn; tuyến tiền liệt to nhẹ, mềm chắc, nhẵn, không đau. Găng có phân cứng màu nâu và một ít máu đỏ tươi."
+    },
+    "soi_hau_mon": {
+     "k": 0,
+     "a": "Tối nay chưa soi: ông đang đau, cơ thắt co; không ép ống soi. Hẹn soi khi bớt đau (AGA 2026 trĩ BPA 4: soi hậu môn khi làm được; ASCRS 2024 trĩ khuyến cáo 1: có thể cân nhắc soi)."
+    },
+    "co_xuong_khop": {
+     "k": 0,
+     "a": "Cột sống thắt lưng không biến dạng, không đau khi ấn gai sống; cúi, ngửa được. Ấn xương cụt không đau chói. Cơ mông, thắt lưng hơi mỏi khi ấn. Lasègue hai bên âm tính."
+    },
+    "than_kinh": {
+     "k": 0,
+     "a": "Sức cơ hai chân 5/5, đi lại được, phản xạ gân xương đều hai bên. Cảm giác vùng tầng sinh môn, quanh hậu môn (vùng yên ngựa) còn nguyên."
+    },
+    "tiet_nieu": {
+     "k": 0,
+     "a": "Không có cầu bàng quang, ấn hố thắt lưng không đau."
+    },
+    "ky_thuat_hit": {
+     "k": 0,
+     "a": "Xịt bình định liều: biết lắc bình, thở ra trước, phối hợp bấm – hít được và nín thở. Xịt xong không súc miệng."
+    },
+    "tim": {
+     "k": 0,
+     "a": "Tim đều 96 l/p, T1 T2 rõ, không âm thổi.",
+     "hien": "Tim đều, tần số 96 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "k": 0,
+     "a": "Rì rào phế nang êm dịu hai bên, không ran rít, ran ngáy.",
+     "hien": "Lồng ngực cân đối, không co kéo, gõ trong hai bên; nhịp thở 20 lần/phút.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "u",
+     "r": "(Tối nay không có kỹ thuật viên. Nếu lấy máu: Hb 136 g/L · BC 7,1 G/L · TC 236 G/L.)",
+     "n": "Không cần để chẩn đoán nứt kẽ (ACPGBI 2023 khuyến cáo 1: chẩn đoán bằng nhìn thấy vết nứt). Không sốt, không sưng, không phập phều nên không phải chờ kết quả mới quyết định."
+    },
+    "crp": {
+     "v": "u",
+     "r": "(Tối nay không làm được. Nếu làm: CRP 3 mg/L.)",
+     "n": "Không cần khi khám không có dấu áp xe."
+    },
+    "fit": {
+     "v": "a",
+     "r": "(Hẹn làm giờ hành chính.)",
+     "n": "FIT là công cụ phân loại ưu tiên ở người có triệu chứng (BSG/ACPGBI FIT 2022 khuyến cáo 1, 11), không thay được việc khám hậu môn. Nếu đã quyết nội soi đại tràng thì làm hay không đều được."
+    },
+    "noi_soi_dt": {
+     "v": "u",
+     "r": "(Không làm được tối nay; làm theo hẹn ở bệnh viện tỉnh khi hậu môn hết đau.)",
+     "n": "66 tuổi, chưa từng tầm soát, có chảy máu: nên nội soi đại tràng theo hẹn (AGA 2026 trĩ, phần khám; USPSTF 2021: tầm soát 50–75 tuổi, mức A), không phải cấp cứu."
+    },
+    "ct_bung": {
+     "n": "Bụng mềm, không sốt: không có lý do chụp CT để tìm 'rách ruột'; chiều theo nỗi sợ chỉ tốn kém."
+    },
+    "xq_cot_song": {
+     "n": "Không đau cột sống, không dấu thần kinh: không chụp chỉ vì khiêng nặng."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nứt kẽ hậu môn cấp ở đường giữa trước, biểu hiện không điển hình (tức âm ỉ vùng hậu môn – xương cụt sau mùa vác lúa), trên nền táo bón; hen phế quản đang dùng thuốc xịt",
+     "ok": 1,
+     "n": "Thấy vết rách nông ở đường giữa trước, đau gắn với đi cầu và kéo dài nhiều giờ sau đó, máu đỏ tươi ít, mới 12 ngày (< 6 tuần là cấp – ACPGBI 2023 Definitions). Đường giữa trước gặp ở khoảng 8% nứt kẽ ở nam (ASCRS 2023, Statement of the Problem)."
+    },
+    {
+     "t": "Trĩ (trĩ ngoại tắc mạch, trĩ nội)",
+     "n": "Trĩ chỉ đau nhiều khi tắc mạch cấp; đau rát khi đi cầu phần lớn là nứt kẽ (AGA 2026 trĩ BPA 1). Không thấy cục tắc mạch hay búi sa. Hai bệnh có thể đi cùng tới 20%, khi đó điều trị nứt trước (AGA 2026); soi hậu môn khi bớt đau để xem búi trĩ nội."
+    },
+    {
+     "t": "Ung thư ống hậu môn",
+     "n": "Không khối, không vùng cứng, không loét không lành, hạch bẹn không to, mới 12 ngày sau một đợt phân cứng. Ung thư ống hậu môn có thể biểu hiện đau, chảy máu, khối, loét không lành và hay bị chẩn đoán muộn vì gán cho trĩ (ESMO 2021, mục Diagnosis – nguồn bổ sung): không lành hoặc đổi hình dạng thì sinh thiết."
+    },
+    {
+     "t": "Áp xe quanh hậu môn – trực tràng",
+     "n": "Không sốt, không khối sưng nóng đỏ, thăm trực tràng không điểm phập phều hay đau khu trú. Cần tìm áp xe, rò khi khám nứt kẽ (ACPGBI 2023 khuyến cáo 20)."
+    },
+    {
+     "t": "Chèn ép rễ thần kinh / hội chứng chùm đuôi ngựa sau khiêng nặng",
+     "n": "Không rối loạn đi tiểu mới, không tê vùng yên ngựa, không yếu chân (National Suspected CES Pathway 2023: các dấu hiệu phải chuyển cấp cứu)."
+    },
+    {
+     "t": "Ung thư hoặc polyp đại trực tràng gây chảy máu",
+     "n": "Chưa loại trừ được chỉ bằng khám: chảy máu không được tự động gán cho bệnh hậu môn (ASCRS 2024 trĩ khuyến cáo 2). Hẹn nội soi đại tràng."
+    },
+    {
+     "t": "Nhiễm trùng ống hậu môn – trực tràng cần kháng sinh",
+     "n": "Không sốt, không mủ, không sưng tấy: không có bằng chứng nhiễm khuẩn."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Trấn an có cấu trúc: nói cho ông nghe đã khám gì, thấy gì (một vết rách nông ngoài da ống hậu môn, không phải rách ruột; không thấy khối, không thấy ổ mủ), vẽ hình, hỏi lại điều ông sợ, hẹn mốc khám lại",
+     "v": "c",
+     "n": "Nỗi sợ thật là 'rách ruột, nhiễm trùng'. Số liệu trấn an: gần một nửa người nứt cấp hết triệu chứng nhờ biện pháp bảo tồn; một nghiên cứu 60 người thấy lành 100% khi triệu chứng dưới 1 tháng (ASCRS 2023, phần bàn luận khuyến cáo 1)."
+    },
+    {
+     "t": "Không kê kháng sinh tối nay; giải thích vì sao và dấu hiệu nào mới cần khám lại để xét kháng sinh, rạch dẫn lưu",
+     "v": "c",
+     "n": "Không có dấu nhiễm khuẩn. Phần điều trị của ASCRS 2023 và ACPGBI 2023 không nêu kháng sinh cho nứt kẽ; chỉ định kháng sinh phải dựa trên bằng chứng (QĐ 708/2015, Bảng I.10, nguyên tắc MINDME)."
+    },
+    {
+     "t": "Làm mềm phân bằng ăn uống và thói quen: rau, trái cây, chất xơ; uống đủ nước, mang nước ra ruộng; mắc đi cầu thì đi ngay, không rặn lâu, không ngồi lâu; rửa nhẹ, lau khô, không dùng chất tẩy rửa hay khăn ướt",
+     "v": "c",
+     "n": "ACPGBI 2023 khuyến cáo 2 (phân mềm, ít nhất 30 g xơ/ngày) và khuyến cáo 4 (thói quen đi cầu, tránh chất kích ứng). Mức xơ khác giữa nguồn: AGA-ACG 2023 Bảng 4 ghi 20–30 g/ngày; cả hai đều được, tăng dần."
+    },
+    {
+     "t": "Thuốc nhuận tràng thẩm thấu macrogol (PEG) hằng ngày (hoặc chất xơ psyllium), chỉnh liều để phân mềm mà không lỏng",
+     "v": "c",
+     "n": "ACPGBI 2023 khuyến cáo 2 (phối hợp thuốc nhuận tràng, tránh tiêu chảy); PEG 17 g/ngày, chỉnh theo đáp ứng (AGA-ACG 2023, Bảng 4); ASCRS 2023 khuyến cáo 1 nêu psyllium."
+    },
+    {
+     "t": "Ngâm hậu môn nước ấm sạch, nhất là sau khi đi cầu; bỏ thau lá trầu và dầu nóng",
+     "v": "c",
+     "n": "ASCRS 2023 khuyến cáo 1 (ngâm nước ấm kèm chất xơ giảm đau tốt hơn thuốc tê hoặc hydrocortison bôi: 91% so 60% và 68%); ACPGBI 2023 khuyến cáo 3 (an toàn, bằng chứng về lành còn trái chiều). Số phút, số lần: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giảm đau bằng paracetamol (dưới 3 g/ngày); KHÔNG dùng NSAID vì từng lên cơn hen sau thuốc đau nhức",
+     "v": "c",
+     "n": "ACPGBI 2023 khuyến cáo 3 (paracetamol). Hen: hỏi phản ứng trước đó rồi mới kê NSAID; có tiền sử phản ứng thì tránh (GINA 2026, Avoidance of medications that may make asthma worse; BYT QĐ 1851/2020). Người cao tuổi: dưới 3 g/ngày (QĐ 361/2014, Phụ lục NSAID). Hạn chế opioid vì gây táo bón (AGA 2026 táo bón kháng trị nêu táo bón do opioid)."
+    },
+    {
+     "t": "Gel/thuốc mỡ lidocain bôi ngoài trước và sau khi đi cầu trong những ngày đau nhiều",
+     "v": "a",
+     "n": "ACPGBI 2023 khuyến cáo 3 (đau nhói cấp có thể dùng thuốc tê bôi); ASCRS 2023 khuyến cáo 1 (có hoặc không)."
+    },
+    {
+     "t": "Thêm ngay thuốc bôi giãn cơ thắt: diltiazem 2% hoặc GTN 0,4% (nếu có chế phẩm)",
+     "v": "a",
+     "n": "Hai cách đều đúng. ACPGBI 2023 (phần kết luận) khuyên bắt đầu ngay ở chăm sóc ban đầu gồm ăn uống, nhuận tràng và thuốc bôi giãn cơ thắt; khuyến cáo 5 về GTN/diltiazem 2 tháng viết cho nứt mạn. ASCRS 2023 khuyến cáo 1: nứt cấp điều trị bảo tồn (xơ, ngâm, có thể thuốc tê hoặc steroid bôi), thuốc giãn cơ dành cho mạn. Diltiazem ít đau đầu hơn (ACPGBI khuyến cáo 5)."
+    },
+    {
+     "t": "Hẹn khám lại khoảng 2 tuần và đánh giá lành ở 6–8 tuần; khi bớt đau thì thăm lại trực tràng, soi hậu môn; không lành, đổi hình dạng hoặc nghi ngờ thì chuyển chuyên khoa để khám dưới gây tê và sinh thiết",
+     "v": "c",
+     "n": "ACPGBI 2023: điều trị không thành công sau 6–8 tuần thì chuyển tuyến; nứt ở người cao tuổi phải cảnh giác nguyên nhân khác (mục Diagnosis); nghi ung thư hậu môn – trực tràng thì chuyển theo đường ưu tiên. Mốc hẹn 2 tuần không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hẹn nội soi đại tràng ở bệnh viện tỉnh khi hậu môn hết đau (không cấp cứu), viết sẵn giấy giới thiệu",
+     "v": "c",
+     "n": "Chảy máu trực tràng nên cân nhắc nội soi toàn đại tràng để loại bệnh đi kèm (AGA 2026 trĩ, phần khám; ASCRS 2024 trĩ khuyến cáo 2: nội soi ở người chọn lọc; người đến tuổi tầm soát cần được tư vấn); 66 tuổi trong tuổi tầm soát 50–75 (USPSTF 2021, mức A)."
+    },
+    {
+     "t": "Dặn quay lại ngay khi sốt, sưng nóng đỏ hoặc đau tăng nhanh quanh hậu môn, chảy mủ; chảy máu nhiều, choáng; bí tiểu, tê vùng ngồi, yếu chân",
+     "v": "c",
+     "n": "Phát hiện áp xe, rò (ACPGBI 2023 khuyến cáo 20) và chèn ép chùm đuôi ngựa (National Suspected CES Pathway 2023). Đây cũng là câu trả lời cho nỗi sợ nhiễm trùng: biết khi nào mới đáng lo."
+    },
+    {
+     "t": "Giữ nguyên thuốc xịt hen, dặn súc miệng nhổ đi sau xịt, hẹn khám hen định kỳ",
+     "v": "a",
+     "n": "Súc miệng sau xịt thuốc có corticoid (GINA 2026). Thuốc xịt hen không phải lý do đổi điều trị hậu môn."
+    },
+    {
+     "t": "Kê kháng sinh uống (amoxicillin/clavulanat, metronidazol…) 'phòng nhiễm trùng' cho ông yên tâm",
+     "v": "w",
+     "n": "Không có chỉ định; chỉ định phải dựa trên bằng chứng (QĐ 708/2015, Bảng I.10). Ông chịu nguy cơ tác dụng phụ và tin rằng cứ đau hậu môn là phải uống trụ sinh."
+    },
+    {
+     "t": "Cho là trĩ, kê thuốc đặt/bôi trĩ có corticoid dùng nhiều tuần, không banh hậu môn ra nhìn hay thăm khám",
+     "v": "w",
+     "n": "Đau rát khi đi cầu phần lớn là nứt kẽ (AGA 2026 trĩ BPA 1); corticoid bôi không quá 2 tuần (BPA 3); phải nhìn thấy vết nứt mới chẩn đoán (ACPGBI 2023 khuyến cáo 1)."
+    },
+    {
+     "t": "Kê diclofenac hoặc ibuprofen giảm đau",
+     "v": "h",
+     "n": "Ông từng lên cơn hen sau thuốc đau nhức: NSAID có thể gây đợt cấp nặng (GINA 2026, Avoidance of medications that may make asthma worse; BYT QĐ 1851/2020)."
+    },
+    {
+     "t": "Nong hậu môn bằng tay hoặc chuyển mổ cắt cơ thắt trong ngay tối nay",
+     "v": "h",
+     "n": "Nong bằng tay tăng không tự chủ so với cắt cơ thắt (OR 4,03 – ASCRS 2023 khuyến cáo 6, phần bàn luận). Cắt cơ thắt dành cho nứt mạn, có nguy cơ không tự chủ 8–30% (khuyến cáo 5); người cao tuổi nứt đường giữa trước cần cân nhắc đo áp lực cơ thắt trước can thiệp xâm lấn (ACPGBI 2023, mục nứt áp lực thấp)."
+    },
+    {
+     "t": "Chuyển cấp cứu lên tỉnh để chụp CT tìm 'rách ruột'",
+     "v": "w",
+     "n": "Bụng mềm, không sốt, huyết động ổn, đã thấy nguyên nhân ở ống hậu môn. Chiều theo nỗi sợ làm tăng chi phí và củng cố niềm tin mình bị nặng."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nứt kẽ hậu môn cấp (khoảng 12 ngày), đường giữa trước, biểu hiện không điển hình",
+     "Yếu tố thúc đẩy: táo bón mùa gặt (ít nước, ít xơ, nhịn đi cầu); khiêng bao lúa là mốc ông nhớ",
+     "Không thấy dấu hiệu trĩ tắc mạch/sa, áp xe, khối hay loét nghi ung thư ống hậu môn, chèn ép thần kinh",
+     "Chảy máu trực tràng ở người 66 tuổi chưa tầm soát: còn phải nội soi đại tràng theo hẹn",
+     "Hen phế quản đang dùng ICS/formoterol, tiền sử lên cơn sau thuốc giảm đau (nghi NSAID)"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: trước hết trấn an và xin phép hỏi kỹ; đau xuất hiện khi nào so với đi cầu; phân và số lần đi; máu (hỏi cách vệ sinh, nước rửa, quần lót vì ông không dùng giấy); báo động (sụt cân, sốt, khối, mủ, phân đen); tiểu, tê, yếu chân vì khiêng nặng; thuốc đang dùng và phản ứng thuốc; điều ông sợ và điều ông mong.",
+     "Vì sao vẫn nghĩ tới nứt kẽ: ông kể 'đau mông, xương cụt do khiêng' nhưng cơn tức đi theo lần đi cầu, ngày không đi thì êm. Đau do nứt có thể kéo dài nhiều giờ sau đại tiện (ASCRS 2023; ACPGBI 2023 khuyến cáo 3 còn nêu cảm giác rát, tức âm ỉ).",
+     "Điều suýt làm bỏ qua: không 'dao cắt', gần như không thấy máu, lời kể xoay quanh việc khiêng lúa và nỗi sợ rách ruột. Một lần banh nhẹ hai mông là thấy chẩn đoán; chẩn đoán cần nhìn thấy vết nứt (ACPGBI 2023 khuyến cáo 1).",
+     "Vị trí: đường giữa sau thường gặp nhất (73%), đường giữa trước ở nam khoảng 8%; nứt lệch bên hoặc nhiều chỗ mới là không điển hình cần tìm Crohn, lao, HIV, giang mai, ung thư máu (ASCRS 2023). Riêng ACPGBI 2023 lưu ý nứt phía trước có thể thuộc loại áp lực cơ thắt thấp: ở ông trương lực hơi tăng, nhưng đánh giá bằng ngón tay khi đang nứt không đáng tin (ACPGBI 2023), nên nếu sau này tính can thiệp lên cơ thắt thì cần đo áp lực hậu môn – trực tràng trước.",
+     "Trĩ: đau chỉ nổi bật khi tắc mạch; có thể cùng tồn tại với nứt (AGA 2026 BPA 1), nên soi hậu môn khi bớt đau.",
+     "Ung thư ống hậu môn: khám không thấy khối, cứng, loét, hạch bẹn. Vì ở người cao tuổi phải cảnh giác (ACPGBI 2023), mốc kiểm tra lành là bắt buộc; không lành thì khám dưới gây tê và sinh thiết.",
+     "Ngoài giờ không có kỹ thuật viên: quyết định tối nay dựa hoàn toàn vào lâm sàng; không xét nghiệm nào làm đổi việc cần làm, nên không giữ ông lại chờ sáng."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng đúng: cho về, điều trị bảo tồn, hẹn khám lại. Ba việc chính: phân mềm, giảm đau an toàn với hen, và giải thích đủ để ông không còn đòi trụ sinh.",
+     "Với người sợ hãi quá mức: nói trước từng bước khám; sau khám nói kết luận bằng lời thường; trả lời đúng hai nỗi sợ (rách ruột, nhiễm trùng); cho dấu hiệu quay lại cụ thể; không đổi nỗi sợ lấy xét nghiệm hay đơn kháng sinh.",
+     "Từ chối kháng sinh mà giữ lòng tin: 'Bác sợ nhiễm trùng như anh bác là phải. Tôi đã xem: không sưng, không mủ, không sốt, nên trụ sinh không giúp vết này liền. Cái giúp liền là phân mềm. Nếu sưng, sốt, chảy mủ thì bác quay lại ngay.'",
+     "Thuốc bôi giãn cơ thắt ở nứt cấp: ACPGBI 2023 (kết luận) nghiêng về dùng ngay; ASCRS 2023 (khuyến cáo 1) bảo tồn trước, thuốc giãn cơ bàn ở phần nứt mạn. Cả hai đều đúng; nếu sau 2 tuần còn đau nhiều hoặc quá 6 tuần chưa lành thì dùng diltiazem 2% hoặc GTN 0,4% trong 2 tháng (ACPGBI 2023 khuyến cáo 5; ASCRS 2023 khuyến cáo 2–3).",
+     "Hen chi phối thuốc giảm đau: chọn paracetamol, không NSAID (GINA 2026; QĐ 1851/2020). Lưu ý ACPGBI liệt kê NSAID trong thang giảm đau cho nứt kẽ nói chung, nhưng không áp dụng cho người đã từng lên cơn.",
+     "Nội soi đại tràng làm sau khi hậu môn hết đau, không phải tối nay, không phải chuyển cấp cứu."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Macrogol (polyethylen glycol)",
+      "ham_luong": "Gói bột pha uống (chọn gói cho đủ liều)",
+      "lieu": "17 g × 1 lần/ngày; phân lỏng thì giảm",
+      "duong": "Uống",
+      "thoi_diem": "Một lần trong ngày, giờ cố định",
+      "so_ngay": "Đến khi vết nứt lành; xem lại ở lần khám 2 tuần và 6–8 tuần",
+      "ghi_chu": "AGA-ACG 2023, Bảng 4 (17 g/ngày); ACPGBI 2023 khuyến cáo 2. Thời điểm uống trong ngày: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "500–1.000 mg mỗi lần, cách 6–8 giờ, tối đa 3 g/24 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau",
+      "so_ngay": "Khi cần trong đợt đau",
+      "ghi_chu": "QĐ 361/2014, Phụ lục thuốc giảm đau mục 3.1 (liều mỗi lần, khoảng cách); trần dưới 3 g/ngày cho người cao tuổi theo Phụ lục NSAID cùng quyết định."
+     },
+     {
+      "thuoc": "Lidocain bôi (tùy chọn)",
+      "ham_luong": "Gel hoặc mỡ theo chế phẩm sẵn có",
+      "lieu": "Một lớp mỏng quanh vết đau",
+      "duong": "Bôi ngoài",
+      "thoi_diem": "Trước và sau khi đi cầu",
+      "so_ngay": "Vài ngày đầu khi đau nhiều",
+      "ghi_chu": "ACPGBI 2023 khuyến cáo 3; ASCRS 2023 khuyến cáo 1. Nồng độ, số lần, số ngày: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Diltiazem 2% bôi (tùy chọn; hoặc GTN 0,4%)",
+      "ham_luong": "Kem/mỡ diltiazem 2% hoặc mỡ GTN 0,4%",
+      "lieu": "Một lượng nhỏ bôi hậu môn",
+      "duong": "Bôi tại chỗ",
+      "thoi_diem": "Theo tờ hướng dẫn chế phẩm",
+      "so_ngay": "2 tháng nếu dùng",
+      "ghi_chu": "ACPGBI 2023 khuyến cáo 5 và phần kết luận; ASCRS 2023 khuyến cáo 2–3 (viết cho nứt mạn). Lượng và số lần bôi: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Budesonide/formoterol (đang dùng)",
+      "ham_luong": "160/4,5 mcg/nhát",
+      "lieu": "Giữ như đơn bệnh viện huyện",
+      "duong": "Hít",
+      "thoi_diem": "Sáng, tối và khi khò khè như đang dùng",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "Không đổi. Súc miệng, nhổ đi sau xịt (GINA 2026)."
+     }
+    ],
+    "dan_do": [
+     "Đây là vết rách nông ngoài cửa hậu môn, không phải rách ruột; chưa thấy nhiễm trùng nên chưa cần trụ sinh.",
+     "Mang nước ra ruộng, ăn thêm rau, trái cây mỗi bữa; mắc đi cầu thì đi, đừng nín, đừng rặn lâu.",
+     "Uống gói macrogol mỗi ngày; phân lỏng thì bớt, còn cứng thì báo bác sĩ.",
+     "Ngâm hậu môn trong nước ấm sạch sau khi đi cầu; thôi ngâm lá trầu và xoa dầu nóng.",
+     "Đau thì uống paracetamol, cả ngày không quá 3 g (QĐ 361/2014). Không mua gói thuốc đau nhức ngoài tiệm vì bác từng lên cơn hen (GINA 2026).",
+     "Vẫn xịt thuốc hen đều, xịt xong súc miệng.",
+     "Khám lại sau khoảng 2 tuần, rồi ở 6–8 tuần để xem vết đã liền chưa (ACPGBI 2023); hết đau thì đi nội soi đại tràng ở tỉnh theo giấy giới thiệu.",
+     "Quay lại ngay nếu sốt, sưng nóng đỏ hay đau tăng nhanh quanh hậu môn, chảy mủ, ra máu nhiều hoặc choáng, bí tiểu, tê vùng ngồi, yếu chân."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ông Nhẫn ra về không có đơn kháng sinh, cầm tờ giấy bác sĩ vẽ vết rách và ghi dấu hiệu cần quay lại. Sau 2 tuần uống macrogol, ăn thêm rau, mang can nước ra ruộng, đi cầu mỗi ngày và chỉ còn rát nhẹ. Ở tuần thứ 6 vết nứt đã liền; soi hậu môn thấy búi trĩ nội nhỏ không chảy máu, không có khối. Sau vụ, ông đi nội soi đại tràng ở tỉnh: không thấy u hay polyp. Ông khỏi và giữ được thói quen uống nước ngoài đồng.",
+ "nhieu": [
+  "Khiêng bao lúa và đau xương cụt: dễ lái sang thoát vị đĩa đệm hay đau cơ; khám cột sống, thần kinh bình thường và cơn đau đi theo lần đi cầu.",
+  "Tia tiểu yếu từ vài năm nay: gợi tuyến tiền liệt to, không thay đổi trong đợt này, không phải bí tiểu do chèn ép thần kinh.",
+  "Bình xịt hen: không gây ra vết nứt, nhưng tiền sử hen quyết định việc không dùng NSAID.",
+  "Huyết áp 146/86 lúc hoảng và đau, sau nghỉ còn 134/82: đo lại ở lần khám sau, chưa gắn chẩn đoán tăng huyết áp."
+ ],
+ "bai_hoc_bien": [
+  "Người cao tuổi: nứt kẽ vẫn gặp, nhưng phải cảnh giác bệnh khác; đặt mốc kiểm tra lành và hẹn nội soi đại tràng.",
+  "Không điển hình: kể là đau mông, xương cụt do khiêng; hỏi liên hệ với đi cầu và nhìn hậu môn là chìa khóa.",
+  "Sợ hãi quá mức: trấn an có cấu trúc bằng kết quả khám cụ thể, không trấn an bằng xét nghiệm hay thuốc thừa.",
+  "Ngoài giờ không có kỹ thuật viên: nứt kẽ là chẩn đoán bằng mắt; quyết định được ngay.",
+  "Khiêng vật nặng: là mốc người bệnh nhớ; nguyên nhân sửa được là phân cứng, uống ít nước, nhịn đi cầu trong mùa gặt.",
+  "Thuốc xịt hen: hỏi phản ứng với thuốc giảm đau trước khi kê bất cứ NSAID nào.",
+  "Muốn kháng sinh: tìm ra nỗi sợ nhiễm trùng rồi trả lời đúng nỗi sợ đó.",
+  "Nông dân: kế hoạch phải làm được ngoài đồng (mang nước, chỗ đi cầu, giờ uống thuốc) và không bắt nghỉ vụ.",
+  "Kết cục khỏi bệnh nhờ quy trình: nhìn thấy vết nứt, điều trị bảo tồn, kiểm tra lành."
+ ],
+ "diem_nho": [
+  "Đau khi đi cầu kéo dài nhiều giờ sau đó: nghĩ nứt kẽ, kể cả khi người bệnh gọi là 'đau xương cụt' (ASCRS 2023).",
+  "Đường giữa sau 73%; đường giữa trước 8% ở nam; lệch bên hoặc nhiều vết là không điển hình (ASCRS 2023).",
+  "Nứt cấp < 6 tuần: xơ, nước, nhuận tràng, ngâm ấm, giảm đau; kháng sinh không nằm trong phác đồ (ASCRS 2023 khuyến cáo 1; ACPGBI 2023 khuyến cáo 2–4).",
+  "Hen: hỏi tiền sử phản ứng trước khi kê NSAID (GINA 2026).",
+  "Chảy máu trực tràng ở người lớn tuổi: đừng gán hết cho hậu môn; nội soi đại tràng khi hết đau (AGA 2026; ASCRS 2024 trĩ)."
+ ],
+ "nguon": [
+  "ASCRS 2023 – Clinical Practice Guidelines for the Management of Anal Fissures (TL-0210): Statement of the Problem; khuyến cáo 1–3, 5, 6",
+  "ACPGBI 2023 – guideline on the management of anal fissure (TL-0211): Definitions; khuyến cáo 1–5, 20; mục Hypotensive sphincter fissures; phần kết luận",
+  "AGA 2026 – Clinical Practice Update on Diagnosis and Treatment of Hemorrhoids (TL-0183): BPA 1, 3, 4; phần khám",
+  "ASCRS 2024 – Management of Hemorrhoids (TL-0205): khuyến cáo 1, 2",
+  "AGA-ACG 2023 – Chronic idiopathic constipation (TL-0208): Bảng 4",
+  "AGA 2026 – Refractory constipation (TL-0184): táo bón do opioid",
+  "BSG/ACPGBI 2022 – FIT in patients with signs or symptoms of suspected colorectal cancer (TL-0214): khuyến cáo 1, 11",
+  "USPSTF 2021 – Colorectal Cancer Screening (TL-0221): 50–75 tuổi, mức A",
+  "National Suspected Cauda Equina Syndrome Pathway 2023 (TL-0360): tiêu chí chuyển cấp cứu",
+  "GINA 2026 (TL-0137): Avoidance of medications that may make asthma worse; chăm sóc miệng khi dùng ICS",
+  "BYT QĐ 1851/QĐ-BYT 2020 – Hen phế quản người lớn và trẻ em ≥ 12 tuổi (TL-0127): tránh thuốc làm hen nặng",
+  "BYT QĐ 361/QĐ-BYT 2014 – Bệnh cơ xương khớp (TL-0286): Phụ lục NSAID; Phụ lục thuốc giảm đau mục 3.1",
+  "BYT QĐ 708/QĐ-BYT 2015 – Hướng dẫn sử dụng kháng sinh (TL-0015): Bảng I.10 (MINDME)",
+  "Nguồn bổ sung tự tìm: Rao S, et al. Anal cancer: ESMO Clinical Practice Guidelines. Ann Oncol 2021;32(9):1087-1100, mục Diagnosis – https://doi.org/10.1016/j.annonc.2021.06.015 (bản đọc: https://www.acpgbi.org.uk/_userfiles/pages/files/anal_cancer_esmo_clinical_practice_guidelines_for_diagnosis_treatment_and.pdf)",
+  "Không có trong tài liệu đã tải: số lần/số phút ngâm hậu môn; lượng và số lần bôi diltiazem, GTN, lidocain; mốc tái khám 2 tuần."
+ ],
+ "phien_ban_ca": "1",
+ "ghi_chu_bien_tap": [
+  "Viết ngày 23/12/2026. Đọc: TL-0210 (toàn văn phần khuyến cáo), TL-0211 (Definitions, Diagnosis, khuyến cáo 1–6, nứt áp lực thấp, kết luận), TL-0183 (BPA và phần khám), TL-0205, TL-0208 Bảng 4, TL-0214, TL-0221, TL-0360, TL-0137, TL-0127, TL-0286, TL-0015; ESMO 2021 (web).",
+  "Không điển hình: đau tức âm ỉ lan xương cụt, người bệnh gán cho khiêng lúa, gần như không thấy máu, vết nứt đường giữa trước.",
+  "Khoảng trống: không có hướng dẫn của Bộ Y tế về nứt kẽ hậu môn trong tài liệu đã tải."
+ ]
+}
