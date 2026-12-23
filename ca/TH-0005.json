@@ -1,0 +1,895 @@
+{
+ "ma_ca": "TH-0005",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết mới (2026-12-23)",
+ "benh": "TH_kho_tieu_chuc_nang",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Khó tiêu chức năng",
+  "chan_doan_phai_loai_tru": [
+   "Loét dạ dày-tá tràng",
+   "Ung thư dạ dày"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Kể lể lộn xộn",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Nội trợ",
+  "yeu_to_khoi_phat": "Không rõ yếu tố khởi phát",
+  "thuoc_dang_dung": "Thuốc hạ áp đang dùng",
+  "ly_do_that_su_den_kham": "Giấu triệu chứng thật vì ngại ngùng"
+ },
+ "benh_nhan": {
+  "ten": "Tạ Minh Hậu",
+  "tuoi": 35,
+  "gioi": "Nam",
+  "nghe": "Ở nhà nội trợ, chăm hai con (5 tuổi và 2 tuổi); vợ làm kế toán",
+  "can_nang": 74,
+  "chieu_cao": 168,
+  "xung_ho": "Bác sĩ gọi 'anh'. Anh xưng 'em', gọi 'bác sĩ'.",
+  "tinh_cach": "Xởi lởi, nói nhiều, thương con, nấu ăn giỏi; hay tự giễu chuyện ở nhà nhờ vợ nhưng trong lòng mặc cảm. Đụng chuyện riêng tư thì cười trừ, lảng sang chuyện khác.",
+  "kieu_nhieu": "Kể lể lộn xộn: nhảy từ cái bụng sang con quấy, giá cá, vợ tăng ca, ông bác hàng xóm; mốc thời gian lẫn lộn, chỉ rõ khi được tóm tắt và hỏi từng ý. Câu trả lời đầu về thuốc huyết áp là 'em uống đều mà'.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#d9a77e",
+   "toc": "#1c140f",
+   "kieuToc": "ngan",
+   "ao": "#5b7a52",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Đầy bụng, ăn mau no mấy tháng nay; vợ hối đi khám",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám chỉ làm được xét nghiệm cơ bản (công thức máu, đường huyết, mỡ máu, ure – creatinin, điện giải, AST – ALT, tổng phân tích nước tiểu) và điện tim. Không có X-quang, siêu âm, CT, nội soi; không làm được test H. pylori, testosterone, TSH, soi phân, UACR. Bệnh viện huyện cách 8 km làm được test thở urê, testosterone, siêu âm; nội soi dạ dày làm ở bệnh viện tỉnh theo hẹn."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Anh Tạ Minh Hậu, 35 tuổi, ở nhà nội trợ, đi một mình. Đến vì đầy bụng, ăn mau no. Đang uống thuốc tăng huyết áp. Điều dưỡng Linh đo: HA 146/94 mmHg, mạch 78 l/p, nhiệt 36,6 °C, nhịp thở 16, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Anh Hậu không xuất huyết, không sụt cân, không nôn kéo dài, huyết áp 146/94 không phải cấp cứu: cho nằm viện không thêm gì cho một bệnh cảnh đánh giá được ở phòng khám (VNAGE 2024, KC 2 chỉ đòi thăm dò kỹ khi có dấu báo động). Anh phải gửi hai con, tốn tiền, có thể bị làm nhiều xét nghiệm thừa. Nằm giữa phòng đông người, anh khó mở lời về chuyện riêng, và việc uống thuốc huyết áp ở nhà vẫn không ai gỡ.",
+    "chuyen_tuyen": "Đẩy anh Hậu lên tuyến trên để nội soi và khám riêng từng thứ, không xử trí gì tại chỗ, là quá tay: 35 tuổi, không dấu báo động thì nội soi không bắt buộc (Rome V 2026, mục B1; VNAGE 2024, KC 1 đặt mốc 40 tuổi), còn test H. pylori và xét nghiệm hormon chỉ cần gửi làm ở huyện. Bận trông con, anh dễ không đi. Thuốc huyết áp và cách uống không được chỉnh ngay, huyết áp tiếp tục cao."
+   },
+   "loi_mo": "Dạ chào bác sĩ. Cái bụng em nó ậm ạch miết, ăn có miếng là đầy. Mà sáng nay con nhỏ quấy quá, em gửi bà ngoại mới đi được, chiều còn đón thằng lớn. Ông bác kế nhà mới mổ ung thư bao tử đó, bà xã biểu em đi khám đi. Em thì ở nhà nấu ăn suốt chớ có ăn bậy đâu, mà dạo này cá mắc quá trời...",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "146/94",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đầy bụng khó chịu, ăn mau no mấy tháng nay. Kể lẫn chuyện con quấy, chuyện chợ búa, chuyện vợ tăng ca.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "hang_xom",
+     "noi_dung": "Ông bác hàng xóm mới mổ ung thư dạ dày, vợ lo nên hối đi khám.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Nhiễu: nỗi lo mượn từ người khác"
+    },
+    {
+     "id": "khoi_dau",
+     "noi_dung": "Bắt đầu chừng 9 tháng nay, hồi đầu năm, không sau bữa tiệc, đợt ốm hay thuốc mới nào. Lúc đỡ lúc nặng, chưa lần nào hết hẳn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thời gian ≥ 6 tháng, không rõ khởi phát"
+    },
+    {
+     "id": "dac_diem",
+     "noi_dung": "Đầy tức sau ăn và mau no chừng 5 ngày một tuần, nhiều bữa ăn nửa chén phải bỏ. Kèm ợ hơi, hơi buồn nôn sau ăn. Không đau quặn, không đau đánh thức ban đêm. Nóng rát trên rốn thỉnh thoảng, chưa tới 1 lần/tuần; không ợ chua, không rát sau xương ức. Đại tiện bình thường, đi cầu xong không đỡ đầy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thể khó chịu sau ăn"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Cân 74 kg giữ nguyên cả năm. Không nuốt vướng, không đau khi nuốt, không nôn kéo dài, không nôn ra máu, phân vàng không đen, không sờ thấy cục gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc dấu báo động"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Ba bị tăng huyết áp. Cha mẹ, anh chị em không ai bị ung thư dạ dày hay ung thư đường tiêu hóa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử gia đình"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không uống thuốc giảm đau chống viêm, không aspirin, không viên sắt; lâu lâu nhức đầu uống 1 viên paracetamol. Chưa uống thuốc dạ dày, mấy tháng nay không kháng sinh, chưa thử HP, chưa nội soi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc gây khó tiêu; điều kiện làm test H. pylori"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Nấu cho cả nhà nhưng ăn sau cùng, ăn vét cho khỏi bỏ; hay nhịn sáng; bữa tối hơn 9 giờ, con ngủ mới ăn rồi nằm luôn; cà phê sữa 2 ly/ngày; hay ăn đồ chiên. Không hút thuốc, cuối tuần vài lon bia.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Lối sống, ăn uống"
+    },
+    {
+     "id": "tha",
+     "noi_dung": "Hai năm trước (33 tuổi) đo ở tiệm thuốc thấy cao, lên bệnh viện tỉnh khám: được siêu âm thận, thử máu, nước tiểu, hỏi chuyện ngủ ngáy, bác sĩ nói không thấy nguyên nhân đặc biệt. Không ngáy to, không ngưng thở khi ngủ, không yếu cơ, không có cơn hồi hộp vã mồ hôi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tăng huyết áp trước 40 tuổi đã tầm soát nguyên nhân thứ phát"
+    },
+    {
+     "id": "thuoc_ha",
+     "noi_dung": "Lúc đầu uống losartan 50 mg. Sáu tháng trước huyết áp chưa đạt nên được đổi sang viên phối hợp losartan 50 mg + hydrochlorothiazid 12,5 mg, sáng 1 viên. Không thuốc tim mạch nào khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc hạ áp đang dùng (có lợi tiểu thiazid)"
+    },
+    {
+     "id": "tim_mach",
+     "noi_dung": "Không đau ngực khi gắng sức, không khó thở, đá banh với con bình thường. Không dùng thuốc nitrat (thuốc ngậm, xịt đau ngực).",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tim mạch; an toàn nếu dùng thuốc nhóm ức chế PDE5"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Uống không đều: tuần nào cũng bỏ 3–4 ngày, hay bỏ cuối tuần; bốn ngày nay chưa uống viên nào. Hỏi chung thì trả lời 'em uống đều mà'.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Không tuân thủ thuốc hạ áp",
+     "dieu_kien_lo": "Chỉ nói thật khi bác sĩ hỏi cụ thể, không trách: tuần rồi quên mấy viên, trong vỉ còn bao nhiêu, điều gì làm anh bỏ thuốc."
+    },
+    {
+     "id": "cuong",
+     "noi_dung": "Khoảng 2 tháng sau khi đổi viên mới thì khó cương và khó giữ cương khi gần vợ; cương buổi sáng thưa, yếu hơn trước; vẫn ham muốn. Trước đó bình thường. Anh nghi tại thuốc nên hôm nào muốn gần vợ thì nhịn thuốc mấy ngày. Xấu hổ, chưa nói với ai, kể cả vợ. Đây mới là chuyện làm anh chịu đi khám.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật: rối loạn cương",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi riêng và bình thường hóa chuyện sinh lý (ví dụ 'nhiều người uống thuốc huyết áp thấy chuyện vợ chồng khác đi, anh có vậy không'), hoặc hỏi nhẹ nhàng vì sao bỏ thuốc, còn điều gì khó nói."
+    },
+    {
+     "id": "tam_ly",
+     "noi_dung": "Ở nhà trông con gần 3 năm, bạn nhậu hay ghẹo 'ăn bám vợ', có lúc buồn, ngủ chập chờn vì con. Vẫn thích nấu ăn, chơi với con; không chán sống, không nghĩ tự làm hại mình.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tâm lý, hoàn cảnh"
+    },
+    {
+     "id": "mong_doi",
+     "noi_dung": "Muốn thuốc bao tử loại tốt, uống chừng một tháng là dứt hẳn để còn lo đám giỗ bên vợ.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Kỳ vọng về tốc độ khỏi"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, nói lan man. Da niêm hồng, không vàng da. Cao 168 cm, nặng 74 kg (BMI 26,2), vòng eo 92 cm. Không mặt tròn, không rạn da tím, không run tay.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, hơi ấn tức vùng trên rốn, không phản ứng thành bụng, không sờ thấy khối, gan lách không to, nghiệm pháp Murphy âm tính.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không sờ thấy hạch thượng đòn trái hay hạch cổ. Tuyến giáp không to.",
+     "k": 0
+    },
+    "ha_hai_tay": {
+     "a": "Tay phải 146/94 mmHg, tay trái 144/92 mmHg.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 78 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 78 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay, mu chân, chày sau bắt rõ, đối xứng. Không nghe âm thổi vùng bụng, hai bên rốn.",
+     "k": 0
+    },
+    "bui_tinh_hoan": {
+     "a": "Hai tinh hoàn kích thước, mật độ bình thường, không khối. Lông mu phân bố bình thường, không nữ hóa tuyến vú.",
+     "k": 1
+    },
+    "duong_vat_nieu_dao": {
+     "a": "Không sờ thấy mảng xơ cứng, không hẹp bao quy đầu, không tổn thương da.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Khí sắc hơi lo khi nhắc chuyện vợ chồng, tư duy mạch lạc khi được dẫn dắt, không biểu hiện trầm cảm rõ, không ý tưởng tự sát.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "hp_ubt": {
+     "v": "e",
+     "r": "(Phòng khám không làm được. Làm ở bệnh viện huyện cách 8 km, trước khi uống thuốc nhóm ức chế bơm proton; kết quả mang về lượt sau.)",
+     "n": "Mọi người bị khó tiêu cần xác định H. pylori (VNAGE 2024, KC 3; Rome V 2026, Clinical Evaluation). Không nội soi thì dùng test không xâm lấn, test thở urê là lựa chọn đầu (VNAGE 2023, Statement 5); không kháng sinh, bismuth 4 tuần, không PPI 2 tuần trước test (Statement 6)."
+    },
+    "hp_phan": {
+     "v": "a",
+     "r": "(Phòng khám không làm được.)",
+     "n": "Thay được test thở urê khi không nội soi (VNAGE 2024, KC 3, phần bàn luận). Không dùng huyết thanh học để chẩn đoán đang nhiễm (cùng mục)."
+    },
+    "glu": {
+     "v": "e",
+     "r": "5,4 mmol/L (đói)",
+     "bang": {
+      "glu": 5.4
+     },
+     "n": "Bước tối thiểu khi có rối loạn cương và tăng huyết áp: đường huyết, mỡ máu (EAU 2026, mục 5.4.3; AUA 2018, tr. 634; ESC 2024, Bảng 8)."
+    },
+    "lipid": {
+     "v": "e",
+     "r": "Cholesterol TP 5,2 · LDL-C 3,1 · HDL-C 1,1 · TG 1,9 mmol/L",
+     "n": "Rối loạn cương là dấu hiệu báo trước nguy cơ tim mạch (EAU 2026, mục 5.4.4): cần biết mỡ máu (mục 5.4.3; ESC 2024, Bảng 8)."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 137 · K 3,6 · Cl 101 mmol/L",
+     "bang": {
+      "na": 137,
+      "k": 3.6,
+      "cl": 101
+     },
+     "n": "Đang dùng lợi tiểu thiazid và ARB; cũng thuộc bộ xét nghiệm thường quy của tăng huyết áp (ESC 2024, Bảng 8)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 5,2 mmol/L · Creatinin 86 µmol/L · eGFR 104",
+     "bang": {
+      "ure": 5.2,
+      "creat": 86,
+      "egfr": 104
+     },
+     "n": "Theo dõi tăng huyết áp và trước khi chỉnh thuốc (ESC 2024, Bảng 8); thuộc bộ tìm nguyên nhân thực thể của khó tiêu (VNAGE 2024, KC 4)."
+    },
+    "androgen": {
+     "v": "e",
+     "r": "(Phòng khám không làm được. Lấy máu sáng sớm lúc đói ở bệnh viện huyện cùng buổi test thở urê; kết quả mang về lượt sau.)",
+     "n": "Nam rối loạn cương nên đo testosterone toàn phần buổi sáng (AUA 2018, khuyến cáo 4; EAU 2026, mục 5.4.3 và 5.5.6). Chỉ cần testosterone, không cần DHEA-S."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Hb 148 g/L · BC 7,2 G/L · TC 262 G/L",
+     "bang": {
+      "wbc": 7.2,
+      "neu_pct": 58,
+      "neu": 4.18,
+      "lym_pct": 32,
+      "lym": 2.3,
+      "mono_pct": 7,
+      "mono": 0.5,
+      "eos_pct": 2.5,
+      "eos": 0.18,
+      "baso_pct": 0.5,
+      "baso": 0.04,
+      "rbc": 5.0,
+      "hgb": 148,
+      "hct": 0.44,
+      "mcv": 88,
+      "mch": 29.6,
+      "mchc": 336,
+      "rdw": 13.0,
+      "plt": 262
+     },
+     "n": "VNAGE 2024 (KC 4) khuyên làm; Rome V 2026 không khuyên xét nghiệm thường quy ngoài H. pylori. Làm hay không đều được. Không thiếu máu."
+    },
+    "liver": {
+     "v": "a",
+     "r": "AST 26 · ALT 34 U/L",
+     "bang": {
+      "ast": 26,
+      "alt": 34
+     },
+     "n": "Như công thức máu (VNAGE 2024, KC 4; Rome V 2026, Clinical Evaluation)."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Không protein · Không glucose · Không hồng cầu",
+     "n": "Tìm tổn thương thận và nguyên nhân thận của tăng huyết áp (ESC 2024, Bảng 8)."
+    },
+    "uacr": {
+     "v": "a",
+     "r": "(Phòng khám không làm được.)",
+     "n": "ESC 2024 (Bảng 8) xếp vào bộ thường quy của tăng huyết áp: gửi làm khi theo dõi định kỳ."
+    },
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang 78 l/p, trục trung gian, không dày thất trái, không biến đổi ST–T",
+     "n": "Điện tim 12 chuyển đạo cho mọi người tăng huyết áp (ESC 2024, mục 7.4.3.2 và Bảng 8)."
+    },
+    "soi_phan": {
+     "v": "a",
+     "r": "(Phòng khám không làm được.)",
+     "n": "VNAGE 2024 (KC 4) khuyên tìm ký sinh trùng; Rome V 2026 không khuyên thường quy. Gửi huyện cũng được."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "(Phòng khám không làm được.)",
+     "n": "Có trong VNAGE 2024 (KC 4) và ESC 2024 (Bảng 8); anh đã được tầm soát khi chẩn đoán tăng huyết áp, không có biểu hiện giáp."
+    },
+    "abdus": {
+     "v": "a",
+     "n": "VNAGE 2024 (KC 4) khuyên siêu âm bụng; Rome V 2026 không khuyên thường quy. Gửi huyện được, không bắt buộc hôm nay."
+    },
+    "noi_soi": {
+     "v": "a",
+     "r": "(Phòng khám không có nội soi.)",
+     "n": "Chưa bắt buộc: 35 tuổi, không dấu báo động (VNAGE 2024, KC 1, 2; VNAGE 2023, Statement 3; Rome V 2026). Hẹn nội soi nếu anh vẫn muốn sau khi được giải thích cũng được: Đồng thuận châu Á 2026 (Statement 3) nêu nên cân nhắc ở nơi nhiều ung thư tiêu hóa trên."
+    },
+    "holter_ha": {
+     "v": "n",
+     "n": "Đo huyết áp tại nhà đủ để theo dõi (ESC 2024, mục 5.2.3)."
+    },
+    "ct_bung": {
+     "v": "n",
+     "n": "Không dấu báo động, khám bụng không khối."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Khó tiêu chức năng thể khó chịu sau ăn (chẩn đoán làm việc, chờ H. pylori); kèm rối loạn cương nghi liên quan lợi tiểu thiazid và tăng huyết áp chưa đạt do uống thuốc không đều",
+     "n": "Đầy sau ăn, mau no 5 ngày/tuần, 9 tháng, không báo động: đủ ngưỡng Rome V và Rome IV. Cương giảm sau khi đổi sang viên có lợi tiểu.",
+     "ok": 1
+    },
+    {
+     "t": "Loét dạ dày – tá tràng",
+     "n": "Không NSAID, aspirin; không đau lúc đói hay về đêm nổi bật; không dấu báo động. Không loại hẳn được nếu không nội soi; H. pylori là nguyên nhân cần tìm."
+    },
+    {
+     "t": "Ung thư dạ dày",
+     "n": "35 tuổi, không sụt cân, không thiếu máu, không nuốt nghẹn, không khối, không tiền sử gia đình: khả năng thấp. Bệnh của hàng xóm không làm tăng nguy cơ cho anh. Nước ta vẫn nhiều ung thư dạ dày nên phải dặn mốc nội soi."
+    },
+    {
+     "t": "Khó tiêu do Helicobacter pylori",
+     "n": "Chưa loại trừ; test thở urê quyết định. Nếu dương tính thì diệt và đánh giá lại trước khi gọi là chức năng."
+    },
+    {
+     "t": "Khó tiêu do thuốc",
+     "n": "Losartan, hydrochlorothiazid không có trong danh sách thuốc gây khó tiêu của VNAGE 2024 (Bảng 2, 3); triệu chứng có trước khi đổi viên. Không NSAID."
+    },
+    {
+     "t": "Trào ngược dạ dày – thực quản",
+     "n": "Không ợ chua, không nóng rát sau xương ức; không phải triệu chứng chính."
+    },
+    {
+     "t": "Rối loạn cương thuần do tâm lý",
+     "n": "Cương buổi sáng cũng giảm và mốc khởi phát sau đổi thuốc: khó chỉ do tâm lý. Lo âu, mặc cảm có góp phần."
+    },
+    {
+     "t": "Suy sinh dục nam",
+     "n": "Ham muốn còn, tinh hoàn bình thường; vẫn đo testosterone buổi sáng để chắc."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Cấu trúc lại bệnh sử (cho kể, tóm tắt, hỏi từng triệu chứng), rồi hỏi riêng, không phán xét về cách uống thuốc và chuyện vợ chồng; nói rõ thuốc huyết áp có thể ảnh hưởng, không phải lỗi của anh",
+     "v": "c",
+     "n": "Người bệnh ngại nói nên bác sĩ phải chủ động hỏi (AUA 2018, tr. 634); bàn về chức năng tình dục là cần thiết vì lo tác dụng phụ làm bỏ thuốc (AHA/ACC 2025, mục 6.3). Lắng nghe, trấn an ngay từ đầu (VNAGE 2024, bàn luận phần điều trị)."
+    },
+    {
+     "t": "Bỏ lợi tiểu thiazid: ngưng viên losartan/hydrochlorothiazid, chuyển sang losartan 50 mg + amlodipin 5 mg uống mỗi ngày; dặn không tự nhịn thuốc, đo huyết áp tại nhà",
+     "v": "c",
+     "n": "Lợi tiểu và chẹn beta (trừ nebivolol) hay gắn với rối loạn cương, ARB thuận lợi nhất (AHA/ACC 2025, mục 6.3; ESC 2024, mục 8.7.1.3; EAU 2026, mục 5.6.2). ARB + chẹn calci là phối hợp được ưu tiên (ESC 2024, Bảng khuyến cáo 16). VNAGE 2024 (Bảng 2) có nêu chẹn calci trong các thuốc có thể gây khó tiêu: theo dõi khi tái khám."
+    },
+    {
+     "t": "Gửi làm test thở urê H. pylori ở bệnh viện huyện TRƯỚC khi uống thuốc nhóm ức chế bơm proton",
+     "v": "c",
+     "n": "VNAGE 2024, KC 3; VNAGE 2023, Statement 5, 6. Âm tính mới đủ điều kiện gọi là khó tiêu chức năng; dương tính thì diệt."
+    },
+    {
+     "t": "Điều trị triệu chứng: thuốc vận động (mosapride 5 mg hoặc itopride 50 mg, × 3 lần/ngày) HOẶC PPI liều chuẩn 1 lần/ngày sau khi đã lấy mẫu test thở (có thể phối hợp); dùng 8 tuần rồi đánh giá",
+     "v": "c",
+     "n": "VNAGE 2024 (KC 7, 10, 11): thuốc vận động là lựa chọn đầu cho thể sau ăn, PPI dùng được cả hai thể. Rome V 2026: PPI liều chuẩn 4–8 tuần, không tăng liều. Đồng thuận châu Á 2026 (Statement 23, 26): PPI có thể xem xét; thuốc vận động có hiệu quả ở một số người nhưng bằng chứng từng thuốc còn yếu (itopride không lặp lại lợi ích ở pha 3, mosapride có nghiên cứu không khác giả dược có ý nghĩa). Ở người đang rối loạn cương, mosapride (đồng vận 5-HT4) hợp hơn vì itopride còn kháng thụ thể dopamin D2 (VNAGE 2024, Bảng 5)."
+    },
+    {
+     "t": "Giải thích: nhiều khả năng khó tiêu chức năng, bác hàng xóm không làm anh tăng nguy cơ; chưa cần nội soi, nói rõ khi nào sẽ nội soi",
+     "v": "c",
+     "n": "Không dấu báo động, dưới 40 tuổi (VNAGE 2024, KC 1, 2; VNAGE 2023, Statement 3; ACG-CAG 2017 không nội soi thường quy dưới 60 tuổi). Đồng thuận châu Á 2026 (Statement 3) thận trọng hơn ở vùng nhiều ung thư."
+    },
+    {
+     "t": "Sửa ăn uống – sinh hoạt: ăn đủ bữa, chia nhỏ, không ăn xong nằm ngay, bớt chiên mỡ, cà phê, bia; bớt mặn; tập vận động aerobic, giảm cân",
+     "v": "c",
+     "n": "VNAGE 2024, KC 13; Rome V 2026 (bữa nhỏ, tránh nhiều mỡ); BSG 2022 (tập aerobic đều); VSH/VNHA 2024, Đ3.7 và Hình 14 (muối < 5 g/ngày, ≥ 150 phút/tuần)."
+    },
+    {
+     "t": "Nói trước quỹ đạo (đỡ dần, đánh giá đủ 8 tuần), dặn dấu báo động và dấu hiệu huyết áp; hẹn kiểm huyết áp sau 4 tuần, tái khám đầy đủ ở 8 tuần",
+     "v": "c",
+     "n": "Sau khi chỉnh thuốc nên gặp lại mỗi 1–3 tháng tới khi đạt đích (ESC 2024, mục 8.4); đánh giá đáp ứng khó tiêu sau 8 tuần (VNAGE 2024, KC 11)."
+    },
+    {
+     "t": "Kê thêm thuốc ức chế PDE5 khi cần (tadalafil 10 mg hoặc sildenafil 50 mg) ngay hôm nay, sau khi chắc không dùng nitrat",
+     "v": "a",
+     "n": "PDE5i là lựa chọn đầu cho rối loạn cương, song song hoặc sau khi sửa yếu tố nguy cơ (EAU 2026, mục 5.6.2, 5.6.12). Chờ xem đổi thuốc cũng hợp lý. Nhóm này có thể gây khó tiêu (AUA 2018, tr. 635): nói trước để không lẫn."
+    },
+    {
+     "t": "Tăng losartan lên 100 mg đơn trị thay vì thêm amlodipin",
+     "v": "a",
+     "n": "Trong khoảng liều (AHA/ACC 2025: 50–100 mg/ngày); tránh được chẹn calci nhưng ESC 2024 ưu tiên phối hợp khi HA ≥ 140/90."
+    },
+    {
+     "t": "Giữ nguyên viên có lợi tiểu, chỉ dặn 'uống cho đều'",
+     "v": "w",
+     "n": "Không giải quyết lý do anh bỏ thuốc (AHA/ACC 2025, mục 6.3)."
+    },
+    {
+     "t": "Đổi sang chẹn beta (bisoprolol) để hạ áp",
+     "v": "w",
+     "n": "Chẹn beta trừ nebivolol hay gắn với rối loạn cương (AHA/ACC 2025, mục 6.3); chỉ dùng khi có chỉ định riêng (ESC 2024, Bảng khuyến cáo 16)."
+    },
+    {
+     "t": "Cho ngưng hết thuốc huyết áp để 'hết yếu sinh lý'",
+     "v": "h",
+     "n": "Tăng huyết áp đã xác định cần thuốc kèm lối sống, đích tâm thu 120–129 mmHg (ESC 2024, Bảng khuyến cáo 17, 18); điều trị được khuyến cáo duy trì suốt đời nếu dung nạp tốt (Bảng khuyến cáo 17), bỏ thuốc làm tăng nguy cơ tim mạch."
+    },
+    {
+     "t": "Kê phác đồ kháng sinh diệt H. pylori 'cho chắc' khi chưa có test",
+     "v": "w",
+     "n": "Phải xét nghiệm trước, diệt khi dương tính (VNAGE 2024, KC 3, 6)."
+    },
+    {
+     "t": "Kê domperidon hoặc metoclopramid (hay levosulpirid) uống 8 tuần",
+     "v": "w",
+     "n": "VNAGE 2024, Bảng 5: domperidon tối đa 1 tuần, metoclopramid tối đa 5 ngày; cả ba làm tăng prolactin, không nên cho người đang rối loạn cương."
+    },
+    {
+     "t": "Cho tiêm hoặc uống testosterone 'bổ sinh lý'",
+     "v": "w",
+     "n": "Chỉ dùng khi đã chứng minh suy sinh dục (EAU 2026, mục 3.4: không dùng testosterone cho nam không suy sinh dục)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Khó tiêu chức năng, thể khó chịu sau ăn (chẩn đoán làm việc, chờ test H. pylori)",
+     "Không có dấu báo động; chưa cần nội soi để loại loét, ung thư dạ dày ở thời điểm này",
+     "Tăng huyết áp khởi phát trước 40 tuổi, chưa đạt đích do uống thuốc không đều (đã tầm soát nguyên nhân thứ phát)",
+     "Rối loạn cương, nghi liên quan hydrochlorothiazid, có lo âu và mặc cảm đi kèm – lý do thật khiến anh đến khám",
+     "Cân nặng vượt khoảng khuyến cáo (BMI 26,2; VSH/VNHA 2024, Hình 14: 20–25), vòng eo 92 cm"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: để anh kể một đoạn → tóm tắt, chốt than phiền chính → triệu chứng theo bữa ăn, tần suất, thời gian → dấu báo động, gia đình → thuốc (kê đơn, tự mua) → cách uống thuốc huyết áp → hỏi riêng chuyện sinh lý → khám → xét nghiệm.",
+     "Đủ tiêu chuẩn triệu chứng: đầy sau ăn/no sớm làm bỏ bữa khoảng 5 ngày/tuần, khởi phát 9 tháng (Rome V 2026, B1a: ≥ 2 ngày/tuần; Rome IV trong VNAGE 2024: ≥ 3 ngày/tuần; cả hai: 3 tháng gần nhất, khởi phát ≥ 6 tháng). Còn thiếu vế 'không có bệnh thực thể giải thích được': cần H. pylori.",
+     "Loét dạ dày – tá tràng: không NSAID, aspirin, không đau về đêm; không loại bằng hỏi khám được. Hôm nay xử lý bằng tìm H. pylori và theo dõi đáp ứng.",
+     "Ung thư dạ dày: không dấu báo động nào trong danh sách của VNAGE 2024 (KC 2: xuất huyết, thiếu máu thiếu sắt, sụt cân > 10%, nôn dai dẳng, khó nuốt, nuốt đau, khối/hạch, tiền sử gia đình). Mốc tuổi nội soi: ≥ 40 (VNAGE 2024, KC 1; VNAGE 2023, Statement 3 cho nam), ≥ 60 (ACG-CAG 2017), Đồng thuận châu Á 2026 cân nhắc sớm hơn ở vùng nguy cơ cao – khác nhau do tỉ lệ ung thư từng vùng.",
+     "Thuốc đang dùng: ARB và lợi tiểu thiazid không nằm trong Bảng 2–3 thuốc gây khó tiêu (VNAGE 2024), triệu chứng lại có trước khi đổi viên: không đổ cho thuốc huyết áp.",
+     "Rối loạn cương: khởi phát sau khi thêm lợi tiểu thiazid (lợi tiểu thiazid nằm trong nhóm thuốc liên quan rối loạn cương: EAU 2026, Bảng 5.1; ESC 2024, mục 8.7.1.3), nhưng tăng huyết áp, thừa cân, lo âu cũng góp phần; không khẳng định một nguyên nhân duy nhất. Cần khám sinh dục, đường huyết, mỡ máu, testosterone sáng (EAU 2026, mục 5.4; AUA 2018).",
+     "Tăng huyết áp ở người trẻ: chẩn đoán trước 40 tuổi phải tầm soát nguyên nhân thứ phát, người béo phì bắt đầu bằng ngưng thở khi ngủ (ESC 2024, mục 9.1.2); anh đã được làm, nay không có dấu gợi ý mới. Huyết áp cao hôm nay giải thích được bằng 4 ngày không uống thuốc."
+    ],
+    "phan_tich_xu_tri": [
+     "Việc quan trọng nhất là làm anh dám nói: nếu chỉ kê thuốc dạ dày, lý do thật còn nguyên, anh tiếp tục nhịn thuốc huyết áp.",
+     "Thuốc huyết áp: không dừng điều trị mà đổi thành phần bị nghi. Losartan + amlodipin (ESC 2024, Bảng khuyến cáo 16). Losartan 100 mg đơn trị chấp nhận được. Losartan + indapamid cũng hạ áp được nhưng vẫn là lợi tiểu. QĐ 5904/2019 (Phần 3 mục G) ghi nên chọn lợi tiểu giống thiazid đầu tiên, nhất là ở người thừa cân; với anh, lợi tiểu đang bị nghi gây rối loạn cương và làm anh bỏ thuốc nên đổi nhóm là hợp lý. Đích 120–129/70–79 mmHg (ESC 2024, Bảng khuyến cáo 18) hoặc < 130/80 (AHA/ACC 2025; VSH/VNHA 2024).",
+     "H. pylori: lấy mẫu trước rồi mới dùng PPI; PPI trong 2 tuần trước test làm âm tính giả (VNAGE 2023, Statement 6). Muốn giảm triệu chứng ngay thì dùng thuốc vận động trước.",
+     "Thời gian điều trị: Rome V 4–8 tuần PPI; VNAGE 2024 đánh giá sau 8 tuần; Đồng thuận châu Á 2026 nêu mốc ngưng nếu không đáp ứng sau 12 tuần. Nói với anh: đỡ dần, mốc mong đợi đỡ rõ khoảng 4 tuần, nhưng 8 tuần mới kết luận.",
+     "Cà phê: VNAGE 2024 (KC 13) kể cà phê trong đồ uống có thể gây khó tiêu; về huyết áp, VSH/VNHA 2024 (Hình 14) ghi 2–3 cốc/ngày, AHA/ACC 2025 (Bảng 11) caffeine dưới 300 mg/ngày. Anh đầy bụng nên bớt còn 1 ly.",
+     "Vòng eo 92 cm: vượt ngưỡng 90 cm của QĐ 5904/2019 nhưng chưa tới ngưỡng 94 cm của ESC 2024 và VSH/VNHA 2024; khuyên đưa về dưới 90 cm.",
+     "Những việc sai: giữ nguyên lợi tiểu; đổi sang chẹn beta; ngưng hết thuốc huyết áp; kháng sinh không test; domperidon/metoclopramid dài ngày; testosterone khi chưa đo."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Losartan",
+      "ham_luong": "50 mg",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, cùng một giờ mỗi ngày",
+      "so_ngay": "Lâu dài; chỉnh theo huyết áp",
+      "ghi_chu": "AHA/ACC 2025, Bảng 13 (50–100 mg/ngày); QĐ 5904/2019, Phần 3 mục G (khởi đầu 25 mg, tối ưu 100 mg); ESC 2024, Bảng khuyến cáo 16. Thay viên losartan/hydrochlorothiazid – nói rõ không uống cả hai."
+     },
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Cùng lúc với losartan (giờ anh dễ nhớ nhất – ESC 2024, Bảng khuyến cáo 16)",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "AHA/ACC 2025, Bảng 13 (2,5–10 mg/ngày; phù chân tăng theo liều); QĐ 5904/2019, Phần 3 mục G (khởi đầu 5 mg). Có viên phối hợp cùng hàm lượng thì gộp làm một viên (ESC 2024, Bảng khuyến cáo 16)."
+     },
+     {
+      "thuoc": "Mosapride (hoặc itopride 50 mg × 3 lần/ngày)",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 3 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Trước bữa ăn (lựa chọn của ca; giờ uống không có trong tài liệu đã tải)",
+      "so_ngay": "8 tuần rồi đánh giá",
+      "ghi_chu": "VNAGE 2024, Bảng 5 và KC 10, 11. Ưu tiên mosapride vì không kháng dopamin; itopride kháng D2 (Bảng 5), dù tài liệu đã tải không ghi tăng prolactin cho thuốc này."
+     },
+     {
+      "thuoc": "Omeprazol (thay thế hoặc phối hợp với thuốc vận động)",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "30–60 phút trước ăn sáng, chỉ bắt đầu sau khi đã làm test thở urê",
+      "so_ngay": "4–8 tuần (Rome V 2026) hoặc 8 tuần (VNAGE 2024); không tăng liều",
+      "ghi_chu": "VNAGE 2024, KC 7, Bảng 4; ACG 2022 GERD, khuyến cáo 8 phần điều trị (giờ uống); VNAGE 2023, Statement 6."
+     },
+     {
+      "thuoc": "Tadalafil (không bắt buộc ở lượt này)",
+      "ham_luong": "10 mg",
+      "lieu": "10 mg khi cần",
+      "duong": "Uống",
+      "thoi_diem": "Trước khi gần vợ ít nhất 30 phút",
+      "so_ngay": "Khi cần; đánh giá lại khi tái khám",
+      "ghi_chu": "EAU 2026, mục 5.6.3.b; cấm dùng cùng nitrat (mục 5.6.3.f.2). Thay thế: sildenafil 50 mg, 30–60 phút trước (mục 5.6.3.a)."
+     }
+    ],
+    "dan_do": [
+     "Bỏ viên cũ có lợi tiểu; mỗi sáng uống losartan và amlodipin, không tự nhịn. Thuốc làm khó chịu chuyện gì cứ nói để đổi.",
+     "Đo huyết áp tại nhà sáng và tối, ngồi nghỉ rồi đo 2 lần cách 1–2 phút, ghi sổ (ESC 2024, mục 5.2.3); trung bình từ 135/85 trở lên là còn cao (ESC 2024; VSH/VNHA 2024).",
+     "Đi làm test thở urê và lấy máu testosterone một buổi sáng, nhịn đói; chưa uống thuốc ức chế acid trước khi thổi.",
+     "Ăn đủ 3 bữa, chén nhỏ, thêm bữa phụ; ăn tối sớm, ăn xong đừng nằm liền; bớt chiên mỡ, bia; cà phê còn 1 ly (VNAGE 2024, KC 13). Bớt mặn dưới 5 g muối/ngày, đi bộ hoặc đạp xe ít nhất 150 phút/tuần (VSH/VNHA 2024, Hình 14).",
+     "Không tự mua thuốc giảm đau chống viêm, không mua thuốc 'cường dương' trôi nổi; không dùng thuốc cương nếu đang dùng thuốc nitrat.",
+     "Đến ngay nếu nôn ra máu, phân đen, nuốt nghẹn, nôn nhiều, sụt cân, đau bụng dữ dội; hoặc đau ngực, khó thở, ngất, huyết áp từ 180/110 trở lên (ngưỡng độ 3 trong QĐ 3192/2010).",
+     "4 tuần ghé đo huyết áp; 8 tuần tái khám đầy đủ. Bụng thường đỡ dần, mong đợi đỡ rõ sau khoảng 4 tuần, đủ 8 tuần mới kết luận (Rome V 2026; VNAGE 2024, KC 11)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 8 tuần",
+   "tiep_don": "Anh Hậu tái khám sau 8 tuần. Giấy bệnh viện huyện: test thở urê âm tính (làm hai ngày sau lượt đầu, trước khi uống thuốc ức chế acid); testosterone toàn phần buổi sáng 16 nmol/L. Ghi chú tuần thứ 4: HA 132/84 mmHg, bụng mới đỡ chừng một phần ba, không dấu báo động, được dặn uống tiếp cho đủ 8 tuần. Hôm nay: HA 124/78 mmHg, mạch 74 l/p, nhiệt 36,5 °C, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Anh Hậu đã hết triệu chứng, huyết áp đạt đích, không còn lý do nào để theo dõi nội trú. Nằm viện làm anh tốn kém, xa hai con, và củng cố ý nghĩ mình mắc bệnh nặng trong khi khó tiêu chức năng không có tổn thương thực thể (VNAGE 2024, KC 5). Anh có thể mất lòng tin và lần sau ngại quay lại.",
+    "chuyen_tuyen": "Chuyển anh lên tuyến trên nội soi 'xác nhận khỏi' là thừa: anh 35 tuổi, hết hẳn triệu chứng, không dấu báo động, H. pylori âm tính (VNAGE 2024, KC 1, 2; Rome V 2026). Anh mất công, mất tiền, chịu thủ thuật, lại hiểu rằng khỏi chậm nghĩa là có gì đó mờ ám. Việc cần làm – kế hoạch ngưng thuốc dạ dày và giữ thuốc huyết áp – thì bị bỏ ngỏ."
+   },
+   "loi_mo": "Bác sĩ ơi, hết đầy rồi, hôm qua em quất hai chén! Mà sao lâu dữ, em tưởng bốn tuần là xong, ai dè gần tuần thứ bảy mới hết. Đợt đó con nhỏ nằm viện, rồi nhà sửa mái tôn... à, em có nên soi một cái cho chắc không?",
+   "sinh_hieu": {
+    "mach": 74,
+    "ha": "124/78",
+    "nhiet": "36,5",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "het",
+     "noi_dung": "Từ khoảng tuần thứ 7 không còn bữa nào đầy tức hay mau no, ăn hết suất, không ợ, không buồn nôn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đỡ hoàn toàn"
+    },
+    {
+     "id": "cham",
+     "noi_dung": "Ba tuần đầu đỡ ít: con nhỏ bị viêm phổi nằm viện, anh thức trông, ăn mì gói nửa đêm, cà phê liên tục, hay quên thuốc trước bữa. Từ tuần thứ 4 nhà yên, ăn đúng bữa, uống đủ, đỡ dần từng tuần, không lúc nào nặng lên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vì sao khỏi chậm: quỹ đạo vẫn đi xuống"
+    },
+    {
+     "id": "uong_ha",
+     "noi_dung": "Từ sau lượt đầu uống losartan và amlodipin mỗi sáng, chỉ quên 2 lần. Huyết áp nhà 122–128/74–80 mmHg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ và huyết áp tại nhà"
+    },
+    {
+     "id": "tdp",
+     "noi_dung": "Không phù cổ chân, không chóng mặt khi đứng, không hồi hộp, không đỏ mặt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tác dụng phụ thuốc hạ áp"
+    },
+    {
+     "id": "cuong2",
+     "noi_dung": "Cương buổi sáng trở lại từ khoảng tuần thứ 4, gần vợ được, chưa cần thuốc. Đã kể với vợ, hai người nhẹ nhõm. Thỉnh thoảng vẫn sợ bị lại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rối loạn cương cải thiện"
+    },
+    {
+     "id": "an_toan",
+     "noi_dung": "Không nôn ra máu, phân vàng, không nuốt nghẹn, không đau bụng dữ dội. Cân 73,2 kg do đi bộ, bớt ăn khuya.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu báo động; cân nặng"
+    },
+    {
+     "id": "thuoc_da_day",
+     "noi_dung": "Thuốc dạ dày còn mấy viên cuối (có vài cữ quên hồi đầu), hỏi uống hết có phải mua thêm uống hoài không.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Kế hoạch ngưng thuốc"
+    },
+    {
+     "id": "mua_mang",
+     "noi_dung": "Bạn mách mua viên 'cường dương thảo dược' trên mạng để phòng hờ, chưa mua.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nguy cơ thuốc trôi nổi"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tươi tỉnh, da niêm hồng. Nặng 73,2 kg (BMI 25,9), vòng eo 90 cm.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không điểm đau, không khối, gan lách không to.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 74 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 74 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Không phù mắt cá hai bên.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không hạch thượng đòn trái.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Thoải mái, nói chuyện vợ chồng không còn né, không dấu hiệu trầm cảm.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "lyte": {
+     "v": "a",
+     "r": "Na 139 · K 4,2 · Cl 102 mmol/L",
+     "bang": {
+      "na": 139,
+      "k": 4.2,
+      "cl": 102
+     },
+     "n": "Kiểm lại sau khi ngưng lợi tiểu cũng được, không bắt buộc; creatinin, kali trước đó bình thường."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Creatinin 88 µmol/L · eGFR 101",
+     "bang": {
+      "creat": 88,
+      "egfr": 101
+     },
+     "n": "Như điện giải; theo dõi định kỳ (ESC 2024, Bảng 8)."
+    },
+    "hp_ubt": {
+     "v": "n",
+     "r": "(Đã có kết quả âm tính từ bệnh viện huyện.)",
+     "n": "Không làm lại: âm tính hợp lệ, không có điều trị diệt cần kiểm tra."
+    },
+    "noi_soi": {
+     "v": "n",
+     "r": "(Phòng khám không có nội soi.)",
+     "n": "Đã hết triệu chứng, không dấu báo động, dưới 40 tuổi (VNAGE 2024, KC 1, 2)."
+    },
+    "ctm": {
+     "v": "n",
+     "n": "Không có lý do làm lại."
+    },
+    "abdus": {
+     "v": "n",
+     "n": "Không cần khi đã hết triệu chứng."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Khó tiêu chức năng (thể khó chịu sau ăn), H. pylori âm tính, đã hết triệu chứng ở tuần thứ 7 – chậm hơn mong đợi nhưng trong quỹ đạo bình thường; tăng huyết áp đạt đích; rối loạn cương cải thiện sau đổi thuốc",
+     "n": "Đỡ dần đều, không lúc nào nặng lên, không dấu báo động, có lý do cản trở 3 tuần đầu.",
+     "ok": 1
+    },
+    {
+     "t": "Loét dạ dày – tá tràng",
+     "n": "Đáp ứng hoàn toàn, không NSAID, H. pylori âm tính: không cần nội soi lúc này. Hết triệu chứng không chứng minh chắc là chưa từng loét; theo dõi tái phát."
+    },
+    {
+     "t": "Ung thư dạ dày",
+     "n": "Không dấu báo động, giảm 0,8 kg có chủ ý, hết triệu chứng: khả năng thấp. Đáp ứng thuốc không loại tuyệt đối nên vẫn dặn mốc quay lại."
+    },
+    {
+     "t": "Khó tiêu kháng trị cần thuốc điều hòa thần kinh và nội soi",
+     "n": "Không: đã hết trong 8 tuần."
+    },
+    {
+     "t": "Rối loạn cương do suy sinh dục",
+     "n": "Testosterone 16 nmol/L (khoảng 460 ng/dL), trên ngưỡng 300 ng/dL của AUA 2018."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xác nhận khỏi bằng hỏi cụ thể (bữa bỏ dở, số ngày đầy/no sớm, dấu báo động) và giải thích: chậm hơn 4 tuần vẫn là bình thường vì đỡ dần đều và có ba tuần xáo trộn",
+     "v": "c",
+     "n": "Nay không còn đạt ngưỡng tần suất triệu chứng (Rome V 2026, B1a). Mốc đánh giá đáp ứng: 4–8 tuần (Rome V 2026), 8 tuần (VNAGE 2024, KC 11), 12 tuần (Đồng thuận châu Á 2026, Statement 23) – chưa hết ở tuần thứ 4 chưa phải thất bại."
+    },
+    {
+     "t": "Thuốc dạ dày: uống nốt cho đủ 8 tuần rồi ngưng, HOẶC (nếu dùng PPI và còn lo) tiếp tục liều thấp nhất, khi cần rồi thử ngưng trước mốc 6 tháng",
+     "v": "c",
+     "n": "VNAGE 2024 KC 8 (người đáp ứng PPI thử ngưng sau 6 tháng), KC 11 (8 tuần rồi đánh giá); Rome V 2026 (4–8 tuần); Đồng thuận châu Á 2026 Statement 23 (tiếp tục nếu có lợi); BSG 2022 (liều thấp nhất đủ kiểm soát)."
+    },
+    {
+     "t": "Lập kế hoạch tái phát: quay lại khám, không tự mua; tái phát trong 2–4 tuần sau ngưng, có dấu báo động, hoặc còn khó tiêu khi từ 40 tuổi thì nội soi",
+     "v": "c",
+     "n": "VNAGE 2023, Bảng 2 và Statement 3; VNAGE 2024, KC 1, 2."
+    },
+    {
+     "t": "Giải thích không cần nội soi và không làm lại test H. pylori lúc này, đáp đúng nỗi lo từ ông bác hàng xóm",
+     "v": "c",
+     "n": "35 tuổi, không dấu báo động, không tiền sử gia đình, test âm tính (VNAGE 2024, KC 1, 2; VNAGE 2023, Statement 3)."
+    },
+    {
+     "t": "Giữ losartan + amlodipin uống đều, tiếp tục đo tại nhà; hẹn 3 tháng, ổn định thì ít nhất mỗi năm một lần",
+     "v": "c",
+     "n": "Đạt đích 120–129/70–79 (ESC 2024, Bảng khuyến cáo 18), < 130/80 (AHA/ACC 2025; VSH/VNHA 2024); theo dõi ít nhất hằng năm khi đã ổn (ESC 2024, Bảng khuyến cáo 19). Mốc 3 tháng là lựa chọn của ca."
+    },
+    {
+     "t": "Theo dõi chức năng cương và nguy cơ tim mạch; khuyên không mua viên cường dương trôi nổi, cần thì quay lại để kê thuốc có đăng ký sau khi hỏi nitrat; tiếp tục giảm cân, vận động",
+     "v": "c",
+     "n": "Sửa yếu tố nguy cơ cải thiện cương (EAU 2026, mục 5.6.2); phải dùng thuốc được cấp phép (mục 5.6.3.f.5), cấm phối hợp nitrat (5.6.3.f.2)."
+    },
+    {
+     "t": "Kê sẵn tadalafil hoặc sildenafil khi cần để anh bớt lo",
+     "v": "a",
+     "n": "Lựa chọn đầu cho rối loạn cương (EAU 2026, mục 5.6.12); hiện đã cải thiện nên không bắt buộc."
+    },
+    {
+     "t": "Xét nghiệm lại creatinin, kali sau đổi thuốc",
+     "v": "a",
+     "n": "Không hại, không bắt buộc (ESC 2024, Bảng 8)."
+    },
+    {
+     "t": "Nội soi 'cho chắc là khỏi' hoặc làm lại test H. pylori",
+     "v": "w",
+     "n": "Không có chỉ định ở người đã hết triệu chứng, không báo động (VNAGE 2024, KC 1, 2)."
+    },
+    {
+     "t": "Kê thuốc dạ dày dài hạn không hẹn ngày ngưng để 'phòng tái phát'",
+     "v": "w",
+     "n": "VNAGE 2024, KC 8 khuyên ngưng để tránh tác dụng phụ; Bảng 5 giới hạn domperidon, metoclopramid, levosulpirid chỉ dùng ngắn ngày."
+    },
+    {
+     "t": "Quay lại viên phối hợp có lợi tiểu cho gọn và rẻ",
+     "v": "w",
+     "n": "Lợi tiểu gắn với rối loạn cương (AHA/ACC 2025, mục 6.3; ESC 2024, mục 8.7.1.3), anh dễ bỏ thuốc lại."
+    },
+    {
+     "t": "Ngưng thuốc huyết áp vì huyết áp đã đẹp",
+     "v": "h",
+     "n": "Huyết áp đạt là nhờ đang uống; ESC 2024 (Bảng khuyến cáo 17) khuyên duy trì thuốc hạ áp suốt đời nếu dung nạp tốt; chuyện giảm thuốc chỉ bàn khi thay đổi lối sống đủ hiệu quả và có theo dõi (mục 8.4)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Khó tiêu chức năng thể khó chịu sau ăn, H. pylori âm tính, đã hết triệu chứng",
+     "Khỏi chậm hơn mong đợi (tuần thứ 7 thay vì khoảng tuần thứ 4), không phải thất bại điều trị",
+     "Tăng huyết áp đạt đích với losartan + amlodipin",
+     "Rối loạn cương cải thiện; testosterone bình thường"
+    ],
+    "phan_tich_chan_doan": [
+     "Tiêu chí xác nhận khỏi: không còn đầy sau ăn hay no sớm làm ảnh hưởng sinh hoạt (ngưỡng ≥ 2 ngày/tuần, Rome V 2026; ≥ 3 ngày/tuần, Rome IV), ăn lại trọn bữa, không dấu báo động. Không cần xét nghiệm để chứng minh khỏi.",
+     "Phân biệt chậm bình thường với đáng lo: chậm bình thường là đỡ dần, có lý do (con ốm, ăn thất thường, quên thuốc), vẫn trong khung 8 tuần. Đáng lo là không đỡ sau đủ liệu trình, nặng lên, tái phát sớm sau ngưng thuốc, sụt cân, thiếu máu, nuốt nghẹn (VNAGE 2023, Bảng 2; VNAGE 2024, KC 2, 11).",
+     "Ở tuần thứ 4 mới đỡ một phần: tiếp tục là đúng, chưa tăng liều, chưa nội soi.",
+     "H. pylori âm tính cùng đáp ứng hoàn toàn củng cố khó tiêu chức năng.",
+     "Rối loạn cương cải thiện sau bỏ lợi tiểu, uống thuốc đều và nói được với vợ: thuốc, huyết áp, lo âu đều có thể góp phần; không thể quy chắc cho một nguyên nhân. Thời gian hồi phục sau ngưng thiazid không có trong tài liệu đã tải."
+    ],
+    "phan_tich_xu_tri": [
+     "Ngưng thuốc dạ dày: đủ 8 tuần rồi ngưng là gọn nhất; VNAGE 2024 cho phép tiếp tục đến 6 tháng ở người đáp ứng PPI, Đồng thuận châu Á 2026 cho tiếp tục nếu có lợi – khác nhau vì dữ liệu về thời gian tối ưu còn thiếu.",
+     "Dặn mốc quay lại bằng việc cụ thể, để anh không phải tự đoán qua mạng hay hàng xóm.",
+     "Huyết áp là việc dài hơi: khen việc uống đều, giữ đúng viên, đo tại nhà; đơn viên phối hợp một lần/ngày giúp tuân thủ (ESC 2024, Bảng khuyến cáo 16).",
+     "Giữ cửa mở cho chuyện sinh lý: hỏi lại ở mỗi lần tái khám huyết áp (AHA/ACC 2025, mục 6.3)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Losartan",
+      "ham_luong": "50 mg",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "Giữ nguyên; AHA/ACC 2025; ESC 2024, Bảng khuyến cáo 16."
+     },
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng (hoặc viên phối hợp cùng hàm lượng nếu có)",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "Giữ nguyên; ESC 2024, Bảng khuyến cáo 16. Theo dõi phù chân (AHA/ACC 2025)."
+     },
+     {
+      "thuoc": "Thuốc dạ dày đang dùng (mosapride/itopride hoặc omeprazol)",
+      "ham_luong": "Như lượt trước",
+      "lieu": "Như đang dùng, không tăng",
+      "duong": "Uống",
+      "thoi_diem": "Như cũ (omeprazol 30–60 phút trước ăn sáng)",
+      "so_ngay": "Nốt phần còn lại cho đủ 8 tuần rồi ngưng",
+      "ghi_chu": "VNAGE 2024, KC 8, 11; Rome V 2026, mục Treatment; ACG 2022 GERD."
+     }
+    ],
+    "dan_do": [
+     "Uống nốt mấy viên thuốc dạ dày còn lại rồi ngưng; đầy bụng trở lại thì quay lại khám, đừng tự mua.",
+     "Quay lại sớm, cần nội soi nếu: tái phát trong 2–4 tuần sau ngưng thuốc (VNAGE 2023, Bảng 2), nuốt nghẹn, nôn nhiều, phân đen, nôn ra máu, sụt cân. Từ 40 tuổi nếu còn khó tiêu thì soi (VNAGE 2024, KC 1).",
+     "Thuốc huyết áp uống lâu dài dù số đẹp (ESC 2024, Bảng khuyến cáo 17); tiếp tục đo tại nhà, mang sổ khi tái khám sau 3 tháng, ổn rồi thì ít nhất mỗi năm một lần (ESC 2024, Bảng khuyến cáo 19).",
+     "Phù cổ chân, chóng mặt, hoặc chuyện vợ chồng trục trặc lại: báo bác sĩ để chỉnh, đừng tự nhịn thuốc.",
+     "Không mua viên 'cường dương thảo dược' trên mạng (EAU 2026, mục 5.6.3.f: chỉ dùng thuốc được cấp phép, tránh nitrat).",
+     "Giữ bữa đúng giờ kể cả khi nhà có việc; đi bộ 150 phút/tuần, vòng eo dưới 90 cm (VSH/VNHA 2024, Hình 14; QĐ 5904/2019)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Anh Hậu hết đầy bụng từ tuần thứ 7, chậm hơn mốc khoảng 4 tuần anh mong: ba tuần đầu nhà có con ốm nên ăn uống, thuốc men xáo trộn, sau đó đỡ đều. Test H. pylori âm tính, không phải nội soi. Sau khi uống nốt thuốc dạ dày, ba tháng sau anh không đầy bụng lại. Huyết áp ở nhà quanh 122–128/74–80 với losartan và amlodipin uống đều. Chuyện vợ chồng ổn dần; anh nói cái được nhất là 'nói ra rồi thấy nhẹ cái bụng'.",
+ "nhieu": [
+  "Ông bác hàng xóm mổ ung thư dạ dày: là nỗi lo mượn, không phải tiền sử gia đình; cần đáp lại nhưng không kéo theo nội soi ở người 35 tuổi không báo động.",
+  "Kể lể về con, chợ, vợ tăng ca: che mất mốc thời gian và tần suất triệu chứng; tóm tắt và hỏi từng ý để lấy lại cấu trúc.",
+  "'Em uống thuốc đều mà': câu trả lời xã giao che việc bỏ thuốc và rối loạn cương.",
+  "Đợi 8 tuần: con nằm viện và bữa ăn thất thường làm chậm hồi phục, không phải dấu hiệu bệnh khác."
+ ],
+ "bai_hoc_bien": [
+  "Thanh niên: khả năng ung thư thấp nhưng không bằng không; loại bằng dấu báo động có hệ thống và hẹn mốc, không neo vào 'trẻ nên không sao'.",
+  "Điển hình: giá trị nằm ở quy trình – đúng tiêu chuẩn triệu chứng, tìm H. pylori trước khi dùng PPI, nói trước quỹ đạo.",
+  "Kể lể lộn xộn: cho kể, tóm tắt, chuyển sang câu hỏi đóng theo từng trục (bữa ăn, tần suất, thời gian, báo động, thuốc).",
+  "Chỉ có xét nghiệm cơ bản: thứ quyết định (H. pylori, testosterone) gửi huyện; không trì hoãn việc đổi thuốc.",
+  "Nội trợ: ăn sau cùng, ăn vét, bữa muộn – lời khuyên phải gắn vào lịch chăm con.",
+  "Thuốc hạ áp không phải nguyên nhân khó tiêu nhưng lại là chìa khóa của lý do thật; rà thuốc phải hỏi cả cách uống.",
+  "Giấu vì ngại: bác sĩ phải mở lời trước, bằng câu bình thường hóa.",
+  "Khỏi chậm hơn dự kiến: đỡ dần đều trong khung 8 tuần thì theo dõi, chưa leo thang."
+ ],
+ "diem_nho": [
+  "Rome V 2026: thể sau ăn khi đầy hoặc no sớm làm phiền ≥ 2 ngày/tuần (Rome IV: ≥ 3), khởi phát ≥ 6 tháng.",
+  "Dưới 40 tuổi không báo động: tìm H. pylori bằng test không xâm lấn, ngưng PPI 2 tuần, kháng sinh và bismuth 4 tuần trước test (VNAGE 2023, Statement 5, 6).",
+  "Không tăng liều PPI; đánh giá ở 8 tuần (VNAGE 2024, KC 7, 8, 11).",
+  "Lợi tiểu, chẹn beta (trừ nebivolol) hay gắn với rối loạn cương; ARB thuận lợi nhất (AHA/ACC 2025, mục 6.3).",
+  "Rối loạn cương: hỏi nitrat, đo đường huyết, mỡ máu, testosterone sáng (EAU 2026, mục 5.4).",
+  "Domperidon, metoclopramid chỉ ngắn ngày và làm tăng prolactin (VNAGE 2024, Bảng 5)."
+ ],
+ "nguon": [
+  "VNAGE 2024 – đồng thuận khó tiêu chức năng – TL-0178 – KC 1–13, Bảng 2–5",
+  "VNAGE 2023 – đồng thuận H. pylori – TL-0179 – Statement 3, 5, 6; Bảng 2",
+  "Rome V 2026 – Gastroduodenal Disorders – TL-0191 – B1, B1a, Clinical Evaluation, Treatment",
+  "Đồng thuận châu Á lần 2 về khó tiêu chức năng 2026 – TL-0193 – Statement 3, 23, 26",
+  "BSG 2022 – khó tiêu chức năng – TL-0213 – First-line treatment 1, 5",
+  "ACG-CAG 2017 – dyspepsia – TL-0232 – ngưỡng nội soi 60 tuổi",
+  "ACG 2022 GERD – TL-0212 – khuyến cáo 8 phần điều trị",
+  "ESC 2024 tăng huyết áp – TL-0305 – Bảng 8, Bảng khuyến cáo 16–19, mục 7.4.3.2, 8.7.1.3, 9.1.2",
+  "AHA/ACC 2025 tăng huyết áp – TL-0297 – mục 6.3, Bảng 11, Bảng 13",
+  "VSH/VNHA 2024 tăng huyết áp – TL-0288 – Đ3.7, Hình 14",
+  "BYT QĐ 3192/2010 tăng huyết áp – TL-0287 – phân độ; BYT QĐ 5904/2019 – TL-0284 – vòng eo, Phần 3 mục G (thuốc hạ áp)",
+  "EAU 2026 Sexual and Reproductive Health – TL-0509 – mục 5.4, 5.5.6, 5.6.2, 5.6.3, 5.6.12",
+  "AUA 2018 Erectile Dysfunction – TL-0533 – khuyến cáo 1, 4; tr. 634–635",
+  "Không có trong tài liệu đã tải: giờ uống mosapride, itopride so với bữa ăn; thời gian phục hồi cương sau ngưng thiazid; mốc tái khám 3 tháng sau khi đạt đích."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-23. Đã đọc: TL-0178 (KC 1–13, Bảng 2–5), TL-0179, TL-0191 (ban_02), TL-0193, TL-0213, TL-0212, TL-0305, TL-0297, TL-0288, TL-0509, TL-0533.",
+  "Áp dụng mục sổ cũ: tuổi nội soi dưới 40 (TH-0025), thời gian PPI 4–8/8/12 (TH-0083, TH-0061), ngưng thuốc khi đã đỡ (TH-0125), PPI hoặc thuốc vận động (TH-0061), ngưỡng tần suất Rome IV/V (TH-0045), vòng eo 90/94 (MT-0181), lợi tiểu – chẹn beta và rối loạn cương (MT-0091), cà phê (MT-1226).",
+  "Cải thiện rối loạn cương sau đổi thuốc là diễn biến của ca, không phải bằng chứng nhân quả."
+ ]
+}
