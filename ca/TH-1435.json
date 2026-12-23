@@ -1,0 +1,925 @@
+{
+ "ma_ca": "TH-1435",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "TH_nuot_nghen_kho_nuot",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Nuốt nghẹn / khó nuốt (đánh giá)",
+  "chan_doan_phai_loai_tru": [
+   "Ung thư thực quản",
+   "Co thắt tâm vị"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "nghe_nghiep": "Thợ sơn",
+  "yeu_to_khoi_phat": "Đổi thuốc điều trị",
+  "thuoc_dang_dung": "Thuốc kháng đông đang dùng",
+  "ly_do_that_su_den_kham": "Xin giấy chứng nhận sức khỏe",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời"
+ },
+ "benh_nhan": {
+  "ten": "Trần Thị Bạch Yến",
+  "tuoi": 53,
+  "gioi": "Nữ",
+  "nghe": "Thợ sơn công trình",
+  "can_nang": 54,
+  "chieu_cao": 156,
+  "xung_ho": "Bác sĩ gọi chị là 'chị'. Chị xưng 'tôi', gọi 'bác sĩ'.",
+  "tinh_cach": "Nhanh mồm, thực tế, chịu đau giỏi, sợ mất việc. Hay gạt đi 'chắc tại hơi sơn'.",
+  "kieu_nhieu": "Tự uống thuốc trước 5 ngày: ibuprofen mua ở hiệu thuốc mà chị gọi là 'thuốc họng', làm đỡ đau và che bệnh; chỉ kể khi hỏi thuốc tự mua, thuốc giảm đau hoặc xin xem vỉ.",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#d3a079",
+   "toc": "#241c19",
+   "kieuToc": "bui",
+   "ao": "#6d7f8c",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Nuốt đau, nuốt vướng",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Phòng khám không có máy CT (có nội soi và X-quang)."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Trần Thị Bạch Yến, 53 tuổi, thợ sơn công trình, đến khám vì nuốt đau, nuốt vướng khoảng một tuần. Cân nặng 54 kg, cao 156 cm. Sinh hiệu: mạch 76 l/p, HA 134/82 mmHg, nhiệt độ 36,8 °C, nhịp thở 16 l/p, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển chị Yến đi ngay khi chưa soi, dù phòng khám có nội soi và chị đang nhịn đói sẵn, làm chậm việc nhìn thấy tổn thương và sinh thiết thêm nhiều ngày; nuốt nghẹn mới là dấu báo động cần nội soi sớm (ACG 2022 GERD, KC chẩn đoán 6; ESMO 2022). Trong lúc chờ, chị vẫn uống các viên đang làm đau theo cách cũ, lại mất một ngày công đi tỉnh.",
+    "nhap_vien": "Chị Yến vẫn uống được nước, không nôn máu, không sốt, mạch và huyết áp ổn: không có tắc thực quản hoàn toàn để phải can thiệp cấp (ESGE 2016). Nằm viện làm chị nghỉ việc, tốn chi phí, trong khi nội soi, đổi thuốc và dặn dò làm được ngay tại phòng khám.",
+    "cap_cuu": "Gọi xe cấp cứu cho chị Yến là quá mức: chị chưa mắc nghẹn hoàn toàn, huyết động ổn, không dấu chảy máu. ESGE 2016 chỉ yêu cầu nội soi trong 2–6 giờ khi thực quản tắc hoàn toàn hoặc có dị vật sắc, pin. Chị tốn tiền, chờ lâu ở khoa cấp cứu mà nguyên nhân vẫn chưa được tìm."
+   },
+   "loi_mo": "Bác sĩ ơi, cả tuần nay tôi nuốt cái gì cũng đau giữa ngực, ăn cơm thì cứ vướng. Chắc tại hít hơi sơn nhiều quá nên rát họng, bác sĩ cho tôi ít thuốc là được.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "134/82",
+    "nhiet": "36,8",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Nuốt đau và vướng khi ăn chừng một tuần nay.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Khoảng 10 ngày trước bắt đầu nóng rát sau xương ức, 1 tuần nay nuốt đau, 4–5 ngày nay cơm, thịt bị vướng ở giữa ngực, phải uống nước mới xuống. Uống nước, ăn canh vẫn trôi (chỉ đau). Trước đó chưa bao giờ bị nghẹn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến, loại thức ăn gây nghẹn (đặc hay cả lỏng), vị trí vướng"
+    },
+    {
+     "id": "doi_thuoc",
+     "noi_dung": "Rung nhĩ từng cơn và tăng huyết áp phát hiện hơn một năm nay. Uống thuốc chống đông rivaroxaban, nhưng 4 tuần trước nhà thuốc bảo hiểm của bệnh viện hết, bác sĩ đổi sang dabigatran 150 mg, viên nang, ngày 2 viên. Ngoài ra bisoprolol 2,5 mg và losartan 50 mg buổi sáng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng và việc đổi thuốc kháng đông 4 tuần trước"
+    },
+    {
+     "id": "cach_uong",
+     "noi_dung": "Buổi sáng vội ra công trình, bỏ viên thuốc vào miệng uống một ngụm nhỏ. Viên tối thì đi làm về mệt, khoảng 10 giờ đêm uống một hớp rồi nằm xuống ngủ luôn.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Kể khi bác sĩ hỏi cụ thể chị uống thuốc thế nào, uống lúc nào, với bao nhiêu nước, uống xong làm gì.",
+     "k": 1,
+     "y": "Uống viên nang với ít nước, nằm ngay sau uống"
+    },
+    {
+     "id": "tu_uong",
+     "noi_dung": "Năm ngày nay tưởng viêm họng nên ra hiệu thuốc mua 'thuốc họng', trong vỉ là ibuprofen 400 mg, uống ngày 3 viên, đỡ đau được vài giờ, đỡ luôn mỏi vai do sơn trần. Cũng uống với ít nước.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'đang uống thuốc gì' thì chỉ kể thuốc tim, thuốc huyết áp. Kể khi bác sĩ hỏi có tự mua thuốc họng, thuốc giảm đau, hoặc xin xem vỉ thuốc.",
+     "k": 1,
+     "y": "Tự uống ibuprofen 5 ngày (đang dùng kháng đông)"
+    },
+    {
+     "id": "chay_mau",
+     "noi_dung": "Không nôn ra máu, phân vàng, không đi cầu phân đen. Không chảy máu chân răng, không bầm bất thường. Đã mãn kinh 3 năm, không ra huyết âm đạo.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc chảy máu khi dùng kháng đông kèm NSAID"
+    },
+    {
+     "id": "sut_can",
+     "noi_dung": "Cân nặng không đổi, ăn vẫn ngon miệng, chỉ ngại đau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sụt cân"
+    },
+    {
+     "id": "vc",
+     "noi_dung": "Không ợ trớ thức ăn chưa tiêu, không sặc hay ho về đêm, không khàn tiếng. Trước đợt này thỉnh thoảng mới ợ chua.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc ợ trớ, sặc đêm (co thắt tâm vị), khàn tiếng"
+    },
+    {
+     "id": "nguy_co",
+     "noi_dung": "Không hút thuốc, không ăn trầu, đám tiệc mới uống nửa lon bia. Không thích ăn uống quá nóng. Nhà không ai bị ung thư thực quản, dạ dày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố nguy cơ ung thư thực quản, tiền sử gia đình"
+    },
+    {
+     "id": "dau_nguc",
+     "noi_dung": "Rát và đau chỉ khi nuốt. Leo giàn giáo, xách thùng sơn không đau ngực, không khó thở. Hai tháng nay không có cơn hồi hộp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau ngực gắng sức, cơn rung nhĩ"
+    },
+    {
+     "id": "than_kinh",
+     "noi_dung": "Chưa lần nào yếu liệt, méo miệng, nói khó.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "benh_nen",
+     "noi_dung": "Không tiểu đường, không bệnh thận, không dị ứng thuốc, không hen. Chưa nội soi lần nào.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "son",
+     "noi_dung": "Sơn trần, sơn cửa trong nhà kín, hay đeo khẩu trang vải nên nghĩ rát họng là do hơi sơn. Họng trên thì không đau, không ho, không sốt.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "nhin_doi",
+     "noi_dung": "Nhịn ăn từ tối qua, tính xét nghiệm máu luôn. Sáng nay chưa uống viên thuốc nào; viên dabigatran cuối cùng lúc 10 giờ tối qua.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Giờ ăn, giờ uống liều kháng đông cuối (chuẩn bị nội soi)"
+    },
+    {
+     "id": "ksk",
+     "noi_dung": "Thứ Hai tuần sau phải nộp giấy khám sức khỏe cho công ty xây dựng mới thì mới được nhận vào công trình. Chị sợ ghi bệnh tim, bệnh gì đó thì mất việc, nên định khám họng rồi xin luôn tờ giấy.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi hôm nay còn cần gì nữa, vì sao đi khám hôm nay, hoặc điều gì chị lo nhất.",
+     "k": 1,
+     "y": "Lý do thật: xin giấy chứng nhận sức khỏe đi làm"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, da niêm hồng, không vàng da, không suy kiệt. BMI 22,2.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Họng không đỏ, amidan không to, không giả mạc trắng, không loét miệng.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không sờ thấy hạch cổ, hạch thượng đòn. Tuyến giáp không to, không khối vùng cổ.",
+     "k": 1
+    },
+    "quan_sat_nuot": {
+     "a": "Uống từng ngụm nước trôi được, chị nhăn mặt vì đau sau xương ức. Miếng bánh mì mềm: đau, vướng ở giữa ngực vài giây rồi trôi khi uống thêm nước. Không ho sặc, giọng không ướt.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn thượng vị không đau, gan lách không to, không khối.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Không dấu thần kinh khu trú.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "noi_soi": {
+     "v": "e",
+     "r": "Thực quản đoạn giữa (cách cung răng 26–30 cm): nhiều mảng niêm mạc bong màu trắng chạy dọc, bên dưới trợt đỏ; một ổ loét nông khoảng 12 mm, bờ đều, đáy giả mạc, không sùi, không cứng. Lòng thực quản không hẹp, không đọng thức ăn hay nước bọt; tâm vị đóng mở tốt, máy soi qua dễ. Dạ dày, tá tràng xung huyết nhẹ, không loét, không máu. Đã sinh thiết 6 mảnh bờ ổ loét và 2 mảnh niêm mạc xa tổn thương; tự cầm máu. Giải phẫu bệnh hẹn sau.",
+     "ab": 1,
+     "n": "Xét nghiệm đầu tiên khi nuốt nghẹn (ACG 2022 GERD KC 6; VNAGE 2024 KC 2; ESMO 2022: nuốt khó mới xuất hiện phải nội soi, sinh thiết vùng nghi ngờ). Nội soi chẩn đoán kèm sinh thiết là thủ thuật nguy cơ chảy máu thấp, chỉ cần bỏ liều DOAC buổi sáng (BSG/ESGE 2021)."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Hb 128 g/L · MCV 90 fL · BC 7,2 G/L · TC 268 G/L",
+     "bang": {
+      "wbc": 7.2,
+      "neu_pct": 62.0,
+      "neu": 4.46,
+      "lym_pct": 28.0,
+      "lym": 2.02,
+      "mono_pct": 7.0,
+      "mono": 0.5,
+      "eos_pct": 2.5,
+      "eos": 0.18,
+      "baso_pct": 0.5,
+      "baso": 0.04,
+      "rbc": 4.35,
+      "hgb": 128,
+      "hct": 0.39,
+      "mcv": 89.7,
+      "mch": 29.4,
+      "mchc": 328,
+      "rdw": 13.0,
+      "plt": 268
+     },
+     "n": "Mốc Hb, tiểu cầu trên người đang dùng kháng đông kèm NSAID; thiếu máu là dấu báo động (VNAGE 2024 KC 2)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 5,1 mmol/L · Creatinin 68 µmol/L · eGFR 92 mL/ph/1,73m²",
+     "bang": {
+      "ure": 5.1,
+      "creat": 68,
+      "egfr": 92
+     },
+     "n": "Cần trước khi chọn và chỉnh liều DOAC (ESC 2024 AF Bảng 11). Độ thanh thải creatinin Cockcroft–Gault khoảng 72 mL/ph."
+    },
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang 76 l/p, không ST chênh, không sóng Q, QTc bình thường.",
+     "n": "Người rung nhĩ, tăng huyết áp than đau sau xương ức: ghi điện tim để không bỏ sót tim, dù đau chỉ khi nuốt."
+    },
+    "inr": {
+     "v": "n",
+     "r": "INR 1,2.",
+     "n": "INR và aPTT không đáng tin để đánh giá tác dụng của DOAC (BSG/ESGE 2021); không dùng để quyết định nội soi."
+    },
+    "xq_thuc_quan": {
+     "v": "a",
+     "r": "Thuốc qua thực quản được, niêm mạc đoạn giữa không đều nhẹ, không hẹp; tâm vị mở bình thường, không hình mỏ chim.",
+     "n": "Đã có nội soi thì nội soi đi trước; barium không thay được sinh thiết. ACG 2020 và UEG/ESNM 2020 dùng barium, đo áp lực khi nghi rối loạn vận động."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "Tim phổi bình thường.",
+     "n": "Thuộc bộ cận lâm sàng khám phân loại sức khỏe đi làm (TT 25/2026, Mẫu số 03 mục III.1)."
+    },
+    "glu": {
+     "v": "a",
+     "r": "5,4 mmol/L",
+     "n": "Thuộc bộ khám sức khỏe đi làm (TT 25/2026, Mẫu 03)."
+    },
+    "liver": {
+     "v": "a",
+     "r": "AST 24 · ALT 21 U/L",
+     "n": "Thuộc bộ khám sức khỏe đi làm (TT 25/2026, Mẫu 03)."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Bình thường, không hồng cầu.",
+     "n": "Thuộc bộ khám sức khỏe đi làm; người dùng kháng đông xem có tiểu máu."
+    },
+    "hp_ubt": {
+     "v": "n",
+     "n": "Không giải quyết được nuốt đau, nuốt nghẹn; tổn thương ở thực quản, dạ dày không loét."
+    },
+    "abdus": {
+     "v": "n",
+     "n": "Không liên quan triệu chứng nuốt."
+    },
+    "ct_nguc": {
+     "v": "n",
+     "n": "Phòng khám không có CT và lúc này không cần: CT dùng để phân giai đoạn khi đã xác định ung thư (ESMO 2022 Bảng 1); đánh giá ban đầu là nội soi."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nuốt đau, nuốt nghẹn thức ăn đặc do viêm loét thực quản đoạn giữa do thuốc (viên nang dabigatran mới đổi, thêm ibuprofen), đã sinh thiết; rung nhĩ kịch phát, tăng huyết áp",
+     "ok": 1,
+     "n": "Triệu chứng sau đổi sang dabigatran, uống ít nước rồi nằm, thêm 5 ngày ibuprofen; nội soi thấy mảng bong chạy dọc và loét ở đoạn giữa."
+    },
+    {
+     "t": "Ung thư thực quản",
+     "n": "Không sụt cân, không hút thuốc, khởi phát cấp kèm đau; nội soi không thấy khối sùi hay chít hẹp. Vẫn phải chờ sinh thiết mới loại trừ."
+    },
+    {
+     "t": "Co thắt tâm vị",
+     "n": "Nghẹn thức ăn đặc, nước vẫn trôi, không ợ trớ, không sặc đêm; nội soi không đọng thức ăn, máy qua tâm vị dễ. Nội soi có thể bỏ sót giai đoạn sớm (ACG 2020): còn nghẹn thì phải chụp barium, đo áp lực."
+    },
+    {
+     "t": "Viêm thực quản do trào ngược",
+     "n": "Ợ chua hiếm; tổn thương ở đoạn giữa, đoạn dưới không trợt."
+    },
+    {
+     "t": "Viêm thực quản tăng bạch cầu ái toan",
+     "n": "Cần sinh thiết mới xác định, niêm mạc trông bình thường vẫn phải lấy mẫu (ACG 2022 GERD); chờ kết quả."
+    },
+    {
+     "t": "Viêm họng do hít hơi sơn",
+     "n": "Họng khám bình thường, đau ở giữa ngực khi nuốt: không giải thích được."
+    },
+    {
+     "t": "Đau ngực do tim",
+     "n": "Chỉ đau khi nuốt, không liên quan gắng sức, điện tim không thiếu máu."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nội soi thực quản – dạ dày ngay hôm nay, có sinh thiết (chị đã nhịn ăn, chưa uống liều kháng đông sáng nay)",
+     "v": "c",
+     "n": "ACG 2022 GERD KC 6; VNAGE 2024 KC 2 (nuốt khó mới là dấu báo động, nội soi bất kể tuổi); ESMO 2022. BSG/ESGE 2021: sinh thiết là nguy cơ thấp, bỏ liều DOAC buổi sáng."
+    },
+    {
+     "t": "Không ngưng chống đông; thay dabigatran bằng DOAC dạng viên nén: apixaban 5 mg × 2 lần/ngày hoặc trở lại rivaroxaban 20 mg × 1 lần/ngày cùng bữa ăn, liều đầu tối nay đúng giờ liều dabigatran kế tiếp",
+     "v": "c",
+     "n": "Có lý do rõ để đổi (ESC 2024 AF mục 6.4 chỉ khuyên không đổi DOAC khi không có chỉ định rõ); liều theo ESC 2024 Bảng 11. Thời điểm chuyển: bắt đầu DOAC mới khi đến giờ liều dabigatran kế tiếp (Gloucestershire Hospitals; NHS Highland ghi rivaroxaban 24 giờ sau liều cuối). Không đổi được thuốc thì giữ dabigatran, uống đúng cách kèm PPI cũng có báo cáo khỏi (Zhou 2020)."
+    },
+    {
+     "t": "Giữ dabigatran, chỉ sửa cách uống và thêm PPI (khi không đổi được thuốc)",
+     "v": "a",
+     "n": "Ngưng thuốc hoặc uống đúng cách đều được báo cáo là hồi phục (Zhou 2023; Zhou 2020). Ở chị có thuốc viên nén thay được và đang có loét 12 mm nên ca ưu tiên đổi."
+    },
+    {
+     "t": "Ngưng ibuprofen và mọi NSAID; giảm đau bằng paracetamol dạng pha nước, không quá 3 g/ngày",
+     "v": "c",
+     "n": "ESC 2024 AF Hình 10: tránh NSAID ở người dùng kháng đông; NSAID là nhóm hay gây loét, hẹp thực quản do thuốc (Abdi 2022). QĐ 361/2014 Phụ lục NSAID mục 3.3: người cao tuổi, tăng huyết áp dùng acetaminophen dưới 3 g/ngày."
+    },
+    {
+     "t": "Thuốc ức chế bơm proton liều chuẩn (esomeprazol 40 mg × 1 lần/ngày) trước ăn sáng, dự kiến 8 tuần",
+     "v": "c",
+     "n": "Liều chuẩn (VNAGE 2024 Bảng 4). Mốc 8 tuần là của viêm thực quản trợt do trào ngược (VNAGE 2026 KC 13); tài liệu đã tải không có mốc riêng cho loét do thuốc."
+    },
+    {
+     "t": "Hướng dẫn cách uống thuốc: một cốc nước đầy (khoảng 240 ml), đứng hoặc ngồi thẳng ít nhất 30 phút, không uống ngay trước khi nằm, không mở, không nhai viên nang; ăn mềm, tránh rượu và đồ chua",
+     "v": "c",
+     "n": "Uống ít nước rồi nằm làm viên đọng lại (Abdi 2022; Zhou 2020: 240 ml, đứng 30 phút; Lareb: nhiều nước, đứng hoặc ngồi 30 phút)."
+    },
+    {
+     "t": "Dặn đi cấp cứu ngay: nghẹn không nuốt được cả nước bọt, đau ngực dữ dội hoặc sốt sau soi, nôn máu, phân đen, ngất; yếu nửa người, méo miệng, nói khó",
+     "v": "c",
+     "n": "Tắc thực quản hoàn toàn cần nội soi trong 2–6 giờ (ESGE 2016). Đang dùng kháng đông và vừa dùng NSAID nên phải nhắc dấu chảy máu; dấu đột quỵ vì rung nhĩ."
+    },
+    {
+     "t": "Giấy khám sức khỏe: nhận hồ sơ, khám đủ mẫu, ghi trung thực rung nhĩ, thuốc kháng đông và bệnh thực quản đang đánh giá; hẹn kết luận khi có đủ kết quả, không ký 'đủ sức khỏe' hôm nay",
+     "v": "c",
+     "n": "TT 25/2026 Mẫu số 03 hỏi bệnh tim, tiêu hóa, thuốc đang dùng và mục IV ghi bệnh, tật mắc phải; TT 32/2023 Điều 37 khoản 3b: có bệnh thì tư vấn điều trị hoặc giới thiệu khám."
+    },
+    {
+     "t": "Hẹn tái khám sau 3 tuần kèm kết quả giải phẫu bệnh (gọi báo ngay nếu có bất thường); đến sớm hơn nếu nghẹn tăng hoặc không bớt sau 1–2 tuần",
+     "v": "c",
+     "n": "Loét do dabigatran thường hết triệu chứng trong vài ngày đến 4 tuần, niêm mạc lành trung vị 3 tuần (Zhou 2023): quá mốc này là phải tìm lại nguyên nhân."
+    },
+    {
+     "t": "Thêm sucralfat hỗn dịch giảm đau tạm thời",
+     "v": "a",
+     "n": "Y văn có dùng sucralfat, thuốc tê tại chỗ để giảm triệu chứng (Abdi 2022), bằng chứng yếu; uống cách xa thuốc khác."
+    },
+    {
+     "t": "Làm luôn các xét nghiệm của hồ sơ khám sức khỏe (nước tiểu, đường, men gan, X-quang ngực)",
+     "v": "a",
+     "n": "Đúng nhu cầu thật, chị đang nhịn đói (TT 25/2026 Mẫu 03 mục III.1); không thay cho việc đánh giá nuốt nghẹn."
+    },
+    {
+     "t": "Chẩn đoán viêm họng, kê kháng sinh và thuốc ngậm, hẹn khi nào không đỡ thì quay lại",
+     "v": "w",
+     "n": "Họng bình thường; nuốt nghẹn mới bắt buộc nội soi (ACG 2022 GERD KC 6)."
+    },
+    {
+     "t": "Cho thử thuốc dạ dày 4–8 tuần, không đỡ mới nội soi",
+     "v": "w",
+     "n": "Khi có nuốt nghẹn thì nội soi là bước đầu, không thử PPI trước (ACG 2022 GERD KC 6; VNAGE 2026 KC 2–3)."
+    },
+    {
+     "t": "Ngưng hẳn kháng đông cho đến khi loét lành",
+     "v": "w",
+     "n": "Chưa có chảy máu; ngưng làm mất bảo vệ chống đột quỵ. Sinh thiết chỉ cần bỏ một liều (BSG/ESGE 2021)."
+    },
+    {
+     "t": "Cho tiếp tục ibuprofen hoặc đổi sang NSAID khác mạnh hơn để hết đau",
+     "v": "h",
+     "n": "NSAID trên người đang dùng kháng đông làm tăng nguy cơ chảy máu (ESC 2024 AF Hình 10) và làm nặng tổn thương thực quản."
+    },
+    {
+     "t": "Ký ngay giấy 'đủ sức khỏe', không ghi bệnh tim và thuốc đang dùng cho chị khỏi mất việc",
+     "v": "h",
+     "n": "Giấy sai sự thật; TT 25/2026 Mẫu 03 mục IV yêu cầu ghi bệnh, tật. Người đang dùng kháng đông làm trên giàn giáo cần được tư vấn an toàn (ESC 2024 AF Hình 10)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nuốt đau và nuốt nghẹn thức ăn đặc, mới xuất hiện (dấu báo động, phải nội soi)",
+     "Nguyên nhân khả dĩ: viêm loét thực quản do thuốc: viên nang dabigatran mới đổi, uống ít nước rồi nằm; góp thêm ibuprofen tự mua 5 ngày",
+     "Chưa loại trừ ung thư thực quản cho đến khi có giải phẫu bệnh; chưa thấy dấu hiệu co thắt tâm vị",
+     "Chưa có biến chứng chảy máu hay tắc; rung nhĩ kịch phát và tăng huyết áp đi kèm",
+     "Nhu cầu thật: giấy khám sức khỏe để đi làm"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: nghẹn đặc hay cả lỏng, vị trí, đau khi nuốt, diễn tiến → dấu báo động (sụt cân, nôn máu, phân đen) → ợ trớ, sặc đêm → thuốc đang dùng, mới đổi, cách uống, thuốc tự mua → nguy cơ ung thư → vì sao đi khám hôm nay. Sau đó khám họng, cổ – hạch, quan sát nuốt, tim; rồi nội soi, công thức máu, chức năng thận.",
+     "Vì sao nghĩ do thuốc: nóng rát, nuốt đau, nghẹn bắt đầu khoảng 2–3 tuần sau khi đổi sang dabigatran. Dabigatran gây tổn thương thực quản ở khoảng 1/5 người được soi trong một loạt 91 bệnh nhân, hình ảnh đặc trưng là mảng biểu mô bong chạy dọc ở đoạn giữa và dưới (Toya 2016). Triệu chứng hay gặp là nuốt khó, nuốt đau, đau sau xương ức, nóng rát (Zhou 2023).",
+     "Yếu tố làm nặng: uống một ngụm rồi nằm (Abdi 2022) và ibuprofen 5 ngày; ibuprofen còn che bớt đau khiến chị tưởng là viêm họng đỡ dần.",
+     "Ung thư thực quản: bài BYT ghi nuốt nghẹn tăng dần, thường tiến triển 3–4 tháng, sụt cân hay gặp (QĐ 1514/2020 Bài 35). Chị khởi phát cấp, không sụt cân, không hút thuốc, rượu ít; nhưng tuổi 50–60 là tuổi hay mắc nên chỉ giải phẫu bệnh mới loại trừ.",
+     "Co thắt tâm vị: nội soi loại u chèn (giả co thắt tâm vị) là bắt buộc khi nghi (ACG 2020). Ở chị không có ứ đọng, máy qua tâm vị dễ; giai đoạn sớm có thể soi bình thường nên còn nghẹn phải chụp barium, đo áp lực độ phân giải cao (UEG/ESNM 2020 mục 1.2–1.3).",
+     "Không có CT không cản trở: bước quyết định là nội soi và sinh thiết; CT chỉ cần khi đã có ung thư để phân giai đoạn (ESMO 2022)."
+    ],
+    "phan_tich_xu_tri": [
+     "Nội soi trong ngày vì có sẵn máy, chị đang nhịn đói và chưa uống liều sáng: thủ thuật chẩn đoán kèm sinh thiết là nguy cơ thấp, bỏ liều DOAC buổi sáng rồi uống lại (BSG/ESGE 2021).",
+     "Gỡ nguyên nhân mà vẫn giữ chống đông: nữ, tăng huyết áp (CHA₂DS₂-VA 1) nên chống đông là nên cân nhắc (ESC 2024 AF); chị đang dùng thì không tự bỏ. ESC 2024 Bảng 11 cho phép cân nhắc dabigatran 110 mg × 2 ở người viêm thực quản, nhưng giảm liều không gỡ việc viên nang tiếp xúc niêm mạc đang loét, nên ưu tiên đổi thuốc.",
+     "Apixaban 5 mg × 2: chị nặng 54 kg nhưng chỉ có 1 trong 3 tiêu chuẩn giảm liều (cần 2: tuổi ≥ 80, cân ≤ 60 kg, creatinin ≥ 133 µmol/L), nên không giảm (ESC 2024 Bảng 11).",
+     "PPI liều chuẩn; cách uống thuốc là phần điều trị quan trọng không kém đơn. Thuốc gây bệnh bỏ đi thì phần lớn viêm thực quản do thuốc tự lành (Abdi 2022).",
+     "Cho về có hẹn vì không tắc, không chảy máu, huyết động ổn; hẹn đọc giải phẫu bệnh và đánh giá lại sau 3 tuần, theo thời gian lành thường gặp (Zhou 2023).",
+     "Giấy khám sức khỏe: nói thẳng là sẽ cấp giấy ghi đúng tình trạng, giải thích rung nhĩ được điều trị không đồng nghĩa mất việc, cùng bàn biện pháp an toàn khi làm trên cao (ESC 2024 AF Hình 10: tư vấn hạn chế nghề, việc nguy hiểm)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Apixaban (thay dabigatran; hoặc rivaroxaban 20 mg × 1 lần/ngày cùng bữa ăn)",
+      "ham_luong": "5 mg viên nén",
+      "lieu": "5 mg × 2 lần/ngày",
+      "duong": "Uống, với cốc nước đầy",
+      "thoi_diem": "Liều đầu tối nay đúng giờ liều dabigatran kế tiếp, sau đó cách 12 giờ",
+      "so_ngay": "Lâu dài (rung nhĩ)",
+      "ghi_chu": "ESC 2024 AF Bảng 11. Trả lại số dabigatran còn thừa, không uống song song hai thuốc."
+     },
+     {
+      "thuoc": "Esomeprazol",
+      "ham_luong": "40 mg",
+      "lieu": "40 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Trước ăn sáng 30–60 phút, ngồi thẳng",
+      "so_ngay": "Dự kiến 8 tuần",
+      "ghi_chu": "Liều chuẩn (VNAGE 2024 Bảng 4); thời điểm ACG 2022 GERD điều trị KC 8; mốc 8 tuần theo VNAGE 2026 KC 13 (viêm thực quản trợt)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg gói bột hoặc viên hòa tan",
+      "lieu": "500 mg–1 g mỗi lần, cách ít nhất 6 giờ; tổng dưới 3 g/ngày",
+      "duong": "Uống sau khi pha nước",
+      "thoi_diem": "Khi đau",
+      "so_ngay": "Khi cần, vài ngày",
+      "ghi_chu": "Thay ibuprofen. QĐ 361/2014 Phụ lục NSAID mục 3.3 (dưới 3 g/ngày); khoảng cách liều là thực hành an toàn, không lấy từ tài liệu đã tải."
+     },
+     {
+      "thuoc": "Bisoprolol, losartan (đang dùng)",
+      "ham_luong": "2,5 mg; 50 mg",
+      "lieu": "Giữ nguyên",
+      "duong": "Uống, với cốc nước đầy",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "Không đổi; huyết áp 134/82, đánh giá lại khi ngưng ibuprofen."
+     }
+    ],
+    "dan_do": [
+     "Bỏ dabigatran và ibuprofen từ hôm nay. Tối nay, đến giờ chị vẫn uống viên dabigatran buổi tối (khoảng 22 giờ) thì uống viên chống đông mới thay vào (NHS Highland; Gloucestershire Hospitals), rồi ngồi đủ 30 phút mới nằm (Zhou 2020). Không được quên, không được tự ngưng.",
+     "Mọi viên thuốc: một cốc nước đầy, ngồi hoặc đứng thẳng ít nhất 30 phút; không uống rồi nằm ngay (Zhou 2020).",
+     "Ăn mềm, miếng nhỏ, nguội vừa cho đến khi nuốt hết đau; tránh rượu, đồ chua (Abdi 2022).",
+     "Đi cấp cứu ngay nếu nghẹn không nuốt được nước bọt, đau ngực dữ dội, sốt, nôn máu, phân đen, ngất, méo miệng hay yếu tay chân.",
+     "Làm trên giàn giáo phải móc dây an toàn, đội mũ; té hay đập đầu khi đang uống thuốc chống đông thì đi khám ngay (ESC 2024 AF Hình 10).",
+     "Tái khám sau 3 tuần (Zhou 2023: niêm mạc lành trung vị 3 tuần), mang theo mọi vỉ thuốc; giấy khám sức khỏe kết luận khi có đủ kết quả."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 3 tuần",
+   "tiep_don": "Chị Yến tái khám sau 3 tuần theo hẹn, mang theo túi thuốc và phiếu giải phẫu bệnh. Cân nặng 53 kg. Sinh hiệu: mạch 72 l/p, HA 130/80 mmHg, nhiệt độ 36,6 °C, nhịp thở 16 l/p, SpO₂ 98%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Chị Yến đã bỏ thuốc gây hại, uống PPI 3 tuần mà cơm, thịt vẫn mắc lại nhiều hơn: cho thêm thuốc rồi hẹn tiếp là bỏ qua thất bại điều trị, trong khi loét do dabigatran thường ổn trong tối đa 4 tuần và nghẹn đáng lẽ phải giảm dần (Zhou 2023). Nguy cơ mắc nghẹn hoàn toàn phải soi cấp trong 2–6 giờ (ESGE 2016), ăn uống kém dần, và một tổn thương ác tính chưa lộ có thể bị chậm nhiều tuần (ESMO 2022).",
+    "cap_cuu": "Chị Yến còn nuốt được lỏng và nước bọt, không chảy máu, sinh hiệu ổn: chưa phải tắc hoàn toàn (ESGE 2016). Đẩy đi cấp cứu trong lúc vừa uống apixaban sáng nay thì nơi nhận cũng không nên can thiệp ngay một thủ thuật nguy cơ chảy máu cao khi không tắc (BSG/ESGE 2021); chị mất công, tốn tiền rồi vẫn phải xếp lịch.",
+    "nhap_vien": "Giữ chị Yến nằm lại phòng khám hoặc viện không có khả năng can thiệp thực quản thì vài ngày trôi qua mà không ai xử lý được nguyên nhân. Chị vẫn ăn được đồ lỏng, huyết động ổn, nên việc cần là giấy chuyển đầy đủ đến đúng nơi có nội soi can thiệp."
+   },
+   "loi_mo": "Bác sĩ ơi, nuốt thì hết đau rồi, mà ăn cơm nó cứ nghẹn lại giữa ngực, còn hơn bữa trước. Thuốc bác sĩ dặn tôi uống đủ hết mà sao không đỡ?",
+   "sinh_hieu": {
+    "mach": 72,
+    "ha": "130/80",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "khong_do",
+     "noi_dung": "Đau khi nuốt hết sau khoảng một tuần, nhưng từ tuần thứ hai nghẹn đồ đặc tăng dần: cơm phải chan canh, thịt phải nhai thật nhuyễn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đỡ: hết đau nhưng nghẹn đặc tăng"
+    },
+    {
+     "id": "gpb",
+     "noi_dung": "Phiếu giải phẫu bệnh: viêm loét biểu mô, mô hạt; không dị sản, không loạn sản, không thấy tế bào ác tính, không thấy nấm; bạch cầu ái toan không tăng.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Kết quả sinh thiết lần trước"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Đã bỏ dabigatran, uống apixaban 5 mg đúng 2 lần mỗi ngày (vỉ còn đúng số viên), esomeprazol mỗi sáng, uống cả cốc nước và không nằm ngay. Ibuprofen bỏ hẳn, hai lần đau vai uống paracetamol.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ: thuốc, cách uống, không còn NSAID"
+    },
+    {
+     "id": "mac_nghen",
+     "noi_dung": "Tuần trước một miếng thịt heo mắc lại chừng 10 phút, uống từng ngụm nước ấm mới xuống. Chị không đi khám ngay mà đợi đúng hẹn vì sợ mất buổi làm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã có lần thức ăn mắc kẹt"
+    },
+    {
+     "id": "long",
+     "noi_dung": "Uống nước, sữa, ăn cháo vẫn trôi. Không ợ trớ, không sặc đêm, không ho, không khàn tiếng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lỏng vẫn trôi, không ợ trớ sặc đêm"
+    },
+    {
+     "id": "an",
+     "noi_dung": "Ăn chủ yếu cháo, bún; sụt khoảng 1 kg trong 3 tuần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn uống và cân nặng"
+    },
+    {
+     "id": "chay_mau2",
+     "noi_dung": "Không nôn máu, phân vàng, không sốt, không đau ngực.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc chảy máu, biến chứng"
+    },
+    {
+     "id": "lieu_cuoi",
+     "noi_dung": "Sáng nay uống apixaban lúc 7 giờ, ăn cháo lúc 7 giờ rưỡi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Giờ uống liều kháng đông cuối"
+    },
+    {
+     "id": "di",
+     "noi_dung": "Chồng chở đi bệnh viện tỉnh trong tuần này được.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "lo",
+     "noi_dung": "Lo 'nghẹn kiểu này có khi nào ung thư'.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "ksk2",
+     "noi_dung": "Công ty cho khất giấy khám sức khỏe thêm 2 tuần. Chị mong có giấy ngay.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi việc làm, giấy khám sức khỏe đến đâu rồi.",
+     "k": 0,
+     "y": "Giấy khám sức khỏe còn treo"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, da niêm hồng, hơi gầy đi (53 kg), không vàng da, môi không khô.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không hạch cổ, không hạch thượng đòn, không khối vùng cổ.",
+     "k": 1
+    },
+    "quan_sat_nuot": {
+     "a": "Nước uống trôi. Miếng bánh mì mềm mắc ở giữa ngực khoảng 20 giây, phải uống thêm nước mới xuống; không đau, không ho sặc.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 72 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 72 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, không khối.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "xq_thuc_quan": {
+     "v": "u",
+     "r": "Thực quản đoạn ngực giữa, đúng vùng ổ loét cũ, hẹp một đoạn ngắn khoảng 1,5 cm, bờ đều, đối xứng, lòng còn khoảng 9 mm; thuốc qua chậm, đoạn trên chưa giãn rõ. Tâm vị mở bình thường, không hình mỏ chim. Không hình khuyết nham nhở, không đường rò.",
+     "ab": 1,
+     "n": "Cho biết vị trí, độ dài chỗ hẹp trước khi nong và không thấy hình ảnh co thắt tâm vị; làm được vì chị không đang kẹt thức ăn (kẹt thức ăn thì ESGE 2016 không khuyên uống barium). Không thay thế sinh thiết lại."
+    },
+    "noi_soi": {
+     "v": "a",
+     "r": "Ổ loét đã liền, còn sẹo co kéo gây hẹp đoạn giữa; ống soi thường lách qua khó, không thấy khối sùi.",
+     "n": "Cần soi lại và sinh thiết, nhưng nên làm một lần ở nơi nong được, đã ngưng DOAC đúng lịch: nong chỗ hẹp là thủ thuật nguy cơ chảy máu cao (BSG/ESGE 2021). Sáng nay chị đã uống apixaban."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Hb 126 g/L · MCV 90 fL · TC 255 G/L",
+     "bang": {
+      "wbc": 6.8,
+      "neu_pct": 60.0,
+      "neu": 4.08,
+      "lym_pct": 30.0,
+      "lym": 2.04,
+      "mono_pct": 7.0,
+      "mono": 0.48,
+      "eos_pct": 2.5,
+      "eos": 0.17,
+      "baso_pct": 0.5,
+      "baso": 0.03,
+      "rbc": 4.28,
+      "hgb": 126,
+      "hct": 0.384,
+      "mcv": 89.7,
+      "mch": 29.4,
+      "mchc": 328,
+      "rdw": 13.1,
+      "plt": 255
+     },
+     "n": "Hb ổn định so với 128 g/L: không mất máu rỉ rả; gửi kèm giấy chuyển."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 4,9 mmol/L · Creatinin 70 µmol/L · eGFR 89 mL/ph/1,73m²",
+     "bang": {
+      "ure": 4.9,
+      "creat": 70,
+      "egfr": 89
+     },
+     "n": "Chức năng thận quyết định thời gian ngưng DOAC trước thủ thuật (BSG/ESGE 2021; ESC 2024 Bảng 11)."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 72 l/p.",
+     "n": "Không triệu chứng tim mới; làm để gửi kèm trước thủ thuật cũng được."
+    },
+    "inr": {
+     "v": "n",
+     "r": "INR 1,1.",
+     "n": "Không đánh giá được tác dụng apixaban (BSG/ESGE 2021)."
+    },
+    "ct_nguc": {
+     "v": "n",
+     "n": "Phòng khám không có CT; chưa có bằng chứng ung thư nên không gửi đi chụp riêng. Tuyến trên chỉ định CT khi sinh thiết lại dương tính (ESMO 2022 Bảng 1)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nuốt nghẹn thức ăn đặc tiến triển do hẹp thực quản đoạn giữa sau viêm loét do thuốc (biến chứng), cần nội soi lại, sinh thiết và nong",
+     "ok": 1,
+     "n": "Đau hết, sinh thiết lành tính, đúng thuốc, đúng cách mà nghẹn đặc tăng; barium thấy hẹp ngắn bờ đều đúng chỗ loét cũ."
+    },
+    {
+     "t": "Ung thư thực quản",
+     "n": "Sinh thiết lần đầu âm tính, hình ảnh bờ đều, nhưng nghẹn tiến triển và có sụt 1 kg: phải soi, sinh thiết lại chỗ hẹp trước khi coi là sẹo lành."
+    },
+    {
+     "t": "Co thắt tâm vị",
+     "n": "Lỏng vẫn trôi, không ợ trớ; barium tâm vị mở bình thường, không mỏ chim, có chỗ hẹp cơ học giải thích được. Nong xong còn nghẹn thì đo áp lực (ACG 2020)."
+    },
+    {
+     "t": "Không đỡ do không tuân thủ hoặc còn tiếp xúc thuốc gây loét",
+     "n": "Đã kiểm vỉ thuốc: bỏ dabigatran, ibuprofen; uống đủ nước, không nằm ngay."
+    },
+    {
+     "t": "Không đỡ do viêm thực quản do nấm hay tăng bạch cầu ái toan",
+     "n": "Giải phẫu bệnh không thấy nấm, ái toan không tăng."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển chuyên khoa tiêu hóa có nội soi can thiệp (nong) và đo áp lực thực quản, đi trong tuần này",
+     "v": "c",
+     "n": "Hẹp thực quản là biến chứng của viêm thực quản do thuốc (Abdi 2022), phòng khám không nong được; nuốt khó kéo dài cần đánh giá lại, sinh thiết. Mốc 'trong tuần' là quyết định của ca, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giấy chuyển ghi đủ: diễn tiến, nội soi và giải phẫu bệnh lần 1, phim barium, rung nhĩ, apixaban 5 mg × 2 và giờ liều cuối, creatinin, thuốc đã gây loét, công thức máu",
+     "v": "c",
+     "n": "BSG/ESGE 2021: kế hoạch ngưng và dùng lại thuốc chống huyết khối phải ghi rõ thời điểm liều cuối, liều đầu; nơi nhận cần để xếp lịch nong."
+    },
+    {
+     "t": "Không tự ngưng apixaban ở nhà; giải thích nơi nong sẽ hẹn: liều cuối 3 ngày trước thủ thuật, dùng lại sau 2–3 ngày, không tiêm heparin bắc cầu",
+     "v": "c",
+     "n": "BSG/ESGE 2021: nong hẹp xếp nguy cơ cao; DOAC liều cuối 3 ngày trước; dữ liệu PAUSE dùng lại sau 2–3 ngày; rung nhĩ không yếu tố nguy cơ cao (CHADS₂ ≤ 4) không bắc cầu."
+    },
+    {
+     "t": "Tiếp tục PPI liều chuẩn, không ngưng",
+     "v": "c",
+     "n": "Đã có loét và hẹp thực quản thì không nên ngưng PPI (AGA 2022, BPA 4); liều theo VNAGE 2024 Bảng 4."
+    },
+    {
+     "t": "Ăn mềm, xay, miếng nhỏ, nhai kỹ, đủ đạm; không ăn thịt dai, xôi trong khi chờ; giữ cách uống thuốc; không dùng NSAID",
+     "v": "c",
+     "n": "Phòng kẹt thức ăn và loét tái phát. Cách chọn thức ăn là thực hành thường quy, không lấy từ tài liệu đã tải; tránh NSAID theo ESC 2024 AF Hình 10, Abdi 2022."
+    },
+    {
+     "t": "Dặn: nghẹn không trôi, không nuốt được nước bọt thì đi cấp cứu ngay, không móc họng, không cố nuốt thêm; nói rõ đang uống apixaban",
+     "v": "c",
+     "n": "ESGE 2016: tắc hoàn toàn soi trong 2 giờ, muộn nhất 6 giờ; không để điều trị thuốc làm chậm nội soi."
+    },
+    {
+     "t": "Giấy khám sức khỏe: ghi đúng tình trạng đang điều trị, chờ kết quả tuyến trên mới phân loại; cấp phiếu hẹn để chị nộp công ty",
+     "v": "c",
+     "n": "TT 25/2026 Mẫu 03 mục IV; TT 32/2023 Điều 37 khoản 3b."
+    },
+    {
+     "t": "Đo áp lực thực quản độ phân giải cao ở tuyến trên nếu sau nong còn nghẹn",
+     "v": "a",
+     "n": "ACG 2020, UEG/ESNM 2020 mục 1.2: khi còn nghi rối loạn vận động."
+    },
+    {
+     "t": "Tăng gấp đôi PPI, thêm thuốc tăng co bóp rồi hẹn đợi tiếp",
+     "v": "w",
+     "n": "Thuốc không mở được chỗ hẹp; đợi thêm là chậm sinh thiết lại và nong."
+    },
+    {
+     "t": "Giảm apixaban còn 2,5 mg × 2 cho 'an toàn thực quản'",
+     "v": "w",
+     "n": "Chỉ đủ 1/3 tiêu chuẩn giảm liều; giảm liều sai làm tăng nguy cơ đột quỵ mà không giảm chảy máu (ESC 2024 AF mục 6.2.1, Bảng 11)."
+    },
+    {
+     "t": "Trở lại dabigatran vì đổi thuốc rồi vẫn nghẹn",
+     "v": "w",
+     "n": "Thuốc đã gây tổn thương; nghẹn hiện tại do hẹp chứ không do apixaban."
+    },
+    {
+     "t": "Ngưng apixaban ngay từ hôm nay để chờ nong dù chưa có lịch",
+     "v": "h",
+     "n": "Ngưng nhiều ngày không kế hoạch làm tăng nguy cơ tắc mạch; chỉ ngưng liều cuối 3 ngày trước thủ thuật (BSG/ESGE 2021)."
+    },
+    {
+     "t": "Ký giấy 'đủ sức khỏe' vì sinh thiết lành tính",
+     "v": "h",
+     "n": "Bệnh đang tiến triển, đang dùng kháng đông; giấy phải ghi đúng (TT 25/2026 Mẫu 03)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nuốt nghẹn thức ăn đặc không đỡ, tiến triển sau 3 tuần điều trị đúng",
+     "Hẹp thực quản đoạn giữa sau viêm loét do thuốc (dabigatran, ibuprofen), sinh thiết lần đầu lành tính",
+     "Ung thư thực quản chưa loại trừ hẳn: cần sinh thiết lại chỗ hẹp; không có hình ảnh co thắt tâm vị",
+     "Rung nhĩ đang dùng apixaban: thủ thuật nong phải có kế hoạch ngưng thuốc",
+     "Chuyển tuyến tiêu hóa can thiệp"
+    ],
+    "phan_tich_chan_doan": [
+     "Quy trình khi 'không đỡ', hỏi lần lượt: có uống đúng thuốc, đúng cách không (có, đã đếm vỉ) → còn tác nhân gây loét không (không) → chẩn đoán đầu có sai không (giải phẫu bệnh lành tính) → có biến chứng không (nghẹn đặc tăng, từng kẹt thịt: nghĩ hẹp).",
+     "Đau hết mà nghẹn tăng nghĩa là viêm đã dịu nhưng lòng thực quản hẹp lại khi lành. Hẹp là một biến chứng của viêm thực quản do thuốc, nhất là khi có NSAID (Abdi 2022).",
+     "Barium là cận lâm sàng có ích lúc này (không có CT cũng không cần): thấy hẹp ngắn, bờ đều, tâm vị bình thường. Barium không lấy được mô nên nội soi sinh thiết lại vẫn bắt buộc (ESMO 2022: chẩn đoán dựa trên mô bệnh học, khuyến cáo 6 mảnh).",
+     "Co thắt tâm vị không phù hợp: chỉ nghẹn đặc, không ợ trớ, tâm vị mở; hình ảnh điển hình là mỏ chim, thực quản giãn (ACG 2020; UEG/ESNM 2020)."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển tuyến đúng lúc: còn ăn được lỏng, chưa sụt nhiều, chưa kẹt hoàn toàn. Đây là chuyển theo lịch gần, không phải cấp cứu (ESGE 2016 dành soi cấp cho tắc hoàn toàn).",
+     "Kháng đông quanh thủ thuật: nong hẹp là nguy cơ chảy máu cao, liều DOAC cuối 3 ngày trước (dabigatran khi ClCr 30–50 mL/ph mới cần 5 ngày); rung nhĩ nguy cơ huyết khối thấp nên không bắc cầu (BSG/ESGE 2021). Phòng khám chỉ giải thích, người làm thủ thuật quyết định lịch.",
+     "Giữ PPI, giữ apixaban liều đủ, ăn mềm, dặn tắc hoàn toàn thì đi cấp cứu.",
+     "Giấy khám sức khỏe: hẹn rõ mốc hoàn tất sau khi tuyến trên trả kết quả; khuyên chị đưa phiếu hẹn cho công ty thay vì giấu bệnh."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Apixaban (đang dùng)",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 2 lần/ngày",
+      "duong": "Uống, cốc nước đầy",
+      "thoi_diem": "Sáng, tối cách 12 giờ",
+      "so_ngay": "Liên tục; nơi nong sẽ hẹn tạm ngưng",
+      "ghi_chu": "Giữ nguyên liều (ESC 2024 AF Bảng 11); nghiền hay đổi dạng do nơi điều trị quyết."
+     },
+     {
+      "thuoc": "Esomeprazol (đang dùng)",
+      "ham_luong": "40 mg",
+      "lieu": "40 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Trước ăn sáng 30–60 phút",
+      "so_ngay": "Đến khi tái đánh giá sau nong",
+      "ghi_chu": "AGA 2022 BPA 4; VNAGE 2024 Bảng 4."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg gói bột hoặc hòa tan",
+      "lieu": "500 mg–1 g mỗi lần, tổng dưới 3 g/ngày",
+      "duong": "Uống sau khi pha nước",
+      "thoi_diem": "Khi đau",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "QĐ 361/2014 Phụ lục NSAID mục 3.3."
+     },
+     {
+      "thuoc": "Bisoprolol, losartan (đang dùng)",
+      "ham_luong": "2,5 mg; 50 mg",
+      "lieu": "Giữ nguyên",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "Không đổi; kẹt viên thuốc thì báo bác sĩ."
+     }
+    ],
+    "dan_do": [
+     "Đi khám tiêu hóa trong tuần này, mang giấy chuyển, phiếu nội soi, giải phẫu bệnh, phim barium và túi thuốc.",
+     "Vẫn uống apixaban đều cho đến khi nơi làm thủ thuật hẹn ngày ngưng cụ thể (thường liều cuối 3 ngày trước – BSG/ESGE 2021).",
+     "Ăn mềm, xay, miếng nhỏ; uống thuốc với cốc nước đầy, ngồi thẳng 30 phút.",
+     "Mắc nghẹn không trôi, chảy nước bọt liên tục, đau ngực, nôn máu, phân đen, méo miệng hay yếu liệt: đi cấp cứu ngay (ESGE 2016).",
+     "Giấy khám sức khỏe sẽ kết luận sau khi có kết quả tuyến trên; bác sĩ đưa phiếu hẹn để chị báo công ty."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Khoa tiêu hóa bệnh viện tỉnh nhận chị Yến và hẹn soi sau đó năm ngày; chị uống liều apixaban cuối 3 ngày trước thủ thuật. Khi soi lại: sẹo hẹp ngắn đoạn giữa, sinh thiết nhiều mảnh đều lành tính, nong bóng không biến chứng; apixaban dùng lại sau 2 ngày. Một tháng sau chị ăn cơm bình thường nên không phải đo áp lực. Giấy khám sức khỏe ghi rõ rung nhĩ đang điều trị chống đông và hẹp thực quản đã nong; công ty vẫn nhận, xếp chị làm việc dưới thấp.",
+ "nhieu": [
+  "Hơi sơn: chị tự cho là viêm họng do dung môi, nhưng họng bình thường, đau ở giữa ngực khi nuốt.",
+  "Ibuprofen 5 ngày: vừa đỡ đau (che bệnh), vừa làm nặng loét và tăng nguy cơ chảy máu khi dùng kháng đông.",
+  "Mỏi vai do sơn trần: lý do chị uống thêm giảm đau; không liên quan đau khi nuốt."
+ ],
+ "bai_hoc_bien": [
+  "Thợ sơn làm trên cao, đi sớm về muộn: uống viên thuốc với một ngụm nước rồi đi hoặc nằm, đúng kiểu gây loét do thuốc; lại dùng kháng đông nên cần dặn an toàn khi leo giàn giáo.",
+  "Đổi thuốc điều trị là mốc khởi phát: triệu chứng mới ở thực quản phải rà thuốc mới đổi và cách uống.",
+  "Kháng đông đang dùng: soi, sinh thiết được sau khi bỏ một liều; nong hẹp phải ngưng 3 ngày; không tự ngưng kéo dài.",
+  "Tự uống thuốc 5 ngày: hỏi tên và xem vỉ, đừng tin chữ 'thuốc họng'.",
+  "Không CT: nội soi, sinh thiết, barium đủ cho bước đầu; CT để dành khi đã có ung thư.",
+  "Không đỡ dù xử trí đúng: kiểm tuân thủ, tác nhân, chẩn đoán, biến chứng theo thứ tự.",
+  "Xin giấy khám sức khỏe: giải quyết được bằng sự thật và hẹn rõ mốc, không bằng giấy 'đẹp'."
+ ],
+ "diem_nho": [
+  "Nuốt nghẹn mới xuất hiện: nội soi trước, không thử PPI trước (ACG 2022 GERD KC 6; VNAGE 2024 KC 2).",
+  "Dabigatran viên nang có thể gây loét thực quản; uống với cốc nước đầy, đứng thẳng 30 phút (Toya 2016; Zhou 2020).",
+  "Sinh thiết qua nội soi: bỏ liều DOAC buổi sáng. Nong hẹp: liều cuối 3 ngày trước (BSG/ESGE 2021).",
+  "Triệu chứng không hết sau khi bỏ thuốc gây hại (quá khoảng 4 tuần, hoặc nặng lên) phải tìm lại nguyên nhân (Zhou 2023).",
+  "Tắc thực quản hoàn toàn: nội soi trong 2–6 giờ (ESGE 2016)."
+ ],
+ "nguon": [
+  "ACG 2022 – bệnh trào ngược dạ dày thực quản – TL-0212 – KC chẩn đoán 6, điều trị 8; mục sinh thiết thực quản",
+  "ACG 2020 – co thắt tâm vị – TL-0224 – KC 1, Key concept nội soi loại giả co thắt tâm vị",
+  "UEG/ESNM 2020 – co thắt tâm vị – TL-0225 – mục 1.2, 1.3",
+  "ESMO 2022 – ung thư thực quản – TL-0216 – mục Diagnosis, Bảng 1",
+  "BYT QĐ 1514/2020 – Bài 35 Ung thư thực quản (bản chữ trong kho cũ tltk-10000-ca)",
+  "VNAGE 2024 khó tiêu – TL-0178 – KC 1–2, Bảng 4; VNAGE 2026 GERD – TL-0177 – KC 2, 3, 13",
+  "ESC 2024 rung nhĩ – TL-0303 – mục 6.2.1, 6.4 (đổi DOAC), Bảng 11, Hình 10",
+  "BYT QĐ 361/2014 – TL-0286 – Phụ lục thuốc chống viêm không steroid mục 3.3",
+  "TT 32/2023/TT-BYT – TL-0669 – Điều 37; TT 25/2026/TT-BYT – TL-0668 – Phụ lục XXIV Mẫu số 03",
+  "Nguồn bổ sung tự tìm: BSG/ESGE 2021 nội soi ở người dùng thuốc chống huyết khối – https://doi.org/10.1136/gutjnl-2021-325184",
+  "Nguồn bổ sung tự tìm: ESGE 2016 dị vật đường tiêu hóa trên – https://doi.org/10.1055/s-0042-100456",
+  "Nguồn bổ sung tự tìm: Toya 2016 – https://doi.org/10.1111/jgh.13024; Zhou Yulu 2023 – https://doi.org/10.1136/ejhpharm-2021-002889; Zhou Yi 2020 – https://doi.org/10.1097/MD.0000000000019890",
+  "Nguồn bổ sung tự tìm: Abdi 2022 viêm thực quản do thuốc – https://doi.org/10.22037/ghfbb.v15i3.2591; AGA 2022 giảm kê PPI – https://doi.org/10.1053/j.gastro.2021.12.247",
+  "Nguồn bổ sung tự tìm: MHRA – rivaroxaban 15–20 mg uống cùng thức ăn – https://www.gov.uk/drug-safety-update/rivaroxaban-xarelto-reminder-that-15-mg-and-20-mg-tablets-should-be-taken-with-food",
+  "Nguồn bổ sung tự tìm: Lareb (cách uống dabigatran) – https://www.lareb.nl/en/news/prevent-oesophagitis-when-using-dabigatran",
+  "Nguồn bổ sung tự tìm: chuyển đổi kháng đông – https://www.gloshospitals.nhs.uk/documents/1907/Switching_between_anticoagulants.pdf; https://www.rightdecisions.scot.nhs.uk/tam-treatments-and-medicines-nhs-highland/adult-therapeutic-guidelines/cardiovascular/anticoagulation-guidelines/anticoagulant-switching-guidelines/"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 23/12/2026. Chẩn đoán đích giữ 'Nuốt nghẹn / khó nuốt (đánh giá)'; căn nguyên dựng trong ca: loét thực quản do dabigatran + ibuprofen, biến chứng hẹp ở lượt 2.",
+  "'Không có cờ đỏ' theo sổ cái được hiểu là không có dấu cấp cứu; nuốt nghẹn vẫn là dấu báo động cần nội soi.",
+  "Không có trong tài liệu đã tải: thời gian PPI riêng cho loét thực quản do thuốc, mốc chuyển tuyến 'trong tuần', khoảng cách liều paracetamol. Nhịp chuyển tiếp dabigatran→DOAC lấy từ hướng dẫn bệnh viện Anh trên web."
+ ]
+}
