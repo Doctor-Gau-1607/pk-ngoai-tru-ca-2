@@ -1,0 +1,765 @@
+{
+ "ma_ca": "TH-1254",
+ "phien_ban_kho": "0.3",
+ "benh": "TH_viem_tui_mat_cap",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Viêm túi mật cấp",
+  "chan_doan_phai_loai_tru": [
+   "Viêm tụy cấp",
+   "Loét thủng"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Sợ hãi quá mức",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "nghe_nghiep": "Nông dân",
+  "yeu_to_khoi_phat": "Khiêng vật nặng",
+  "thuoc_dang_dung": "Thuốc xịt hen đang dùng",
+  "ly_do_that_su_den_kham": "Muốn được kê kháng sinh",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Khúc Văn Đạm",
+  "tuoi": 79,
+  "gioi": "Nam",
+  "nghe": "Nông dân: còn cấy vài sào lúa, nuôi gà, vẫn tự vác thóc",
+  "can_nang": 52,
+  "chieu_cao": 161,
+  "xung_ho": "Bác sĩ gọi cụ. Cụ xưng 'tôi', gọi bác sĩ là 'bác sĩ'. Chị Len gọi cụ là 'bố', xưng 'em' với bác sĩ.",
+  "tinh_cach": "Chăm làm, chịu đau giỏi, ít khi đi viện. Rất sợ bệnh viện và dao kéo; khi sợ thì run, hỏi dồn, nói nhanh, hay gạt 'không sao đâu'. Được giải thích từng bước, có con gái nắm tay thì dịu dần.",
+  "kieu_nhieu": "Sợ hãi quá mức: cắt ngang lời bác sĩ, xin đừng gửi đi viện, hỏi 'tôi có chết không', gồng bụng khi khám. Chỉ kể đủ khi bác sĩ nói chậm, báo trước sẽ làm gì và hỏi điều cụ lo; bị ép thì đòi về.",
+  "nguoi_nha": "Con gái, chị Len, 47 tuổi, bán hàng ở chợ xã, chở bố đến. Thương bố, nhớ rõ tiền sử dị ứng thuốc; chỉ nói khi được hỏi.",
+  "ten_nguoi_nha": "Chị Len (con gái)",
+  "ngoai_hinh": {
+   "da": "#b98560",
+   "toc": "#cfcbc4",
+   "kieuToc": "ngan",
+   "ao": "#6d6a55",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 4,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#d3a07a",
+    "toc": "#221c19",
+    "kieuToc": "bui",
+    "ao": "#4f6d8a",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Tức mạn sườn phải sau khi khiêng thóc, ăn không vào",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám đang ngoài giờ hành chính: kỹ thuật viên đã nghỉ nên không làm được xét nghiệm máu, X-quang, siêu âm (không có CT, nội soi); sớm nhất sáng hôm sau mới có. Còn dùng được: máy điện tim, máy đo đường huyết, que thử nước tiểu, máy đo SpO₂, bộ truyền dịch. Bệnh viện đa khoa (siêu âm, xét nghiệm 24/24, ngoại khoa mổ nội soi) cách 14 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · tối thứ Bảy",
+   "tiep_don": "20 giờ tối thứ Bảy. Cụ Khúc Văn Đạm, 79 tuổi, nông dân, được con gái chở đến. Khai tức mạn sườn phải từ đêm qua, sau buổi khiêng thóc; đang dùng thuốc hít trị hen. Sinh hiệu: HA 134/78 mmHg, mạch 92 l/p, nhiệt độ 37,4 °C, nhịp thở 20 l/p, SpO₂ 96%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Cụ Đạm 79 tuổi mang kháng sinh và thuốc giảm đau về nhà: đau và sốt có thể bị che đi trong khi ổ viêm trong bụng vẫn còn, ở nhà không ai theo dõi sinh hiệu. Người từ 70 tuổi dễ thất bại khi chỉ điều trị bảo tồn (EASL 2016 tr. 8), chẩn đoán muộn viêm túi mật hoại thư có thể gây tổn thương cơ quan (Tokyo Guidelines 2018, CQ7). Thời điểm mổ sớm thuận lợi (trong 7 ngày từ nhập viện, 10 ngày từ khởi phát; WSES 2020, khuyến cáo 4.1) cũng trôi dần.",
+    "theo_doi": "Giữ cụ lại phòng khám truyền dịch chờ kỹ thuật viên sáng mai: hơn 10 giờ không biết mức độ nặng, không có lipase, không siêu âm, và phòng khám không mổ được nếu đêm cụ xấu đi. Kết quả sáng mai cũng khó đổi hướng, vì người già đau khu trú dưới sườn phải thế này vẫn phải tới nơi có siêu âm và ngoại khoa (WHO AWaRe 2022, tr. 405). Chờ đợi chỉ làm chậm phẫu thuật sớm (WSES 2020, khuyến cáo 4.1)."
+   },
+   "loi_mo": "Bác sĩ ơi, tôi khiêng thóc bị trẹo sườn, tức từ đêm qua, ăn không vào. Bác sĩ cho tôi ít thuốc về uống thôi nhé, đừng bắt tôi đi đâu, tôi sợ lắm.",
+   "sinh_hieu": {
+    "mach": 92,
+    "ha": "134/78",
+    "nhiet": "37,4",
+    "nhip_tho": 20,
+    "spo2": 96,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Từ đêm qua tức âm ỉ mạn sườn bên phải, ăn không vào, người mệt. Cụ cho là trẹo sườn do chiều qua khiêng bao thóc, xin ít thuốc về uống.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám và cách cụ tự giải thích"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Trưa hôm qua ăn cỗ giỗ có thịt mỡ, giò. Chiều khiêng mấy bao thóc, mỗi bao chừng 40 kg, vác vai phải. Lúc khiêng không đau nhói, không nghe 'cục'. Khoảng 1 giờ sáng nay đau làm thức dậy, từ đó chưa lúc nào hết hẳn (đến giờ gần 19 tiếng).",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mốc khởi phát: đau sau bữa mỡ, nhiều giờ sau khi khiêng"
+    },
+    {
+     "id": "dac_diem_dau",
+     "noi_dung": "Tức dưới bờ sườn phải, tăng dần trong ngày, chừng 4/10, hít sâu thì tức hơn, lan lên bả vai phải. Đến từ từ, không phải kiểu đột ngột như dao đâm. Xoay người, cúi, ấn dọc xương sườn không đau thêm. Không lan xuyên ra sau lưng, không đau ngực trái.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau liên tục hạ sườn phải lan vai; không kiểu cơ xương, tụy hay thủng"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Cả ngày ăn được vài thìa cháo, ngửi mùi mỡ là buồn nôn, trưa nôn một lần ra thức ăn. Vẫn trung tiện, đại tiện bình thường, phân vàng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chán ăn, buồn nôn, nôn"
+    },
+    {
+     "id": "sot_thuoc",
+     "noi_dung": "Chiều gai gai lạnh, không đo nhiệt độ, không rét run. Đã uống 2 viên paracetamol 500 mg của con: 7 giờ sáng và 2 giờ chiều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ớn lạnh và paracetamol có thể che sốt"
+    },
+    {
+     "id": "con_cu",
+     "noi_dung": "Từ hè đến giờ hai lần tức trên rốn lệch phải sau bữa cỗ, vài giờ tự hết, tưởng đau dạ dày. Chưa siêu âm bụng bao giờ, chưa từng bị loét, chưa nội soi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hai cơn cũ sau bữa mỡ (gợi ý sỏi mật); không tiền sử loét"
+    },
+    {
+     "id": "hen",
+     "noi_dung": "Hen hơn 10 năm. Hít budesonid/formoterol sáng và tối, khi khó thở hít thêm. Cả năm nay không phải uống hay tiêm corticoid, không nằm viện vì hen. Hai hôm nay thở như mọi ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hen và thuốc đang dùng; không corticoid toàn thân gần đây"
+    },
+    {
+     "id": "nsaid",
+     "noi_dung": "Chị Len nhớ: năm ngoái bố đau gối, uống viên thuốc đau khớp hàng xóm cho, chừng nửa giờ sau nghẹt mũi, khò khè, khó thở, phải ra trạm xá xịt khí dung. Từ đó chỉ dám uống paracetamol.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi cụ thể đã bao giờ dị ứng hay lên cơn hen sau khi uống thuốc giảm đau, thuốc đau khớp chưa.",
+     "k": 1,
+     "y": "Nghi phản ứng hô hấp với thuốc giảm đau kháng viêm"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Đợt này chưa uống kháng sinh nào. Không dị ứng penicillin hay kháng sinh đã từng dùng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa dùng kháng sinh; không dị ứng kháng sinh"
+    },
+    {
+     "id": "toan_trang",
+     "noi_dung": "Không ngất, không choáng khi đứng. Chị Len thấy bố vẫn tỉnh, nói chuyện như mọi ngày. Đi tiểu bình thường, không thấy vàng mắt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không lú lẫn, không tụt áp, không thiểu niệu, không vàng da"
+    },
+    {
+     "id": "tim_phoi",
+     "noi_dung": "Không ho, không khạc đờm, không đau ngực khi làm việc. Chưa từng bị bệnh tim.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ hướng phổi, tim"
+    },
+    {
+     "id": "noi_so",
+     "noi_dung": "Ông bạn cùng xóm hơn 80 tuổi vào viện mổ bụng rồi nằm liệt và mất. Cụ tin người già đi viện là bị mổ, mổ là không về. Cụ muốn xin kháng sinh uống cho 'tiêu viêm' để khỏi phải đi đâu.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi cụ muốn thuốc gì, lo nhất điều gì hoặc vì sao không muốn đi viện, và hỏi nhẹ nhàng, không ép.",
+     "k": 1,
+     "y": "Lý do thật: muốn được kê kháng sinh vì sợ đi viện, sợ mổ"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, trả lời đúng. Vẻ lo sợ, tay run, hỏi dồn 'tôi có chết không'. Da niêm hồng, củng mạc không vàng. Lưỡi hơi khô. Không phù.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng không chướng, di động theo nhịp thở, không sẹo mổ. Ban đầu cụ gồng vì sợ; được trấn an và gập gối thì bụng mềm. Ấn đau khu trú dưới bờ sườn phải, phản ứng thành bụng nhẹ tại chỗ. Nghiệm pháp Murphy không rõ: nhăn mặt nhưng không ngừng thở. Không sờ thấy khối hay túi mật căng. Không co cứng toàn bụng, không cảm ứng phúc mạc lan tỏa; gõ còn vùng đục trước gan; còn nhu động ruột.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Ấn dọc các xương sườn, cơ lưng và khớp vai phải không đau; xoay, nghiêng thân không tăng đau; vai phải vận động đủ, không đau khi tự nâng tay. Không bầm tím thành ngực, bụng.",
+     "k": 1
+    },
+    "sang_loc_sang": {
+     "a": "4AT: 0 điểm (tỉnh táo, định hướng đúng, chú ý tốt, không thay đổi cấp).",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Thở 20 l/p, không co kéo. Gõ trong hai bên. Rì rào phế nang đều, không ran rít, không ran nổ đáy phải.",
+     "k": 1,
+     "hien": "Thở 20 l/p, không co kéo cơ hô hấp. Gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 92 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 92 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "ha_tu_the": {
+     "a": "Nằm 134/78 mmHg, mạch 92; đứng 1 phút 128/76 mmHg, mạch 98, không choáng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 90 l/p. Không ST chênh, không sóng Q, không T đảo bất thường.",
+     "n": "Máy điện tim dùng được ngoài giờ. Đau thượng vị có thể là triệu chứng tương đương đau ngực (ESC 2023 mục 3.1.1); điện tim ghi ngay và đọc trong 10 phút (mục 3.2)."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "Đường huyết mao mạch 6,4 mmol/L",
+     "n": "Hợp lý ở người già ăn kém từ sáng; không đổi hướng xử trí."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Bilirubin, bạch cầu, nitrit, hồng cầu âm tính; ceton vết.",
+     "n": "Giúp ít nghĩ đường tiết niệu; không đổi hướng xử trí."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Nơi có xét nghiệm (bệnh viện, tối nay): BC 13,6 G/L · Neutrophil 83% · Hb 134 g/L · TC 236 G/L",
+     "n": "Bạch cầu tăng là dấu viêm toàn thân (Tokyo Guidelines 2018, Table 1); trên 18 G/L là một tiêu chí độ II (Table 7). Phòng khám tối nay không làm được: phải quyết định chuyển mà không chờ số này."
+    },
+    "crp": {
+     "v": "e",
+     "r": "CRP 86 mg/L (ngưỡng < 5)",
+     "n": "CRP tăng là dấu viêm toàn thân (Tokyo Guidelines 2018, Table 1)."
+    },
+    "abdus": {
+     "v": "e",
+     "r": "Nơi có siêu âm: nhiều sỏi túi mật, một viên kẹt cổ, thành túi mật 5 mm, ít dịch quanh, Murphy siêu âm dương tính, ống mật chủ 5 mm; tụy không to.",
+     "n": "Siêu âm là hình ảnh đầu tay (Tokyo Guidelines 2018, CQ3; WSES 2020, khuyến cáo 1.3); người già đau bụng không điển hình cũng nên được đánh giá bằng siêu âm (EASL 2016, tr. 6–7). Đây là tiêu chí C để chẩn đoán xác định."
+    },
+    "lipase": {
+     "v": "e",
+     "r": "Lipase 41 U/L (tham chiếu 13–60 U/L)",
+     "n": "Viêm tụy cấp cần 2 trong 3 tiêu chuẩn, trong đó men tụy từ 3 lần giới hạn trên (Atlanta 2012; ACG 2024, mục Diagnosis)."
+    },
+    "chuc_nang_gan": {
+     "v": "u",
+     "r": "Bilirubin toàn phần 16 µmol/L · ALP 98 U/L · GGT 64 U/L · INR 1,0",
+     "n": "Tìm sỏi ống mật chủ; không dùng riêng men gan hay bilirubin để kết luận (WSES 2020, khuyến cáo 2.1). INR > 1,5 là độ III (Tokyo Guidelines 2018, Table 7)."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 6,8 mmol/L · Creatinin 92 µmol/L · eGFR 72 mL/ph/1,73m²",
+     "n": "Creatinin > 2,0 mg/dL hoặc thiểu niệu là độ III (Tokyo Guidelines 2018, Table 7); cần trước khi gây mê, chọn thuốc."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "Không thấy đám mờ đáy phải, không liềm hơi dưới hoành.",
+     "n": "Bệnh viện thường xét trước mổ; phòng khám không làm được, lâm sàng không gợi ý viêm phổi."
+    },
+    "xq_bung": {
+     "n": "Đau đến từ từ, bụng không co cứng: ít gợi ý thủng. Phim không thấy hơi tự do cũng không loại trừ được thủng (WSES 2020 loét thủng)."
+    },
+    "ct_bung": {
+     "n": "Siêu âm làm trước; CT chỉ cho ca chọn lọc (WSES 2020, khuyến cáo 1.4)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nghi viêm túi mật cấp (nhiều khả năng do sỏi), biểu hiện không điển hình ở người 79 tuổi: đau vừa, không sốt, Murphy không rõ; chưa có dấu độ III; nền hen đang ổn, nghi phản ứng hô hấp với thuốc giảm đau kháng viêm",
+     "ok": 1,
+     "n": "Đau liên tục dưới sườn phải gần 19 giờ, lan vai phải, sau bữa mỡ, ăn kém, nôn, ấn đau khu trú, hai cơn cũ sau cỗ."
+    },
+    {
+     "t": "Đau cơ – thành ngực bụng do khiêng nặng",
+     "n": "Xoay người, ấn sườn, cử động vai không đau thêm; đau bắt đầu nhiều giờ sau khiêng, kèm nôn, chán ăn, ấn đau dưới sườn."
+    },
+    {
+     "t": "Viêm tụy cấp",
+     "n": "Không đau thượng vị dữ dội xuyên lưng. Chưa loại hẳn khi chưa có lipase và hình ảnh (Atlanta 2012): bệnh viện phải làm."
+    },
+    {
+     "t": "Loét dạ dày – tá tràng thủng",
+     "n": "Thủng thường đau đột ngột, có viêm phúc mạc, nhưng khám có thể mơ hồ (WSES 2020 loét thủng). Ở đây đau đến từ từ, bụng không co cứng, không tiền sử loét."
+    },
+    {
+     "t": "Viêm phổi thùy dưới phải hoặc đợt cấp hen",
+     "n": "Không ho, không khó thở hơn, SpO₂ 96%, đáy phổi phải không ran."
+    },
+    {
+     "t": "Nhồi máu cơ tim thành dưới",
+     "n": "Điện tim không ST chênh, không sóng Q; đau có điểm ấn đau khu trú dưới sườn phải. Một điện tim bình thường chưa đủ loại hội chứng vành cấp nếu triệu chứng đổi."
+    },
+    {
+     "t": "Viêm đường mật cấp",
+     "n": "Không vàng mắt, không sốt cao rét run; cần bilirubin, men gan ở bệnh viện (tam chứng Charcot ít nhạy, người già có thể không đau – EASL 2016, mục Acute cholangitis)."
+    },
+    {
+     "t": "Cơn đau quặn mật đơn thuần",
+     "n": "Đau liên tục quá lâu, có ấn đau khu trú, chán ăn, nôn: nghiêng về viêm túi mật (EASL 2016, tr. 7: đau nặng dần, thường quá 5 giờ)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển tuyến ngay tối nay tới bệnh viện đa khoa có siêu âm, xét nghiệm 24/24 và ngoại khoa mổ nội soi; gọi báo trước",
+     "v": "c",
+     "n": "Nghi viêm túi mật cấp thì chuyển sớm cho ngoại khoa (WHO AWaRe 2022, tr. 405). Phòng khám không làm được xét nghiệm, siêu âm và không mổ."
+    },
+    {
+     "t": "Trấn an có cấu trúc: hỏi cụ sợ điều gì, nói rõ đang nghĩ bệnh gì, tới đó sẽ làm gì, tuổi cao một mình nó không phải lý do để từ chối mổ; mời chị Len đi cùng, không hứa điều chưa biết",
+     "v": "c",
+     "n": "Nên mổ cắt túi mật ở người già có biến chứng sỏi mật khi toàn trạng cho phép, không từ chối chỉ vì tuổi (EASL 2016, tr. 13–14); WSES 2020 khuyến cáo 3.3 cũng ủng hộ mổ nội soi cả người trên 80 tuổi."
+    },
+    {
+     "t": "Nhịn ăn uống từ lúc này, đặt đường truyền, truyền dịch tinh thể chậm, theo dõi mạch, huyết áp, nhịp thở, SpO₂ và nghe phổi",
+     "v": "c",
+     "n": "Nâng đỡ bằng dịch, điện giải (EASL 2016, tr. 8). Nhịn ăn vì có thể mổ sớm; tốc độ truyền và mốc nhịn trước mổ không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giảm đau bằng paracetamol 500–1.000 mg một lần (ghi giờ, cộng cả 2 viên đã uống)",
+     "v": "c",
+     "n": "Người cao tuổi: dưới 3 g/ngày (QĐ 361/2014, Phụ lục NSAID mục 3.3) hoặc dưới 4 g/ngày (AHA/ACC 2025, Bảng 11); 3 g là mức thận trọng hơn."
+    },
+    {
+     "t": "Liều đầu kháng sinh tĩnh mạch trước khi đi (ceftriaxone 2 g kèm metronidazole 500 mg, hoặc amoxicillin–clavulanic 1 g + 200 mg), hoặc chưa dùng để bệnh viện quyết định sau siêu âm và công thức máu",
+     "v": "c",
+     "n": "Cách một: dùng kháng sinh tới khi cắt túi mật (WHO AWaRe 2022, tr. 405 và Table 29.4). Cách hai: viêm túi mật nhẹ không phải lúc nào cũng cần kháng sinh (EASL 2016, tr. 8). Nếu tiêm thì ghi giờ vào giấy chuyển; không được vì tiêm mà chậm chuyển."
+    },
+    {
+     "t": "Giữ thuốc hít hen đang dùng, cho cụ mang theo",
+     "v": "c",
+     "n": "Duy trì thuốc kiểm soát hen quanh phẫu thuật (QĐ 1851/QĐ-BYT 2020, Hướng dẫn hen, mục phẫu thuật)."
+    },
+    {
+     "t": "Viết giấy chuyển: giờ đau, giờ uống paracetamol và thuốc tiêm tại phòng khám, điện tim, hen và thuốc hít, không dùng corticoid uống/tiêm trong năm, phản ứng khó thở sau thuốc đau khớp",
+     "v": "c",
+     "n": "Cần hỏi hen và phản ứng cũ trước khi kê thuốc giảm đau kháng viêm (GINA 2026); corticoid uống hơn 2 tuần trong 6 tháng hoặc ICS liều cao kéo dài thì nên bù hydrocortison quanh mổ (GINA 2026, Surgery and asthma)."
+    },
+    {
+     "t": "Đi bằng xe cấp cứu hoặc ô tô nhà, có người đi cùng",
+     "v": "a",
+     "n": "Sinh hiệu ổn, không cần cấp cứu hồi sức; đừng để cụ tự đi xe máy."
+    },
+    {
+     "t": "Cho về với kháng sinh uống và thuốc giảm đau, hẹn khám lại sau 2 ngày",
+     "v": "w",
+     "n": "Đúng điều cụ xin nhưng che triệu chứng, bỏ lỡ cửa sổ mổ sớm (WSES 2020, khuyến cáo 4.1)."
+    },
+    {
+     "t": "Giữ lại phòng khám truyền dịch, theo dõi đến sáng chờ kỹ thuật viên",
+     "v": "w",
+     "n": "Trì hoãn chẩn đoán và mổ; không đổi được quyết định chuyển."
+    },
+    {
+     "t": "Coi là trẹo cơ: dán cao, xoa bóp, thuốc giãn cơ, dặn nghỉ khiêng",
+     "v": "w",
+     "n": "Khám cơ – xương không tái hiện đau; bỏ sót ổ viêm trong bụng."
+    },
+    {
+     "t": "Tiêm hoặc cho uống thuốc giảm đau kháng viêm (diclofenac, ketoprofen…)",
+     "v": "h",
+     "n": "Cụ từng lên cơn khó thở sau thuốc đau khớp: chống chỉ định khi có tiền sử quá mẫn với NSAID (EASL 2016, tr. 8; GINA 2026, mục bệnh hô hấp tăng nặng do aspirin)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nghi viêm túi mật cấp, nhiều khả năng do sỏi (chưa có xét nghiệm, siêu âm để xác định)",
+     "Biểu hiện không điển hình ở người rất cao tuổi: không sốt, đau vừa, Murphy không rõ",
+     "Lâm sàng chưa có dấu độ III (tỉnh, huyết áp ổn, tiểu bình thường); độ I hay II phải chờ bạch cầu và hình ảnh",
+     "Chưa loại trừ viêm tụy cấp bằng xét nghiệm; ít nghĩ loét thủng",
+     "Bệnh kèm: hen đang ổn (budesonid/formoterol); nghi phản ứng hô hấp với thuốc giảm đau kháng viêm"
+    ],
+    "phan_tich_chan_doan": [
+     "Vì sao vẫn nghĩ tới túi mật: đau liên tục dưới sườn phải gần 19 giờ, lan vai phải, khởi phát đêm sau bữa mỡ, chán ăn, nôn, ấn đau khu trú, hai cơn cũ sau cỗ. EASL 2016 (tr. 7) mô tả đau nặng dần, thường quá 5 giờ, lan vai phải, kèm buồn nôn.",
+     "Cái dễ làm bỏ qua: cụ tự quy cho khiêng thóc (cả đau vai); không sốt sau 2 viên paracetamol; Murphy không rõ. Murphy chỉ nhạy 20,5%, đặc hiệu 87,5% (Tokyo Guidelines 2018, dẫn nghiên cứu kiểm định TG07); sốt từ 38 °C có thể vắng (WHO AWaRe 2022, tr. 397); không dấu hiệu đơn lẻ nào đủ để loại trừ (WSES 2020, khuyến cáo 1.1).",
+     "Theo Tokyo Guidelines 2018 (Table 1), nghi ngờ cần một dấu tại chỗ (A) và một dấu toàn thân (B: sốt, CRP, bạch cầu). Ở đây có A, B chưa đo được, nên đừng đợi đủ tiêu chuẩn mới chuyển: người già đau bụng không điển hình cũng nên được đánh giá bằng siêu âm (EASL 2016, tr. 6–7).",
+     "Độ nặng (Tokyo Guidelines 2018, Table 7): độ III khi rối loạn cơ quan; độ II khi bạch cầu trên 18.000/mm³, sờ thấy khối đau, quá 72 giờ hoặc viêm tại chỗ nặng. Cụ chưa có khối, mới gần 19 giờ. qSOFA 0: thở dưới 22, tỉnh, HA tâm thu trên 100 (Sepsis-3 2016, Box 4).",
+     "Loại trừ: xoay, ấn sườn không đau thêm (không phải cơ – xương); không đau xuyên lưng nhưng vẫn cần lipase (viêm tụy); đau từ từ, bụng không co cứng (ít nghĩ thủng); phổi trong, SpO₂ 96%; điện tim bình thường.",
+     "Lưu ý khi áp dụng cho người 79 tuổi: WSES 2020 nêu không có RCT riêng cho người già, nhiều khuyến cáo lấy từ dân số chung; cần cân nhắc bệnh nền (hen) và sức dự trữ."
+    ],
+    "phan_tich_xu_tri": [
+     "Quyết định trước khi có kết quả: xét nghiệm, siêu âm sớm nhất sáng mai, mà nghi viêm túi mật cấp thì phải tới ngoại khoa sớm (WHO AWaRe 2022, tr. 405). Đích là cắt túi mật nội soi sớm: trong 7 ngày từ nhập viện và 10 ngày từ khởi phát (WSES 2020, khuyến cáo 4.1) hoặc ưu tiên trong 72 giờ từ nhập viện (EASL 2016, tr. 13).",
+     "Kháng sinh trước chuyển: hai cách đều đúng. WHO AWaRe 2022 cho kháng sinh tới khi cắt túi mật (ca nhẹ: amoxicillin–clavulanic, hoặc cefotaxime/ceftriaxone kèm metronidazole; Table 29.4). EASL 2016 (tr. 8) không khuyến cáo dùng ở mọi ca nhẹ. Khác nhau do năm, mục đích: một bên hướng dẫn chọn thuốc, một bên bàn có cần dùng không (chứng cứ rất thấp). Kê kháng sinh uống cho về là chuyện khác và sai.",
+     "Câu nói với cụ: 'Cụ sợ là phải, nhưng chỗ đau này không giống trẹo sườn, con nghĩ là túi mật đang viêm. Thuốc uống ở nhà không thay được siêu âm và bác sĩ ngoại. Người lớn tuổi vẫn mổ nội soi được nếu sức cho phép. Con gái đi cùng cụ suốt.'",
+     "Giảm đau: paracetamol. Không NSAID vì tiền sử khó thở (GINA 2026: hỏi hen và phản ứng cũ trước khi kê; EASL 2016 tr. 8: quá mẫn là chống chỉ định).",
+     "Sai thường gặp: cho về với kháng sinh, giữ lại qua đêm, coi là trẹo cơ, tiêm diclofenac."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "500–1.000 mg một lần",
+      "duong": "Uống (ngụm nước nhỏ)",
+      "thoi_diem": "Tại phòng khám, cách viên lúc 14 giờ đủ 6 giờ",
+      "so_ngay": "Một liều trước chuyển",
+      "ghi_chu": "Liều mỗi lần 500–1.000 mg, cách 6–8 giờ (QĐ 361/2014, Phụ lục thuốc giảm đau mục 3.1); tổng dưới 3 g/ngày (mục 3.3 Phụ lục NSAID) hoặc dưới 4 g (AHA/ACC 2025 Bảng 11). Đang có tổn thương tế bào gan thì không dùng (QĐ 361)."
+     },
+     {
+      "thuoc": "Natri clorid 0,9% hoặc dịch tinh thể",
+      "ham_luong": "Dịch truyền sẵn có",
+      "lieu": "Truyền chậm, giữ đường truyền",
+      "duong": "Tĩnh mạch",
+      "thoi_diem": "Trong khi chờ và trên đường chuyển",
+      "so_ngay": "Đến khi bàn giao",
+      "ghi_chu": "Bù dịch nâng đỡ (EASL 2016, tr. 8); tốc độ, thể tích không có trong tài liệu đã tải. Người già có hen: theo dõi nhịp thở, nghe phổi."
+     },
+     {
+      "thuoc": "Ceftriaxone + metronidazole (nếu chọn dùng kháng sinh trước chuyển)",
+      "ham_luong": "Lọ, chai tiêm sẵn có",
+      "lieu": "Ceftriaxone 2 g; metronidazole 500 mg",
+      "duong": "Tĩnh mạch",
+      "thoi_diem": "Liều đầu trước khi đi",
+      "so_ngay": "Một liều; bệnh viện dùng tiếp đến khi cắt túi mật",
+      "ghi_chu": "WHO AWaRe 2022, Table 29.4 (ceftriaxone ngày 1 lần, metronidazole mỗi 8 giờ); hoặc amoxicillin–clavulanic 1 g + 200 mg mỗi 8 giờ; hoặc chưa dùng ở ca nhẹ (EASL 2016, tr. 8). Không dùng kháng sinh uống cho về."
+     },
+     {
+      "thuoc": "Budesonid/formoterol (đang dùng)",
+      "ham_luong": "Bình hít đang dùng",
+      "lieu": "Giữ liều hiện tại",
+      "duong": "Hít",
+      "thoi_diem": "Sáng, tối; thêm khi khó thở như đang dùng",
+      "so_ngay": "Không gián đoạn",
+      "ghi_chu": "Duy trì thuốc kiểm soát hen quanh phẫu thuật (QĐ 1851/QĐ-BYT 2020)."
+     }
+    ],
+    "dan_do": [
+     "Từ giờ cụ đừng ăn uống gì, trừ ngụm nước uống thuốc.",
+     "Chưa uống kháng sinh ở nhà: có cần thuốc gì thì bác sĩ bệnh viện cho sau khi siêu âm, thử máu.",
+     "Đi bệnh viện ngay tối nay, mang giấy chuyển, bình hít hen, vỉ thuốc hạ sốt đã uống và thẻ bảo hiểm.",
+     "Báo mọi nơi: cụ từng khó thở sau thuốc đau khớp, đừng tiêm thuốc giảm đau loại đó.",
+     "Trên đường đi, nếu đau lan khắp bụng, bụng cứng, rét run, lú lẫn, khó thở, vã mồ hôi hay ngất thì báo ngay hoặc gọi cấp cứu 115."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · tái khám sau ra viện",
+   "tiep_don": "Sáng Chủ nhật, hơn hai tuần sau lần khám trước. Cụ Đạm đến khám lại, mang giấy ra viện: viêm túi mật cấp do sỏi, đã cắt túi mật nội soi, ra viện được gần hai tuần. Sinh hiệu: HA 128/74 mmHg, mạch 76 l/p, nhiệt độ 36,6 °C, nhịp thở 18 l/p, SpO₂ 97%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Gửi cụ trở lại bệnh viện siêu âm, xét nghiệm 'cho yên tâm' khi cụ hết triệu chứng, vết mổ liền: tốn kém, cụ vốn sợ viện lại tưởng có biến chứng, và một kết quả lặt vặt dễ kéo theo thêm kháng sinh hay thăm dò. Xét nghiệm và hình ảnh khẩn dành cho khi nghi tổn thương đường mật sau mổ (EASL 2016, mục Bile duct injuries)."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi hết đau rồi, ăn được cơm. Tiện đây bác sĩ kê thêm cho tôi ít kháng sinh uống cho chắc nhé.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "128/74",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "da_khoi",
+     "noi_dung": "Hết đau sườn, ăn được cơm, ngủ được, đi lại trong nhà và ra vườn. Đến khám lại và xin ít kháng sinh uống thêm.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Hết triệu chứng"
+    },
+    {
+     "id": "giay_ra_vien",
+     "noi_dung": "Giấy ra viện: bạch cầu 13,6; siêu âm sỏi kẹt cổ túi mật; lipase bình thường; không hơi tự do; cắt túi mật nội soi ngày hôm sau, không tai biến; giải phẫu bệnh: viêm túi mật cấp do sỏi, không thấy tế bào ác tính; kháng sinh tĩnh mạch ngừng sau mổ; xuất viện ngày thứ tư; về dùng paracetamol khi đau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã mổ, mô bệnh học lành, kháng sinh đã ngừng"
+    },
+    {
+     "id": "dau_hieu",
+     "noi_dung": "Từ khi về không sốt, không đau tăng, không vàng mắt, nước tiểu không sẫm, không nôn, đại tiện bình thường. Vết mổ khô, không chảy dịch.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu biến chứng sau mổ"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Paracetamol chỉ uống hai ngày đầu. Không uống kháng sinh nào từ khi về. Vẫn hít thuốc hen sáng tối, không khó thở hơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng; hen ổn"
+    },
+    {
+     "id": "vi_sao_ks",
+     "noi_dung": "Người làng bảo mổ xong phải uống kháng sinh mười ngày, không thì 'mưng mủ bên trong'. Cụ còn sợ không có mật thì không tiêu được, rồi bệnh quay lại phải mổ nữa.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi vì sao cụ muốn thêm kháng sinh hoặc còn lo điều gì.",
+     "k": 1,
+     "y": "Vì sao muốn kháng sinh; nỗi sợ còn lại"
+    },
+    {
+     "id": "khieng",
+     "noi_dung": "Còn mấy bao thóc trong nhà, cụ muốn khiêng lại ngay tuần này.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ý định khiêng nặng sớm"
+    },
+    {
+     "id": "nsaid_nho",
+     "noi_dung": "Vẫn nhớ không uống thuốc đau khớp hàng xóm; ở viện chị Len đã báo bác sĩ.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tươi hơn hẳn, hết run tay. Da niêm hồng, không vàng mắt, không phù.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, không khối. Bốn vết mổ nội soi nhỏ đã khô, mép liền, không đỏ, không sưng, không rỉ dịch.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 1,
+     "hien": "Thở 18 l/p, lồng ngực cân đối. Gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "ky_thuat_hit": {
+     "a": "Cụ làm mẫu đúng các bước hít chính nhưng hay quên súc miệng sau khi hít.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "r": "Không có chỉ định; ngoài giờ cũng không làm được.",
+     "n": "Hết triệu chứng, không sốt, vết mổ liền."
+    },
+    "crp": {
+     "r": "Không có chỉ định.",
+     "n": "Không theo dõi CRP ở người đã hết triệu chứng."
+    },
+    "abdus": {
+     "r": "Không có chỉ định; ngoài giờ cũng không làm được.",
+     "n": "Siêu âm khi có đau, sốt, vàng da hoặc nghi biến chứng."
+    },
+    "chuc_nang_gan": {
+     "r": "Không có chỉ định.",
+     "n": "Không vàng da, không đau: không làm thường quy."
+    },
+    "ecg": {
+     "r": "Nhịp xoang 76 l/p, không thay đổi cấp.",
+     "n": "Không đau ngực, không cần làm lại."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đã khỏi: viêm túi mật cấp do sỏi sau cắt túi mật nội soi, vết mổ liền, chưa thấy biến chứng; hen ổn; nghi phản ứng với thuốc giảm đau kháng viêm",
+     "ok": 1,
+     "n": "Hết đau, không sốt, ăn được, không vàng da; giấy ra viện xác nhận, mô bệnh học lành."
+    },
+    {
+     "t": "Nhiễm khuẩn vết mổ hoặc ổ dịch tồn dư",
+     "n": "Vết mổ khô, không sốt, bụng không đau."
+    },
+    {
+     "t": "Tổn thương hoặc rò đường mật sau mổ",
+     "n": "Không đau bụng tăng, không vàng da, không sốt; nghi thì phải xét nghiệm và hình ảnh khẩn (EASL 2016, mục Bile duct injuries)."
+    },
+    {
+     "t": "Sỏi ống mật chủ còn sót",
+     "n": "Không đau, không vàng mắt, không sốt rét run; vẫn dặn dấu hiệu để quay lại."
+    },
+    {
+     "t": "Viêm tụy cấp",
+     "n": "Lipase lúc nhập viện bình thường, nay không đau."
+    },
+    {
+     "t": "Loét dạ dày – tá tràng thủng",
+     "n": "Lúc nhập viện không có hơi tự do, mổ thấy bệnh ở túi mật; hiện bụng mềm, không đau."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xác nhận đã khỏi dựa trên lâm sàng (hết đau, không sốt, ăn được, không vàng da, vết mổ liền) và giấy ra viện; không làm xét nghiệm, siêu âm thường quy",
+     "v": "c",
+     "n": "Tài liệu đã tải không có khuyến cáo xét nghiệm thường quy sau cắt túi mật khi đã hết triệu chứng; chỉ làm khi nghi biến chứng (EASL 2016, mục Bile duct injuries)."
+    },
+    {
+     "t": "Không kê thêm kháng sinh, giải thích vì sao",
+     "v": "c",
+     "n": "Viêm túi mật không biến chứng đã cắt túi mật: ngừng kháng sinh (WHO AWaRe 2022, tr. 405; WSES 2020, khuyến cáo 7.1)."
+    },
+    {
+     "t": "Trấn an nỗi sợ còn lại: đã bỏ được túi mật có sỏi, kết quả không phải bệnh ác; một số người còn triệu chứng bụng sau mổ, có thì đến khám chứ đừng tự mua thuốc",
+     "v": "c",
+     "n": "Khoảng 1 trong 3–4 người vẫn còn triệu chứng bụng sau cắt túi mật (EASL 2016, tr. 8–9). Nỗi lo không có mật thì không tiêu được: chế độ ăn sau mổ không có trong tài liệu đã tải, đừng hứa quá."
+    },
+    {
+     "t": "Dặn quay lại ngay khi đau bụng tăng, sốt, vàng mắt vàng da, nước tiểu sẫm, nôn, vết mổ đỏ, sưng, chảy mủ",
+     "v": "c",
+     "n": "Nghi tổn thương đường mật sau mổ phải làm xét nghiệm, hình ảnh khẩn (EASL 2016, mục Bile duct injuries)."
+    },
+    {
+     "t": "Tiếp tục thuốc hít hen, kiểm kỹ thuật hít, súc miệng rồi nhổ sau hít",
+     "v": "c",
+     "n": "Bảo đảm hít đúng kỹ thuật và nhắc súc miệng, nhổ đi sau khi dùng ICS (GINA 2026)."
+    },
+    {
+     "t": "Ghi hồ sơ, dặn cụ và con: nghi phản ứng hô hấp với thuốc giảm đau kháng viêm, không tự uống, báo mọi nơi khám",
+     "v": "c",
+     "n": "Hỏi hen và phản ứng cũ trước mọi đơn có NSAID (GINA 2026)."
+    },
+    {
+     "t": "Khiêng vác: theo mốc khoa Ngoại ghi trong giấy ra viện; nếu giấy không ghi thì hỏi lại nơi mổ, trước mắt nhờ con cháu khiêng",
+     "v": "c",
+     "n": "Mốc kiêng khiêng nặng sau mổ nội soi không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Sàng lọc suy yếu bằng một công cụ ngắn, hỏi thêm ăn uống, cân nặng",
+     "v": "a",
+     "n": "Mọi người từ 65 tuổi nên được sàng lọc suy yếu (ICFSR 2019, khuyến cáo 1)."
+    },
+    {
+     "t": "Kê kháng sinh uống thêm 10 ngày cho chắc",
+     "v": "w",
+     "n": "Không lợi ích khi đã kiểm soát ổ nhiễm bằng cắt túi mật (WSES 2020, khuyến cáo 7.1)."
+    },
+    {
+     "t": "Gửi lại bệnh viện siêu âm, xét nghiệm cho yên tâm",
+     "v": "w",
+     "n": "Không có triệu chứng; làm theo nỗi sợ, không theo chỉ định."
+    },
+    {
+     "t": "Dặn kiêng tuyệt đối dầu mỡ suốt đời",
+     "v": "w",
+     "n": "Không có trong tài liệu đã tải; người già kiêng quá dễ thiếu ăn."
+    },
+    {
+     "t": "Kê thuốc giảm đau kháng viêm cho đau vai, đau gối",
+     "v": "h",
+     "n": "Tiền sử khó thở sau thuốc đau khớp (GINA 2026; EASL 2016, tr. 8)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đã khỏi viêm túi mật cấp do sỏi sau cắt túi mật nội soi",
+     "Không dấu biến chứng sau mổ; giải phẫu bệnh lành",
+     "Hen ổn định",
+     "Nghi phản ứng hô hấp với thuốc giảm đau kháng viêm (cần ghi hồ sơ)"
+    ],
+    "phan_tich_chan_doan": [
+     "Tiêu chí xác nhận khỏi: hết đau, không sốt, ăn uống được, không vàng da, vết mổ liền, sinh hiệu bình thường; đối chiếu giấy ra viện (chẩn đoán, phẫu thuật, biến chứng, mô bệnh học, thuốc về).",
+     "Khi nào vẫn phải kiểm tra dù đã đỡ: có đau, sốt, vàng da, nước tiểu sẫm, hoặc nghi rò, tổn thương đường mật thì làm bạch cầu, bilirubin, men gan và siêu âm, có khi CT/MRCP (EASL 2016, mục Bile duct injuries).",
+     "Viêm tụy cấp đã loại ở bệnh viện (lipase bình thường); thủng loét đã loại (không hơi tự do, mổ xác nhận tổn thương ở túi mật)."
+    ],
+    "phan_tich_xu_tri": [
+     "Kháng sinh: WHO AWaRe 2022 (tr. 405) và WSES 2020 (khuyến cáo 7.1) cùng cho ngừng sau khi cắt túi mật ở ca không biến chứng. Lời người làng không đúng với tình huống của cụ.",
+     "Câu nói với cụ: 'Ổ viêm đã được cắt bỏ, giờ cụ không sốt, không đau, vết mổ liền, nên uống thêm kháng sinh không giúp gì mà chỉ thêm nguy cơ tác dụng phụ và kháng thuốc. Nếu có sốt, đau, vàng mắt thì cụ quay lại ngay.'",
+     "Không đưa cụ đi xét nghiệm để trấn an; trấn an bằng khám, giải thích và dặn mốc rõ.",
+     "Hen: duy trì thuốc, kiểm kỹ thuật hít. Phản ứng với thuốc đau khớp phải nằm trong hồ sơ. Ăn uống: ăn đủ đạm, chế độ kiêng sau cắt túi mật không có trong tài liệu đã tải."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg một lần khi đau, cách 6–8 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau",
+      "so_ngay": "Khi cần; tổng dưới 3 g/ngày",
+      "ghi_chu": "QĐ 361/2014 (Phụ lục thuốc giảm đau mục 3.1; Phụ lục NSAID mục 3.3); AHA/ACC 2025 Bảng 11 cho dưới 4 g/ngày, chọn mức thận trọng 3 g."
+     },
+     {
+      "thuoc": "Budesonid/formoterol (đang dùng)",
+      "ham_luong": "Bình hít đang dùng",
+      "lieu": "Giữ liều hiện tại",
+      "duong": "Hít",
+      "thoi_diem": "Sáng, tối; thêm khi khó thở",
+      "so_ngay": "Dùng lâu dài",
+      "ghi_chu": "Không đổi; súc miệng sau hít. Không kê kháng sinh."
+     }
+    ],
+    "dan_do": [
+     "Không uống thêm kháng sinh, kể cả thuốc còn thừa hay người khác cho.",
+     "Đến khám ngay nếu đau bụng, sốt, vàng mắt, nước tiểu sẫm, nôn, vết mổ sưng đỏ hay chảy mủ.",
+     "Ăn đủ bữa, đủ đạm; món nào ăn vào khó chịu thì giảm và kể cho bác sĩ.",
+     "Chưa khiêng bao thóc khi chưa tới mốc trong giấy ra viện; nhờ con cháu.",
+     "Hít thuốc hen đều; không uống thuốc đau khớp, giảm đau kháng viêm."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Tối đó xe đưa cụ tới bệnh viện. Siêu âm thấy sỏi kẹt cổ túi mật, bạch cầu tăng, lipase bình thường. Khoa Ngoại cho kháng sinh tĩnh mạch và cắt túi mật nội soi hôm sau; mô bệnh học là viêm túi mật cấp do sỏi. Cụ ra viện sau bốn ngày. Hơn hai tuần sau lần khám đầu, cụ đến khám lại: hết đau, ăn ngủ tốt, vết mổ liền, không cần thêm kháng sinh. Khỏi bệnh, ổn định.",
+ "nhieu": [
+  "'Trẹo sườn do khiêng thóc': có khiêng thật, nhưng đau bắt đầu nhiều giờ sau, sau bữa mỡ; xoay người, ấn sườn, cử động vai không đau thêm.",
+  "Không sốt (đã uống paracetamol), Murphy không rõ, đau chỉ 4/10: dễ cho là nhẹ. Ở người 79 tuổi, điều đó không loại trừ viêm túi mật.",
+  "Xin kháng sinh và sợ hãi: nếu chiều theo thì cụ về nhà với một ổ viêm chưa được xử trí. Gỡ bằng hỏi điều cụ sợ, nói thật từng bước, có người nhà."
+ ],
+ "bai_hoc_bien": [
+  "Rất cao tuổi, không điển hình: không sốt, đau vừa, Murphy không rõ vẫn phải nghĩ tới bụng ngoại khoa; khi nghi ngờ, ngưỡng gửi đi phải thấp.",
+  "Khiêng vật nặng: là mồi nhử. Chỉ nhận đau cơ – xương khi khám tái hiện được cơn đau và không có dấu trong bụng.",
+  "Ngoài giờ không kỹ thuật viên: quyết định bằng lâm sàng (hỏi, khám, điện tim), không giữ người bệnh chờ số liệu khi số liệu không đổi được hướng đi.",
+  "Thuốc hít hen: hỏi phản ứng với thuốc giảm đau trước khi tiêm bất cứ gì; hỏi corticoid toàn thân để chuyển cho gây mê.",
+  "Muốn được kê kháng sinh: hỏi vì sao muốn; ở đây là cách để khỏi đi viện. Trả lời nỗi sợ, đừng trả lời bằng đơn thuốc.",
+  "Sợ hãi quá mức: trấn an có cấu trúc (nghe, giải thích, nói bước tiếp theo, cho người nhà đi cùng), không xét nghiệm chiều lòng ở lần tái khám.",
+  "Loại trừ: viêm tụy cấp cần men tụy và hình ảnh; thủng loét nghĩ tới khi đau đột ngột, viêm phúc mạc, nhưng người già có thể khám mơ hồ.",
+  "Đỡ hoàn toàn: xác nhận bằng lâm sàng và giấy ra viện, ngừng kháng sinh đã đúng, dặn dấu hiệu quay lại."
+ ],
+ "diem_nho": [
+  "Người già đau hạ sườn phải không sốt vẫn có thể là viêm túi mật; Murphy âm hoặc không rõ không loại trừ.",
+  "Tokyo 2018: nghi ngờ = dấu tại chỗ + dấu toàn thân; xác định = thêm hình ảnh. Độ II gồm bạch cầu > 18.000, khối đau, > 72 giờ, viêm tại chỗ nặng.",
+  "Đích điều trị: cắt túi mật nội soi sớm; tuổi cao không tự nó là chống chỉ định.",
+  "Đã cắt túi mật, ca không biến chứng: ngừng kháng sinh.",
+  "Người hen: hỏi phản ứng NSAID trước mọi thuốc giảm đau."
+ ],
+ "nguon": [
+  "Tokyo Guidelines 2018 (Yokoe): tiêu chuẩn chẩn đoán, độ nặng viêm túi mật cấp (TL-0229) – Table 1, 7; CQ3, CQ7; phần nghiên cứu kiểm định (Murphy)",
+  "WSES 2020 viêm túi mật cấp do sỏi (TL-0223) – khuyến cáo 1.1, 1.3, 1.4, 2.1, 3.3, 4.1, 7.1; mục người trên 80 tuổi",
+  "EASL 2016 sỏi mật (TL-0234) – tr. 6–9, 13–14; Acute cholangitis; Bile duct injuries",
+  "WHO AWaRe antibiotic book 2022 (TL-0018) – mục 29, tr. 397–412, Table 29.4",
+  "GINA 2026 (TL-0137) – NSAID, AERD, Surgery and asthma, kỹ thuật hít",
+  "BYT QĐ 1851/QĐ-BYT 2020 hen người lớn và trẻ ≥ 12 tuổi (TL-0127) – phẫu thuật ở bệnh nhân hen",
+  "BYT QĐ 361/2014 cơ xương khớp (TL-0286) – Phụ lục thuốc giảm đau mục 3.1; Phụ lục NSAID mục 3.3",
+  "AHA/ACC 2025 tăng huyết áp (TL-0297) – Bảng 11",
+  "ESC 2023 hội chứng vành cấp (TL-0069) – mục 3.1.1, 3.2",
+  "Atlanta 2012 (TL-0104); ACG 2024 viêm tụy cấp (TL-0060) – tiêu chuẩn chẩn đoán",
+  "WSES 2020 loét thủng và chảy máu (TL-0088)",
+  "Sepsis-3 2016 (TL-0101) – qSOFA; ICFSR 2019 suy yếu (TL-0026) – khuyến cáo 1",
+  "Không có trong tài liệu đã tải: tốc độ truyền dịch, mốc nhịn trước mổ, mốc kiêng khiêng nặng sau cắt túi mật, chế độ ăn sau cắt túi mật"
+ ],
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2026-12-24)",
+ "ghi_chu_bien_tap": [
+  "Ngày viết 2026-12-24. Đọc: TL-0229, TL-0223, TL-0234, TL-0018 mục 29, TL-0137, TL-0127, TL-0286, TL-0297, TL-0069, TL-0104, TL-0060, TL-0088, TL-0101, TL-0026. Sổ mâu thuẫn: theo mục kháng sinh viêm túi mật nhẹ (TH-1253), thời điểm cắt túi mật (TH-1258), paracetamol người cao tuổi (TH-0295).",
+  "Ca dựng 'không có cờ đỏ': sinh hiệu ổn, không rối loạn cơ quan. Diễn tiến lượt 2 (mổ nội soi, mô bệnh học lành) là thiết kế của ca, phù hợp đích điều trị trong nguồn.",
+  "Phản ứng khó thở sau thuốc đau khớp là chi tiết thiết kế để thuốc xịt hen có vai trò; tên thuốc đó không rõ nên ghi 'nghi'.",
+  "Bảng 4 (phác đồ kháng sinh) của WSES 2020 không đọc được trong bản chữ; liều lấy từ WHO AWaRe 2022. Tokyo Guidelines 2018 phần lưu đồ xử trí không có trong kho."
+ ]
+}
