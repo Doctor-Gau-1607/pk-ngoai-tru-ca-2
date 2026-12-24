@@ -1,0 +1,922 @@
+{
+ "ma_ca": "TH-1245",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết 24/12/2026",
+ "benh": "TH_viem_tui_mat_cap",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Viêm túi mật cấp",
+  "chan_doan_phai_loai_tru": [
+   "Viêm tụy cấp",
+   "Loét thủng"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "nghe_nghiep": "Tiểu thương chợ",
+  "yeu_to_khoi_phat": "Sau đi xa ngồi lâu",
+  "thuoc_dang_dung": "Thuốc nhỏ mũi kéo dài",
+  "ly_do_that_su_den_kham": "Tái khám theo hẹn",
+  "loai_ket_cuc": "Xử trí ẩu nhưng may mắn không sao"
+ },
+ "benh_nhan": {
+  "ten": "Đoàn Thị Khế",
+  "tuoi": 79,
+  "gioi": "Nữ",
+  "nghe": "Tiểu thương: bán đồ khô ở sạp nhỏ chợ huyện",
+  "can_nang": 46,
+  "chieu_cao": 150,
+  "xung_ho": "Bác sĩ gọi bà là 'bà'; bà tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Chịu khó, hay gạt đi ('già thì mệt chớ bệnh gì'), đúng hẹn, tính từng đồng, không muốn phiền con. Nói chậm, chân chất, hay xin 'thuốc bổ'.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: chỉ mang đủ tiền lấy thuốc huyết áp; khi nghe tới xét nghiệm hay chuyển viện thì từ chối khéo, xin thuốc về uống. Được giải thích việc nào cần, việc nào để bệnh viện làm và có bảo hiểm thì bà chịu đi.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c9966f",
+   "toc": "#d4d0c9",
+   "kieuToc": "bui",
+   "ao": "#6f7f5c",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 4,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Đến hẹn lấy thuốc huyết áp; mệt, ăn không vô sau chuyến đi xa",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám không có máy siêu âm (nên cũng không có CT, nội soi). Có xét nghiệm cơ bản, điện tim, X-quang, tính tiền từng món. Bệnh viện huyện cách 10 km có siêu âm và khoa ngoại."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bà Đoàn Thị Khế, 79 tuổi, bán đồ khô ở chợ huyện, tăng huyết áp. Đến đúng ngày hẹn lấy thuốc huyết áp; kể thêm mấy hôm nay mệt, ăn không vô sau chuyến đi xa. Sinh hiệu: HA 116/70 mmHg, mạch 92 l/p, nhiệt độ 37,5 °C, nhịp thở 20 l/p, SpO₂ 96%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Phát đơn huyết áp kèm thuốc bổ rồi cho bà Khế về là bỏ sót một ổ nhiễm trùng trong bụng: người rất già, suy yếu có thể không sốt (NICE NG253 mục 1.4.2). Bà ở một mình, sẽ tiếp tục ăn uống kém và có thể vẫn uống amlodipin trong khi huyết áp đã thấp hơn mọi lần (suy luận). Viêm túi mật hoại tử nếu chẩn đoán muộn có thể gây tổn thương cơ quan (Tokyo Guidelines 2018, CQ7), và khung mổ sớm trong 10 ngày từ khởi phát đang trôi qua (WSES 2020, khuyến cáo 4.1).",
+    "theo_doi": "Cho bà nằm vài giờ, truyền dịch, giảm đau rồi về nếu thấy khỏe hơn: đỡ mệt sau một chai dịch không loại trừ được viêm túi mật. Phòng khám không có siêu âm nên không thể chẩn đoán xác định (Tokyo Guidelines 2018, Bảng 1) hay theo dõi biến chứng tại túi mật. Bà tốn thêm tiền và thêm một đêm ở nhà một mình khi bệnh đã sang ngày thứ tư.",
+    "nhap_vien": "Giữ bà lại giường của một cơ sở không có siêu âm, không có ngoại khoa để tiêm kháng sinh vài ngày thì vẫn không biết chắc bệnh gì và không mổ được. Phẫu thuật cắt túi mật nội soi là điều trị đầu tay, kể cả ở người trên 80 tuổi (WSES 2020, khuyến cáo 3.1, 3.3). Nằm chờ làm lỡ khung mổ sớm và tiêu hết tiền của bà vào phần không giải quyết được nguyên nhân.",
+    "cap_cuu": "Xử trí như cấp cứu hồi sức, gọi xe chuyển thẳng tuyến tỉnh là quá mức: bà tỉnh, huyết áp còn giữ, SpO₂ 96%, chưa có suy cơ quan theo tiêu chuẩn độ III (Tokyo Guidelines 2018, Bảng 7). Bà tốn tiền xe, xa người thân, phải chờ ở nơi đông bệnh nặng. Việc cần làm là đi ngay trong ngày tới bệnh viện huyện có siêu âm và khoa ngoại, có người đi cùng và có giấy chuyển."
+   },
+   "loi_mo": "Chào bác sĩ, tới hẹn nên tôi ghé lấy thuốc huyết áp. Mấy bữa nay đi xe về mệt rũ, cơm nuốt không vô, bác sĩ coi cho ít thuốc bổ với.",
+   "sinh_hieu": {
+    "mach": 92,
+    "ha": "116/70",
+    "nhiet": "37,5",
+    "nhip_tho": 20,
+    "spo2": 96,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hôm nay tới hẹn lấy thuốc huyết áp. Mấy bữa nay mệt, ăn không vô, đầy bụng; muốn xin thêm thuốc bổ, thuốc tiêu.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Tái khám theo hẹn; mệt, chán ăn là lời than chính"
+    },
+    {
+     "id": "di_xa",
+     "noi_dung": "Bốn ngày trước đi xe khách từ nhà con gái ở Gia Lai về, ngồi gập người gần 10 tiếng, ít uống nước vì ngại xin xe dừng đi vệ sinh. Trưa đó ăn hộp cơm thịt kho ở trạm dừng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đi xa ngồi lâu; mốc khởi phát"
+    },
+    {
+     "id": "tuc_suon",
+     "noi_dung": "Từ chiều hôm đi xe, tức âm ỉ dưới sườn bên phải, lan ra sau vai phải, tưởng do ngồi lâu và xách giỏ. Không hết hẳn lần nào; hai hôm nay ăn vào hoặc hít sâu thì tức hơn. Đến giờ đã khoảng 4 ngày.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi chung 'có đau đâu không' thì đáp 'đau gì đâu, mỏi lưng thôi'. Chỉ kể khi bác sĩ hỏi cụ thể có tức hay đau ở bụng, dưới sườn, vai, từ lúc nào, ăn vào hay hít sâu có tức không.",
+     "y": "Đau hạ sườn phải lan vai, kéo dài trên 72 giờ"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Mỗi bữa húp được vài muỗng cháo, ngửi mùi mỡ là buồn nôn, tối qua ói một lần ra cháo. Uống nước ít.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chán ăn, buồn nôn, nôn"
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "Ngày thường 5 giờ sáng đã ra chợ dọn sạp; ba hôm nay không ra nổi, nằm gần như cả ngày. Vẫn tỉnh táo, nhớ nợ từng người.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Suy giảm chức năng cấp ở người rất cao tuổi"
+    },
+    {
+     "id": "on_lanh",
+     "noi_dung": "Tối qua gai gai lạnh, phải đắp mền. Nhà không có nhiệt kế.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ớn lạnh"
+    },
+    {
+     "id": "vang_phan",
+     "noi_dung": "Không vàng mắt, nước tiểu vàng hơn vì uống ít nhưng không sậm như nước vối. Phân vàng, không đi cầu phân đen, không ói ra máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu tắc mật, không xuất huyết"
+    },
+    {
+     "id": "tim",
+     "noi_dung": "Không đau ngực, không khó thở, không vã mồ hôi, đi trong nhà không làm tức tăng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc hội chứng vành cấp"
+    },
+    {
+     "id": "chan_tieu",
+     "noi_dung": "Hai chân không sưng, bắp chân không đau. Tiểu không buốt rắt, không đau hông lưng.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "thuoc_lieu",
+     "noi_dung": "Lúc xuống xe thấy ê mỏi nên ghé quầy gần bến xe mua 'thuốc liều': gói mấy viên đủ màu, không biết tên. Hai hôm nay ê ẩm quá mới uống, tổng cộng 3 gói, gói cuối tối qua; còn một gói trong túi. Người bán không hỏi tuổi hay bệnh gì.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi chung 'đang uống thuốc gì' thì chỉ kể thuốc huyết áp và thuốc nhỏ mũi. Chỉ kể khi bác sĩ hỏi thuốc mua ngoài, thuốc giảm đau, 'thuốc liều', hay mấy hôm nay đã uống gì cho đỡ.",
+     "y": "Thuốc không rõ thành phần, có thể che sốt và đau, hại dạ dày, thận"
+    },
+    {
+     "id": "nho_mui",
+     "noi_dung": "Nghẹt mũi kinh niên, nhỏ naphazolin ngày 3–4 lần đã hơn 5 năm, đi đâu cũng mang chai theo. Không nhỏ là nghẹt không ngủ được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng: nhỏ mũi co mạch kéo dài"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Tăng huyết áp 10 năm, uống amlodipin 5 mg mỗi sáng; sổ khám ghi các lần trước 140–150/80–88 mmHg. Đau gối lâu năm. Chưa mổ bụng lần nào, không tiểu đường, không dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Huyết áp nền cao hơn hôm nay"
+    },
+    {
+     "id": "con_truoc",
+     "noi_dung": "Mấy năm nay thỉnh thoảng đi giỗ ăn nhiều mỡ thì tức dưới sườn phải vài giờ, uống thuốc dạ dày rồi hết. Chưa siêu âm bụng bao giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Gợi ý cơn đau mật trước đây"
+    },
+    {
+     "id": "tien",
+     "noi_dung": "Trong túi chỉ có chừng 200 nghìn để lấy thuốc huyết áp, không muốn con gái phải gửi thêm. Có thẻ bảo hiểm y tế đăng ký ở bệnh viện huyện.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ đề nghị xét nghiệm, chuyển viện, hoặc hỏi về tiền bạc, bảo hiểm: 'Thôi cho tôi thuốc uống được rồi, xét nghiệm tốn lắm'.",
+     "y": "Không đủ tiền xét nghiệm"
+    },
+    {
+     "id": "o_mot_minh",
+     "noi_dung": "Ở một mình; có đứa cháu gái gọi bằng dì ở cách vài nhà, con gái ở Gia Lai tối nào cũng gọi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sống một mình; cần người đi cùng"
+    },
+    {
+     "id": "thoi_quen",
+     "noi_dung": "Không rượu, không thuốc lá, ăn trầu lâu năm đã bỏ.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, trả lời đúng, vẻ mệt. Môi khô, lưỡi khô. Da niêm không vàng, kết mạc không vàng, không nhợt.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Ấn đau hạ sườn phải, đề kháng nhẹ khu trú. Nghiệm pháp Murphy không rõ: bà nhăn mặt, hít nông nhưng không ngừng thở hẳn. Không sờ thấy túi mật hay khối. Phần bụng còn lại mềm, không cứng, không cảm ứng phúc mạc; còn nghe nhu động ruột.",
+     "k": 1,
+     "hien": "Bụng không chướng, không sẹo mổ. Sờ: bà nhăn mặt khi ấn hạ sườn phải, thành bụng chỗ đó hơi gồng; ấn sâu khi bảo hít vào, bà hít nông nhưng không nín hẳn. Không sờ thấy khối. Các vùng khác mềm. Còn nghe nhu động ruột."
+    },
+    "sang_loc_sang": {
+     "a": "4AT 0 điểm: tỉnh, định hướng đúng, đếm ngược tháng được, không thay đổi ý thức so với mọi ngày.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Ấn cột sống, cơ cạnh sống và vai phải không tái hiện được cơn tức; xoay người, giơ tay không làm tức tăng. Khớp gối lạo xạo, không sưng nóng.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Phổi thông khí đều hai bên, không ran, nhịp thở 20 l/p.",
+     "k": 1,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên, nhịp thở 20 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 92 l/p, không âm thổi, không tiếng ngựa phi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 92 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 đều, rõ; không âm thổi, không T3."
+      }
+     ]
+    },
+    "ha_tu_the": {
+     "a": "Nằm 116/70 mmHg, mạch 92 l/p; đứng 1 phút 108/66 mmHg, mạch 102 l/p, hơi choáng rồi hết.",
+     "k": 0
+    },
+    "truc_trang": {
+     "a": "Phân vàng, không đen, không máu.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân hai bên mềm, không đau.",
+     "k": 0
+    },
+    "tiet_nieu": {
+     "a": "Ấn, rung hố thắt lưng hai bên không đau. Không cầu bàng quang.",
+     "k": 0
+    },
+    "da": {
+     "a": "Không ban, không mụn nước vùng mạn sườn phải và lưng.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc mũi đỏ, khô; cuốn mũi dưới phù hai bên. Họng không đỏ.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "Bạch cầu 14,2 G/L, trung tính 83% · Hb 122 g/L · tiểu cầu 236 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 14.2,
+      "neu_pct": 83.0,
+      "neu": 11.79,
+      "lym_pct": 10.0,
+      "lym": 1.42,
+      "mono_pct": 6.0,
+      "mono": 0.85,
+      "eos_pct": 0.7,
+      "eos": 0.1,
+      "baso_pct": 0.3,
+      "baso": 0.04,
+      "rbc": 4.1,
+      "hgb": 122,
+      "hct": 0.37,
+      "mcv": 90.2,
+      "mch": 29.8,
+      "mchc": 330,
+      "rdw": 13.4,
+      "plt": 236
+     },
+     "n": "Đổi quyết định: bạch cầu tăng là tiêu chí B của Tokyo Guidelines 2018 (Bảng 1). Ưu tiên khi ít tiền. Tiểu cầu > 100 G/L và bạch cầu < 18 G/L dùng để phân độ (Bảng 7)."
+    },
+    "crp": {
+     "v": "e",
+     "r": "118 mg/L",
+     "ab": 1,
+     "bang": {
+      "crp": 118
+     },
+     "n": "Tiêu chí B (Tokyo Guidelines 2018, Bảng 1). Cùng công thức máu là cặp xét nghiệm đáng tiền nhất khi người bệnh không sốt rõ."
+    },
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 90 l/p, không ST chênh, không sóng Q bệnh lý, không T đảo.",
+     "n": "Khó chịu vùng bụng trên có thể là triệu chứng tương đương đau ngực (ESC 2023 mục 3.1.1); đo trước khi chuyển."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "6,8 mmol/L",
+     "n": "Rẻ, nhanh: người già mệt, ăn kém cần loại hạ hoặc tăng đường huyết."
+    },
+    "lipase": {
+     "v": "u",
+     "r": "38 U/L (bình thường ≤ 60)",
+     "n": "Loại trừ viêm tụy cấp: cần 2/3 tiêu chí, lipase hoặc amylase trên 3 lần giới hạn trên (ACG 2024 mục Diagnosis; Atlanta 2012). Không đủ tiền thì ghi yêu cầu vào giấy chuyển."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 8,1 mmol/L · Creatinin 92 µmol/L · eGFR 55 mL/ph/1,73m²",
+     "bang": {
+      "ure": 8.1,
+      "creat": 92,
+      "egfr": 55
+     },
+     "n": "Độ III khi creatinin > 2,0 mg/dL (Tokyo Guidelines 2018, Bảng 7): chưa tới. Bà vừa uống thuốc không rõ thành phần, ăn uống kém. Có thể để bệnh viện làm nếu hết tiền."
+    },
+    "chuc_nang_gan": {
+     "v": "a",
+     "r": "Bilirubin toàn phần 18 µmol/L · ALP 118 U/L · GGT 70 U/L · albumin 36 g/L · INR 1,1",
+     "n": "WSES 2020 (khuyến cáo 2.4) gợi ý làm men gan, bilirubin ở mọi viêm túi mật để đánh giá sỏi ống mật chủ. Bệnh viện sẽ làm cùng siêu âm; không để việc này làm chậm chuyển hay ăn hết tiền của bà."
+    },
+    "liver": {
+     "v": "a",
+     "r": "AST 42 U/L · ALT 38 U/L",
+     "n": "Như bộ chức năng gan: để bệnh viện làm."
+    },
+    "cxr": {
+     "v": "u",
+     "r": "Không thấy liềm hơi dưới hoành. Đáy phổi hai bên thông thoáng.",
+     "n": "Góp phần loại thủng ổ loét và viêm phổi đáy phải. Khi nghi thủng mà chưa có CT thì chụp bụng, ngực (WSES 2020 loét thủng, 1C); phim âm tính không loại trừ hẳn. Không chờ phim mà chậm chuyển."
+    },
+    "trop": {
+     "v": "a",
+     "r": "hs-TnT 9 ng/L (ngưỡng < 14)",
+     "n": "Hợp lý nếu còn nghi tim; điện tim bình thường và bụng có điểm đau rõ nên không bắt buộc khi ít tiền."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Tỷ trọng 1,025 · bạch cầu âm, nitrit âm, ketone 1+",
+     "n": "Loại nhiễm khuẩn tiết niệu ở người già; không đổi quyết định chuyển."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 134 · K 3,6 · Cl 99 mmol/L",
+     "bang": {
+      "na": 134,
+      "k": 3.6,
+      "cl": 99
+     },
+     "n": "Bệnh viện làm trước mổ."
+    },
+    "abdus": {
+     "v": "e",
+     "r": "(Phòng khám không có máy.) Nơi có máy sẽ thấy: nhiều sỏi, thành túi mật dày, dịch quanh túi mật.",
+     "n": "Siêu âm là hình ảnh đầu tay (WSES 2020 khuyến cáo 1.3; Tokyo Guidelines 2018, CQ3). Không có máy: dùng tiêu chí lâm sàng A + B là 'nghi ngờ' (Bảng 1) rồi chuyển đến nơi có siêu âm."
+    },
+    "cay": {
+     "v": "n",
+     "n": "Ca nhẹ thường không cần cấy (WHO AWaRe 2022, tr. 397); không vì chờ cấy mà chậm chuyển."
+    },
+    "pct": {
+     "n": "Chưa đủ chứng cứ trong viêm túi mật (Tokyo Guidelines 2018, CQ2); tốn tiền.",
+     "v": "n",
+     "r": "Procalcitonin 0,4 ng/mL"
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nghi viêm túi mật cấp (nhiều khả năng do sỏi) biểu hiện không điển hình ở người rất cao tuổi; độ II theo Tokyo Guidelines 2018 vì đã trên 72 giờ; chưa suy cơ quan; cần siêu âm và ngoại khoa",
+     "ok": 1,
+     "n": "Ấn đau hạ sườn phải (tiêu chí A) + bạch cầu, CRP tăng (tiêu chí B) = chẩn đoán nghi ngờ; xác định cần hình ảnh (Tokyo Guidelines 2018, Bảng 1, Bảng 7)."
+    },
+    {
+     "t": "Viêm tụy cấp",
+     "n": "Đau không ở thượng vị, không dữ dội lan lưng; lipase bình thường. Cần 2/3 tiêu chí (ACG 2024; Atlanta 2012). Sỏi túi mật vẫn có thể gây viêm tụy: bệnh viện kiểm lại."
+    },
+    {
+     "t": "Thủng ổ loét dạ dày – tá tràng",
+     "n": "Không đau đột ngột dữ dội, bụng không cứng, không liềm hơi. Nhưng bà vừa uống thuốc không rõ thành phần, và viêm phúc mạc có thể mờ hoặc không có (WSES 2020 loét thủng, mục Diagnosis): đau tăng đột ngột thì nghĩ lại ngay."
+    },
+    {
+     "t": "Viêm đường mật cấp, sỏi ống mật chủ",
+     "n": "Không vàng da, bilirubin bình thường, chưa sốt cao. Tuổi trên 55 đã là một yếu tố nguy cơ mức vừa (WSES 2020, Bảng 2): tuyến trên đánh giá."
+    },
+    {
+     "t": "Nhồi máu cơ tim thành dưới",
+     "n": "Không đau ngực, khó thở, vã mồ hôi; điện tim không biến đổi."
+    },
+    {
+     "t": "Đau cơ xương do ngồi xe lâu",
+     "n": "Khám cơ, cột sống không tái hiện được cơn tức; không giải thích được chán ăn, nôn, bạch cầu và CRP tăng."
+    },
+    {
+     "t": "Viêm phổi đáy phải",
+     "n": "Không ho, phổi không ran, SpO₂ 96%, phim ngực không tổn thương."
+    },
+    {
+     "t": "Bệnh dạ dày do thuốc giảm đau",
+     "n": "Có thể kèm theo, nhưng không giải thích được điểm đau hạ sườn phải và phản ứng viêm."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển ngay trong ngày tới bệnh viện huyện có siêu âm và khoa ngoại: gọi điện trước, có người đi cùng; giấy chuyển ghi giờ khởi phát, sinh hiệu, huyết áp nền, thuốc liều, thuốc nhỏ mũi, amlodipin, thuốc đã cho và kết quả đã có",
+     "v": "c",
+     "n": "Cần hình ảnh để xác định (Tokyo Guidelines 2018, Bảng 1). Cắt túi mật nội soi sớm trong 7 ngày từ nhập viện và 10 ngày từ khởi phát (WSES 2020 khuyến cáo 4.1) hoặc ưu tiên trong 72 giờ từ nhập viện (EASL 2016 tr. 13); riêng độ II, Tokyo Guidelines 2018 (chú thích Bảng 7) nêu mổ trong 96 giờ từ khởi phát. Bà đã ở khoảng ngày thứ 4."
+    },
+    {
+     "t": "Nói rõ với bà và gọi con gái, cháu: vì sao không chỉ lấy thuốc rồi về; dặn mang thẻ bảo hiểm y tế; phòng khám chỉ làm xét nghiệm đổi được quyết định, phần còn lại để bệnh viện làm",
+     "v": "c",
+     "n": "Bà ngại tốn kém và ở một mình. Ưu tiên công thức máu, CRP, điện tim. Mức bảo hiểm chi trả: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Nhịn ăn, nhịn uống từ lúc này (chỉ ngụm nước nhỏ nếu phải uống thuốc)",
+     "v": "c",
+     "n": "Có thể phải gây mê mổ sớm (suy luận; thời gian nhịn trước mổ không có trong tài liệu đã tải)."
+    },
+    {
+     "t": "Đặt đường truyền, truyền NaCl 0,9% chậm, theo dõi mạch, huyết áp, nghe phổi trong khi chờ đi",
+     "v": "c",
+     "n": "Điều trị ban đầu viêm túi mật cấp là nâng đỡ, bù dịch và điện giải (EASL 2016 tr. 8). Bà khô miệng, mạch tăng khi đứng. Thể tích, tốc độ không có trong tài liệu đã tải; truyền chậm vì 79 tuổi (suy luận)."
+    },
+    {
+     "t": "Giảm đau: paracetamol (dưới 3 g/ngày theo QĐ 361/2014, hoặc dưới 4 g/ngày theo AHA/ACC 2025), hoặc NSAID liều thấp ngắn ngày nếu thận và dạ dày cho phép (EASL 2016)",
+     "v": "c",
+     "n": "QĐ 361/2014 Phụ lục NSAID mục 3.3; AHA/ACC 2025 Bảng 11; EASL 2016 tr. 8. Ở bà chọn paracetamol: 79 tuổi, tăng huyết áp, độ thanh thải creatinin ước khoảng 32 mL/ph, vừa uống thuốc không rõ thành phần."
+    },
+    {
+     "t": "Liều đầu kháng sinh tĩnh mạch trước khi đi (ceftriaxone 2 g + metronidazole 500 mg, hoặc amoxicillin–clavulanic 1 g/200 mg), hoặc chưa dùng nếu coi là viêm túi mật nhẹ không biến chứng",
+     "v": "c",
+     "n": "WHO AWaRe 2022 tr. 398 (kháng sinh ca nhẹ); EASL 2016 tr. 8 (viêm túi mật 'nhẹ' theo nghĩa của EASL là không viêm đường mật, nhiễm khuẩn huyết, áp xe, thủng: không dùng thường quy, chứng cứ rất thấp). Hai nguồn khác nhau do năm và bối cảnh; cả hai được chấp nhận. Không để việc tiêm làm chậm chuyển. Bà 79 tuổi, độ II theo Tokyo Guidelines vì trên 72 giờ, bạch cầu và CRP tăng nên nghiêng về tiêm liều đầu (suy luận)."
+    },
+    {
+     "t": "Ngưng hẳn 'thuốc liều', giữ gói còn lại đưa cho bệnh viện xem",
+     "v": "c",
+     "n": "Thành phần không rõ; NSAID dùng cùng corticoid làm tăng nguy cơ xuất huyết tiêu hóa (JSGE 2026 CQ-15); NSAID làm tăng huyết áp (AHA/ACC 2025 Bảng 11). Thuốc giảm đau, hạ sốt có thể đã che triệu chứng (suy luận)."
+    },
+    {
+     "t": "Tạm hoãn liều amlodipin hôm nay (nếu chưa uống), ghi huyết áp nền vào giấy chuyển",
+     "v": "a",
+     "n": "116/70 thấp hơn nền 140–150/80–88; đọc huyết áp phải so với số cũ (NICE NG253 mục 1.4.5). Việc hoãn liều là suy luận, tuyến trên quyết định dùng lại."
+    },
+    {
+     "t": "Ghi thuốc nhỏ mũi naphazolin vào giấy chuyển, chưa xử lý trong hôm nay",
+     "v": "a",
+     "n": "Bác sĩ gây mê cần biết thuốc co mạch đang dùng (suy luận). Cai thuốc để lần tái khám."
+    },
+    {
+     "t": "Phát đơn amlodipin theo hẹn, thêm thuốc bổ, men tiêu hóa, cho về nghỉ, hẹn lại",
+     "v": "h",
+     "n": "Bỏ sót viêm túi mật cấp ở người 79 tuổi; không sốt cao không loại trừ (NICE NG253 mục 1.4.1–1.4.2; WHO AWaRe 2022 tr. 397)."
+    },
+    {
+     "t": "Cho uống nốt gói thuốc liều hoặc tiêm thêm thuốc giảm đau kèm corticoid cho khỏe",
+     "v": "h",
+     "n": "Che triệu chứng, tăng nguy cơ xuất huyết tiêu hóa (JSGE 2026 CQ-15)."
+    },
+    {
+     "t": "Kê kháng sinh uống và thuốc giảm đau cho về theo dõi tại nhà",
+     "v": "w",
+     "n": "Không có hình ảnh, không có ngoại khoa; phẫu thuật sớm là điều trị đầu tay (WSES 2020 khuyến cáo 3.1)."
+    },
+    {
+     "t": "Giữ bà lại làm cho đủ men gan, lipase, điện giải, troponin, nước tiểu rồi mới chuyển",
+     "v": "w",
+     "n": "Tốn hết tiền và thời gian mà không đổi quyết định: chuyển đã rõ từ lâm sàng, công thức máu, CRP."
+    },
+    {
+     "t": "Truyền một chai dịch 'cho khỏe' rồi cho về nếu đỡ mệt",
+     "v": "w",
+     "n": "Đỡ mệt không loại trừ bệnh; mất thêm khung mổ sớm (WSES 2020 khuyến cáo 4.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm túi mật cấp: mức 'nghi ngờ' (A + B), chờ hình ảnh để xác định",
+     "Nguyên nhân nghĩ nhiều: sỏi túi mật (có các đợt tức hạ sườn phải sau bữa nhiều mỡ)",
+     "Biểu hiện không điển hình ở người 79 tuổi: mệt, chán ăn, ít đau, không sốt rõ, Murphy không rõ",
+     "Độ II (khởi phát trên 72 giờ); chưa suy cơ quan",
+     "Đã xét và chưa thấy bằng chứng: viêm tụy cấp, thủng ổ loét",
+     "Kèm: tăng huyết áp (hôm nay thấp hơn nền), thuốc không rõ thành phần, nhỏ mũi co mạch kéo dài, sống một mình"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: lý do đến là tái khám theo hẹn, nhưng 'mệt, ăn không vô' là triệu chứng mới. Người 79 tuổi đang tự đi chợ mà ba hôm nằm một chỗ là thay đổi chức năng cấp (NICE NG253 mục 1.4.9): phải tìm ổ bệnh, không kê thuốc bổ. Hỏi cụ thể mới ra tức hạ sườn phải lan vai từ 4 ngày, buồn nôn khi ngửi mỡ, ớn lạnh, thuốc liều.",
+     "Cái suýt làm lạc hướng: lịch hẹn huyết áp, chuyện đi xe mệt và ngồi lâu mỏi lưng, không sốt cao, đau ít. Chuyến đi chỉ là mốc thời gian, không giải thích được bạch cầu và CRP tăng.",
+     "Khám: ấn đau, đề kháng nhẹ hạ sườn phải đã đủ tiêu chí A dù Murphy không rõ. Dấu Murphy đơn độc chỉ nhạy 20,5% (đặc hiệu 87,5%) trong một nghiên cứu thẩm định Tokyo Guidelines 2007 (dẫn trong Tokyo Guidelines 2018). Không dấu hiệu đơn lẻ nào đủ xác định hay loại trừ (WSES 2020 khuyến cáo 1.1).",
+     "Không sốt: nhiệt độ 37,5 °C. Người rất già, suy yếu có thể không sốt (NICE NG253 mục 1.4.2); viêm túi mật cấp có thể không sốt từ 38 °C (WHO AWaRe 2022, tr. 397). Người lớn tuổi đau bụng không điển hình là đối tượng có thể được siêu âm bụng (EASL 2016, tr. 6–7).",
+     "Cận lâm sàng khi ít tiền: công thức máu, CRP (tiêu chí B), điện tim (loại nhồi máu thành dưới). Lipase, creatinin, phim ngực hữu ích nếu còn tiền; men gan, bilirubin, điện giải để bệnh viện làm.",
+     "Chẩn đoán: A + B = nghi ngờ; A + B + hình ảnh mới xác định (Tokyo Guidelines 2018, Bảng 1). Độ III: không (tỉnh, không tụt huyết áp phải dùng vận mạch, creatinin và tiểu cầu chưa tới ngưỡng). Độ II: có, vì triệu chứng trên 72 giờ; bạch cầu 14,2 chưa quá 18 G/L, không sờ thấy khối (Bảng 7).",
+     "Loại trừ: viêm tụy cấp cần 2/3 tiêu chí đau điển hình, men tụy trên 3 lần, hình ảnh (ACG 2024; Atlanta 2012): chưa đạt. Thủng ổ loét thường đau đột ngột, nhưng viêm phúc mạc chỉ gặp khoảng hai phần ba số ca (WSES 2020 loét thủng): người dùng thuốc giảm đau phải khám lại nếu đau đổi tính chất."
+    ],
+    "phan_tich_xu_tri": [
+     "Đáp án là chuyển tuyến trong ngày: cần siêu âm và khoa ngoại. Không phải cấp cứu hồi sức vì chưa suy cơ quan; cũng không thể cho về.",
+     "Người rất cao tuổi: phẫu thuật nội soi sớm vẫn được khuyến cáo, kể cả trên 80 tuổi (WSES 2020 khuyến cáo 3.3, mức yếu, chứng cứ thấp). Lưu ý khả năng áp dụng: WSES ghi nhận không có thử nghiệm ngẫu nhiên riêng cho người cao tuổi và nên quyết định sớm vì dự trữ chức năng kém.",
+     "Trong lúc chờ: nhịn ăn, truyền dịch chậm, giảm đau, ghi giờ khởi phát. Kháng sinh: ghi cả hai cách (WHO AWaRe 2022 liệt kê thuốc và liều; EASL 2016 không dùng thường quy ở viêm túi mật nhẹ); nếu tiêm thì tiêm liều đầu rồi đi ngay.",
+     "Thời điểm mổ: WSES 2020 (7 ngày từ nhập viện, 10 ngày từ khởi phát) rộng hơn EASL 2016 (ưu tiên 72 giờ) và chú thích Tokyo Guidelines 2018 cho độ II (96 giờ từ khởi phát); khác nhau do năm ban hành, thử nghiệm được gộp và cách đặt mốc (từ nhập viện hay từ khởi phát). Cùng một ý: đi càng sớm càng tốt.",
+     "Tiền: nói thật việc nào cần làm ở đây, việc nào làm ở bệnh viện; gọi người nhà. Đừng đổi quyết định y khoa vì bà xin 'cho thuốc uống được rồi'."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Natri clorid 0,9%",
+      "ham_luong": "Chai 500 mL",
+      "lieu": "Truyền chậm, giữ đường truyền; theo dõi mạch, huyết áp, ran phổi",
+      "duong": "Truyền tĩnh mạch",
+      "thoi_diem": "Trong khi chờ và trên đường chuyển",
+      "so_ngay": "Trong ngày, đến khi bàn giao",
+      "ghi_chu": "EASL 2016 tr. 8 (bù dịch, điện giải). Thể tích, tốc độ không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 liều 500 mg; tổng dưới 3 g/ngày",
+      "duong": "Uống với ngụm nước nhỏ hoặc truyền tĩnh mạch",
+      "thoi_diem": "Ngay khi đã khám xong, ghi giờ cho vào giấy chuyển",
+      "so_ngay": "1 liều",
+      "ghi_chu": "QĐ 361/2014 Phụ lục NSAID mục 3.3 (dưới 3 g/ngày; AHA/ACC 2025 Bảng 11 cho dưới 4 g/ngày, con số 3 g thận trọng hơn). NSAID (EASL 2016 tr. 8) chỉ khi thận, dạ dày cho phép."
+     },
+     {
+      "thuoc": "Ceftriaxone (kháng sinh, có thể chưa dùng)",
+      "ham_luong": "2 g",
+      "lieu": "2 g một liều",
+      "duong": "Tiêm hoặc truyền tĩnh mạch",
+      "thoi_diem": "Trước khi chuyển, sau khi hỏi dị ứng",
+      "so_ngay": "1 liều; tuyến trên quyết định tiếp",
+      "ghi_chu": "WHO AWaRe 2022 tr. 398 (phối hợp metronidazole; hoặc amoxicillin–clavulanic 1 g/200 mg mỗi 8 giờ); hoặc không dùng thường quy ở viêm túi mật nhẹ (EASL 2016 tr. 8)."
+     },
+     {
+      "thuoc": "Metronidazole (đi cùng ceftriaxone)",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg một liều",
+      "duong": "Truyền tĩnh mạch",
+      "thoi_diem": "Cùng lúc ceftriaxone",
+      "so_ngay": "1 liều",
+      "ghi_chu": "Theo nguồn WHO AWaRe 2022 tr. 398. Không cần nếu chọn amoxicillin–clavulanic."
+     }
+    ],
+    "dan_do": [
+     "Bà đi ngay bây giờ tới bệnh viện huyện, đừng ghé về dọn hàng; nhờ cháu đi cùng, gọi báo con gái.",
+     "Từ giờ không ăn, không uống cho tới khi bác sĩ bệnh viện cho phép.",
+     "Mang thẻ bảo hiểm y tế, sổ khám, chai thuốc nhỏ mũi, thuốc huyết áp và gói 'thuốc liều' còn lại.",
+     "Không uống thêm thuốc liều hay thuốc giảm đau nào; hôm nay tạm chưa uống thuốc huyết áp nếu chưa uống.",
+     "Trên đường nếu đau tăng dữ dội, bụng cứng, rét run, choáng, lơ mơ hoặc khó thở: báo ngay để đưa vào cơ sở y tế gần nhất."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 3 tuần",
+   "tiep_don": "Bà Đoàn Thị Khế, 79 tuổi, quay lại đúng hẹn sau 3 tuần, mang giấy ra viện: đã mổ nội soi cắt túi mật ở bệnh viện huyện. Bà nói trong người đã khỏe, đến tái khám và lấy thuốc huyết áp. Sinh hiệu: HA 146/86 mmHg, mạch 78 l/p, nhiệt độ 36,6 °C, nhịp thở 18 l/p, SpO₂ 97%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Giữ bà Khế lại nằm viện 'cho chắc' khi bà hết đau, không sốt, ăn được, vết mổ lành là không có lý do. Người 79 tuổi nằm viện thêm thì ít vận động, ăn uống thất thường, dễ yếu đi (suy luận), lại mất buổi chợ và tốn tiền bà đang không có. Việc cần làm là xác nhận đã khỏi, chỉnh thuốc đang dùng và dặn dấu hiệu quay lại.",
+    "chuyen_tuyen": "Gửi bà trở lại bệnh viện để siêu âm, xét nghiệm kiểm tra khi không có triệu chứng và vết mổ tốt làm bà tốn một ngày và tiền xe, xét nghiệm mà khó đổi điều trị (suy luận). Chỉ khi nghi tổn thương đường mật, như đau bụng, sốt, vàng da sau mổ, mới cần xét nghiệm và hình ảnh khẩn (EASL 2016, tr. 14).",
+    "theo_doi": "Cho bà nằm theo dõi vài giờ ở phòng khám không thêm được thông tin gì: sinh hiệu ổn, bụng mềm. Thời gian đó nên dùng để hỏi thuốc bà còn giữ ở nhà, cách dùng thuốc nhỏ mũi và chuyện ăn uống."
+   },
+   "loi_mo": "Chào bác sĩ, bữa đó đi là trúng, người ta mổ lấy cái mật ra rồi. Giờ tôi ăn ngủ được, ra chợ lại rồi. Bác sĩ coi giùm với cho tôi thuốc huyết áp.",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "146/86",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "giay_ra_vien",
+     "noi_dung": "Giấy ra viện: siêu âm nhiều sỏi, thành túi mật dày 6 mm, dịch quanh túi mật, ống mật chủ 5 mm; lipase bình thường; viêm túi mật cấp do sỏi, độ II. Mổ nội soi cắt túi mật hôm sau ngày nhập viện; không dùng kháng sinh sau mổ. Giải phẫu bệnh: viêm túi mật cấp, không thấy tế bào ác tính. Ra viện 3 ngày sau mổ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Chẩn đoán đã được xác định và điều trị triệt để"
+    },
+    {
+     "id": "het_trieu_chung",
+     "noi_dung": "Hết tức dưới sườn phải từ tuần đầu, không sốt, không ớn lạnh, không vàng mắt, không buồn nôn; nước tiểu trong, phân vàng, đi cầu bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khỏi hoàn toàn; không dấu biến chứng đường mật"
+    },
+    {
+     "id": "sinh_hoat",
+     "noi_dung": "Tự tắm rửa, đi bộ ra chợ, ngồi bán buổi sáng; chưa dám bưng bao hàng nặng. Không té, không lẫn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chức năng đã hồi phục"
+    },
+    {
+     "id": "an_kieng",
+     "noi_dung": "Sợ đau lại nên gần như chỉ ăn cháo trắng với muối, kiêng hết dầu mỡ, thịt cá; thấy quần hơi rộng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kiêng quá mức, nguy cơ sụt cân, suy yếu"
+    },
+    {
+     "id": "thuoc_sau_mo",
+     "noi_dung": "Uống paracetamol mấy ngày đầu rồi thôi. Amlodipin 5 mg uống đều mỗi sáng từ khi về nhà.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng sau mổ"
+    },
+    {
+     "id": "con_goi",
+     "noi_dung": "Gói 'thuốc liều' đưa cho bệnh viện rồi, nhưng tuần trước đau gối lại mua thêm hai gói để trong tủ, chưa uống.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi đau gối thì uống gì, hoặc ở nhà còn giữ thuốc gì mua ngoài.",
+     "y": "Sắp dùng lại thuốc không rõ thành phần"
+    },
+    {
+     "id": "nho_mui",
+     "noi_dung": "Vẫn nhỏ naphazolin 3–4 lần mỗi ngày; bỏ một buổi là nghẹt cứng. Nghe nói bỏ được thì bà cũng muốn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lệ thuộc thuốc nhỏ mũi co mạch"
+    },
+    {
+     "id": "tien_lan_2",
+     "noi_dung": "Con gái có gửi thêm ít tiền nhưng bà để trả nợ hàng; hỏi: 'có phải siêu âm lại không, chứ tôi hết tiền rồi'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ngại tốn kém; chỉ làm xét nghiệm khi đổi được quyết định"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, vui, da niêm hồng, không vàng da. Cân 45 kg (trước bệnh 46 kg).",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau. Các vết mổ nội soi liền da, khô, không đỏ, không chảy dịch, không khối phồng khi ho.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc mũi đỏ, cuốn mũi dưới phù hai bên, không polyp thấy được, không mủ.",
+     "k": 1
+    },
+    "sang_loc_sang": {
+     "a": "4AT 0 điểm.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 78 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 78 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 đều, rõ; không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Phổi không ran, nhịp thở 18 l/p.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, nhịp thở 18 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân không đau.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Gối hai bên lạo xạo, không sưng nóng đỏ.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "r": "(Không cần làm.)",
+     "v": "n",
+     "n": "Đã khỏi, không sốt, vết mổ tốt: không đổi quyết định (suy luận)."
+    },
+    "crp": {
+     "v": "n",
+     "r": "(Không cần làm.)",
+     "n": "Như công thức máu."
+    },
+    "abdus": {
+     "v": "n",
+     "r": "(Phòng khám không có máy.)",
+     "n": "Không có triệu chứng, không cần siêu âm kiểm tra (suy luận)."
+    },
+    "liver": {
+     "v": "n",
+     "r": "(Không cần làm.)",
+     "n": "Không vàng da, không đau."
+    },
+    "chuc_nang_gan": {
+     "v": "n",
+     "r": "(Không cần làm.)",
+     "n": "Chỉ làm khi nghi tổn thương đường mật hoặc sỏi sót (EASL 2016 tr. 14)."
+    },
+    "lipase": {
+     "v": "n",
+     "r": "(Không cần làm.)",
+     "n": "Không đau; men tụy không dùng để theo dõi."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Creatinin 88 µmol/L · eGFR 58 mL/ph/1,73m²",
+     "bang": {
+      "creat": 88,
+      "egfr": 58
+     },
+     "n": "Có thể ghép vào đợt xét nghiệm định kỳ tăng huyết áp, không cần làm hôm nay khi ít tiền (suy luận)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đã khỏi viêm túi mật cấp do sỏi sau cắt túi mật nội soi, không biến chứng; còn lại: tăng huyết áp, viêm mũi do lạm dụng thuốc co mạch, nguy cơ dùng lại thuốc liều và kiêng ăn quá mức",
+     "ok": 1,
+     "n": "Hết triệu chứng, ăn ngủ, đi chợ được, vết mổ lành, không vàng da, không sốt. Nhỏ mũi co mạch kéo dài gây viêm mũi do thuốc (EPOS 2020 mục 6.1.10.1)."
+    },
+    {
+     "t": "Tổn thương đường mật hoặc rò mật sau mổ",
+     "n": "Không đau, không sốt, không vàng da, bụng mềm: chưa nghĩ."
+    },
+    {
+     "t": "Sỏi sót ở ống mật chủ",
+     "n": "Không vàng da, không đau từng cơn; dặn quay lại nếu có."
+    },
+    {
+     "t": "Nhiễm khuẩn vết mổ",
+     "n": "Vết mổ khô, không đỏ, không chảy dịch."
+    },
+    {
+     "t": "Viêm túi mật hay viêm tụy còn tồn tại",
+     "n": "Đã cắt túi mật, không đau, ăn được."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xác nhận đã khỏi theo lâm sàng; không làm xét nghiệm, siêu âm thường quy",
+     "v": "c",
+     "n": "Hết đau, không sốt, không vàng da, ăn uống và chức năng hồi phục, vết mổ lành. Lịch kiểm tra hình ảnh sau cắt túi mật không biến chứng không có trong tài liệu đã tải (suy luận)."
+    },
+    {
+     "t": "Không kê thêm kháng sinh",
+     "v": "c",
+     "n": "Viêm túi mật không biến chứng đã cắt bỏ thì không dùng kháng sinh sau mổ thường quy (WSES 2020 khuyến cáo 7.1; WHO AWaRe 2022 tr. 398)."
+    },
+    {
+     "t": "Bỏ hai gói thuốc liều; đau gối dùng paracetamol 500 mg khi cần, tổng dưới 3 g/ngày (hoặc dưới 4 g theo AHA/ACC), tránh NSAID",
+     "v": "c",
+     "n": "QĐ 361/2014 Phụ lục NSAID mục 3.3 (người cao tuổi, tăng huyết áp: dưới 3 g/ngày, tránh NSAID nếu có thể); AHA/ACC 2025 Bảng 11. NSAID kèm corticoid tăng nguy cơ xuất huyết tiêu hóa (JSGE 2026 CQ-15)."
+    },
+    {
+     "t": "Cai thuốc nhỏ mũi naphazolin (giảm dần hoặc ngừng), rửa mũi bằng nước muối sinh lý",
+     "v": "c",
+     "n": "ARIA-EAACI 2024–2025 mục 5.2.2 (bàn trong viêm mũi dị ứng): không dùng quá 5 ngày, không khuyến khích ở người cao tuổi; QĐ 5643/2015 (Viêm mũi xoang cấp, mục 4.2.1): dùng kéo dài làm bệnh nặng hơn; EPOS 2020 mục 6.1.10.1: dùng kéo dài gây viêm mũi do thuốc; thuốc co mạch có thể làm tăng huyết áp (AHA/ACC 2025 Bảng 11). Cách ngừng cụ thể không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Xịt corticoid mũi trong lúc cai, hoặc khám tai mũi họng nếu vẫn nghẹt",
+     "v": "a",
+     "n": "AHA/ACC 2025 Bảng 11 gợi ý thay bằng nước muối, corticoid xịt mũi; liều và loại chọn theo thuốc sẵn có."
+    },
+    {
+     "t": "Tiếp tục amlodipin 5 mg; ghi huyết áp ở trạm hoặc ở nhà, xem lại sau khi đã bỏ thuốc nhỏ mũi, khi còn cao thì mới chỉnh",
+     "v": "c",
+     "n": "146/86 đo một lần, đang còn dùng thuốc co mạch (AHA/ACC 2025 Bảng 11). Mốc xem lại 4 tuần là suy luận."
+    },
+    {
+     "t": "Ăn lại bình thường, chia nhỏ bữa, đủ đạm (cá, thịt nạc, trứng, đậu); theo dõi cân",
+     "v": "c",
+     "n": "Kiêng chỉ cháo muối ở người 79 tuổi làm sụt cân, yếu cơ (suy luận); sụt cân, mệt có nguyên nhân chữa được là việc cần tìm ở người suy yếu (ICFSR 2019). Chế độ ăn riêng sau cắt túi mật không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Sàng lọc suy yếu bằng một công cụ nhanh",
+     "v": "a",
+     "n": "ICFSR 2019 khuyến cáo sàng lọc mọi người từ 65 tuổi (mạnh, chứng cứ thấp)."
+    },
+    {
+     "t": "Dặn quay lại ngay nếu đau bụng, sốt, vàng mắt, nôn, vết mổ sưng đỏ chảy mủ; hẹn 4 tuần",
+     "v": "c",
+     "n": "Nghi tổn thương đường mật sau mổ phải xét nghiệm, hình ảnh khẩn (EASL 2016 tr. 14). Mốc hẹn 4 tuần là suy luận."
+    },
+    {
+     "t": "Kê kháng sinh uống thêm một đợt cho 'lành hẳn bên trong'",
+     "v": "w",
+     "n": "Không có chỉ định sau khi đã kiểm soát ổ nhiễm (WSES 2020 khuyến cáo 7.1); thêm tiền, thêm tác dụng phụ."
+    },
+    {
+     "t": "Yêu cầu siêu âm, công thức máu, men gan định kỳ cho yên tâm",
+     "v": "w",
+     "n": "Không triệu chứng thì khó đổi điều trị, bà đang thiếu tiền (suy luận)."
+    },
+    {
+     "t": "Dặn kiêng tuyệt đối dầu mỡ, thịt cá suốt đời",
+     "v": "w",
+     "n": "Không có căn cứ trong tài liệu đã tải; dễ làm người rất già suy dinh dưỡng (suy luận)."
+    },
+    {
+     "t": "Đồng ý cho dùng tiếp thuốc liều khi đau gối",
+     "v": "h",
+     "n": "Thành phần không rõ, hại dạ dày, thận, tăng huyết áp (JSGE 2026 CQ-15; AHA/ACC 2025 Bảng 11)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đã khỏi hoàn toàn viêm túi mật cấp do sỏi sau cắt túi mật nội soi",
+     "Không biến chứng đường mật, không nhiễm khuẩn vết mổ",
+     "Tăng huyết áp chưa đánh giá được khi còn dùng thuốc co mạch",
+     "Viêm mũi do lạm dụng thuốc co mạch",
+     "Nguy cơ dùng lại thuốc liều; kiêng ăn quá mức ở người rất cao tuổi"
+    ],
+    "phan_tich_chan_doan": [
+     "Tiêu chí khỏi: hết đau, không sốt, không vàng da, ăn uống được, trở lại sinh hoạt, vết mổ liền; giải phẫu bệnh không ác tính. Tài liệu đã tải không định nghĩa 'khỏi' sau cắt túi mật: đây là đánh giá lâm sàng (suy luận).",
+     "Hỏi tiếp dù bà nói khỏe: thuốc ở nhà, cách ăn, thuốc nhỏ mũi. Lượt này không còn bệnh cấp nhưng còn những thứ có thể đưa bà trở lại.",
+     "Viêm mũi do thuốc: nhỏ co mạch nhiều năm, ngưng là nghẹt nặng, cuốn mũi phù (EPOS 2020 mục 6.1.10.1).",
+     "Kết cục tốt không xóa việc bà đã uống thuốc liều và đến muộn hơn 72 giờ, là mốc phân độ II (Tokyo Guidelines 2018, Bảng 7)."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về, hẹn lại. Không kháng sinh (WSES 2020 khuyến cáo 7.1), không xét nghiệm hay siêu âm thường quy; khi ít tiền chỉ làm xét nghiệm nào đổi được quyết định.",
+     "Phần việc chính là thuốc: bỏ thuốc liều, thay bằng paracetamol đúng liều; cai thuốc nhỏ mũi; giữ amlodipin rồi đo lại.",
+     "Người rất cao tuổi: sửa chuyện kiêng khem, sàng lọc suy yếu, dặn con gái hoặc cháu để ý ăn uống. Khi nào cần xét nghiệm lại: đau bụng, sốt, vàng da, nôn (EASL 2016 tr. 14)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amlodipin (đang dùng)",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "28 ngày, tới lần hẹn",
+      "ghi_chu": "Giữ nguyên thuốc đang dùng; xem lại liều sau khi bỏ thuốc co mạch (AHA/ACC 2025 Bảng 11)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg mỗi lần, khi đau gối, cách ít nhất 6 giờ; tổng dưới 3 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "QĐ 361/2014 Phụ lục NSAID mục 3.3 (dưới 3 g/ngày); AHA/ACC 2025 Bảng 11 (dưới 4 g/ngày). Khoảng cách 6 giờ là cách chia liều (suy luận)."
+     },
+     {
+      "thuoc": "Natri clorid 0,9% (rửa mũi)",
+      "ham_luong": "Chai nhỏ hoặc xịt",
+      "lieu": "Rửa hai bên mũi khi nghẹt",
+      "duong": "Nhỏ/rửa mũi",
+      "thoi_diem": "Sáng, tối và khi nghẹt",
+      "so_ngay": "Trong thời gian cai thuốc co mạch",
+      "ghi_chu": "QĐ 5643/2015 mục 4.2.1 (rửa mũi bằng nước muối sinh lý); AHA/ACC 2025 Bảng 11. Số lần mỗi ngày không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Cái mật đã cắt, bà khỏi rồi; không cần uống kháng sinh hay siêu âm lại nếu không có gì lạ.",
+     "Vứt hai gói thuốc liều. Đau gối uống paracetamol 500 mg mỗi lần 1 viên, cách ít nhất 6 giờ, ngày không quá 4 viên (dưới mức 3 g/ngày của QĐ 361/2014); không uống thêm thuốc cảm, thuốc đau khác.",
+     "Bỏ dần thuốc nhỏ mũi naphazolin, rửa mũi bằng nước muối sinh lý; nghẹt quá chịu không nổi thì quay lại, đừng tự nhỏ tiếp kéo dài.",
+     "Ăn cơm, cháo có cá, thịt nạc, trứng, đậu; chia nhiều bữa nhỏ; không cần kiêng chỉ ăn cháo muối.",
+     "Uống amlodipin mỗi sáng, ghé trạm đo huyết áp và ghi vào sổ.",
+     "Quay lại ngay nếu đau bụng, sốt, vàng mắt, ói nhiều, vết mổ sưng đỏ chảy mủ (EASL 2016 tr. 14). Không có gì thì 4 tuần nữa tới."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ở bệnh viện huyện, siêu âm xác nhận viêm túi mật cấp do sỏi; bà được mổ nội soi hôm sau, ra viện sau mổ 3 ngày và khỏi hoàn toàn. Bốn tuần sau lượt tái khám, bà bỏ được thuốc nhỏ mũi, cân trở lại 46 kg, huyết áp 138/82 mmHg. Nhìn lại, có một việc làm ẩu mà may không để lại hậu quả: bà uống ba gói thuốc không rõ thành phần, người bán không hỏi tuổi hay bệnh, rồi chờ đến ngày thứ tư mới gặp bác sĩ (và chỉ vì trúng lịch hẹn). Lần này không chảy máu dạ dày, không suy thận, túi mật chưa hoại tử, không thủng. Đó là may mắn, không phải bằng chứng rằng thuốc liều hay chờ đợi là an toàn.",
+ "nhieu": [
+  "Lịch hẹn huyết áp: dễ chỉ chép lại đơn cũ mà không hỏi lời than mới.",
+  "'Đi xe về mệt, ngồi lâu mỏi lưng': lời giải thích sẵn của người bệnh cho cơn tức hạ sườn phải.",
+  "Huyết áp 116/70 trông 'đẹp' nhưng thấp hơn nền của bà.",
+  "Không đủ tiền xét nghiệm: phải chọn xét nghiệm đổi được quyết định, không bỏ quyết định đúng.",
+  "Thuốc nhỏ mũi kéo dài: không gây bệnh lần này nhưng cần ghi cho gây mê và cai sau đó."
+ ],
+ "bai_hoc_bien": [
+  "Rất cao tuổi: viêm túi mật có thể chỉ là mệt, chán ăn, nằm một chỗ; không sốt không loại trừ (NICE NG253 mục 1.4.2, 1.4.9).",
+  "Không có siêu âm: hỏi giờ khởi phát, khám bụng, bạch cầu, CRP cho mức 'nghi ngờ' rồi chuyển; không chờ hình ảnh tại chỗ.",
+  "Không đủ tiền: xếp ưu tiên (công thức máu, CRP, điện tim), phần còn lại ghi vào giấy chuyển.",
+  "Tái khám theo hẹn: hỏi 'từ lần trước tới giờ có gì khác' trước khi chép đơn.",
+  "Đi xa ngồi lâu là mốc thời gian, không phải chẩn đoán.",
+  "Đỡ hoàn toàn: xác nhận bằng lâm sàng, không xét nghiệm thừa, dùng lần khám để dọn thuốc nguy hại.",
+  "Kết cục tốt không hợp thức hóa thuốc liều và việc đến muộn."
+ ],
+ "diem_nho": [
+  "Tokyo Guidelines 2018: A (Murphy, khối/đau/ấn đau hạ sườn phải) + B (sốt, CRP, bạch cầu) = nghi ngờ; thêm C (hình ảnh) = xác định.",
+  "Độ II: bạch cầu > 18 G/L, khối ấn đau, triệu chứng > 72 giờ, hoặc viêm tại chỗ nặng; độ III: suy cơ quan (Bảng 7).",
+  "Cắt túi mật nội soi sớm, kể cả người trên 80 tuổi đủ điều kiện (WSES 2020 khuyến cáo 3.3, 4.1).",
+  "Người rất già, suy yếu có thể không sốt khi nhiễm trùng nặng (NICE NG253 mục 1.4.2).",
+  "Đã cắt túi mật, viêm không biến chứng: không kháng sinh sau mổ (WSES 2020 khuyến cáo 7.1)."
+ ],
+ "nguon": [
+  "Tokyo Guidelines 2018 – tiêu chuẩn chẩn đoán, phân độ viêm túi mật cấp (Yokoe, JHBPS 2018) – TL-0229: CQ2, CQ3, CQ7, Bảng 1, Bảng 7, phần dẫn nhập",
+  "WSES 2020 – viêm túi mật cấp do sỏi – TL-0223: khuyến cáo 1.1, 1.3, 2.4, 3.1, 3.3, 4.1, 7.1, Bảng 2, mục người trên 80 tuổi",
+  "EASL 2016 – sỏi mật – TL-0234: tr. 6–8, 13, 14",
+  "WHO AWaRe antibiotic book 2022 – TL-0018: mục 29, tr. 397–398",
+  "NICE NG253 (2025) – nghi nhiễm khuẩn huyết ở người từ 16 tuổi – TL-0057: mục 1.4",
+  "ESC 2023 hội chứng vành cấp – TL-0069: mục 3.1.1",
+  "ACG 2024 viêm tụy cấp – TL-0060: mục Diagnosis; Atlanta 2012 – TL-0104",
+  "WSES 2020 – loét thủng và chảy máu – TL-0088: mục Diagnosis",
+  "JSGE 2026 – loét dạ dày tá tràng – TL-0190: CQ-15",
+  "BYT QĐ 361/2014 – bệnh cơ xương khớp – TL-0286: Phụ lục thuốc kháng viêm không steroid, mục 3.3",
+  "AHA/ACC 2025 tăng huyết áp – TL-0297: Bảng 11",
+  "BYT QĐ 5643/2015 – Tai Mũi Họng – TL-0130: Viêm mũi xoang cấp mục 4.2.1",
+  "ARIA-EAACI 2024–2025 – TL-0546: mục 5.2.2; EPOS 2020 – TL-0087: mục 6.1.10.1",
+  "ICFSR 2019 – suy yếu thể chất – TL-0026: khuyến cáo sàng lọc",
+  "Không có trong tài liệu đã tải: thể tích dịch truyền, thời gian nhịn trước mổ, cách cai thuốc co mạch, chế độ ăn sau cắt túi mật, mốc tái khám và lịch kiểm tra sau mổ, mức chi trả bảo hiểm."
+ ],
+ "ghi_chu_bien_tap": [
+  "24/12/2026: viết mới. Đã đọc: TL-0229 (Bảng 1, 7; CQ2, 3, 7), TL-0223 (KC 1.1–7.1, Bảng 2), TL-0234, TL-0018 mục 29, TL-0057 mục 1.4, TL-0069, TL-0060, TL-0104, TL-0088, TL-0190, TL-0286, TL-0297, TL-0130, TL-0546, TL-0087, TL-0026. Chưa dùng Tokyo Guidelines 2018 phần lưu đồ xử trí (không thấy trong tài liệu đã tải); bảng phác đồ kháng sinh của WSES 2020 (Table 4) không đọc được nên liều lấy từ WHO AWaRe 2022.",
+  "Mâu thuẫn dùng lại theo sổ: giảm đau (TH-1221), kháng sinh viêm túi mật nhẹ (TH-1253), thời điểm mổ (TH-1258), paracetamol tối đa người cao tuổi, thuốc co mạch mũi người lớn tuổi (TH-0351)."
+ ]
+}
