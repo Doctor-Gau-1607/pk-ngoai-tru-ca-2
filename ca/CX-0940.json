@@ -1,0 +1,650 @@
+{
+ "ma_ca": "CX-0940",
+ "phien_ban_kho": "0.3",
+ "benh": "CX_dau_co_sau_nhiem_virus",
+ "so_cai": {
+  "chuyen_khoa": "Cơ xương khớp - đau",
+  "chan_doan_dich": "Đau cơ sau nhiễm virus",
+  "chan_doan_phai_loai_tru": [
+   "Viêm cơ",
+   "Tiêu cơ vân"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Mang chẩn đoán tự tra trên mạng",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Lao công",
+  "yeu_to_khoi_phat": "Tiếp xúc người bệnh ho",
+  "thuoc_dang_dung": "Thuốc ngủ, an thần",
+  "ly_do_that_su_den_kham": "Sợ nhồi máu cơ tim"
+ },
+ "benh_nhan": {
+  "ten": "Trịnh Thị Luyến",
+  "tuoi": 47,
+  "gioi": "Nữ",
+  "nghe": "Lao công trường tiểu học",
+  "can_nang": 54,
+  "chieu_cao": 155,
+  "xung_ho": "Bác sĩ gọi là 'chị Luyến' hoặc 'chị'. Chị xưng 'em', gọi 'bác sĩ'.",
+  "tinh_cach": "Chịu khó, rụt rè với người có chữ nhưng đã đọc kỹ trên điện thoại. Hay lo một mình, sợ tốn tiền và mất việc.",
+  "kieu_nhieu": "Mang chẩn đoán tự tra: mở điện thoại đọc, dùng chữ trên mạng ('đau thần kinh liên sườn', 'thiếu canxi'), trả lời lái theo bài đã đọc. Được mời tả bằng lời của mình thì kể đúng cảm giác. Bị chê 'đừng tin mạng' thì im, chỉ xin thuốc. Được công nhận đã để ý kỹ thì mới dám nói nỗi sợ tim.",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#d29b72",
+   "toc": "#1f1612",
+   "kieuToc": "buoc",
+   "ao": "#7d93a8",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Đau nhức ngực, vai, lưng bên trái mấy ngày nay, xin thuốc bổ thần kinh",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Phòng khám đa khoa có điện tim, X-quang ngực, siêu âm, xét nghiệm máu (kể cả CK, troponin T siêu nhạy) và nước tiểu. Không có máy CT; muốn chụp CT, kể cả CT mạch vành, phải lên bệnh viện tỉnh cách 48 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nữ 47 tuổi, lao công trường tiểu học, tự đến vì đau nhức ngực trái, vai và lưng trên 4 ngày. Sinh hiệu: mạch 86, HA 128/82 mmHg, nhiệt 37,0 °C, nhịp thở 18, SpO₂ 98%. Cân nặng 54 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Chị nằm viện 'theo dõi tim' dù điện tim bình thường và một mẫu troponin rất thấp sau nhiều ngày đau đã đủ loại trừ (ESC 2023 ACS, Hình 6). Chị bị trừ công, tốn tiền giường và xét nghiệm lặp lại. Nằm viện vì 'tim' càng làm chị tin mình suýt nhồi máu, còn cơn đau cơ và viên thuốc ngủ vẫn chưa ai xử lý.",
+    "chuyen_tuyen": "Chị đi 48 km lên tỉnh để chụp CT mạch vành. Khả năng bệnh mạch vành tắc nghẽn rất thấp, khuyến cáo là nên cân nhắc hoãn thăm dò thêm (ESC 2024, mục 3.2.1), nên chuyến đi chỉ thêm chi phí, tia xạ, thuốc cản quang và một ngày mất công. Trong lúc chờ lịch chụp, chị vẫn đau, vẫn sợ và vẫn uống 2 viên thuốc ngủ mỗi tối."
+   },
+   "loi_mo": "Bác sĩ ơi, em tra trên mạng rồi, em bị đau thần kinh liên sườn do thiếu canxi. Đau từ vai xuống ngực bên trái mấy bữa nay. Bác sĩ cho em thuốc bổ thần kinh với canxi là được ạ.",
+   "sinh_hieu": {
+    "mach": 86,
+    "ha": "128/82",
+    "nhiet": "37,0",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mấy ngày nay đau nhức vùng ngực trái, vai trái, bắp tay trái và lưng trên, đêm khó ngủ. Đã tra mạng, thấy giống 'đau thần kinh liên sườn do thiếu canxi', muốn xin thuốc bổ thần kinh và canxi.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, chẩn đoán tự tra"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Chị Phượng làm cùng tổ ho sù sụ cả tuần, hai người ăn trưa chung. Năm ngày trước chị ngứa họng, ớn lạnh, người hâm hấp (không cặp nhiệt), nhức mỏi khắp người; ho khan và rát họng nhẹ vài ngày, nay chỉ còn húng hắng. Từ ngày thứ 3 đau dồn về ngực – vai trái.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiếp xúc người ho, diễn tiến theo ngày"
+    },
+    {
+     "id": "tinh_chat",
+     "noi_dung": "Ê ẩm, căng tức như bị đấm, âm ỉ gần cả ngày. Tăng khi vắt giẻ, đẩy cây lau, xoay người, giơ tay, ho mạnh, ấn vào; đỡ khi nằm yên, chườm ấm. Không rát bỏng chạy theo một vệt.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Câu đầu chị đáp theo mạng ('đau dọc dây thần kinh'). Mời chị tả bằng lời của mình, hỏi làm gì thì đau, làm gì thì đỡ, chị mới tả đúng.",
+     "k": 1,
+     "y": "Đau thành ngực kiểu cơ"
+    },
+    {
+     "id": "gang_suc",
+     "noi_dung": "Đi bộ nhanh ra chợ, leo cầu thang tay không thì ngực không đau thêm. Không có cơn đè ép, bóp nghẹt; không khó thở, vã mồ hôi, buồn nôn, hồi hộp hay ngất.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau ngực không theo gắng sức"
+    },
+    {
+     "id": "tu_the",
+     "noi_dung": "Hít sâu hơi tức ở chỗ cơ đau nhưng không đau chói; nằm ngửa không tăng, ngồi cúi ra trước cũng không đỡ hơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không kiểu đau màng ngoài tim, màng phổi"
+    },
+    {
+     "id": "noi_khac",
+     "noi_dung": "Vai phải, lưng, hai đùi, hai bắp chân cũng ê ẩm từ hôm ớn lạnh, nay đỡ nhiều. Chị không kể vì nghĩ do đứng cả ngày.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi 'ngoài ngực vai ra còn đau đâu không', 'hôm đầu đau những đâu'.",
+     "k": 1,
+     "y": "Đau cơ lan tỏa nhiều nơi"
+    },
+    {
+     "id": "yeu_co",
+     "noi_dung": "Đau chứ không yếu: vẫn xách được xô nước (đau nên ngại), ngồi ghế thấp đứng dậy được, chải đầu được. Không khó nuốt, không sặc, không khàn tiếng, không sụp mi, không khó thở.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phân biệt đau và yếu cơ (viêm cơ)"
+    },
+    {
+     "id": "nuoc_tieu",
+     "noi_dung": "Nước tiểu vàng như mọi khi, không sẫm màu trà, không ít đi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiêu cơ vân"
+    },
+    {
+     "id": "sot_hong",
+     "noi_dung": "Từ ngày thứ 3 hết cảm giác nóng lạnh, không sốt lại, không khạc đờm, không khó thở.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "da_khop",
+     "noi_dung": "Không nổi ban, không mụn nước ở ngực hay lưng, không ban ở mi mắt, không sưng khớp.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Paracetamol 500 mg, mỗi lần 1–2 viên, ngày 2–3 lần (không quá 6 viên); viên canxi sủi mới mua; xoa dầu gió. Không uống thuốc mỡ máu (statin, fibrat), không thuốc nam, không tiêm chích.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Statin, thuốc gây độc cơ"
+    },
+    {
+     "id": "seduxen",
+     "noi_dung": "Khoảng 10 tháng nay tối nào cũng uống 1 viên Seduxen 5 mg để ngủ. Lúc đầu bác sĩ phòng mạch kê, sau chị mua lại ở hiệu thuốc quen, không đơn.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'đang uống thuốc gì' chỉ kể canxi, paracetamol. Chỉ nói khi hỏi thẳng thuốc ngủ, an thần, hỏi giấc ngủ, hoặc hỏi vì sao hôm nay lờ đờ.",
+     "k": 1,
+     "y": "Thuốc ngủ, an thần đang dùng"
+    },
+    {
+     "id": "tang_lieu",
+     "noi_dung": "Ba đêm nay đau khó ngủ nên uống 2 viên. Sáng dậy đầu nặng, lơ mơ; sáng qua hụt chân ở cầu thang đang lau, vịn kịp, không ngã, không va đập.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi mấy đêm gần đây uống mấy viên, sáng dậy thế nào, có chóng mặt, vấp ngã không.",
+     "k": 1,
+     "y": "Tăng liều an thần, suýt ngã"
+    },
+    {
+     "id": "bat_dong",
+     "noi_dung": "Không ngã, không bị đè ép, không ngủ li bì nằm đè tay lâu, không uống nhiều thuốc một lúc. Không uống rượu bia.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguyên nhân tiêu cơ vân"
+    },
+    {
+     "id": "lo_that",
+     "noi_dung": "Sợ bị nhồi máu cơ tim. Tháng trước anh Bền bảo vệ trường kêu mỏi vai trái, tối xoa dầu đi ngủ rồi mất. Chị đọc mạng thấy 'đau ngực trái lan vai tay' nên sợ, nhất là khi uống thuốc ngủ lỡ có gì không biết. Không dám nói vì sợ phải nằm viện, trường không ký tiếp hợp đồng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'chị lo nhất điều gì', 'chị sợ nó là bệnh gì', hoặc hỏi nhà, chỗ làm có ai bị bệnh tim. Gạt chuyện tra mạng thì chị im, chỉ xin thuốc.",
+     "k": 1,
+     "y": "Lý do thật đến khám"
+    },
+    {
+     "id": "nguy_co",
+     "noi_dung": "Không hút thuốc. Đo huyết áp ở trạm lần gần nhất bình thường, chưa nghe bị tiểu đường, chưa thử mỡ máu. Mẹ tăng huyết áp, bố mất vì tai biến lúc 74 tuổi; không ai bị nhồi máu sớm. Kinh còn đều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố nguy cơ tim mạch"
+    },
+    {
+     "id": "cong_viec",
+     "noi_dung": "Lau 3 tầng lầu, hành lang, cầu thang, xách nước, mỗi ngày hai ca. Nghỉ thì bị trừ công, ít người thay.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, trả lời đúng nhưng mi mắt hơi díp, ngáp. Da niêm hồng, mắt không vàng, không phù. Vẻ lo lắng.",
+     "k": 1,
+     "hien": "Tỉnh, hơi ngáp, mi mắt díp. Vẻ lo, tay phải đỡ bên ngực trái."
+    },
+    "tim": {
+     "a": "Tim đều 86 l/p, T1 T2 rõ, không âm thổi, không T3, không tiếng cọ màng ngoài tim.",
+     "k": 1,
+     "hien": "Tim đều, tần số 86 l/p. Mỏm tim ở vị trí bình thường.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không tiếng cọ."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Thở 18 l/p, lồng ngực di động đều, rì rào phế nang êm dịu hai bên, không ran, không cọ màng phổi, gõ trong.",
+     "k": 1,
+     "hien": "Nhịp thở 18 l/p. Lồng ngực di động đều hai bên, gõ trong.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran, không cọ."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran, không cọ."
+      }
+     ]
+    },
+    "co_xuong_khop": {
+     "a": "Ấn đau cơ ngực lớn và cơ liên sườn trước bên trái, cơ delta, cánh tay trái, cơ thang và cạnh cột sống ngực hai bên; ấn đúng điểm ở ngực trái làm tái hiện đúng cơn đau chị kể. Ép tay trái chống lực, xoay thân thì đau tăng. Đùi, bắp chân hai bên ấn đau nhẹ. Cơ mềm, không sưng, không nóng đỏ, không khối; khớp vai, khớp ức sườn không sưng; gõ cột sống không đau.",
+     "k": 1,
+     "hien": "Ấn ngực trái, vai, lưng trên thì chị kêu 'đúng chỗ đó'. Đùi, bắp chân ấn đau nhẹ. Không sưng, không nóng đỏ."
+    },
+    "suc_co": {
+     "a": "Sức cơ 5/5 đối xứng: dạng vai, gập khuỷu, gập háng, duỗi gối. Gập cổ chống lực tốt. Ngồi xổm đứng dậy không cần vịn. Giơ tay trái chậm vì đau, đủ sức khi được khích lệ.",
+     "k": 1,
+     "hien": "Ngồi xổm đứng lên không vịn. Giơ tay trái chậm, nhăn mặt."
+    },
+    "da": {
+     "a": "Không ban, không mụn nước vùng ngực – lưng, không ban tím quanh mi mắt, không sẩn ở mặt duỗi khớp ngón tay, không bầm.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Định hướng đúng, phản xạ gân xương đều hai bên, cảm giác nông bình thường (kể cả dọc khoang liên sườn trái), đi vững.",
+     "k": 0
+    },
+    "nuoc_tieu_mau": {
+     "a": "Nước tiểu mẫu mới vàng nhạt, trong, không đỏ nâu.",
+     "k": 1,
+     "hien": "Vàng nhạt, trong."
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ, amidan không to, không mủ.",
+     "k": 0
+    },
+    "ha_hai_tay": {
+     "a": "Tay phải 128/82, tay trái 126/80 mmHg.",
+     "k": 0
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay, mạch bẹn, mu chân đều, rõ, bằng nhau hai bên.",
+     "k": 0
+    },
+    "vu": {
+     "a": "Vú trái không sờ thấy khối, da không đỏ, núm vú không tiết dịch; hạch nách không sờ thấy.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù, hai bắp chân bằng nhau, mềm, không nóng đỏ.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Lo âu, hay hỏi 'có sao không bác sĩ'; khí sắc chưa trầm; không ý tưởng tự hại; tư duy mạch lạc.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang đều 86 l/p, trục trung gian. Không ST chênh, không PR chênh xuống, không sóng Q, sóng T bình thường.",
+     "n": "Đau ngực thì ghi điện tim 12 chuyển đạo, trừ khi nguyên nhân ngoài tim đã rõ (ESC 2024 mạch vành mạn, mục 3.1.2.1); nghi hội chứng vành cấp thì ghi ngay, đọc trong 10 phút (ESC 2023 ACS, mục 3.2). Ấn đau thành ngực không thay được điện tim."
+    },
+    "trop": {
+     "v": "e",
+     "r": "Troponin T hs (Elecsys): < 5 ng/L.",
+     "n": "Đau đã nhiều ngày (> 3 giờ), mẫu rất thấp (Elecsys < 5 ng/L) thì một mẫu đủ loại trừ NSTEMI (ESC 2023 ACS, Hình 6 chú thích a; QĐ 2187/2019, Hình 3). Phần men tim của QĐ 2187/2019 lại dặn lấy mẫu hai (hs: sau 3 giờ): làm thêm cũng đúng. Đồng thời không thấy tổn thương cơ tim sau virus."
+    },
+    "ck": {
+     "v": "e",
+     "r": "CK 236 U/L (tham chiếu phòng xét nghiệm, nữ: 26–170 U/L).",
+     "n": "Tăng khoảng 1,4 lần giới hạn trên. Thấp xa ngưỡng tiêu cơ vân: > 1.000 U/L, gấp 5 lần (QĐ 1493/2015 mục 4.1; Chavez 2016) hoặc > 5.000 U/L khi không do gắng sức (ENMC 2025). Nhưng viêm cơ tự miễn có thể tăng CK trước khi yếu (QĐ 361/2014, Viêm da cơ và viêm đa cơ mục 3.2): đo lại nếu còn đau."
+    },
+    "ua": {
+     "v": "e",
+     "r": "Tỷ trọng 1,018 · pH 6,0 · protein, glucose, hồng cầu (phản ứng heme), bạch cầu, nitrit đều âm tính.",
+     "bang": {
+      "u_sg": 1.018,
+      "u_ph": 6.0,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Âm tính",
+      "u_glu": "Âm tính",
+      "u_ket": "Âm tính",
+      "u_bil": "Âm tính",
+      "u_ubg": "Bình thường",
+      "u_ery": "Âm tính"
+     },
+     "n": "Que 'máu' dương mà ít hồng cầu gợi myoglobin niệu (Chavez 2016); ở đây âm tính."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 4,2 mmol/L · Creatinin 66 µmol/L · eGFR 99 mL/ph/1,73m².",
+     "bang": {
+      "ure": 4.2,
+      "creat": 66,
+      "egfr": 99
+     },
+     "n": "Khớp CK tăng nhẹ: không tổn thương thận cấp (tiêu cơ vân gây tăng ure, creatinin: QĐ 1493/2015 mục 3.2)."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 139 · K 4,0 · Cl 102 mmol/L",
+     "bang": {
+      "na": 139,
+      "k": 4.0,
+      "cl": 102
+     },
+     "n": "Kali bình thường; tiêu cơ vân có thể tăng kali nhanh (QĐ 1493/2015 mục 3.2)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "BC 5,8 G/L · Neutrophil 55% · Lympho 33% · Hb 128 g/L · Hct 0,38 · TC 236 G/L",
+     "bang": {
+      "wbc": 5.8,
+      "neu_pct": 55.0,
+      "neu": 3.19,
+      "lym_pct": 33.0,
+      "lym": 1.91,
+      "mono_pct": 8.5,
+      "mono": 0.49,
+      "eos_pct": 3.0,
+      "eos": 0.17,
+      "baso_pct": 0.5,
+      "baso": 0.03,
+      "rbc": 4.3,
+      "hgb": 128,
+      "hct": 0.38,
+      "mcv": 88.4,
+      "mch": 29.8,
+      "mchc": 337,
+      "rdw": 13.0,
+      "plt": 236
+     },
+     "n": "Không gợi nhiễm khuẩn (viêm cơ nhiễm khuẩn có thể tăng bạch cầu trung tính: QĐ 361/2014, mục 3.2), tiểu cầu bình thường."
+    },
+    "crp": {
+     "v": "u",
+     "r": "CRP 4 mg/L",
+     "bang": {
+      "crp": 4
+     },
+     "n": "Bình thường: không ủng hộ viêm cơ nhiễm khuẩn hay viêm màng ngoài tim."
+    },
+    "liver": {
+     "v": "a",
+     "r": "AST 30 · ALT 22 U/L",
+     "n": "Chấp nhận: xem gan trước khi dùng paracetamol ở người uống thuốc nhiều ngày."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "Tim không to, hai phổi không tổn thương, không tràn dịch, xương sườn không thấy đường gãy.",
+     "n": "Không bắt buộc: phổi nghe bình thường, SpO₂ 98%. ESC 2024 chỉ chụp ở người chọn lọc (mục 3.2.4)."
+    },
+    "flu": {
+     "v": "a",
+     "r": "Cúm A/B: âm tính. SARS-CoV-2: âm tính.",
+     "n": "QĐ 1840/2025 (mục II.2.1) cho test nhanh khi nghi cúm; ngày thứ 6, không yếu tố nguy cơ nên kết quả không đổi xử trí (mục III.2.2). Âm tính không làm đổi chẩn đoán lâm sàng."
+    },
+    "lipid": {
+     "v": "a",
+     "r": "Cholesterol toàn phần 5,0 · LDL-C 3,0 · HDL-C 1,3 · triglycerid 1,4 mmol/L",
+     "n": "Để đánh giá nguy cơ tim mạch lâu dài, không phải để trả lời cơn đau hôm nay."
+    },
+    "glu": {
+     "v": "a",
+     "r": "5,3 mmol/L",
+     "bang": {
+      "glu": 5.3
+     },
+     "n": "Chấp nhận, tầm soát nguy cơ; không đổi xử trí hôm nay."
+    },
+    "echo": {
+     "v": "n",
+     "r": "Chức năng tâm thu thất trái bình thường, không rối loạn vận động vùng, không tràn dịch màng tim.",
+     "n": "Không cần khi điện tim, troponin bình thường, tim nghe bình thường."
+    },
+    "ct_mach_vanh": {
+     "v": "n",
+     "r": "(Cơ sở không có máy CT.)",
+     "thay_the": "ecg",
+     "n": "Không cần: khả năng bệnh mạch vành rất thấp (≤ 5%) thì nên cân nhắc hoãn thăm dò thêm (ESC 2024 mạch vành mạn, mục 3.2.1). Thay bằng hỏi kỹ, ấn thành ngực, điện tim, troponin, thang điểm."
+    },
+    "ct_nguc": {
+     "v": "n",
+     "r": "(Cơ sở không có máy CT.)",
+     "thay_the": "cxr",
+     "n": "Không có dấu gợi ý bệnh phổi hay động mạch phổi."
+    },
+    "tsh": {
+     "v": "n",
+     "r": "TSH 2,1 mIU/L · FT4 bình thường",
+     "n": "Chưa cần. Nghĩ tới bệnh nội tiết nếu CK tăng kéo dài (Chavez 2016, Bảng 3)."
+    },
+    "ana": {
+     "v": "n",
+     "r": "(Phòng khám không làm được.)",
+     "n": "Không yếu cơ, không ban: chưa có chỉ định tìm kháng thể viêm cơ."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đau cơ sau nhiễm virus đường hô hấp, biểu hiện không điển hình: nổi trội ở thành ngực trái – vai",
+     "ok": 1,
+     "n": "Ngày thứ 6 của đợt bệnh, sau tiếp xúc người ho: ớn lạnh, hâm hấp, ho khan, đau cơ nhiều nơi (cúm khởi phát với sốt, ớn lạnh, đau cơ: QĐ 1840/2025 mục II.1.1), sau dồn về ngực – vai. Ấn tái hiện, sức cơ đủ, CK tăng nhẹ, điện tim, troponin bình thường. Tiêu chuẩn riêng cho đau cơ sau virus: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dùng diazepam kéo dài, mới tăng liều: an thần ban ngày, suýt ngã",
+     "ok": 1,
+     "n": "5 mg mỗi tối khoảng 10 tháng, 3 đêm nay 10 mg. Thuốc nhóm này làm tăng nguy cơ ngã, suy giảm nhận thức; dùng từ 3 tháng, ≥ 4 ngày/tuần thì có nguy cơ hội chứng cai (ASAM 2025, phần mở đầu và Bảng 3)."
+    },
+    {
+     "t": "Hội chứng vành cấp",
+     "n": "Phải loại trước: nữ 47 tuổi đau ngực trái lan vai. Loại vì đau kiểu cơ, không theo gắng sức, ấn tái hiện, điện tim bình thường, troponin < 5 ng/L khi đau đã nhiều ngày (ESC 2023 ACS, Hình 6)."
+    },
+    {
+     "t": "Viêm màng ngoài tim / viêm cơ tim sau virus",
+     "n": "Đau không nhói kiểu màng tim, không đổi theo tư thế, không tiếng cọ, điện tim, CRP, troponin bình thường. Viêm màng ngoài tim cần đau điển hình kèm thêm tiêu chuẩn (ESC 2025, Bảng 4)."
+    },
+    {
+     "t": "Viêm cơ (viêm đa cơ, viêm da cơ; viêm cơ nhiễm khuẩn)",
+     "n": "Không yếu cơ gốc chi, không ghế đẩu, không ban mi mắt hay ban Gottron (QĐ 361/2014, Viêm da cơ và viêm đa cơ mục 3.1; EULAR/ACR 2017 Bảng 2). Viêm cơ nhiễm khuẩn thường một cơ sưng chắc, sốt cao liên tục (QĐ 361/2014, mục 3.1)."
+    },
+    {
+     "t": "Tiêu cơ vân",
+     "n": "CK 236 U/L, nước tiểu vàng nhạt, que không có máu, creatinin, kali bình thường (QĐ 1493/2015 mục 4.1). Đã hỏi statin, rượu, quá liều thuốc ngủ, nằm bất động lâu: không có."
+    },
+    {
+     "t": "Đau thần kinh liên sườn do thiếu canxi (chẩn đoán tự tra)",
+     "n": "Đau không theo một dải liên sườn, không rát bỏng, cảm giác bình thường, không mụn nước; lại đau cả lưng, đùi, bắp chân sau đợt nhiễm virus. Không có dữ kiện nào chỉ thiếu canxi."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Công nhận việc chị theo dõi và tra cứu, rồi giải thích: đây là đau cơ sau đợt nhiễm virus, không phải thiếu canxi hay dây thần kinh",
+     "v": "c",
+     "n": "Chị tả đúng vị trí đau thành ngực; chỗ sai là nguyên nhân. Giải thích bằng cái vừa khám (ấn đúng chỗ thì đau, sức cơ đủ) để chị tin mà không mất mặt."
+    },
+    {
+     "t": "Trả lời thẳng nỗi sợ nhồi máu cơ tim: nói rõ căn cứ loại trừ hôm nay, không hứa 'cả đời không bị'",
+     "v": "c",
+     "n": "Căn cứ: đau không theo gắng sức, ấn tái hiện, điện tim bình thường, troponin rất thấp khi đau đã > 3 giờ (ESC 2023 ACS, Hình 6). Thang Marburg cho tuyến đầu 1 điểm (chỉ điểm 'người bệnh nghĩ do tim'); ≤ 2 điểm ít khả năng bệnh mạch vành (Bösner 2010). HEART 1 điểm (tuổi), nhóm thấp 0–3 (Backus 2013)."
+    },
+    {
+     "t": "Paracetamol 500–1.000 mg khi đau, cách 6–8 giờ, tổng mọi nguồn tối đa 3 g/ngày (hoặc đến 4 g/ngày)",
+     "v": "c",
+     "n": "QĐ 361/2014 Phụ lục thuốc giảm đau mục 3.1: tối đa 4 g/24 giờ, không dùng khi men gan tăng. QĐ 3610/2015 (Ngộ độc paracetamol mục 6): người dân không nên quá 3 g/ngày. Mức 3 g thận trọng hơn."
+    },
+    {
+     "t": "Uống thuốc ngủ lại đúng 1 viên 5 mg, bỏ viên thứ hai; không tự ngưng hẳn đột ngột",
+     "v": "c",
+     "n": "Mức 10 mg mới 3 đêm; liều nền đã 10 tháng. Không cắt đột ngột ở người có khả năng lệ thuộc (ASAM 2025, khuyến cáo 3); cai có thể gây mất ngủ, đau cơ, đau ngực (Bảng 4) làm rối thêm bệnh cảnh."
+    },
+    {
+     "t": "Cảnh báo ngã và tương tác: còn buồn ngủ thì không lau cầu thang, không chạy xe; không uống rượu, không dùng thêm thuốc giảm đau loại opioid (codein, tramadol) hay thuốc gây ngủ khác",
+     "v": "c",
+     "n": "Benzodiazepin tăng nguy cơ ngã, tai nạn xe, nhất là khi dùng cùng rượu, opioid (ASAM 2025, phần mở đầu)."
+    },
+    {
+     "t": "Hẹn giảm dần thuốc ngủ sau khi khỏi đợt này, kèm liệu pháp nhận thức – hành vi cho mất ngủ",
+     "v": "c",
+     "n": "CBT-I là điều trị đầu tay mất ngủ mạn; benzodiazepin chỉ nên ngắn hạn ≤ 4 tuần (ESRS 2023). Giảm 5–10% mỗi 2–4 tuần, không quá 25% mỗi 2 tuần (ASAM 2025)."
+    },
+    {
+     "t": "Làm việc nhẹ vài ngày, tăng dần; tạm tránh xách nước nặng, đẩy cây lau lâu; có giấy đề nghị nếu chị cần",
+     "v": "c",
+     "n": "ENMC 2025 khuyên chưa trở lại mức cũ khi đau, CK chưa về nền (lời khuyên cho tiêu cơ vân, dùng tham khảo). Số ngày cho đau cơ sau virus: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn dấu hiệu phải đi cấp cứu hoặc quay lại ngay (tim, yếu cơ, nước tiểu sẫm, sưng cơ, sốt lại, mụn nước)",
+     "v": "c",
+     "n": "Đau đè nặng, bóp nghẹt, lan hàm – tay, vã mồ hôi gợi ý nhồi máu (QĐ 2187/2019, phần lâm sàng): gọi 115. Nước tiểu sẫm hoặc ít là dấu đỏ (ENMC 2025). Yếu cơ, khó nuốt, khó thở (QĐ 361/2014)."
+    },
+    {
+     "t": "Hẹn tái khám sau 1 tuần; còn đau thì khám sức cơ lại, đo lại CK",
+     "v": "c",
+     "n": "CK do tiêu cơ thường về nền trong 6–10 ngày (Chavez 2016); tăng tiếp hoặc thêm yếu cơ phải nghĩ lại viêm cơ (QĐ 361/2014 mục 3.2). Mốc 1 tuần là chọn của ca."
+    },
+    {
+     "t": "Đeo khẩu trang, rửa tay khi còn ho (chị làm trong trường tiểu học)",
+     "v": "a",
+     "n": "Phòng lây qua đường hô hấp (QĐ 1840/2025 mục IV.2)."
+    },
+    {
+     "t": "Chườm ấm chỗ đau, giãn cơ nhẹ",
+     "v": "a",
+     "n": "Hiệu quả cho đau cơ sau virus: không có trong tài liệu đã tải; không hại nếu da lành."
+    },
+    {
+     "t": "Thuốc chống viêm không steroid uống ngắn ngày nếu paracetamol không đủ",
+     "v": "a",
+     "n": "Chấp nhận khi không có chống chỉ định, công thức máu không gợi sốt xuất huyết. ENMC 2025 không khuyến khích NSAID trong tiêu cơ vân; ca này không phải."
+    },
+    {
+     "t": "Kê canxi, vitamin nhóm B liều cao 'bổ thần kinh' theo yêu cầu",
+     "v": "w",
+     "n": "Không tài liệu đã tải nào chỉ định cho đau cơ sau virus; làm chị tin mình thiếu canxi, bệnh dây thần kinh."
+    },
+    {
+     "t": "Kê kháng sinh",
+     "v": "w",
+     "n": "Nhiễm virus đường hô hấp nhẹ không dùng kháng sinh (QĐ 1840/2025 mục III.2.2)."
+    },
+    {
+     "t": "Kê corticoid hoặc tiêm thuốc 'cho mau hết'",
+     "v": "w",
+     "n": "Không có bệnh cơ tự miễn để điều trị; glucocorticoid chỉ dùng khi chẩn đoán chính xác và thật cần (QĐ 361/2014, Phụ lục glucocorticoid)."
+    },
+    {
+     "t": "Cắt hẳn thuốc ngủ ngay từ tối nay",
+     "v": "h",
+     "n": "Ngưng đột ngột sau nhiều tháng có thể gây hội chứng cai nặng (ASAM 2025, khuyến cáo 3)."
+    },
+    {
+     "t": "Kê thêm tramadol hoặc codein, hoặc cho phép uống 2 viên thuốc ngủ tiếp",
+     "v": "h",
+     "n": "Opioid cộng benzodiazepin tăng nguy cơ quá liều, tử vong; liều an thần cao làm tăng nguy cơ ngã (ASAM 2025)."
+    },
+    {
+     "t": "Kết luận 'đau thần kinh liên sườn' theo chị, cho thuốc về, không ghi điện tim",
+     "v": "w",
+     "n": "Đau ngực trái ở người 47 tuổi phải ghi điện tim trừ khi nguyên nhân ngoài tim đã rõ (ESC 2024, mục 3.1.2.1); nỗi sợ thật cũng không được giải quyết."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đau cơ sau nhiễm virus đường hô hấp (tác nhân chưa xác định), ngày thứ 6, nổi trội thành ngực trái – vai – lưng trên; CK 236 U/L",
+     "Đã loại: hội chứng vành cấp, viêm màng ngoài tim – cơ tim, viêm cơ, tiêu cơ vân",
+     "Dùng diazepam 5 mg mỗi đêm kéo dài, 3 đêm nay 10 mg: ngủ gà ban ngày, suýt ngã",
+     "Mất ngủ mạn cần đánh giá tiếp",
+     "Lý do thật đến khám: sợ nhồi máu cơ tim sau cái chết của đồng nghiệp"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: để chị kể hết những gì tra được, ghi nhận, rồi mời tả bằng lời của chị. Lấy mốc theo ngày (người ho ở chỗ làm, ớn lạnh, ho, đau lan nhiều nơi rồi dồn về ngực). Hỏi tính chất đau ngực, gắng sức, tư thế; đau hay yếu; nước tiểu; statin, rượu, bất động, quá liều; hỏi thẳng thuốc ngủ và số viên gần đây; hỏi 'chị lo nhất điều gì'.",
+     "Khám: sinh hiệu, huyết áp hai tay, mạch, tim phổi (ESC 2023 ACS, mục 3.1.2); ấn thành ngực để tái hiện cơn đau (ESC 2024, mục 3.1.1); sức cơ gốc chi, gập cổ, ngồi xổm đứng dậy; tìm ban, mụn nước; xem nước tiểu.",
+     "Cận lâm sàng không cần CT: điện tim, troponin, CK, tổng phân tích nước tiểu là bốn thứ chính; creatinin, điện giải, công thức máu, CRP bổ trợ.",
+     "Vì sao 'không điển hình': không sốt rõ, chỗ đau chính lại là ngực – vai trái, dễ làm nghĩ tới tim hơn là cơ sau cảm, và người bệnh đến vào lúc các triệu chứng hô hấp gần hết. Cái giữ ta lại với đau cơ virus: tiếp xúc người ho, đau nhiều nơi lúc đầu, ấn tái hiện, sức cơ đủ. Cái suýt làm bỏ qua: nhãn 'liên sườn – thiếu canxi' chị mang đến.",
+     "'Ấn không tái hiện' là một điểm của thang Marburg (Bösner 2010), nên ấn tái hiện làm bệnh mạch vành ít khả năng hơn, nhưng một mình nó không đủ loại trừ: vẫn cần điện tim; ho hay đau nhói cũng chỉ làm bệnh mạch vành mạn ít khả năng hơn (ESC 2024, mục 3.1.1–3.1.2). Xác suất bệnh mạch vành tắc nghẽn: nữ 40–49, điểm triệu chứng 0–1, 0–1 yếu tố nguy cơ là khoảng 1% (ESC 2024, Hình 4).",
+     "Viêm cơ: đau cơ chỉ có ở khoảng một nửa người viêm da cơ/đa cơ, cái then chốt là yếu cơ gốc chi đối xứng (QĐ 361/2014, mục 3.1). Ở đây đau mà không yếu. Vì CK có thể tăng trước khi yếu, không đóng hồ sơ khi CK chưa về bình thường.",
+     "Tiêu cơ vân: QĐ 1493/2015 (mục 4.1) và Chavez 2016 lấy CK > 1.000 U/L, gấp 5 lần; ENMC 2025 đòi CK tăng nhanh > 5.000 U/L khi không do gắng sức. Khác vì ENMC là đồng thuận chuyên gia mới, tách tăng CK nhẹ–vừa khỏi tiêu cơ vân; hai nguồn kia theo mốc 5 lần quen dùng. Chị 236 U/L, dưới cả hai. Thuốc an thần, thuốc ngủ quá liều và nằm bất động là nguyên nhân phải hỏi (QĐ 1493/2015 mục 2.1; Chavez 2016).",
+     "Cai benzodiazepin cũng có thể gây đau ngực, đau cơ, hồi hộp, mất ngủ (ASAM 2025, Bảng 4): phải hỏi có hết thuốc hay tự giảm không. Chị uống đều, thậm chí tăng, nên không phải."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về, hẹn tái khám: sinh hiệu ổn, không yếu cơ, điện tim – troponin bình thường, CK thấp xa ngưỡng tiêu cơ vân, thận bình thường. Không có lý do nhập viện hay chuyển lên nơi có CT.",
+     "Phần quan trọng nhất là trả lời nỗi sợ bằng căn cứ cụ thể, và nói rõ dấu hiệu nào khác với cơn đau hiện nay thì phải gọi 115. Điều chị đọc (đau lan vai, tay trái) không sai, nhưng cơn nhồi máu thường đè ép, kéo dài, vã mồ hôi (QĐ 2187/2019).",
+     "Giảm đau đơn giản, đủ liều, có trần. Không 'bổ thần kinh', không corticoid, không kháng sinh, không opioid.",
+     "Thuốc ngủ: xử trí hai bước. Hôm nay về liều nền, chống ngã; khi hết đau mới giảm dần có kế hoạch, kèm CBT-I. Không cắt ngang.",
+     "Không hứa ngày khỏi: thời gian tự hết đau cơ sau virus không có trong tài liệu đã tải. Nói trước dấu nào đáng lo: yếu đi, sốt lại, sưng cơ, nước tiểu sẫm, đau khi gắng sức, khó thở. Không có các dấu đó mà còn đau thì hẹn khám lại, không vội đổi chẩn đoán."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "1–2 viên/lần khi đau, cách 6–8 giờ, tối đa 6 viên (3 g)/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau, trước ca làm và trước ngủ nếu cần",
+      "so_ngay": "Đến ngày tái khám (7 ngày)",
+      "ghi_chu": "QĐ 361/2014 Phụ lục mục 3.1 (tối đa 4 g/24 giờ); QĐ 3610/2015 mục 6 (không nên quá 3 g/ngày). Tính cả paracetamol trong thuốc cảm. Số ngày là chọn của ca."
+     },
+     {
+      "thuoc": "Diazepam (thuốc đang dùng, không tăng)",
+      "ham_luong": "Viên 5 mg",
+      "lieu": "1 viên/tối, không uống viên thứ hai",
+      "duong": "Uống",
+      "thoi_diem": "Trước khi ngủ",
+      "so_ngay": "Đến ngày tái khám, sau đó lập kế hoạch giảm",
+      "ghi_chu": "Không ngưng đột ngột; giảm dần về sau theo ASAM 2025 (5–10% mỗi 2–4 tuần)."
+     }
+    ],
+    "dan_do": [
+     "Chị đau ở cơ ngực, vai, lưng sau đợt cảm do virus. Tim hôm nay kiểm tra bình thường. Chưa nói chắc được bao lâu thì hết đau.",
+     "Gọi 115 ngay nếu đau đè nặng, bóp nghẹt giữa ngực, lan lên hàm hay tay, kèm vã mồ hôi, khó thở, buồn nôn, xây xẩm, hoặc đau khi đi bộ, leo cầu thang. Đừng xoa dầu rồi đi ngủ.",
+     "Quay lại ngay nếu chân tay yếu đi, khó nuốt, khó thở, nước tiểu màu trà hoặc ít, một chỗ cơ sưng căng, sốt lại, nổi mụn nước ở ngực.",
+     "Tối chỉ 1 viên thuốc ngủ. Sáng còn lơ mơ thì đừng lau cầu thang, đừng chạy xe. Không uống rượu, không mua thêm thuốc ngủ hay thuốc giảm đau mạnh.",
+     "Uống paracetamol không quá 6 viên 500 mg một ngày (QĐ 3610/2015 mục 6).",
+     "Vài ngày tới xin làm phần nhẹ, nhờ người xách nước. Đeo khẩu trang khi còn ho.",
+     "Tuần sau chị quay lại. Khi hết đau mình bàn cách bớt dần thuốc ngủ."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị về, uống lại 1 viên thuốc ngủ, dùng paracetamol khi đau. Trường không có người thay nên từ ngày thứ ba chị lau cả ba tầng như cũ, có hai đêm lại uống 2 viên. Tái khám sau 1 tuần vẫn đau âm ỉ ngực – vai, không yếu, CK 128 U/L, điện tim không đổi: hồi phục chậm, không phải bệnh khác. Bác sĩ giải thích lại, đề nghị đổi việc nhẹ một tuần. Đến khoảng tuần thứ tư chị hết đau; sau đó bắt đầu giảm dần thuốc ngủ có theo dõi.",
+ "nhieu": [
+  "Chẩn đoán tự tra 'đau thần kinh liên sườn do thiếu canxi' kéo bác sĩ về phía kê thuốc bổ; vị trí đau đúng nhưng cơ chế sai.",
+  "Anh bảo vệ mất vì tim: giải thích vì sao chị sợ, không phải bằng chứng chị bị bệnh tim.",
+  "Đau lan vai, tay trái nghe giống nhồi máu nhưng tăng theo động tác và khi ấn, không theo gắng sức.",
+  "Buồn ngủ, suýt ngã là do thuốc ngủ tăng liều, không phải yếu cơ."
+ ],
+ "bai_hoc_bien": [
+  "Không điển hình: đau cơ sau virus có thể nổi ở thành ngực một bên. Hỏi đau nhiều nơi lúc đầu, ấn tái hiện, rồi vẫn loại tim bằng điện tim và troponin.",
+  "Người bệnh tự tra mạng: cho nói hết, công nhận phần đúng, mời tả bằng lời của mình, rồi giải thích phần sai bằng dữ kiện khám được.",
+  "Lý do thật (sợ nhồi máu): không hỏi thì không biết; kê thuốc xong người bệnh vẫn đi khám chỗ khác.",
+  "Thuốc ngủ: hỏi thẳng tên, liều, số viên mấy đêm gần đây. Tăng liều vì đau là nguy cơ ngã ở người lau cầu thang ướt.",
+  "Không có CT: hỏi bệnh, khám, điện tim, troponin và thang điểm trả lời được câu hỏi; CT không thêm gì.",
+  "Khỏi chậm: báo trước diễn tiến, hẹn lại, biết dấu nào là bất thường; đừng vội đổi chẩn đoán khi khám và xét nghiệm vẫn ổn.",
+  "Cặp tương phản với ca đau lưng có cờ đỏ (CX-0969): ở đó đau một chỗ, hơn một tháng, nặng dần, kèm sốt; ở đây đau nhiều nơi sau đợt cảm, ấn tái hiện, sinh hiệu bình thường."
+ ],
+ "diem_nho": [
+  "Đau ngực, dù ấn đau, vẫn ghi điện tim trừ khi nguyên nhân ngoài tim đã rõ (ESC 2024, mục 3.1.2.1).",
+  "hs-troponin rất thấp (Elecsys < 5 ng/L) khi đau > 3 giờ: một mẫu loại trừ NSTEMI (ESC 2023, Hình 6; QĐ 2187/2019, Hình 3); lấy mẫu hai sau 3 giờ cũng được (QĐ 2187/2019).",
+  "Viêm cơ: tìm yếu cơ gốc chi và ban; tiêu cơ vân: CK > 1.000 U/L (QĐ 1493/2015; Chavez 2016) hoặc > 5.000 U/L không do gắng sức (ENMC 2025).",
+  "Benzodiazepin dùng lâu: không cắt ngang; giảm 5–10% mỗi 2–4 tuần, không quá 25% mỗi 2 tuần (ASAM 2025)."
+ ],
+ "nguon": [
+  "Bộ Y tế – QĐ 1493/QĐ-BYT 2015, Hồi sức tích cực – TL-0034 – Hội chứng tiêu cơ vân cấp mục 2.1, 3.2, 4.1.",
+  "Chavez LO, et al. Beyond muscle destruction: rhabdomyolysis. Crit Care 2016 – TL-0386 – Definition, Table 3, Diagnosis, Laboratory work-up.",
+  "276th ENMC International Workshop 2025, Neuromuscul Disord – TL-0052 – Discussion.",
+  "Bộ Y tế – QĐ 361/QĐ-BYT 2014, Bệnh cơ xương khớp – TL-0286 – Viêm da cơ và viêm đa cơ mục 3.1–3.2; Viêm cơ, áp xe cơ nhiễm khuẩn mục 3.1–3.2; Phụ lục thuốc giảm đau mục 3.1; Phụ lục glucocorticoid.",
+  "EULAR/ACR 2017 classification criteria for idiopathic inflammatory myopathies – TL-0381 – Table 2.",
+  "Bộ Y tế – QĐ 2187/QĐ-BYT 2019, Hội chứng mạch vành cấp – TL-0033 – lâm sàng, men tim, Hình 3.",
+  "ESC 2023 Acute coronary syndromes – TL-0069 – mục 3.1.2, 3.2, Hình 6.",
+  "ESC 2024 Chronic coronary syndromes – TL-0304 – mục 3.1.1, 3.1.2.1, 3.2.1, 3.2.4, Hình 4.",
+  "Backus BE, et al. HEART score prospective validation. Int J Cardiol 2013 – TL-0110.",
+  "Nguồn bổ sung tự tìm: Bösner S, et al. Ruling out coronary artery disease in primary care (Marburg Heart Score). CMAJ 2010 – https://doi.org/10.1503/cmaj.100212 (tóm tắt PubMed); các mục điểm: https://pmc.ncbi.nlm.nih.gov/articles/PMC3361121/",
+  "Nguồn bổ sung tự tìm: 2025 ESC Guidelines for myocarditis and pericarditis, mục 3.3.2, Bảng 4 – https://doi.org/10.1093/eurheartj/ehaf192",
+  "Bộ Y tế – QĐ 1840/QĐ-BYT 2025, Cúm mùa – TL-0122 – mục II.1.1, II.2.1, III.2.2, IV.2.",
+  "Bộ Y tế – QĐ 3610/QĐ-BYT 2015, Ngộ độc – TL-0035 – Ngộ độc paracetamol mục 6.",
+  "ASAM 2025 Joint Clinical Practice Guideline on Benzodiazepine Tapering – TL-0575 – mở đầu, khuyến cáo 3, 5, Bảng 3, 4.",
+  "ESRS 2023 European Insomnia Guideline – TL-0464 – tóm tắt khuyến cáo."
+ ],
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2026-12-24)",
+ "ghi_chu_bien_tap": [
+  "Viết 25/12/2026. Đã đọc: TL-0034, TL-0386, TL-0052, TL-0286, TL-0381, TL-0033, TL-0069, TL-0304, TL-0110, TL-0122, TL-0035, TL-0575, TL-0464. AHA/ACC 2021 đau ngực (TL-0366) không có toàn văn trong kho, không dẫn.",
+  "Thiếu nguồn: tiêu chuẩn chẩn đoán và thời gian tự hết của đau cơ sau virus; số ngày làm việc nhẹ; chườm ấm; mốc hẹn 1 tuần. Tham chiếu CK 26–170 U/L là giả định của phòng xét nghiệm trong ca.",
+  "Mâu thuẫn ghi cả hai (theo sổ): ngưỡng CK tiêu cơ vân (CX-0952), một hay hai mẫu hs-troponin (TT-0174), trần paracetamol 3 g/4 g."
+ ]
+}

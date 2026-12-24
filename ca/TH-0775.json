@@ -1,0 +1,889 @@
+{
+ "ma_ca": "TH-0775",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2026-12-24)",
+ "benh": "TH_hoi_chung_ruot_kich_thich",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Hội chứng ruột kích thích (IBS)",
+  "chan_doan_phai_loai_tru": [
+   "Ung thư đại trực tràng",
+   "Bệnh viêm ruột (IBD)"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "nghe_nghiep": "Điều dưỡng",
+  "yeu_to_khoi_phat": "Sau đi xa ngồi lâu",
+  "thuoc_dang_dung": "Thuốc nhỏ mũi kéo dài",
+  "ly_do_that_su_den_kham": "Tái khám theo hẹn",
+  "loai_ket_cuc": "Tái phát"
+ },
+ "benh_nhan": {
+  "ten": "Kiều Thị Hoài Phương",
+  "tuoi": 47,
+  "gioi": "Nữ",
+  "nghe": "Điều dưỡng viện dưỡng lão tư nhân",
+  "can_nang": 54,
+  "chieu_cao": 155,
+  "xung_ho": "Bác sĩ gọi chị là 'chị'. Chị xưng 'chị', gọi 'bác sĩ'.",
+  "tinh_cach": "Nhanh nhẹn, nói gọn, hay cho là mình biết rồi vì làm nghề y; tiết kiệm, ngại kể chuyện đi cầu và thuốc tự lấy dùng. Được hỏi nhẹ nhàng, cụ thể thì kể thật.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: nuôi con học đại học, xin kê lại toa cho rẻ, muốn bỏ hết xét nghiệm. Đồng ý khi bác sĩ nói rõ xét nghiệm nào đổi được quyết định và vì sao.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#d3a27a",
+   "toc": "#2b2320",
+   "kieuToc": "bui",
+   "ao": "#7fb0ad",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Tái khám theo hẹn: bụng dưới tức nặng, chướng, ê lưng",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám không có máy siêu âm, cũng không có CT và nội soi; các kỹ thuật này làm ở bệnh viện tỉnh, cách 30 km. Tại chỗ làm được công thức máu, sinh hóa cơ bản, FIT và X-quang; một số xét nghiệm gửi mẫu."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Kiều Thị Hoài Phương, 47 tuổi, điều dưỡng ở một viện dưỡng lão. Đến theo giấy hẹn tái khám: 4 tuần trước khám ở đây vì đầy bụng, đau lưng dưới, được cho men tiêu hóa và thuốc đầy hơi. Sổ lần trước: cân 54 kg, HA 118/74 mmHg, chưa làm xét nghiệm. Hôm nay: HA 116/72, mạch 74, nhiệt 36,6, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển chị Phương đi nội soi đại tràng hoặc chụp CT ngay là quá tay khi chưa thấy dấu báo động: ở người nghi IBS không có dấu báo động, nội soi không có vai trò chẩn đoán, tỉ lệ phát hiện rất thấp và kết quả bình thường cũng không làm người bệnh yên tâm hơn (BSG 2021, phần thăm dò ở tuyến chuyên khoa và khuyến cáo về nội soi đại tràng). Chị mất ngày công, tiền đi 30 km và tiền soi trong lúc đang thiếu tiền. Việc cần làm (chẩn đoán rõ ràng, sửa chất xơ, thói quen đi cầu, rà thuốc) thì vẫn chưa được làm."
+   },
+   "loi_mo": "Chào bác sĩ, chị tới đúng hẹn. Cũng đỡ chút chút, mà bụng dưới vẫn tức nặng, chướng, lưng ê ê. Bác sĩ cho chị xin lại toa cũ cho gọn, đừng cho làm gì nhiều nhé.",
+   "sinh_hieu": {
+    "mach": 74,
+    "ha": "116/72",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đến theo hẹn tái khám. Uống hết toa men tiêu hóa, thuốc đầy hơi: đỡ chút ít, bụng dưới vẫn tức nặng, chướng, lưng ê. Muốn xin lại toa.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Tái khám theo hẹn, chưa đỡ hẳn"
+    },
+    {
+     "id": "dac_diem_dau",
+     "noi_dung": "Tức nặng, khó chịu bụng dưới bên trái, có lúc lan ra thắt lưng. Khoảng 3–4 ngày mỗi tuần thấy tức, trong đó 1–2 ngày đau quặn thật. Không đau liên tục. Đi cầu hoặc xì hơi được thì đỡ. Chiều nặng hơn, ngồi lâu khó chịu hơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau/khó chịu từng lúc, liên quan đi cầu"
+    },
+    {
+     "id": "thoi_gian",
+     "noi_dung": "Khoảng 8 tháng nay, bắt đầu sau chuyến xe khách ngồi gần 20 tiếng về quê: dọc đường nhịn đi cầu, ít uống nước. Trước đó đi cầu đều, không đau bụng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát sau đi xa ngồi lâu, kéo dài > 6 tháng"
+    },
+    {
+     "id": "phan",
+     "noi_dung": "Ngày nào cũng ráng đi, nhưng quá nửa số lần phân cứng lổn nhổn từng cục như phân dê, phải rặn, đi xong vẫn thấy còn. Hiếm khi phân lỏng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'đi cầu được không' chỉ đáp 'ngày nào cũng đi'. Chỉ tả khi được hỏi phân cứng hay mềm, hình dạng (bảng Bristol), có phải rặn, đi xong còn cảm giác không.",
+     "k": 1,
+     "y": "Phân cứng (Bristol 1–2), rặn, đi không hết"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Không đi cầu ra máu, không phân đen, không sụt cân, không sốt, không bị đau đánh thức ban đêm, đau không tăng dần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc dấu báo động"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Gia đình không ai bị ung thư đại trực tràng, buồng trứng, bệnh viêm ruột hay celiac.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử gia đình"
+    },
+    {
+     "id": "phu_khoa",
+     "noi_dung": "Bụng chướng lúc có lúc không, sáng dậy xẹp. Kinh còn đều, không rong kinh, không ra huyết bất thường; đau không theo kỳ kinh. Tiểu bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chướng không dai dẳng, không liên quan kinh"
+    },
+    {
+     "id": "tam_soat",
+     "noi_dung": "Chưa bao giờ soi đại tràng hay thử máu ẩn trong phân. Hai năm nay chưa làm xét nghiệm máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa tầm soát ung thư đại trực tràng"
+    },
+    {
+     "id": "viem_mui",
+     "noi_dung": "Hay hắt hơi, ngứa mũi khi giũ chăn ga, gặp bụi hay lạnh máy xe; nghẹt nhiều về đêm, ngủ không yên. Đã mấy năm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Viêm mũi dị ứng"
+    },
+    {
+     "id": "thuoc_nho_mui",
+     "noi_dung": "Nhỏ naphazolin 3–4 lần mỗi ngày gần 3 năm nay, không nhỏ thì nghẹt cứng. Chị không coi đó là 'thuốc'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'đang uống thuốc gì' chỉ kể toa lần trước. Chỉ kể khi hỏi thuốc nhỏ mũi, xịt mũi, thuốc tự mua, hoặc hỏi nghẹt mũi xử trí thế nào.",
+     "k": 1,
+     "y": "Thuốc nhỏ mũi co mạch kéo dài"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Ngoài toa lần trước không uống thuốc nhuận tràng, thuốc giảm đau, sắt, canxi.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Rà thuốc gây táo bón"
+    },
+    {
+     "id": "cong_viec",
+     "noi_dung": "Trực đêm 2–3 buổi mỗi tuần. Đang chăm các cụ thì hay nhịn đi cầu, uống ít nước cho đỡ phải đi vệ sinh. Từ sau chuyến đi bỏ luôn đi bộ buổi sáng. Ăn thất thường, ít rau, 3 ly cà phê một ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thói quen: nhịn đi cầu, ít nước, ít vận động"
+    },
+    {
+     "id": "tien",
+     "noi_dung": "Lương thấp, đang nuôi con học đại học. Hôm nay chỉ mang chừng 300 nghìn. Sợ nhất bác sĩ cho làm cả loạt xét nghiệm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không đủ tiền: phải xếp ưu tiên"
+    },
+    {
+     "id": "tam_ly",
+     "noi_dung": "Lo chuyện tiền, không buồn chán kéo dài, không ý nghĩ tự hại.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tâm lý"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, niêm mạc hồng, không vàng da. Cân 54 kg, cao 155 cm (BMI 22,5), không đổi so với 4 tuần trước.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, chướng nhẹ, gõ vang. Ấn tức hố chậu trái, sờ được đoạn đại tràng sigma chắc, di động (phân đọng). Không khối cố định, gan lách không to, không phản ứng thành bụng.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Quanh hậu môn không trĩ ngoại, không nứt. Trương lực cơ thắt bình thường; trực tràng còn phân cứng, không khối, găng không máu. Bảo rặn thử: cơ thắt giãn theo, không co nghịch thường.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không hạch cổ, không hạch thượng đòn.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Cơ cạnh sống thắt lưng hai bên hơi căng, cúi ngửa được, không điểm đau chói cột sống, Lasègue âm tính.",
+     "k": 0
+    },
+    "tiet_nieu": {
+     "a": "Hố thắt lưng không đau, rung thận âm tính, không cầu bàng quang.",
+     "k": 0
+    },
+    "phu_khoa": {
+     "a": "Cổ tử cung bình thường, khám hai tay tử cung không to, hai phần phụ không đau, không sờ thấy khối.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Cuốn mũi hai bên đỏ, phù nề, khe mũi ít dịch nhầy trong, không mủ, không polyp. Họng không đỏ.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 74 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 74 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "Hb 132 g/L · MCV 89 fL · BC 6,4 G/L · TC 268 G/L",
+     "n": "Thiếu máu là dấu báo động (WGO 2025, Bảng 6); BSG 2021 khuyên công thức máu cho người nghi IBS đến lần đầu (mục Investigation in primary care). Rẻ, đổi được quyết định.",
+     "bang": {
+      "wbc": 6.4,
+      "neu_pct": 58.0,
+      "neu": 3.71,
+      "lym_pct": 32.0,
+      "lym": 2.05,
+      "mono_pct": 7.0,
+      "mono": 0.45,
+      "eos_pct": 2.5,
+      "eos": 0.16,
+      "baso_pct": 0.5,
+      "baso": 0.03,
+      "rbc": 4.45,
+      "hgb": 132,
+      "hct": 0.397,
+      "mcv": 89.2,
+      "mch": 29.7,
+      "mchc": 332,
+      "rdw": 13.0,
+      "plt": 268
+     }
+    },
+    "fit": {
+     "v": "e",
+     "r": "fHb 4 µg Hb/g phân (âm tính; ngưỡng ≥ 10)",
+     "n": "Người có triệu chứng ruột: FIT phân tầng nguy cơ, dùng được cả dưới 50 tuổi; ≥ 10 µg Hb/g thì chuyển khẩn (ACPGBI/BSG 2022, KC 1, 2, 17). Chị cũng đã đến tuổi tầm soát (USPSTF 2021)."
+    },
+    "crp": {
+     "v": "a",
+     "r": "2 mg/L",
+     "n": "BSG 2021: CRP hoặc máu lắng cho người nghi IBS lần đầu; ACG 2021 KC 2: CRP, calprotectin khi có tiêu chảy. Ca táo bón, ít tiền: làm hay để lại đều được."
+    },
+    "mau_lang": {
+     "v": "a",
+     "r": "12 mm/giờ",
+     "n": "BSG 2021 cho dùng thay CRP."
+    },
+    "celiac": {
+     "v": "a",
+     "r": "Anti-tTG IgA âm tính",
+     "n": "BSG 2021 khuyên cho mọi người nghi IBS lần đầu; ACG 2021 KC 1 khi có tiêu chảy. Ít tiền thì để sau."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH 2,1 mUI/L · FT4 14,5 pmol/L",
+     "n": "WGO 2025 mục 3.3: xét nghiệm máu, gồm chức năng giáp, khi có chỉ định. Chưa có dấu suy giáp, để dành nếu không đỡ."
+    },
+    "glu": {
+     "v": "a",
+     "r": "5,2 mmol/L",
+     "n": "WGO 2025 mục 3.3: khi có chỉ định."
+    },
+    "xq_bung": {
+     "v": "a",
+     "r": "Nhiều phân dọc đại tràng trái, không mức hơi – dịch.",
+     "n": "BSG 2021: cân nhắc khi táo bón nổi trội để loại trừ ứ phân; khám đã thấy được nên không bắt buộc."
+    },
+    "noi_soi_dt": {
+     "v": "a",
+     "r": "(Phòng khám không có nội soi.) Nếu soi ở tuyến tỉnh: đại tràng bình thường.",
+     "n": "Không cần để chẩn đoán IBS khi không có dấu báo động (BSG 2021). Soi tầm soát theo tuổi, theo hẹn, vẫn là một lựa chọn (USPSTF 2021; ACG 2021, bàn luận KC 4).",
+     "thay_the": "fit"
+    },
+    "calprotectin": {
+     "v": "n",
+     "r": "Dưới 50 µg/g",
+     "n": "Không tiêu chảy; ACG 2021 KC 2 dành cho thể tiêu chảy, và từ 45 tuổi chỉ số dễ tăng giả (BSG 2021)."
+    },
+    "ca125": {
+     "v": "n",
+     "r": "CA-125 14 U/mL",
+     "n": "Chướng không dai dẳng; BSG 2021 cân nhắc CA-125 và siêu âm chậu khi phụ nữ chướng dai dẳng."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Hội chứng ruột kích thích thể táo bón (biểu hiện không điển hình); kèm viêm mũi dị ứng, nghi viêm mũi do thuốc co mạch",
+     "ok": 1,
+     "n": "Khó chịu, đau từng lúc 8 tháng, đỡ sau đi cầu, phân cứng; không dấu báo động, công thức máu và FIT bình thường."
+    },
+    {
+     "t": "Táo bón mạn tính đơn thuần (không phải IBS)",
+     "n": "Đau, khó chịu bụng tái phát liên quan đi cầu là nổi bật nên xếp vào IBS (Rome V)."
+    },
+    {
+     "t": "Ung thư đại trực tràng",
+     "n": "Không dấu báo động, Hb bình thường, thăm trực tràng không khối, FIT âm tính. FIT âm không loại trừ tuyệt đối nên vẫn phải theo dõi (ACPGBI/BSG 2022, KC 3, 8)."
+    },
+    {
+     "t": "Bệnh viêm ruột (viêm loét đại trực tràng, Crohn)",
+     "n": "Không tiêu chảy, không máu, không sốt, không sụt cân, Hb bình thường."
+    },
+    {
+     "t": "Đau thắt lưng cơ học do ngồi lâu",
+     "n": "Cơ cạnh sống hơi căng nhưng không giải thích phân cứng, đau đỡ sau đi cầu."
+    },
+    {
+     "t": "Bệnh phụ khoa, khối buồng trứng",
+     "n": "Chướng không dai dẳng, đau không theo kinh, khám phụ khoa bình thường."
+    },
+    {
+     "t": "Táo bón thứ phát do suy giáp",
+     "n": "Không triệu chứng gợi ý; xét TSH nếu không đỡ (WGO 2025, Bảng 3)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nói rõ chẩn đoán: IBS thể táo bón, rối loạn tương tác ruột – não; không làm tăng nguy cơ ung thư nhưng kéo dài, có lúc tái lại",
+     "v": "c",
+     "n": "BSG 2021 (mục Communicating a positive diagnosis): giải thích đơn giản; bệnh mạn, lúc tăng lúc giảm, không làm tăng nguy cơ ung thư."
+    },
+    {
+     "t": "Chất xơ hòa tan ispaghula (psyllium) bắt đầu 3–4 g/ngày, tăng dần; không dùng cám lúa mì",
+     "v": "c",
+     "n": "BSG 2021 (Dietary therapies): bắt đầu thấp để đỡ chướng, tránh xơ không hòa tan. ACG 2021 KC 11: xơ hòa tan, không dùng xơ không hòa tan."
+    },
+    {
+     "t": "Ăn đều bữa, bớt cà phê, đồ béo cay; đi bộ lại; không nhịn đi cầu, ngồi kiểu kê cao chân; uống đủ nước",
+     "v": "c",
+     "n": "Lời khuyên ăn uống bước một và vận động (BSG 2021); thói quen đi cầu, tư thế ngồi xổm, tăng nước, vận động (WGO 2025, mục 4.6)."
+    },
+    {
+     "t": "Ngưng naphazolin; rửa mũi nước muối, xịt corticoid mũi hằng ngày; đánh giá lại sau 2–4 tuần",
+     "v": "c",
+     "n": "Co mạch chỉ dùng ngắn (QĐ 5643/2015, Viêm mũi xoang cấp, mục 4.2: ví dụ 3 ngày, kéo dài có thể nặng hơn; ARIA 2024–2025: không quá 5 ngày). QĐ 3942/2014, Viêm mũi dị ứng: corticoid xịt dùng hằng ngày, đánh giá sau 2–4 tuần."
+    },
+    {
+     "t": "Nhắc tầm soát ung thư đại trực tràng: FIT âm lần này không thay cho các năm sau (làm lại định kỳ, hoặc soi tầm soát theo hẹn)",
+     "v": "c",
+     "n": "USPSTF 2021: từ 45 tuổi, FIT hằng năm hoặc soi 10 năm một lần. Đồng thuận châu Á – Thái Bình Dương 2022 (Statement 3, 6): FIT mỗi 1–2 năm hoặc soi 10 năm; bắt đầu trước 50 chưa chứng minh được hiệu quả chi phí. ACG 2021 (bàn luận KC 4): có IBS vẫn tầm soát theo tuổi."
+    },
+    {
+     "t": "Dặn dấu hiệu phải quay lại ngay và hẹn tái khám 4 tuần",
+     "v": "c",
+     "n": "Máu trong phân, phân đen, sụt cân, đau tăng dần hoặc đánh thức, khối bụng (BSG 2021, Khung 1; Morrison & Talley 2026, Khung 2). BSG 2021: tái khám trong vòng 2 tháng."
+    },
+    {
+     "t": "Thuốc chống co thắt, dầu bạc hà hoặc men vi sinh (tối đa 12 tuần)",
+     "v": "a",
+     "n": "ACG 2021 KC 12, 14 không ủng hộ chống co thắt, men vi sinh; BSG 2021 cho là có thể có ích; ACG KC 13 gợi ý dầu bạc hà."
+    },
+    {
+     "t": "Macrogol (PEG) khi phân vẫn cứng",
+     "v": "a",
+     "n": "BSG 2021: có thể giúp táo bón trong IBS; ACG 2021 KC 15: không dùng cho triệu chứng chung. WGO 2025, Bảng 9: 17 g/ngày."
+    },
+    {
+     "t": "Thử chế độ ít FODMAP có chuyên viên dinh dưỡng",
+     "v": "a",
+     "n": "ACG 2021 KC 10 (thử có thời hạn); BSG 2021 xếp bước hai."
+    },
+    {
+     "t": "Kê lại toa cũ (men tiêu hóa, thuốc đầy hơi) rồi hẹn, không hỏi khám lại",
+     "v": "w",
+     "n": "Toa cũ không trúng táo bón; bỏ lỡ chẩn đoán, thuốc nhỏ mũi và tầm soát."
+    },
+    {
+     "t": "Chuyển ngay đi nội soi đại tràng hoặc CT bụng",
+     "v": "w",
+     "n": "Không dấu báo động, FIT âm: nội soi không để chẩn đoán IBS (BSG 2021)."
+    },
+    {
+     "t": "Khuyên ăn thật nhiều xơ ngay, thêm cám lúa mì",
+     "v": "w",
+     "n": "Xơ không hòa tan làm đau và chướng nặng hơn; tăng xơ quá nhanh cũng gây chướng (BSG 2021; WGO 2025, mục 4.2)."
+    },
+    {
+     "t": "Cho loperamid hoặc kháng sinh 'cho sạch ruột'",
+     "v": "w",
+     "n": "Loperamid là thuốc gây táo bón (WGO 2025, Bảng 4); ca không có chỉ định kháng sinh."
+    },
+    {
+     "t": "Kiêng hẳn gluten hoặc làm xét nghiệm IgG thức ăn",
+     "v": "w",
+     "n": "BSG 2021 không khuyến cáo cả hai trong IBS."
+    },
+    {
+     "t": "Để chị nhỏ naphazolin tiếp vì chỉ là thuốc nhỏ mũi",
+     "v": "w",
+     "n": "Trái giới hạn dùng ngắn ngày (QĐ 5643/2015; ARIA 2024–2025)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Hội chứng ruột kích thích (IBS)",
+     "Thể táo bón",
+     "Biểu hiện không điển hình: than tức nặng, ê lưng; tự cho là không táo bón",
+     "Không dấu báo động; công thức máu, FIT bình thường",
+     "Kèm viêm mũi dị ứng, nghi viêm mũi do nhỏ thuốc co mạch kéo dài"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự làm: hỏi lại từ đầu dù đến theo hẹn → dạng phân, dấu báo động, thuốc kể cả thuốc nhỏ mũi → khám bụng, thăm trực tràng → công thức máu và FIT → chẩn đoán dương tính.",
+     "Rome V: đau hoặc khó chịu bụng tái phát, không liên tục, ≥ 3 ngày/tháng trong 3 tháng, khởi phát ≥ 6 tháng, kèm ≥ 2 trong 3: liên quan đi cầu, đổi số lần, đổi dạng phân (Rome Foundation, trang Rome V Criteria; Morrison & Talley 2026, Khung 1). Chị đạt: tức 3–4 ngày/tuần, 8 tháng, đỡ sau đi cầu, phân cứng.",
+     "So với Rome IV (đau ≥ 1 ngày/tuần; ACG 2021, Bảng 1): Rome V nhận lại 'khó chịu', hạ ngưỡng còn ≥ 3 ngày/tháng và yêu cầu không liên tục (Rome V, Drossman và cs. 2026, phần thay đổi của nhóm rối loạn ruột). Đây là bản mới của cùng tổ chức nên dùng Rome V; ca này đạt cả hai. BSG 2021 chọn định nghĩa thực dụng hơn (đau hoặc khó chịu kèm đổi thói quen đi cầu ≥ 6 tháng, không dấu báo động), chị cũng đạt.",
+     "Thể táo bón: trong các lần đi cầu bất thường, > 25% là Bristol 1–2 và < 25% là Bristol 6–7 (ACG 2021, mục xác định thể).",
+     "Vì sao dễ bỏ sót: chị nói 'ngày nào cũng đi', than tức nặng và ê lưng, gắn với chuyến xe dài. Đau lưng và triệu chứng ngoài ruột hay đi cùng IBS (BSG 2021, mục hỏi bệnh và thăm dò ở tuyến chuyên khoa); phải hỏi dạng phân và quan hệ đau – đi cầu.",
+     "Dấu báo động đã hỏi, khám: máu, phân đen, sụt cân, sốt, đau đêm, đau tăng dần, tiền sử gia đình, khối bụng, thiếu máu, thăm trực tràng: đều âm tính. WGO 2025 (Bảng 6) còn kể 'đổi thói quen, dạng phân' và 'mới khởi phát' là báo động của táo bón, trong khi BSG 2021 (Khung 1) chỉ coi đổi thói quen đi cầu là tiêu chí chuyển khi ≥ 60 tuổi. Ca xử trí cả hai góc nhìn: công thức máu, FIT, hẹn lại; soi tầm soát theo tuổi là lựa chọn chấp nhận.",
+     "Khởi phát ở tuổi 46: ACG 2021 (bàn luận KC 4) kể khởi phát khi lớn tuổi là dấu báo động nhưng không nêu mốc, Morrison & Talley 2026 lấy trên 50. KC 4 chỉ nói không soi thường quy ở người < 45 tuổi không dấu báo động; từ 45 tuổi còn phải xét tầm soát ung thư đại trực tràng.",
+     "Nguyên nhân thứ phát: phải rà thuốc (WGO 2025, Bảng 4). Tài liệu đã tải không cho thấy thuốc nhỏ mũi naphazolin gây táo bón, nên không gán cho nó. Ít nước, ít vận động, giờ đi cầu thất thường là yếu tố nguy cơ táo bón sửa được (WGO 2025, Bảng 2)."
+    ],
+    "phan_tich_xu_tri": [
+     "Ít tiền thì chọn xét nghiệm đổi được quyết định: công thức máu và FIT (thiếu máu hoặc FIT ≥ 10 µg Hb/g là phải thăm dò đại tràng). CRP/máu lắng, huyết thanh celiac: BSG 2021 khuyên cho mọi người, ACG 2021 gắn với tiêu chảy – nói rõ để chị chọn, không bắt buộc. TSH để dành nếu không đỡ.",
+     "Nội soi đại tràng: không để chẩn đoán IBS (BSG 2021); về tầm soát, USPSTF 2021 bắt đầu từ 45, đồng thuận châu Á 2022 cho rằng hạ dưới 50 chưa chứng minh được hiệu quả chi phí. Ghi cả hai; FIT hôm nay trước hết để phân tầng triệu chứng, đồng thời mở đầu việc tầm soát.",
+     "Điều trị bước đầu: chẩn đoán rõ, xơ hòa tan tăng từ từ, ăn uống – vận động, thói quen đi cầu. Thuốc bước hai chưa cần.",
+     "Thuốc nhỏ mũi là vấn đề riêng phải sửa: QĐ 5643/2015 và ARIA 2024–2025 đều không cho dùng kéo dài. Thay bằng rửa mũi và corticoid xịt; báo trước corticoid tác dụng chậm (ARIA 2024–2025, khuyến cáo 5.1.4).",
+     "Hẹn 4 tuần: xem mũi (QĐ 3942: 2–4 tuần) và ruột (BSG: trong 2 tháng); hiệu quả điều trị IBS đánh giá lúc 3 tháng (BSG 2021, Hình 2)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Ispaghula (vỏ hạt mã đề, psyllium)",
+      "ham_luong": "Theo gói có sẵn",
+      "lieu": "Bắt đầu 3–4 g/ngày, tăng dần theo dung nạp",
+      "duong": "Uống",
+      "thoi_diem": "Pha với nước theo hướng dẫn trên gói",
+      "so_ngay": "Dùng đều; đánh giá lại lúc tái khám và lúc 3 tháng",
+      "ghi_chu": "BSG 2021, Dietary therapies (liều đầu; tổng chất xơ có thể lên 20–30 g/ngày)."
+     },
+     {
+      "thuoc": "Natri clorid 0,9% rửa mũi",
+      "ham_luong": "Chai 0,9%",
+      "lieu": "Rửa hai bên, 2–4 lần/ngày",
+      "duong": "Rửa mũi",
+      "thoi_diem": "Rửa trước khi xịt thuốc",
+      "so_ngay": "Hằng ngày",
+      "ghi_chu": "QĐ 4235/2012, Ho kéo dài, mục 3.1."
+     },
+     {
+      "thuoc": "Budesonid hoặc fluticason xịt mũi",
+      "ham_luong": "Bình xịt định liều",
+      "lieu": "1–2 xịt mỗi bên × 2 lần/ngày",
+      "duong": "Xịt mũi",
+      "thoi_diem": "Sau rửa mũi",
+      "so_ngay": "Đánh giá sau 2–4 tuần; chỉ ngưng sau khi hết triệu chứng ít nhất 1 tháng",
+      "ghi_chu": "Liều: QĐ 4235/2012, Ho kéo dài, mục 3.1. Thời gian: QĐ 3942/2014, Viêm mũi dị ứng, mục 4–5."
+     }
+    ],
+    "dan_do": [
+     "Uống gói xơ (ispaghula) mỗi ngày, bắt đầu ít (3–4 g), tăng dần; uống đủ nước. Đừng thêm cám lúa mì (BSG 2021).",
+     "Ăn đủ bữa, đi bộ lại, bớt cà phê. Mắc đi cầu thì đi ngay, kê chân lên ghế thấp cho dễ.",
+     "Bỏ thuốc nhỏ mũi naphazolin. Rửa mũi rồi xịt thuốc corticoid mỗi ngày, thuốc này cần kiên trì mới thông.",
+     "Đừng tự thêm thuốc khác mà chưa hỏi bác sĩ, có loại làm táo bón nặng hơn.",
+     "Quay lại ngay nếu đi cầu ra máu hay phân đen, sụt cân, đau tăng dần hoặc đau làm thức giấc, sờ thấy cục ở bụng, bụng chướng suốt không xẹp.",
+     "Tái khám sau 4 tuần. Những năm sau nhớ thử máu ẩn trong phân lại (USPSTF 2021)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 5 tuần",
+   "tiep_don": "Chị Phương tái khám sau 5 tuần. Lần trước: IBS thể táo bón, công thức máu bình thường, FIT âm tính; được dặn dùng ispaghula, sửa ăn uống và đi cầu, ngưng thuốc nhỏ mũi co mạch, rửa mũi, xịt corticoid. Chị báo bụng không đỡ. Cân 54 kg, HA 118/74, mạch 76, nhiệt 36,7, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển chị đi chuyên khoa hay nội soi ngay chỉ vì 'không đỡ' là quá sớm: BSG 2021 (mục khuyến cáo chuyển tuyến) dành việc chuyển cho trường hợp còn nghi chẩn đoán, triệu chứng nặng, kháng điều trị bước đầu hoặc người bệnh yêu cầu, trong khi chưa rõ bước đầu đã được làm đúng chưa. Chị tốn tiền và ngày công, còn những gì đang làm bụng khó chịu vẫn tiếp diễn ở nhà. Dễ mất lòng tin và bỏ theo dõi."
+   },
+   "loi_mo": "Bác sĩ ơi, chị làm theo rồi mà không đỡ, bụng còn căng hơn. Hay bác sĩ đổi cho chị thuốc gì mạnh hơn đi.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "118/74",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "khong_do",
+     "noi_dung": "Vẫn tức nặng, đau quặn như cũ, chiều căng hơn. Giờ 2 ngày mới đi cầu một lần, phân cứng.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đỡ sau 5 tuần"
+    },
+    {
+     "id": "ispaghula",
+     "noi_dung": "Hôm đầu pha liền 3 gói (khoảng 10 g) cho mau có tác dụng, uống ít nước, chướng quá nên bỏ sau 5 ngày.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'uống đều không' chỉ đáp 'cũng có uống'. Chỉ kể khi hỏi mỗi ngày mấy gói, pha bao nhiêu nước, còn bao nhiêu gói.",
+     "k": 1,
+     "y": "Dùng sai liều rồi bỏ"
+    },
+    {
+     "id": "cam",
+     "noi_dung": "Thay bằng cám lúa mì rang trộn sữa chua mỗi sáng và ăn rau sống thật nhiều, vì nghĩ xơ nào cũng tốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Xơ không hòa tan làm chướng"
+    },
+    {
+     "id": "khang_histamin",
+     "noi_dung": "Bỏ được naphazolin, nhưng mấy đêm đầu nghẹt không ngủ nổi; xịt corticoid 3 hôm chưa thấy thông nên thôi. Từ đó tối nào cũng uống 1 viên chlorpheniramin 4 mg lấy ở tủ thuốc cơ quan.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi về 'toa bác sĩ' chỉ nói đã bỏ thuốc nhỏ mũi. Chỉ kể khi hỏi còn xịt corticoid không, nghẹt mũi thì làm gì, tối có uống thêm thuốc gì.",
+     "k": 1,
+     "y": "Thuốc kháng cholinergic mới dùng; bỏ corticoid xịt"
+    },
+    {
+     "id": "sinh_hoat",
+     "noi_dung": "Mấy tuần nay trực đêm dày hơn, đang tắm cho các cụ thì nhịn đi cầu, uống ít nước, mệt nên chưa đi bộ lại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nhịn đi cầu, ít nước, ít vận động"
+    },
+    {
+     "id": "bao_dong2",
+     "noi_dung": "Không ra máu, không phân đen, không sụt cân, không sốt, không đau đánh thức.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rà lại dấu báo động"
+    },
+    {
+     "id": "chuong2",
+     "noi_dung": "Sáng ngủ dậy bụng vẫn xẹp, về chiều mới căng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chướng không dai dẳng"
+    },
+    {
+     "id": "tong_phan",
+     "noi_dung": "Rặn nhiều vì phân cứng, nhưng không phải dùng tay móc hay ấn để đi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Gợi ý rối loạn tống phân chưa rõ"
+    },
+    {
+     "id": "tien2",
+     "noi_dung": "Vừa lãnh lương, làm thêm được một xét nghiệm nếu thật cần; soi trên tỉnh thì chưa kham nổi.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Khả năng chi trả"
+    },
+    {
+     "id": "tam_ly2",
+     "noi_dung": "Hơi nản, ngủ kém vì trực đêm và nghẹt mũi, vẫn đi làm bình thường.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tâm lý, giấc ngủ"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, niêm mạc hồng, cân 54 kg không đổi, không hạch thượng đòn.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, chướng nhẹ, gõ vang, ấn tức hố chậu trái, còn sờ được phân ở đại tràng sigma. Không khối, không phản ứng.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Phân cứng trong trực tràng, không khối, không máu; rặn thử cơ thắt giãn theo.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Cuốn mũi còn phù, bớt đỏ, dịch trong, không mủ.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không hạch.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "tsh": {
+     "v": "u",
+     "r": "TSH 2,3 mUI/L · FT4 14,2 pmol/L",
+     "n": "Táo bón không đỡ: loại nguyên nhân thứ phát (WGO 2025, mục 3.3, Bảng 3; mục 4.1: thất bại bước đầu thì xét nghiệm máu)."
+    },
+    "glu": {
+     "v": "a",
+     "r": "5,3 mmol/L",
+     "n": "WGO 2025 mục 3.3, khi có chỉ định."
+    },
+    "canxi": {
+     "v": "a",
+     "r": "Canxi toàn phần 2,31 mmol/L",
+     "n": "Tăng canxi máu là nguyên nhân táo bón thứ phát (WGO 2025, Bảng 3)."
+    },
+    "celiac": {
+     "v": "a",
+     "r": "Anti-tTG IgA âm tính",
+     "n": "BSG 2021 khuyên cho người nghi IBS nếu lần trước chưa làm."
+    },
+    "xq_bung": {
+     "v": "a",
+     "r": "Nhiều phân ở đại tràng trái và trực tràng, không tắc.",
+     "n": "BSG 2021: để loại trừ ứ phân."
+    },
+    "ca125": {
+     "v": "a",
+     "r": "CA-125 15 U/mL",
+     "n": "Chướng không dai dẳng nên không bắt buộc (BSG 2021)."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Hb 131 g/L · BC 6,6 G/L · TC 270 G/L",
+     "n": "Vừa làm 5 tuần trước, không triệu chứng mới: tiết kiệm tiền."
+    },
+    "fit": {
+     "v": "n",
+     "r": "Âm tính",
+     "n": "Vừa làm 5 tuần trước; làm lại theo lịch tầm soát."
+    },
+    "noi_soi_dt": {
+     "v": "a",
+     "r": "(Phòng khám không có nội soi.)",
+     "n": "Không khẩn: chưa dấu báo động, FIT âm. WGO 2025 (mục 4.1) đặt đánh giá đại tràng khi điều trị ban đầu thất bại, nhưng ở đây bước đầu chưa được làm đúng."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "IBS thể táo bón chưa đỡ do điều trị bước đầu chưa đúng (bỏ ispaghula, ăn cám, uống chlorpheniramin hằng đêm, nhịn đi cầu, ít vận động)",
+     "ok": 1,
+     "n": "Đủ lý do cụ thể giải thích; không dấu báo động mới."
+    },
+    {
+     "t": "IBS kháng điều trị",
+     "n": "Chưa gọi là kháng trị khi bước đầu chưa được thử đủ."
+    },
+    {
+     "t": "Ung thư đại trực tràng",
+     "n": "Không dấu báo động mới, FIT âm 5 tuần trước; vẫn theo dõi."
+    },
+    {
+     "t": "Bệnh viêm ruột",
+     "n": "Không tiêu chảy, không máu, không sụt cân, không sốt."
+    },
+    {
+     "t": "Rối loạn tống phân (sàn chậu)",
+     "n": "Rặn thử giãn đúng, không dùng tay hỗ trợ. Nếu dùng đúng thuốc vẫn không đỡ thì đo áp lực hậu môn – trực tràng (ACG 2021 KC 9)."
+    },
+    {
+     "t": "Táo bón do suy giáp hoặc tăng canxi máu",
+     "n": "Không gợi ý trên lâm sàng; TSH nên xét để yên tâm vì chưa đỡ."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giữ chẩn đoán, chỉ rõ từng lý do chưa đỡ, không trách; cùng chị lập lại kế hoạch",
+     "v": "c",
+     "n": "Quan hệ thầy thuốc – người bệnh và hiểu biết chung là then chốt trong IBS (BSG 2021)."
+    },
+    {
+     "t": "Ngưng chlorpheniramin buổi tối, không tự lấy thuốc ở tủ cơ quan",
+     "v": "c",
+     "n": "Kháng histamin thế hệ 1 kháng cholinergic mạnh, gây táo bón (AGS Beers 2023, Bảng 2 và 7; WGO 2025, Bảng 4 kể nhóm kháng histamin)."
+    },
+    {
+     "t": "Dùng lại ispaghula đúng cách 3–4 g/ngày, đủ nước, tăng dần; ngưng cám lúa mì",
+     "v": "c",
+     "n": "Liều đầu lớn gây chướng; xơ không hòa tan làm nặng thêm (BSG 2021; WGO 2025, mục 4.2)."
+    },
+    {
+     "t": "Xịt corticoid mũi đều mỗi ngày và rửa mũi; còn nghẹt nhiều thì thêm kháng histamin không gây buồn ngủ hoặc bình xịt phối hợp histamin + corticoid; không quay lại thuốc nhỏ co mạch",
+     "v": "c",
+     "n": "QĐ 3942/2014: ưu tiên kháng histamin không gây buồn ngủ, corticoid xịt dùng hằng ngày. ARIA 2024–2025 (5.1.4): xịt phối hợp giúp đỡ nhanh."
+    },
+    {
+     "t": "Đặt giờ đi cầu, không nhịn khi trực, mang theo chai nước, đi bộ lại",
+     "v": "c",
+     "n": "WGO 2025, mục 4.6 và Bảng 2 (giờ đi cầu đều); vận động cho mọi người IBS (BSG 2021)."
+    },
+    {
+     "t": "Hẹn 6–8 tuần, đánh giá hiệu quả lúc đủ 3 tháng; dặn lại dấu báo động; dùng đúng vẫn không đỡ thì chuyển khám tiêu hóa",
+     "v": "c",
+     "n": "Đánh giá lúc 3 tháng, chuyển khi kháng điều trị bước đầu (BSG 2021, Hình 2 và khuyến cáo chuyển); đo sàn chậu khi táo bón kháng trị (ACG 2021 KC 9)."
+    },
+    {
+     "t": "Thêm macrogol (PEG) 17 g/ngày nếu phân vẫn cứng",
+     "v": "a",
+     "n": "WGO 2025, Bảng 9; BSG 2021 (yếu); ACG 2021 KC 15 không ủng hộ cho triệu chứng chung."
+    },
+    {
+     "t": "Amitriptylin liều thấp 10 mg buổi tối",
+     "v": "a",
+     "n": "BSG 2021: thuốc bước hai; thuốc ba vòng cũng gây táo bón (WGO 2025, Bảng 4) nên cân nhắc kỹ ở thể táo bón."
+    },
+    {
+     "t": "Chống co thắt, dầu bạc hà, men vi sinh, ít FODMAP hoặc trị liệu tâm lý",
+     "v": "a",
+     "n": "Các lựa chọn thêm, bằng chứng yếu đến vừa (ACG 2021 KC 10, 13, 24; BSG 2021)."
+    },
+    {
+     "t": "Chuyển ngay đi nội soi đại tràng vì 'điều trị không đỡ'",
+     "v": "w",
+     "n": "Chưa dấu báo động, bước đầu chưa làm đúng, chị khó khăn tiền bạc (BSG 2021)."
+    },
+    {
+     "t": "Tăng gấp đôi gói xơ hoặc thêm thật nhiều cám cho mau",
+     "v": "w",
+     "n": "Chướng, đau nặng hơn (BSG 2021; WGO 2025, mục 4.2)."
+    },
+    {
+     "t": "Kê bisacodyl uống mỗi tối, không hẹn ngày ngưng",
+     "v": "w",
+     "n": "AGA–ACG 2023 KC 5: dùng ngắn hạn (≤ 4 tuần) hoặc cứu, dùng lâu còn thiếu dữ liệu; BSG 2021: ở IBS táo bón mới thử nhuận tràng thẩm thấu."
+    },
+    {
+     "t": "Cho quay lại thuốc nhỏ co mạch để ngủ được",
+     "v": "w",
+     "n": "Đã lệ thuộc nhiều năm; dùng kéo dài làm nặng thêm (QĐ 5643/2015)."
+    },
+    {
+     "t": "Kê kháng sinh đường ruột (rifaximin)",
+     "v": "w",
+     "n": "ACG 2021 KC 20 và BSG 2021 chỉ xét rifaximin cho thể tiêu chảy."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "IBS thể táo bón, chưa đỡ",
+     "Do dùng ispaghula sai rồi bỏ, ăn cám lúa mì",
+     "Do thuốc khác: chlorpheniramin hằng đêm",
+     "Do nhịn đi cầu, ít nước, ít vận động",
+     "Viêm mũi dị ứng chưa kiểm soát (bỏ corticoid xịt)"
+    ],
+    "phan_tich_chan_doan": [
+     "Quy trình khi 'không đỡ': (1) chẩn đoán còn đúng không – rà dấu báo động, khám lại; (2) thuốc đã kê có dùng đúng liều, đúng cách; (3) có thuốc hay thức ăn mới; (4) biến chứng hoặc rối loạn đi kèm (ứ phân, sàn chậu, suy giáp).",
+     "Chẩn đoán vẫn đứng vững: tính chất đau không đổi, không sụt cân, không máu, chướng về chiều và xẹp buổi sáng; FIT lần trước âm tính (ACPGBI/BSG 2022, KC 8: theo dõi kèm lưới an toàn).",
+     "Tuân thủ: chị uống khoảng 10 g ngay hôm đầu thay vì 3–4 g, rồi bỏ (BSG 2021: liều đầu thấp để đỡ chướng); là điều dưỡng cũng vẫn cần hỏi cụ thể số gói, lượng nước.",
+     "Thuốc khác: chlorpheniramin kháng cholinergic mạnh, gây táo bón (AGS Beers 2023; tiêu chí viết cho người cao tuổi, tác dụng dược lý thì chung). Nó vào đơn vì chị bỏ corticoid xịt khi chưa thấy tác dụng.",
+     "Cám lúa mì là xơ không hòa tan, làm đau chướng nặng hơn (BSG 2021)."
+    ],
+    "phan_tich_xu_tri": [
+     "Không cần thuốc 'mạnh hơn' khi bước đầu chưa được làm đúng: sửa từng lý do rồi mới đánh giá lúc 3 tháng (BSG 2021).",
+     "Mũi phải được giải quyết cùng ruột: không chữa nghẹt thì chị sẽ uống lại chlorpheniramin.",
+     "Xét nghiệm: chỉ TSH đáng làm thêm nếu chị đủ tiền; không lặp công thức máu, FIT vừa làm.",
+     "FIT âm mà triệu chứng dai dẳng không giải thích được, còn lo ngại thì vẫn chuyển (ACPGBI/BSG 2022, KC 9); ở đây đã có lý do giải thích.",
+     "Soi đại tràng: WGO 2025 đặt đánh giá đại tràng khi điều trị ban đầu thất bại; BSG 2021 không soi nếu không có dấu báo động. Ở đây chưa phải thất bại thật; soi tầm soát theo tuổi khi chị có điều kiện vẫn hợp lý."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Ispaghula (psyllium)",
+      "ham_luong": "Theo gói có sẵn",
+      "lieu": "3–4 g/ngày, tăng dần theo dung nạp; không dồn liều",
+      "duong": "Uống",
+      "thoi_diem": "Pha đủ nước theo hướng dẫn trên gói",
+      "so_ngay": "Đều đặn; đánh giá lúc đủ 3 tháng",
+      "ghi_chu": "BSG 2021, Dietary therapies."
+     },
+     {
+      "thuoc": "Budesonid hoặc fluticason xịt mũi",
+      "ham_luong": "Bình xịt định liều",
+      "lieu": "1–2 xịt mỗi bên × 2 lần/ngày",
+      "duong": "Xịt mũi",
+      "thoi_diem": "Sau rửa nước muối",
+      "so_ngay": "Hằng ngày; chỉ ngưng sau khi hết triệu chứng ít nhất 1 tháng",
+      "ghi_chu": "QĐ 4235/2012, Ho kéo dài, mục 3.1; QĐ 3942/2014, Viêm mũi dị ứng."
+     },
+     {
+      "thuoc": "Natri clorid 0,9% rửa mũi",
+      "ham_luong": "Chai 0,9%",
+      "lieu": "2–4 lần/ngày",
+      "duong": "Rửa mũi",
+      "thoi_diem": "Trước khi xịt",
+      "so_ngay": "Hằng ngày",
+      "ghi_chu": "QĐ 4235/2012, Ho kéo dài, mục 3.1."
+     },
+     {
+      "thuoc": "Macrogol (PEG) – chỉ khi phân vẫn cứng",
+      "ham_luong": "Gói bột",
+      "lieu": "17 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Pha nước theo hướng dẫn",
+      "so_ngay": "Khi cần, xem lại lúc tái khám",
+      "ghi_chu": "WGO 2025, Bảng 9. Lựa chọn thêm, không bắt buộc."
+     }
+    ],
+    "dan_do": [
+     "Gói xơ: mỗi ngày một ít (3–4 g), uống nhiều nước, tăng từ từ. Thôi cám lúa mì (BSG 2021).",
+     "Ngưng chlorpheniramin. Xịt mũi đều mỗi ngày dù chưa thấy đỡ ngay; nghẹt quá thì gọi hoặc ghé phòng khám, đừng nhỏ thuốc co mạch lại.",
+     "Khi trực, nhờ đồng nghiệp trông các cụ để đi cầu, đừng nhịn; mang theo chai nước; đi bộ lại.",
+     "Hiểu rằng bệnh có lúc tái lại, nhất là khi đi xe dài, trực dày: chuẩn bị nước, gói xơ, xuống xe đi lại khi được.",
+     "Quay lại ngay nếu ra máu, phân đen, sụt cân, đau làm thức giấc, đau tăng dần.",
+     "Tái khám sau 6–8 tuần; lúc đủ 3 tháng xem lại hiệu quả (BSG 2021)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Sau lần khám thứ hai, chị ngưng chlorpheniramin, xịt mũi đều, uống ispaghula từ liều nhỏ và đặt giờ đi cầu. Hai tháng sau phân mềm, đi đều, chỉ thỉnh thoảng tức nhẹ; mũi thông, ngủ được. Bốn tháng sau, chị lại ngồi xe đường dài về quê rồi trực bù liên tục, quên gói xơ, nhịn đi cầu: tức bụng và phân cứng tái phát. Lần này chị không tự mua thuốc mà quay lại sớm, không có dấu báo động, dùng lại kế hoạch cũ và đỡ sau vài tuần. IBS tái phát không có nghĩa là chẩn đoán sai, nhưng mỗi đợt vẫn phải hỏi lại dấu báo động.",
+ "nhieu": [
+  "Ê lưng sau chuyến xe và ngồi lâu: cơ cạnh sống chỉ căng nhẹ, không giải thích được phân cứng và đau đỡ sau đi cầu.",
+  "Phòng khám không có siêu âm: chẩn đoán IBS không cần siêu âm; chướng không dai dẳng nên chưa phải gửi đi siêu âm chậu.",
+  "Thuốc nhỏ mũi nhiều năm không phải nguyên nhân táo bón đã được chứng minh, nhưng là vấn đề phải xử lý; bỏ dở corticoid xịt dẫn tới chlorpheniramin ở lượt 2."
+ ],
+ "bai_hoc_bien": [
+  "Không điển hình: than 'tức nặng, ê lưng' và 'ngày nào cũng đi cầu' vẫn có thể là IBS thể táo bón; hỏi dạng phân.",
+  "Đến theo hẹn: đừng chỉ chép toa cũ, hỏi khám lại từ đầu.",
+  "Ít tiền: công thức máu và FIT trước; nói rõ xét nghiệm nào để sau.",
+  "Không có siêu âm: dựa vào tiêu chuẩn triệu chứng, dấu báo động và khám, kể cả thăm trực tràng.",
+  "Điều dưỡng vẫn có thể dùng sai thuốc: hỏi cụ thể, không đoán.",
+  "Đi xa ngồi lâu, trực đêm, nhịn đi cầu là hoàn cảnh khởi phát và tái phát cần chuẩn bị trước.",
+  "Không đỡ: rà chẩn đoán, cách dùng, thuốc khác rồi mới đổi bậc."
+ ],
+ "diem_nho": [
+  "Rome V: đau hoặc khó chịu bụng ≥ 3 ngày/tháng, không liên tục, khởi phát ≥ 6 tháng, ≥ 2/3 yếu tố liên quan đi cầu, số lần, dạng phân (Rome Foundation).",
+  "IBS thể táo bón: xơ hòa tan tăng từ từ, tránh cám (BSG 2021; ACG 2021 KC 11).",
+  "FIT ≥ 10 µg Hb/g ở người có triệu chứng: chuyển thăm dò khẩn (ACPGBI/BSG 2022, KC 2).",
+  "Thuốc co mạch nhỏ mũi chỉ dùng vài ngày (QĐ 5643/2015; ARIA 2024–2025).",
+  "Kháng histamin thế hệ 1 gây táo bón (AGS Beers 2023)."
+ ],
+ "nguon": [
+  "Rome Foundation – Rome V Criteria, mục IBS – nguồn bổ sung tự tìm: https://theromefoundation.org/rome-v-criteria/",
+  "Morrison S, Talley N. Diagnosis and management of irritable bowel syndrome. Aust Prescr 2026;49:93–98 – nguồn bổ sung tự tìm: https://pmc.ncbi.nlm.nih.gov/articles/PMC13268845/",
+  "Drossman DA và cs. Rome V – Disorders of Gut–Brain Interaction and the Rome V Process. Gastroenterology 2026;170(6) – TL-0252",
+  "BSG 2021 – quản lý IBS (Gut 70:1214–1240) – TL-0220",
+  "ACG 2021 – quản lý IBS – bản trong kho tltk-10000-ca (mục TL-0218)",
+  "ACPGBI/BSG 2022 – FIT ở người có triệu chứng – TL-0214",
+  "WGO 2025 – Constipation global guideline – kho tltk-10000-ca",
+  "AGA–ACG 2023 – thuốc điều trị táo bón mạn (KC 5) – TL-0208",
+  "USPSTF 2021 – tầm soát ung thư đại trực tràng – TL-0221; Asia-Pacific 2022 – TL-0217",
+  "Bộ Y tế QĐ 5643/2015 – bệnh tai mũi họng – TL-0130; QĐ 4235/2012 – bệnh hô hấp – TL-0131; QĐ 3942/2014 – dị ứng, miễn dịch lâm sàng – kho tltk-10000-ca",
+  "ARIA–EAACI 2024–2025 Part I – TL-0546",
+  "AGS Beers Criteria 2023 – TL-0022"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-25. Đã đọc: TL-0252 (thay đổi Rome V cho IBS); TL-0220 (chẩn đoán, khung 1, xét nghiệm, điều trị, hình 2); ACG 2021 (bảng KC, Bảng 1, xác định thể); TL-0214 (KC 1–17); WGO 2025 (Bảng 2–4, 6, 9, mục 3.3, 4.1, 4.2, 4.6); TL-0208; TL-0221; TL-0217; TL-0130; TL-0131; QĐ 3942; TL-0546 (5.1.4); TL-0022.",
+  "Tệp TL-0187 trong kho là khảo sát dịch tễ Rome V (Sperber, Gut 2026), không phải bài Bowel Disorders (Corsetti 2026, chưa có trong kho); tiêu chuẩn IBS lấy từ trang Rome Foundation và bài tổng quan 2026. TL-0218 trong txt tltk-10000-ca-2 là nhãn thuốc, không dùng.",
+  "Không có trong tài liệu đã tải: liên quan thuốc nhỏ mũi naphazolin với táo bón; giá xét nghiệm (giá trong app); mốc hẹn 4 tuần và 6–8 tuần là chọn của ca trong khung BSG/QĐ 3942."
+ ]
+}
