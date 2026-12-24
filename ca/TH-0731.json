@@ -1,0 +1,617 @@
+{
+ "ma_ca": "TH-0731",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TH_ngo_doc_thuc_pham",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Ngộ độc thực phẩm",
+  "chan_doan_phai_loai_tru": [
+   "Tả",
+   "Viêm ruột thừa",
+   "Nhiễm khuẩn huyết"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Từng khám 3 nơi không khỏi",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "nghe_nghiep": "Lao công (công nhân vệ sinh quét đường, gom rác)",
+  "yeu_to_khoi_phat": "Sau lao động ngoài trời nắng",
+  "thuoc_dang_dung": "Thuốc dạ dày tự mua (omeprazol, gói kháng acid)",
+  "ly_do_that_su_den_kham": "Đọc thông tin trên mạng nên lo lắng",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Trần Thị Thúy Liễu",
+  "tuoi": 32,
+  "gioi": "Nữ",
+  "nghe": "Lao công: công nhân vệ sinh quét đường, gom rác ca sáng",
+  "can_nang": 48.5,
+  "chieu_cao": 154,
+  "xung_ho": "Chị tự xưng 'em', gọi bác sĩ là 'bác sĩ'. Bác sĩ gọi 'chị Liễu' hoặc 'chị'.",
+  "tinh_cach": "Thẳng tính, chịu khó, tiếc tiền nên không bỏ đồ ăn và tự mua thuốc cho nhanh. Nói giọng miền Nam, câu ngắn. Đang mệt, mất ngủ, hay thở dài; nghe giải thích rõ ràng thì chịu làm theo.",
+  "kieu_nhieu": "Từng khám 3 nơi không khỏi: mở đầu hơi gắt, đòi 'thuốc mạnh', hỏi móc 'bác sĩ có truyền được chai nào không'; kể lẫn lộn ngày và thuốc của ba nơi. Bị ngắt lời hoặc kê thuốc ngay thì trả lời cộc lốc. Được nghe hết, được công nhận là mệt và được giải thích thì dịu lại, mở giỏ thuốc và nói điều mình sợ.",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#b9805a",
+   "toc": "#1f1712",
+   "kieuToc": "bui",
+   "ao": "#e08a2e",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Đau bụng, đi cầu phân lỏng 4 ngày, khám ba nơi chưa hết",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám không có máy siêu âm; bệnh viện quận cách 5 km mới có siêu âm và CT. Công thức máu, sinh hóa cơ bản, soi phân làm tại chỗ, cấy phân gửi ngoài."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Trần Thị Thúy Liễu, 32 tuổi, công nhân vệ sinh đường phố, tự chạy xe máy đến. Đau bụng, đi cầu phân lỏng mấy ngày nay. Sinh hiệu: HA 108/70 mmHg, mạch 88 l/p, nhiệt độ 37,2 °C, nhịp thở 16 l/p, SpO₂ 99%. Cân nặng 48,5 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Cho chị Liễu nhập viện lúc này là quá tay: chị tỉnh, mạch 88, huyết áp đứng 102/68, uống được, chỉ mất nước nhẹ, mà truyền tĩnh mạch dành cho mất nước nặng, sốc, rối loạn tri giác hoặc uống thất bại (IDSA 2017 khuyến cáo 41). Chị mất thêm ngày công, tiền giường, hai con không người trông, dễ bị cho thêm một đợt kháng sinh nữa. Gói sữa dạ dày trong giỏ vẫn có thể không ai hỏi tới, còn chị tin chắc là bệnh mình nguy hiểm thật.",
+    "chuyen_tuyen": "Viết giấy chuyển bệnh viện quận để siêu âm, CT vì 'đi ba chỗ không khỏi' là thừa: số lần đi cầu đang giảm, bụng mềm, Alvarado 2 điểm, dưới ngưỡng 5 dùng để loại viêm ruột thừa (WSES 2020 mục Q.1.1). Chị phải chờ cả buổi ở tuyến trên, tốn tiền, có thể bị làm lại từ đầu với thêm một toa thuốc, tức là nơi thứ tư, và lời giải thích chị cần vẫn chưa được nghe.",
+    "cap_cuu": "Gọi xe cấp cứu vì chị sợ botulinum hay nhiễm trùng máu là sai mức độ: không sụp mi, nhìn đôi, yếu cơ (QĐ 3875/2020 mục 3.1) và không có tiêu chí nguy cơ cao của nhiễm khuẩn huyết (NICE NG253 Bảng 1). Một chuyến cấp cứu 'xác nhận' trong đầu chị rằng mình đang liệt, chiếm xe và giường của người cần thật, chi phí đè lên gia đình đang sống bằng lương ngày.",
+    "theo_doi": "Giữ chị lại phòng khám truyền dịch theo dõi vài giờ không sai chết người nhưng là thừa: chị uống được và không hạ huyết áp tư thế, Oresol là đủ (QĐ 5642/2015 mục 4.2.3a; IDSA 2017 khuyến cáo 39). Chị lại hiểu rằng chỉ có chai nước mới chữa được, không tập uống Oresol, mất thêm buổi làm và tiền, và ngày mai đi tiếp chỗ khác để xin truyền."
+   },
+   "loi_mo": "Bác sĩ ơi, em đi cầu từ tối thứ Hai tới giờ, chạy ba chỗ rồi mà chưa dứt. Bác sĩ có thuốc nào mạnh mạnh cho em không, chứ em nghỉ hoài là mất việc.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "108/70",
+    "nhiet": "37,2",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đau bụng, đi cầu phân lỏng từ đêm thứ Hai tới nay (hôm nay thứ Sáu), đã đi ba chỗ mà chưa hết. Muốn xin thuốc thật mạnh để mai đi làm.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "bua_an",
+     "noi_dung": "4 giờ rưỡi sáng thứ Hai em gói cơm mang theo: cơm, trứng chiên, chả lụa mua từ chiều Chủ nhật để ngoài bếp qua đêm. Hộp cơm bỏ trong giỏ treo trên xe rác, nắng gắt, 12 giờ trưa mới ăn; cơm nghe hơi chua nhưng tiếc nên ăn hết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bữa ăn nghi ngờ: thức ăn để ngoài nhiệt độ cao nhiều giờ"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Khoảng 10 giờ tối thứ Hai (chừng 10 giờ sau bữa trưa) đau quặn quanh rốn, buồn nôn, nôn 3 lần, đi cầu toàn nước, gai lạnh rồi nóng; cặp nhiệt ở nhà 38,2 °C.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thời gian ủ bệnh và triệu chứng khởi đầu"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Thứ Ba đi 7–8 lần, thứ Tư 6 lần, hôm qua 4 lần, sáng nay 2 lần. Phân lỏng nước vàng nâu, không máu, không nhầy, không đen, không trắng đục như nước vo gạo, không mót rặn. Hết nôn từ tối thứ Tư, còn lợm giọng, chán ăn; hết sốt từ thứ Tư (cặp 37 °C).",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Số lần đi ngoài đang giảm; không máu, không kiểu tả, hết sốt"
+    },
+    {
+     "id": "dau_bung",
+     "noi_dung": "Đau từng cơn quanh rốn và trên rốn, đi cầu xong thì bớt; không chạy xuống bụng dưới bên phải, ho hay đi lại không đau thêm. Hôm nay chỉ còn âm ỉ nhẹ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tính chất đau: không di chuyển xuống hố chậu phải"
+    },
+    {
+     "id": "nguoi_cung_an",
+     "noi_dung": "Chị Hoa quét cùng tuyến ăn ké miếng chả và trứng, tối đó cũng đau bụng, đi cầu 3 lần, hôm sau tự hết. Chồng con ở nhà không ăn hộp cơm đó, không ai bị.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Người cùng ăn cũng mắc"
+    },
+    {
+     "id": "ba_noi",
+     "noi_dung": "Thứ Ba: quầy thuốc đầu hẻm bán 'thuốc liều', em uống một ngày. Thứ Tư: phòng mạch tư truyền một chai nước, tiêm một mũi, phát thuốc gói uống 2 ngày (sáng nay hết), nói 'viêm ruột' mà không nói tên thuốc. Thứ Năm: trạm y tế phường khám, phát Oresol với men, dặn vài ngày sẽ khỏi; em nghe mà không tin.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ba nơi đã khám và những gì đã làm"
+    },
+    {
+     "id": "tui_thuoc",
+     "noi_dung": "Trong giỏ còn: vỉ loperamid 2 mg (quầy thuốc bán, thứ Ba uống 4 viên), một bịch viên không nhãn cũng của quầy thuốc, mấy gói men, 4 gói Oresol chưa pha gói nào. Kháng sinh đã tiêm và đã uống tên gì thì không biết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ lấy ra khi bác sĩ hỏi còn giữ thuốc, vỏ thuốc nào không, cho xem.",
+     "y": "Thuốc chồng chéo, không rõ tên"
+    },
+    {
+     "id": "thuoc_da_day",
+     "noi_dung": "Em 'đau bao tử' (rát trên rốn lúc đói) chừng nửa năm, tự mua omeprazol 20 mg uống mỗi sáng hơn 3 tháng nay, rát thì uống thêm gói 'sữa dạ dày'. Từ thứ Ba đau bụng nên uống 4–5 gói một ngày cho êm bụng. Ngoài gói ghi nhôm hydroxyd và magnesi hydroxyd.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi 'đã uống thuốc gì trị tiêu chảy' thì chị chỉ kể thuốc của ba nơi. Chỉ kể khi bác sĩ hỏi thuốc dạ dày, thuốc tự mua, thuốc uống hằng ngày, hoặc xin xem hết thuốc trong giỏ rồi thấy gói sữa dạ dày.",
+     "y": "Thuốc dạ dày tự mua: kháng acid có magnesi, PPI kéo dài"
+    },
+    {
+     "id": "uong_an",
+     "noi_dung": "Sợ uống vô lại đi cầu nên chỉ uống vài ly trà đá, ăn cháo trắng với muối. Hôm qua tiểu 3 lần, vàng sậm; sáng nay tiểu 1 lần. Khát, khô miệng; đứng dậy nhanh hơi choáng thoáng qua, chưa ngất.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Uống không đủ, mất nước"
+    },
+    {
+     "id": "than_kinh_am",
+     "noi_dung": "Không sụp mi, không nhìn đôi, không nuốt khó, không khàn tiếng, tay chân không yếu, thở bình thường. Mí mắt nặng là từ tối qua, sau mấy đêm mất ngủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có liệt đối xứng kiểu botulinum"
+    },
+    {
+     "id": "dich_te",
+     "noi_dung": "Không ăn hải sản sống, mắm tôm sống, không uống nước lã, không đi xa; trong xóm không ai đi cầu xối xả như nước vo gạo.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dịch tễ tả"
+    },
+    {
+     "id": "nghe",
+     "noi_dung": "Công nhân vệ sinh quét đường, gom rác ca 5 giờ đến 14 giờ, đeo găng vải. Ngoài đường không có chỗ rửa tay; ăn ngồi vỉa hè ngay cạnh xe rác, chùi tay vào khăn rồi cầm muỗng. Nắng gắt, cả ca mang một chai nước.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nghề: phơi nhiễm, nắng nóng, vệ sinh tay"
+    },
+    {
+     "id": "phu_khoa",
+     "noi_dung": "Kinh đều, ngày đầu kỳ cuối cách đây 10 ngày, đặt vòng 3 năm, không cho con bú.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khả năng mang thai"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Không nôn ra máu, không đi cầu phân đen, không nuốt nghẹn; trước đợt này không sụt cân. Trong nhà không ai bị ung thư dạ dày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu báo động đường tiêu hóa trên"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Chưa mổ bụng lần nào, không bệnh mạn, không dị ứng thuốc, không uống rượu, không hút thuốc.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "mat_niem_tin",
+     "noi_dung": "Chỗ nào cũng cho thuốc mà không nói rõ bệnh gì, chỗ sau lại lắc đầu với thuốc chỗ trước; tốn gần một triệu đồng và mấy ngày công mà bụng vẫn lỏng nên em hết tin.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "hoan_canh",
+     "noi_dung": "Hai con 9 tuổi và 5 tuổi, chồng làm phụ hồ. Nghỉ ngày nào mất tiền ngày đó, tổ trưởng đã hối đi làm lại.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Tối qua lướt điện thoại đọc tin người ăn chả lụa bị ngộ độc botulinum phải thở máy, rồi bài nói ngộ độc thức ăn để lâu thành nhiễm trùng máu chết trong vài ngày. Em cũng ăn chả lụa, sáng nay mí mắt nặng nên sợ bắt đầu liệt, lo hai đứa nhỏ không ai trông.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chị lo nhất điều gì, sợ mình bị gì, hoặc có đọc, nghe ai nói gì về bệnh này không.",
+     "y": "Lý do thật: đọc thông tin trên mạng nên lo sợ"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, trả lời rõ, vẻ mệt và bồn chồn. Môi và lưỡi hơi khô, mắt không trũng, véo da trở lại nhanh, tay chân ấm. Cân 48,5 kg (tuần trước cân ở tiệm thuốc 51 kg: giảm khoảng 5%). Không vàng da, không phù.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm: 110/70 mmHg, mạch 86 l/p. Đứng 3 phút: 102/68 mmHg, mạch 98 l/p, không choáng, không tối sầm mắt. Tâm thu giảm 8, tâm trương giảm 2 mmHg: không hạ huyết áp tư thế.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, hơi đầy hơi, nhu động ruột tăng nhẹ. Ấn tức nhẹ quanh rốn và thượng vị, không đề kháng, không phản ứng dội. McBurney, Rovsing âm tính; ho và nhón gót không đau thêm. Gan lách không to, không sờ thấy khối.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, GCS 15. Không sụp mi, vận nhãn đủ, không nhìn đôi, uống nước không sặc, nói rõ, mặt cân đối. Sức cơ 5/5 bốn chi, phản xạ gân xương đều hai bên, cảm giác bình thường.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Đồng tử 3 mm đều hai bên, phản xạ ánh sáng tốt, không sụp mi. Kết mạc không vàng, hơi khô.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 88 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 88 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 16 l/p, rì rào phế nang êm dịu hai phế trường, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, thở êm.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "da": {
+     "a": "Da sạm nắng ở mặt, cẳng tay. Không ban, không chấm xuất huyết.",
+     "k": 0
+    },
+    "truc_trang": {
+     "a": "Không khối, găng dính ít phân lỏng vàng nâu, không máu. Ít cần làm ở ca này.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "BC 8,9 G/L · Neutrophil 68% · Lympho 23% · Hb 138 g/L · Hct 0,41 · TC 268 G/L",
+     "bang": {
+      "wbc": 8.9,
+      "neu_pct": 68.0,
+      "neu": 6.05,
+      "lym_pct": 23.0,
+      "lym": 2.05,
+      "mono_pct": 7.0,
+      "mono": 0.62,
+      "eos_pct": 1.5,
+      "eos": 0.13,
+      "baso_pct": 0.5,
+      "baso": 0.04,
+      "rbc": 4.6,
+      "hgb": 138,
+      "hct": 0.41,
+      "mcv": 89.0,
+      "mch": 30.0,
+      "mchc": 337,
+      "rdw": 13.0,
+      "plt": 268
+     },
+     "n": "Không dùng để tìm căn nguyên tiêu chảy nhưng có ích về lâm sàng (IDSA 2017 khuyến cáo 22): bạch cầu không tăng, không chuyển trái, cần cho điểm Alvarado và cho quyết định không kháng sinh (QĐ 5642/2015 mục 4.2.1)."
+    },
+    "crp": {
+     "v": "u",
+     "r": "CRP 14 mg/L",
+     "ab": 1,
+     "bang": {
+      "crp": 14
+     },
+     "n": "Tăng nhẹ, hợp đợt viêm ruột đang lui; không đứng một mình để quyết định kháng sinh (nhận định của ca)."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 137 · K 3,4 · Cl 103 mmol/L",
+     "ab": 1,
+     "bang": {
+      "na": 137,
+      "k": 3.4,
+      "cl": 103
+     },
+     "n": "Kali giảm nhẹ do mất qua phân, nôn (QĐ 5642/2015 mục 5: hạ kali). Đánh giá lại dịch, điện giải khi triệu chứng kéo dài (IDSA 2017 khuyến cáo 29). Bù bằng Oresol và ăn lại."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 5,8 mmol/L · Creatinin 74 µmol/L · eGFR > 90 mL/ph/1,73m²",
+     "bang": {
+      "ure": 5.8,
+      "creat": 74,
+      "egfr": 95
+     },
+     "n": "Chưa tổn thương thận; suy thận cấp là biến chứng của tiêu chảy do vi khuẩn (QĐ 5642/2015 mục 5)."
+    },
+    "test_thai": {
+     "v": "u",
+     "r": "Âm tính",
+     "n": "Loại thai ở phụ nữ đau bụng, trước khi cân nhắc thuốc: fluoroquinolon không dùng cho phụ nữ có thai (QĐ 4178/2007 mục III.2b)."
+    },
+    "soi_phan": {
+     "v": "a",
+     "r": "Phân lỏng vàng nâu. Bạch cầu 0–2/vi trường, không hồng cầu, không thấy đơn bào, trứng ký sinh trùng.",
+     "n": "QĐ 5642/2015 mục 3.3 có soi phân; IDSA 2017 khuyến cáo 20 không dùng bạch cầu phân để xác định căn nguyên. Làm hay không đều được."
+    },
+    "cay_phan": {
+     "v": "a",
+     "r": "Đã lấy mẫu gửi ngoài; kết quả sau 48–72 giờ.",
+     "n": "Có sốt, đau quặn lúc đầu (IDSA 2017 khuyến cáo 8) và 2 người cùng ăn bị (khuyến cáo 16; ACG 2016 khuyến cáo 1); ACG 2016 khuyến cáo 2 nhắm ca vừa–nặng, lỵ hoặc quá 7 ngày. Đang lui, lại đã dùng kháng sinh trong khi mẫu cấy nên lấy trước điều trị (QĐ 4178/2007 mục II.1b, viết cho tả): không bắt buộc."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "Đường huyết mao mạch 5,2 mmol/L"
+    },
+    "cay": {
+     "n": "Không chỉ định: không sốt, mạch 88, tỉnh; cấy máu dành cho người có dấu nhiễm khuẩn huyết, nghi thương hàn hoặc suy giảm miễn dịch (IDSA 2017 khuyến cáo 9)."
+    },
+    "cdiff": {
+     "n": "Chưa cần: tiêu chảy có trước khi dùng kháng sinh và đang giảm. Nếu tăng trở lại sau kháng sinh thì xét (IDSA 2017 khuyến cáo 18)."
+    },
+    "abdus": {
+     "n": "Không cần: điểm Alvarado 2 (< 5) đủ để loại viêm ruột thừa (WSES 2020 mục Q.1.1, khuyến cáo 1.2.1). Không chuyển đi chỉ để siêu âm."
+    },
+    "ct_bung": {
+     "n": "Không chỉ định: bụng mềm, điểm lâm sàng thấp (WSES 2020 khuyến cáo 1.2.1)."
+    },
+    "hp_ubt": {
+     "n": "Chưa làm được hôm nay: vừa dùng kháng sinh, đang dùng omeprazol (VNAGE 2023 Statement 6: không kháng sinh, bismuth trong 4 tuần và không PPI trong 2 tuần trước thử)."
+    },
+    "noi_soi": {
+     "n": "Không chỉ định lúc này: nữ 32 tuổi, không dấu báo động; VNAGE 2023 Statement 3 đặt nội soi ở nữ từ 35 tuổi hoặc khi có dấu báo động."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Ngộ độc thực phẩm: viêm dạ dày – ruột cấp nghi nhiễm khuẩn sau hộp cơm để ngoài nắng, ngày thứ 5, đang lui, mất nước nhẹ; tiêu chảy bị kéo dài thêm do uống nhiều gói kháng acid có magnesi",
+     "ok": 1,
+     "n": "Sốt, nôn, đau quặn, đi lỏng khoảng 10 giờ sau bữa ăn; người cùng ăn cũng mắc; số lần giảm dần (QĐ 5642/2015 mục 1, 3.4: dịch tễ thức ăn + lâm sàng). Chưa có căn nguyên vi sinh."
+    },
+    {
+     "t": "Tả",
+     "n": "Tả khởi phát rất nhanh, 20–50 lần/ngày, phân toàn nước như nước vo gạo, không sốt, không đau quặn (QĐ 5642/2015 mục 3.2); chị có sốt, đau quặn, phân vàng nâu, không dịch tễ (QĐ 4178/2007 mục II.1c)."
+    },
+    {
+     "t": "Viêm ruột thừa",
+     "n": "Đau quanh rốn từng cơn, không di chuyển xuống hố chậu phải, bụng mềm, không phản ứng dội, BC 8,9 không chuyển trái: Alvarado 2 (buồn nôn 1, chán ăn 1), dưới ngưỡng 5 (WSES 2020 mục Q.1.1; thang điểm: Ohle 2011)."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết",
+     "n": "Tỉnh, nhịp thở 16, mạch 88, tâm thu 108, đã tiểu sáng nay: không có tiêu chí nguy cơ trung bình hay cao tại cộng đồng (NICE NG253 Bảng 1), qSOFA 0 (Sepsis-3, Box 4)."
+    },
+    {
+     "t": "Ngộ độc botulinum",
+     "n": "Ăn chả lụa nhưng lại sốt, đi lỏng; không sụp mi, nhìn đôi, nuốt khó, yếu cơ; bệnh cảnh chính của botulinum là liệt đối xứng lan xuống, tiêu hóa về sau thường liệt ruột, táo bón (QĐ 3875/2020 mục 1, 3.1)."
+    },
+    {
+     "t": "Tiêu chảy do Clostridioides difficile sau kháng sinh",
+     "n": "Đi lỏng có từ trước khi dùng kháng sinh và đang giảm; chưa cần xét, nhưng phải nghĩ tới nếu tăng trở lại (IDSA 2017 khuyến cáo 18)."
+    },
+    {
+     "t": "Say nóng do làm ngoài nắng",
+     "n": "Nắng làm chị thêm mất nước, mệt, nhưng tỉnh, 37,2 °C; say nóng đặt ra khi thân nhiệt trên 40 °C kèm rối loạn tri giác hay co giật (ERC 2025, sơ cứu, mục say nóng). Không giải thích tiêu chảy."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xem lại toàn bộ thuốc của ba nơi và thuốc tự mua; ngưng các viên không nhãn, không uống chồng thêm; ghi lại một đơn duy nhất",
+     "v": "c",
+     "n": "Khai thác đủ bệnh sử, phơi nhiễm (IDSA 2017 khuyến cáo 1); triệu chứng kéo dài thì rà lại dịch, dinh dưỡng, liều và thời gian kháng sinh (khuyến cáo 29). Không lạm dụng thuốc cầm tiêu chảy (QĐ 5642/2015 mục 4.2.3b)."
+    },
+    {
+     "t": "Không kê thêm kháng sinh",
+     "v": "c",
+     "n": "Tiêu chảy phân nước cấp, không đi nước ngoài, người miễn dịch bình thường: không kháng sinh theo kinh nghiệm (IDSA 2017 khuyến cáo 36; ACG 2016 khuyến cáo 9, 10). Hôm nay chị hết sốt, phân không máu, bạch cầu bình thường nên cũng không còn tiêu chí cân nhắc của QĐ 5642/2015 mục 4.2.1."
+    },
+    {
+     "t": "Ngưng gói 'sữa dạ dày' có magnesi đang uống 4–5 gói mỗi ngày",
+     "v": "c",
+     "n": "Kháng acid có magnesi có thể gây tiêu chảy (MedlinePlus, Taking antacids; nguồn bổ sung tự tìm). Đây là thứ sửa được ngay và thường bị bỏ sót khi chỉ hỏi 'thuốc trị tiêu chảy'."
+    },
+    {
+     "t": "Tạm ngưng omeprazol tự mua; hẹn đánh giá chứng rát thượng vị sau đợt này: thử H. pylori bằng urea hơi thở khi đã đủ thời gian ngưng thuốc",
+     "v": "c",
+     "n": "Giảm acid dạ dày tạo điều kiện cho mầm bệnh sống sót gây nhiễm khuẩn ruột (ACG 2022 GERD). Thử không xâm lấn ưu tiên urea hơi thở (VNAGE 2023 Statement 5), sau ít nhất 4 tuần kể từ kháng sinh và 2 tuần không PPI (Statement 6). Nữ dưới 35 tuổi, không dấu báo động: chưa cần nội soi (Statement 3)."
+    },
+    {
+     "t": "Oresol giảm thẩm thấu (hoặc dịch, súp có muối): pha đúng, uống từng ngụm nhỏ, uống bù sau mỗi lần đi lỏng đến khi hết tiêu chảy",
+     "v": "c",
+     "n": "Mất nước nhẹ, uống được: bù đường uống (QĐ 5642/2015 mục 4.2.3a; IDSA 2017 khuyến cáo 39, 43, Bảng 7). Đa số người lớn cũng bù được bằng nước, nước trái cây, súp, bánh quy mặn (ACG 2016 khuyến cáo 5)."
+    },
+    {
+     "t": "Ăn lại bữa thường ngày ngay, không chỉ ăn cháo trắng, không nhịn",
+     "v": "c",
+     "n": "Ăn lại theo tuổi trong hoặc ngay sau khi bù nước (IDSA 2017 khuyến cáo 45)."
+    },
+    {
+     "t": "Ngồi nói rõ bệnh và trả lời đúng nỗi sợ: số lần đi cầu giảm mỗi ngày; không có dấu liệt của botulinum; chưa có dấu nhiễm khuẩn huyết; bụng không gợi ý ruột thừa",
+     "v": "c",
+     "n": "Tiêu chảy cấp (dưới 7 ngày) ở người khỏe phần lớn ngắn và tự khỏi (IDSA 2017, phần dịch tễ và phân loại). Dữ kiện loại trừ: QĐ 3875/2020 mục 3.1; NICE NG253 Bảng 1; WSES 2020 khuyến cáo 1.2.1. Người đã khám ba nơi cần nghe tên bệnh, diễn tiến dự kiến và lý do không thêm thuốc."
+    },
+    {
+     "t": "Dặn bằng giấy các dấu hiệu phải quay lại ngay",
+     "v": "c",
+     "n": "Đi nhiều trở lại, phân máu hay nước vo gạo, sốt lại, không uống được, không tiểu, choáng ngất, đau khu trú bụng dưới phải, sụp mi, nhìn đôi, nuốt khó, yếu tay chân (QĐ 5642/2015 mục 3.2, 5; WSES 2025 khuyến cáo 1; QĐ 3875/2020 mục 3.1)."
+    },
+    {
+     "t": "Hẹn tái khám một chỗ sau 2–3 ngày; nếu quá 7 ngày chưa dứt thì xét nghiệm phân",
+     "v": "c",
+     "n": "Xét nghiệm phân khi triệu chứng quá 7 ngày (ACG 2016 khuyến cáo 2); người không đỡ thì đánh giá lại, nghĩ cả nguyên nhân không nhiễm như bất dung nạp lactose (IDSA 2017 khuyến cáo 27). Mốc 2–3 ngày: do ca chọn, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Phòng lần sau: rửa tay xà phòng sau khi gom rác và trước khi ăn; không để cơm, chả qua đêm ngoài bếp; hộp cơm mang theo để chỗ mát hoặc hộp giữ lạnh",
+     "v": "c",
+     "n": "Rửa tay sau khi xử lý rác và trước khi ăn (IDSA 2017 khuyến cáo 52); giữ thức ăn đúng nhiệt độ (khuyến cáo 54); ăn chín, rửa tay (QĐ 5642/2015 mục 6)."
+    },
+    {
+     "t": "Nghỉ làm ngoài nắng 1–2 ngày; đi làm lại mang đủ nước, nghỉ trong bóng râm",
+     "v": "a",
+     "n": "Đang mất nước nhẹ, làm nắng dễ mất thêm; số ngày nghỉ là lựa chọn của ca, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Loperamid ngắn ngày nếu buộc phải ra đường làm, khi đã hết sốt và phân không máu",
+     "v": "a",
+     "n": "Người lớn tiêu chảy phân nước, đã bù dịch: có thể dùng, tránh khi sốt hoặc nghi viêm (IDSA 2017 khuyến cáo 46, 47); 4 mg rồi 2 mg sau mỗi lần lỏng, tối đa 8 mg/ngày, không quá 48 giờ (ACG 2016, phần loperamide). QĐ 5642/2015 mục 4.2.3b: không lạm dụng."
+    },
+    {
+     "t": "Men vi sinh (loại trạm y tế đã phát)",
+     "v": "a",
+     "n": "Hai nguồn khác nhau, dùng hay không đều được: IDSA 2017 khuyến cáo 49 cho phép (yếu); ACG 2016 khuyến cáo 6 không khuyến cáo cho người lớn, trừ tiêu chảy sau kháng sinh."
+    },
+    {
+     "t": "Diosmectit hoặc thuốc giảm co thắt khi còn đau quặn",
+     "v": "a",
+     "n": "QĐ 5642/2015 mục 4.2.3b: giảm co thắt (spasmaverin), làm săn niêm mạc (smecta). Liều: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Gửi cấy phân và báo trạm y tế phường về hai người cùng ăn bị",
+     "v": "a",
+     "n": "Người trong một ổ bệnh đường ruột nên được xét nghiệm theo y tế địa phương (IDSA 2017 khuyến cáo 16; ACG 2016 khuyến cáo 1). Quy trình báo cáo cụ thể: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kê thêm đợt kháng sinh mới 'mạnh hơn' hoặc tiêm vì đã đi ba chỗ chưa khỏi",
+     "v": "w",
+     "n": "Không có chỉ định (IDSA 2017 khuyến cáo 36; ACG 2016 khuyến cáo 10); thêm thuốc là lặp lại đúng vòng cũ, thuốc kháng sinh và thuốc cầm tiêu có thể làm bệnh nặng thêm, kể cả tiêu chảy do C. difficile (IDSA 2017, phần mở đầu)."
+    },
+    {
+     "t": "Truyền thêm một, hai chai dịch cho mau khỏe",
+     "v": "w",
+     "n": "Đường tĩnh mạch dành cho mất nước nặng, sốc, rối loạn tri giác, thất bại đường uống hoặc liệt ruột (IDSA 2017 khuyến cáo 41; QĐ 5642/2015 mục 4.2.3a: từ độ II không uống được)."
+    },
+    {
+     "t": "Dặn kiêng khem, chỉ cháo trắng, hạn chế uống cho bớt đi cầu",
+     "v": "w",
+     "n": "Uống ít là cách làm nặng mất nước; phải bù liên tục phần mất và ăn lại sớm (IDSA 2017 khuyến cáo 43, 45)."
+    },
+    {
+     "t": "Cho uống tiếp gói 'sữa dạ dày' liều dày và omeprazol hằng ngày cho 'yên bụng'",
+     "v": "w",
+     "n": "Magnesi có thể gây tiêu chảy (MedlinePlus); giảm acid tăng nguy cơ nhiễm khuẩn ruột (ACG 2022 GERD)."
+    },
+    {
+     "t": "Chuyển bệnh viện quận siêu âm, chụp CT 'cho chắc' vì bệnh đã 4 ngày",
+     "v": "w",
+     "n": "Điểm lâm sàng thấp đã đủ loại viêm ruột thừa (WSES 2020 khuyến cáo 1.2.1); chị mất thêm ngày công, chi phí, tia X mà không đổi xử trí."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Ngộ độc thực phẩm: viêm dạ dày – ruột cấp nghi nhiễm khuẩn sau hộp cơm có chả lụa, trứng để ngoài nắng khoảng 7 giờ; ngày thứ 5, đang lui; chị Hoa cùng ăn cũng mắc; chưa rõ căn nguyên",
+     "Mất nước nhẹ (độ I): môi lưỡi khô, tiểu ít, giảm khoảng 5% cân, mạch 88, không hạ huyết áp tư thế; kali 3,4 mmol/L",
+     "Yếu tố kéo dài triệu chứng: gói kháng acid có magnesi 4–5 gói/ngày; thuốc ba nơi chồng nhau, uống không đủ",
+     "Kèm: rát thượng vị nửa năm chưa được đánh giá, tự dùng omeprazol kéo dài",
+     "Đã loại: tả, viêm ruột thừa, nhiễm khuẩn huyết, botulinum; không có thai"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự nên làm với người đã khám ba nơi: sinh hiệu, tri giác; để chị kể hết một lượt, công nhận là chị đã mệt; mốc khởi phát và bữa ăn trước đó; số lần đi cầu theo từng ngày; người cùng ăn; thuốc của từng nơi và thuốc tự mua (xin xem tận tay); điều chị lo nhất; khám mất nước, huyết áp nằm – đứng, bụng, thần kinh; ít xét nghiệm nhưng đúng mục đích; chẩn đoán; xử trí.",
+     "Vì sao là ngộ độc thực phẩm: thức ăn để lâu ngoài nắng, khoảng 10 giờ sau thì sốt, nôn, đau quặn, đi lỏng nước; người ăn chung cũng mắc (QĐ 5642/2015 mục 1, 3.1, 3.4; Salmonella ủ 12–14 giờ, QĐ 4178/2007 mục II.2a). Độc tố tụ cầu ủ 1–6 giờ, không sốt (QĐ 5642/2015 mục 3.2) nên ít hợp. Không có cấy phân trước kháng sinh: chẩn đoán lâm sàng – dịch tễ, không đặt tên vi khuẩn.",
+     "Đọc diễn tiến chứ không chỉ chữ 'chưa khỏi': 7–8, rồi 6, 4, sáng nay 2 lần; hết sốt, hết nôn từ thứ Tư. Đây là đợt tiêu chảy cấp đang lui (cấp: dưới 7 ngày, IDSA 2017), không phải điều trị thất bại. Ba toa thuốc và cháo trắng, trà đá làm chị không thấy được xu hướng này.",
+     "Loại trừ: tả toàn nước vo gạo, 20–50 lần/ngày, không sốt, không đau quặn (QĐ 5642/2015 mục 3.2). Viêm ruột thừa: Alvarado gồm đau di chuyển xuống hố chậu phải, chán ăn, buồn nôn/nôn, sốt, phản ứng dội (mỗi mục 1 điểm), ấn đau hố chậu phải và tăng bạch cầu (mỗi mục 2 điểm), thêm chuyển trái 1 điểm (Ohle 2011); chị được 2, dưới 5 (WSES 2020 mục Q.1.1). WSES 2025 ưu tiên điểm AIR, AAS cho người đau hố chậu phải; chị không đau ở đó.",
+     "Nhiễm khuẩn huyết: không tiêu chí trung bình hay cao (nhịp thở 21 trở lên, tâm thu 100 trở xuống, mạch trên 90, 12–18 giờ không tiểu, lú lẫn) (NICE NG253 Bảng 1); ngay cả trong bệnh viện cũng không sàng lọc bằng riêng qSOFA (SSC 2026 khuyến cáo 4). Botulinum: liệt đối xứng từ đầu mặt lan xuống, tỉnh, không sốt (QĐ 3875/2020 mục 1, 3.1): chị không có.",
+     "Mất nước: khát, tiểu ít, môi khô, mạch dưới 100, huyết áp giữ là độ I; bảng ghi mất 5–6% cân (QĐ 5642/2015 mục 3.1), chị giảm khoảng 5%. Đứng lên mạch tăng 12, huyết áp gần như giữ: chưa hạ huyết áp tư thế (ESC 2018: tâm thu giảm từ 20 mmHg hoặc xuống dưới 90, hoặc tâm trương giảm từ 10 mmHg)."
+    ],
+    "phan_tich_xu_tri": [
+     "Xử trí đúng ở ca điển hình này là bớt chứ không thêm: gom thuốc, ngưng thứ thừa và thứ gây lỏng, bù Oresol, ăn lại, nói rõ diễn tiến, hẹn một đầu mối. Không làm lại truyền dịch, tiêm kháng sinh, không chạy đi siêu âm.",
+     "Kháng sinh: IDSA 2017 khuyến cáo 36 và ACG 2016 khuyến cáo 9, 10 không dùng theo kinh nghiệm cho tiêu chảy phân nước mắc trong cộng đồng. QĐ 5642/2015 mục 4.2.1 cân nhắc khi có sốt, phân nhầy máu, bạch cầu tăng hay soi phân có hồng cầu, bạch cầu; hôm nay chị không còn tiêu chí nào, nên các nguồn cùng hướng: không kê.",
+     "Thuốc dạ dày: hai việc khác nhau. Kháng acid có magnesi có thể tự gây đi lỏng, ngưng ngay (MedlinePlus). Omeprazol tự uống 3 tháng làm giảm hàng rào acid (ACG 2022 GERD: thử nghiệm pantoprazol ở người từ 65 tuổi, nhiễm khuẩn ruột 1,4% so với 1,0%, OR 1,33, mức tăng nhỏ), lại làm sai kết quả thử H. pylori (VNAGE 2023 Statement 6).",
+     "Sau khi khỏi: nếu còn rát thượng vị, thử urea hơi thở (VNAGE 2023 Statement 5, 6). Ở tuổi 32, không dấu báo động chưa phải nội soi (Statement 3: nữ từ 35 tuổi hoặc có dấu báo động). Trong lúc chờ, kháng acid dùng thỉnh thoảng khi cần là chấp nhận được (ACG 2022 GERD, viết cho trào ngược), chọn loại và liều tránh gây lỏng ruột.",
+     "Thuốc triệu chứng đều không bắt buộc: loperamid (IDSA 2017 khuyến cáo 47; QĐ 5642/2015 mục 4.2.3b không lạm dụng), men vi sinh (IDSA khuyến cáo 49 và ACG khuyến cáo 6 khác nhau), diosmectit, spasmaverin (QĐ 5642/2015 mục 4.2.3b). Càng ít thứ càng dễ theo dõi.",
+     "Lấy lại lòng tin: không chê ba nơi trước; tóm lại điều đã làm đúng (đã được dặn Oresol), nói tên bệnh, mốc dự kiến đỡ, dấu hiệu nào làm mình đổi ý, và hẹn chính mình gặp lại. Hỏi thẳng 'chị đọc được gì, sợ nhất điều gì' rồi trả lời bằng kết quả khám của chị."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oresol (ưu tiên loại giảm thẩm thấu)",
+      "ham_luong": "Gói bột, pha đúng lượng nước ghi trên gói",
+      "lieu": "Đợt bù đầu 2–4 lít, sau đó uống bù theo mỗi lần đi lỏng, tùy khát đến khoảng 2 lít/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Từng ngụm nhỏ suốt ngày",
+      "so_ngay": "Đến khi hết tiêu chảy",
+      "ghi_chu": "Ưu tiên loại giảm thẩm thấu (IDSA 2017 khuyến cáo 39, 43, Bảng 7). Nếu chỉ có gói chuẩn pha 1 lít (NaCl 3,5 g, NaHCO3 2,5 g, KCl 1,5 g, glucose 20 g; QĐ 4178/2007 mục III.2a) vẫn dùng được; không pha đặc hay loãng hơn bao bì."
+     },
+     {
+      "thuoc": "Gói kháng acid nhôm hydroxyd + magnesi hydroxyd (chị tự mua)",
+      "ham_luong": "Theo nhãn gói đang dùng",
+      "lieu": "NGƯNG",
+      "duong": "Uống",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Đến khi khỏi; về sau chỉ dùng thỉnh thoảng khi cần",
+      "ghi_chu": "MedlinePlus, Taking antacids: loại có magnesi có thể gây tiêu chảy (nguồn bổ sung tự tìm); ACG 2022 GERD: kháng acid chỉ để giảm triệu chứng khi cần."
+     },
+     {
+      "thuoc": "Omeprazol (chị tự mua)",
+      "ham_luong": "20 mg",
+      "lieu": "Tạm ngưng",
+      "duong": "Uống",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Ít nhất đến sau khi thử H. pylori",
+      "ghi_chu": "ACG 2022 GERD (nguy cơ nhiễm khuẩn ruột khi giảm acid); VNAGE 2023 Statement 6 (không PPI 2 tuần trước thử)."
+     },
+     {
+      "thuoc": "Thuốc gói, viên không nhãn từ quầy thuốc và phòng mạch",
+      "ham_luong": "Không rõ",
+      "lieu": "Không uống tiếp",
+      "duong": "Uống",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Bỏ",
+      "ghi_chu": "Không xác định được thuốc nên không tiếp tục; không kê kháng sinh mới (IDSA 2017 khuyến cáo 36; ACG 2016 khuyến cáo 10)."
+     }
+    ],
+    "dan_do": [
+     "Pha Oresol đúng lượng nước trên gói, uống từng ngụm; mỗi lần đi lỏng uống bù thêm (IDSA 2017 khuyến cáo 43). Không thay bằng nước ngọt đóng chai (IDSA 2017 Bảng 7).",
+     "Ăn cơm, cháo thịt, cá, rau nấu chín như thường ngày, chia bữa nhỏ (IDSA 2017 khuyến cáo 45).",
+     "Ngưng gói sữa dạ dày và omeprazol; cất các viên không nhãn, không uống thêm thuốc mua ngoài trong đợt này.",
+     "Quay lại ngay nếu: đi nhiều trở lại, phân máu hoặc trắng đục như nước vo gạo, sốt lại, nôn không uống được, không tiểu, choáng ngất, đau dồn về bụng dưới bên phải (QĐ 5642/2015 mục 3.2, 5; WSES 2025 khuyến cáo 1); sụp mi, nhìn đôi, nuốt khó, yếu tay chân, khó thở thì gọi cấp cứu (QĐ 3875/2020 mục 3.1).",
+     "Tái khám sau 2–3 ngày (mốc ca chọn, không có trong tài liệu đã tải); quá 7 ngày chưa dứt sẽ xét nghiệm phân (ACG 2016 khuyến cáo 2). Khỏi rồi mà còn rát bao tử thì hẹn thử hơi thở sau ít nhất 4 tuần (VNAGE 2023 Statement 6).",
+     "Đi làm lại: rửa tay xà phòng sau khi gom rác, trước khi ăn; cơm mang theo để chỗ mát hoặc hộp giữ lạnh, món có chả, trứng không để qua đêm ngoài bếp (IDSA 2017 khuyến cáo 52, 54; QĐ 5642/2015 mục 6)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị Liễu nghe xong thì mở giỏ đưa hết thuốc ra, đem theo đơn một loại Oresol và tờ giấy ghi dấu hiệu quay lại. Tối đó chị đi cầu thêm một lần, hôm sau hết đau quặn; đến Chủ nhật phân thành khuôn. Sáng thứ Hai tái khám: cân 50,3 kg, mạch 76, bụng mềm, không còn khát; chị Hoa cũng đã khỏi từ trước. Chị đi làm lại, xin tổ một thùng xốp nhỏ để hộp cơm trong bóng râm, và hẹn một tháng sau quay lại thử H. pylori nếu còn rát bao tử. Kết cục khỏi bệnh đến từ diễn tiến tự giới hạn cộng với việc ngưng thứ thừa, không phải từ một thuốc mạnh.",
+ "nhieu": [
+  "Từng khám ba nơi không khỏi: dễ bị kéo vào vòng 'thêm thuốc, thêm truyền, thêm xét nghiệm'; thật ra số lần đi cầu đang giảm.",
+  "Gói sữa dạ dày không được chị coi là 'thuốc': chứa magnesi, uống 4–5 gói/ngày làm phân tiếp tục lỏng.",
+  "Mí mắt nặng và tin botulinum từ chả lụa: khám thần kinh bình thường, nguyên nhân là mất ngủ và lo.",
+  "Làm ngoài nắng, mệt, choáng nhẹ: dễ gọi là 'say nắng' mà bỏ qua bữa ăn; nắng ở đây vừa làm hỏng thức ăn vừa làm chị mất nước thêm.",
+  "Đau quanh rốn, buồn nôn gợi viêm ruột thừa: điểm Alvarado thấp, bụng mềm; cơ sở không có siêu âm cũng không cần chuyển chỉ để loại."
+ ],
+ "bai_hoc_bien": [
+  "Người đã qua ba nơi: xây lại bệnh sử theo từng ngày, xin xem tận tay thuốc, tìm xu hướng trước khi tìm bệnh mới; không lặp lại truyền dịch, kháng sinh, chụp chiếu vô ích.",
+  "Không có siêu âm: viêm ruột thừa được loại bằng khám bụng và điểm lâm sàng có bạch cầu, kèm lời dặn quay lại khi đau khu trú.",
+  "Lao công ngoài nắng: hỏi hộp cơm để ở đâu, mấy giờ ăn, rửa tay bằng gì; lời khuyên phải làm được giữa đường (thùng giữ lạnh, bóng râm, xà phòng mang theo).",
+  "Thuốc dạ dày tự mua phải được hỏi riêng: vừa có thể gây lỏng ruột (magnesi), vừa làm giảm hàng rào acid (PPI).",
+  "Nỗi lo từ tin trên mạng: hỏi ra rồi trả lời bằng chính dữ kiện khám của người bệnh, kèm dấu hiệu cụ thể để tự theo dõi."
+ ],
+ "diem_nho": [
+  "Tiêu chảy phân nước cấp mắc trong cộng đồng: không kháng sinh theo kinh nghiệm (IDSA 2017 khuyến cáo 36; ACG 2016 khuyến cáo 9, 10); QĐ 5642/2015 mục 4.2.1 cân nhắc khi có sốt, phân nhầy máu, bạch cầu tăng.",
+  "Mất nước nhẹ–vừa: Oresol giảm thẩm thấu là đầu tay (IDSA 2017 khuyến cáo 39); ăn lại sớm (khuyến cáo 45).",
+  "Alvarado dưới 5 đủ để loại viêm ruột thừa (WSES 2020 mục Q.1.1).",
+  "Botulinum: liệt đối xứng lan từ trên xuống, tỉnh, không sốt (QĐ 3875/2020).",
+  "Trước thử H. pylori: 4 tuần không kháng sinh, bismuth; 2 tuần không PPI (VNAGE 2023 Statement 6)."
+ ],
+ "nguon": [
+  "BYT QĐ 5642/2015 – TL-0038 – Bệnh tiêu chảy do vi khuẩn, mục 1, 3.1–3.4, 4.2.1, 4.2.3, 5, 6",
+  "BYT QĐ 4178/2007 hướng dẫn bệnh tả – TL-0176 – mục II.1c, II.2a, III.2a, III.2b",
+  "BYT QĐ 3875/2020 ngộ độc botulinum – TL-0171 – mục 1, 3.1",
+  "IDSA 2017 Infectious Diarrhea – TL-0230 – khuyến cáo 1, 8, 9, 16, 18, 20, 22, 27, 29, 36, 39, 41, 43, 45–47, 49, 52, 54; Bảng 7",
+  "ACG 2016 Acute Diarrheal Infections – TL-0233 – khuyến cáo 1, 2, 5, 6, 9, 10; phần loperamide",
+  "ACG 2022 GERD – TL-0212 – mục an toàn PPI và kháng acid",
+  "VNAGE 2023 H. pylori – TL-0179 – Statement 3, 5, 6",
+  "WSES 2020 viêm ruột thừa – TL-0263 – mục Q.1.1, khuyến cáo 1.2.1; WSES 2025 – TL-0053 – khuyến cáo 1",
+  "NICE NG253 – TL-0057 – Bảng 1; Sepsis-3 2016 – TL-0101 – Box 4; Surviving Sepsis Campaign 2026 – TL-0049 – khuyến cáo 4",
+  "ESC 2018 ngất – TL-0090 – hạ huyết áp tư thế; ERC 2025 sơ cứu – TL-0143 – say nóng",
+  "Nguồn bổ sung tự tìm: MedlinePlus, Taking antacids – https://medlineplus.gov/ency/patientinstructions/000198.htm",
+  "Nguồn bổ sung tự tìm: Ohle R và cs. 2011, The Alvarado score for predicting acute appendicitis: a systematic review, BMC Medicine 9:139 – https://doi.org/10.1186/1741-7015-9-139",
+  "Không có trong tài liệu đã tải: liều diosmectit, spasmaverin; mốc tái khám 2–3 ngày; số ngày nghỉ làm; quy trình báo cáo ổ bệnh đường ruột ở phường."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 25/12/2026. Đã đọc: TL-0038 (tiêu chảy do vi khuẩn), TL-0176, TL-0171 (mục 1, 3.1), TL-0230, TL-0233, TL-0212, TL-0179, TL-0263, TL-0053, TL-0057, TL-0101, TL-0049, TL-0090, TL-0143; MedlinePlus và Ohle 2011 (web).",
+  "Biến sổ cái: 3 nơi (quầy thuốc, phòng mạch tư, trạm y tế); không siêu âm (khoa_cls); lao công làm ngoài nắng, hộp cơm trên xe rác; omeprazol và gói kháng acid tự mua (giấu); đọc tin botulinum, nhiễm trùng máu (giấu); kết cục khỏi.",
+  "ket_luan ve_hen: mất nước nhẹ, uống được, không tiêu chí nguy cơ. Kháng sinh đã dùng ở nơi trước không rõ tên; ca không yêu cầu uống tiếp hay bù đủ liệu trình vì không xác định được thuốc.",
+  "Mâu thuẫn: dùng mục có sẵn (men vi sinh, loperamid, kháng sinh tiêu chảy người lớn, dạng dịch bù); không có mục mới."
+ ]
+}
