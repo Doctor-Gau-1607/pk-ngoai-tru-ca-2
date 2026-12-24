@@ -1,0 +1,895 @@
+{
+ "ma_ca": "TH-1275",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TH_nhiem_san_day_bo_rung_nhi_chong_dong",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Nhiễm giun sán đường ruột",
+  "chan_doan_phai_loai_tru": [
+   "IBS",
+   "Thiếu máu thiếu sắt"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "loai_ket_cuc": "Tái phát",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Nông dân",
+  "yeu_to_khoi_phat": "Đổi thuốc điều trị",
+  "thuoc_dang_dung": "Thuốc kháng đông đang dùng",
+  "ly_do_that_su_den_kham": "Xin giấy chứng nhận sức khỏe"
+ },
+ "benh_nhan": {
+  "ten": "Đinh Thị Xoan",
+  "tuoi": 65,
+  "gioi": "Nữ",
+  "nghe": "Nông dân (trồng lúa, nuôi ba con bò)",
+  "can_nang": 52,
+  "chieu_cao": 153,
+  "xung_ho": "Bác sĩ gọi bà là 'bác'. Bà xưng 'tôi', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Chân chất, hay cười trừ, tiết kiệm, ngại phiền con. Muốn làm nhanh cho xong việc để còn về cho bò ăn.",
+  "kieu_nhieu": "Tự uống thuốc trước 5 ngày: hỏi 'đang uống thuốc gì' thì chỉ kể thuốc bác sĩ tim kê; viên xổ giun tự mua bà không coi là 'thuốc'. Vì không còn thấy gì lạ nên bà tưởng đã khỏi.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c68c64",
+   "toc": "#5a4f49",
+   "kieuToc": "bui",
+   "ao": "#8a6d9e",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Bụng cồn cào, khó chịu từ khi đổi thuốc chống đông",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Phòng khám không có máy CT; cần chụp thì chuyển bệnh viện tỉnh."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bà Đinh Thị Xoan, 65 tuổi, làm ruộng, đến một mình vì bụng cồn cào, khó chịu khoảng 3 tháng nay, từ khi đổi thuốc loãng máu. Sinh hiệu: HA 132/80 mmHg, mạch 70 l/p, nhiệt độ 36,6 °C, nhịp thở 17 l/p, SpO₂ 98%. Cân 52 kg, cao 153 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bà Xoan, 65 tuổi, sinh hiệu ổn, không nôn, không phân đen, không dấu thần kinh: giữ lại nằm viện là quá tay, vì sán dây được chẩn đoán bằng tìm trứng hay đốt sán, làm được ở ngoại trú (QĐ 1202/QĐ-BYT 2022, mục Chẩn đoán). Bà tốn viện phí, bỏ đàn bò và ruộng lúa, trong khi việc cần làm là gom đúng bệnh phẩm và uống thuốc chống đông cho đều.",
+    "chuyen_tuyen": "Gửi bà lên tỉnh để nội soi, chụp CT khi không có phân đen, sụt cân, nôn hay co giật là chưa cần. Bà mất cả ngày đường và tiền xe, có thể bỏ luôn việc tái khám, còn câu hỏi 'sán gì' vẫn phải trả lời bằng bệnh phẩm phân và đốt sán. Chỉ chuyển ngay khi có dấu thần kinh, mắt hoặc bụng ngoại khoa, vì cơ sở không có CT (QĐ 1383/QĐ-BYT 2022, mục Triệu chứng và chẩn đoán)."
+   },
+   "loi_mo": "Chào bác sĩ. Từ ngày đổi thuốc loãng máu trên huyện, cái bụng tôi cứ cồn cào khó chịu. Bác sĩ coi giùm, cho tôi ít thuốc uống cho êm.",
+   "sinh_hieu": {
+    "mach": 70,
+    "ha": "132/80",
+    "nhiet": "36,6",
+    "nhip_tho": 17,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Khoảng 3 tháng nay bụng cồn cào, lâm râm, đầy hơi, đúng đợt bác sĩ tim đổi thuốc loãng máu nên bà nghĩ tại thuốc mới.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám"
+    },
+    {
+     "id": "dac_diem",
+     "noi_dung": "Lâm râm quanh rốn, cồn cào lúc đói, ăn vào thì dịu, thỉnh thoảng buồn nôn nhẹ, không nôn. Không đau quặn, đêm ngủ không bị đau đánh thức.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm triệu chứng bụng"
+    },
+    {
+     "id": "di_cau",
+     "noi_dung": "Đi cầu ngày một lần, phân thành khuôn như mọi khi, không lỏng không bón. Đi cầu xong bụng không đỡ hơn cũng không đau thêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thói quen đi cầu (loại IBS)"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Không đi cầu ra máu, không phân đen, không sụt cân (vẫn 52 kg), không sốt, không nuốt nghẹn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu báo động tiêu hóa"
+    },
+    {
+     "id": "dot_san",
+     "noi_dung": "Chừng hai tháng nay trong phân có những miếng trắng dẹt cỡ đốt ngón tay, giống khúc bánh canh cán dẹp; hai ba lần nó tự bò ra dính quần, còn ngọ nguậy. Bà tưởng là giun.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi cụ thể có thấy giun, sán, đốt hay vật gì lạ màu trắng trong phân, trong quần không. Hỏi chung 'đi cầu sao' thì chỉ nói bình thường.",
+     "k": 1,
+     "y": "Đốt sán ra theo phân, tự bò ra"
+    },
+    {
+     "id": "thuoc_xo",
+     "noi_dung": "Năm ngày trước ra hiệu thuốc mua một viên Fugacar (mebendazol 500 mg) uống cho 'sạch bụng'. Từ hôm đó chưa thấy miếng trắng nào nên tưởng hết rồi.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'đang uống thuốc gì' thì chỉ kể thuốc tim. Chỉ kể khi bác sĩ hỏi mấy hôm nay có tự mua gì uống, có uống thuốc giun, thuốc xổ không.",
+     "k": 1,
+     "y": "Tự uống thuốc giun 5 ngày trước"
+    },
+    {
+     "id": "thit_tai",
+     "noi_dung": "Khoái bò tái chanh, bò nhúng giấm; xóm hay mổ bò chia phần về làm tái. Tết có ăn nem chua, tiết canh heo.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn thịt bò, lợn chưa chín"
+    },
+    {
+     "id": "chan_nuoi",
+     "noi_dung": "Nhà nuôi ba con bò, thả ăn trên bờ ruộng. Làm đồng xa nhà thì đi cầu ngay bụi tre ngoài ruộng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vòng lây người – bò – người"
+    },
+    {
+     "id": "than_kinh",
+     "noi_dung": "Không co giật, không đau đầu lạ, không nhìn mờ, không yếu tay chân hay nói đớ; không nổi cục dưới da.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc ấu trùng sán lợn và đột quỵ"
+    },
+    {
+     "id": "tim_mach",
+     "noi_dung": "Rung nhĩ từng cơn và tăng huyết áp ba năm. Trước uống acenocoumarol mà chỉ số đông máu lúc cao lúc thấp, bệnh viện lại xa, nên 3 tháng trước bác sĩ tim đổi sang rivaroxaban 20 mg buổi tối. Còn uống bisoprolol 2,5 mg và amlodipin 5 mg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh nền và thuốc đang dùng"
+    },
+    {
+     "id": "uong_cach_ngay",
+     "noi_dung": "Chừng ba tuần nay nghĩ thuốc mới làm cồn ruột nên bà uống cách ngày, tối nào khó chịu quá thì bỏ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi có uống đều mỗi tối không, tuần rồi bỏ mấy lần, hoặc bà nghĩ gì về thuốc mới.",
+     "k": 1,
+     "y": "Không tuân thủ thuốc chống đông"
+    },
+    {
+     "id": "chay_mau",
+     "noi_dung": "Không chảy máu chân răng, không bầm tím, không tiểu đỏ, không té ngã.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Biến chứng chảy máu"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Chồng và con trai ăn bò tái chung mâm; chưa ai nói thấy gì. Con dâu và cháu nội 3 tuổi ở cùng nhà.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Người cùng phơi nhiễm"
+    },
+    {
+     "id": "nha_thuoc",
+     "noi_dung": "Cô bán thuốc bảo chắc đại tràng co thắt, bán thuốc đại tràng uống một tuần không đỡ.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "khac",
+     "noi_dung": "Không uống thuốc giảm đau, thuốc xương khớp, thuốc nam. Không dị ứng thuốc. Không hút thuốc; đám tiệc uống một hai ly rượu nếp. Chưa nội soi hay tầm soát đại tràng bao giờ.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Trường mầm non xã đang tuyển phụ bếp bán trú, cần giấy khám sức khỏe, hạn cuối tuần này. Bà muốn có đồng lương để khỏi xin tiền con, sợ bác sĩ ghi có bệnh thì mất việc nên định kể ít thôi.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi hôm nay còn cần gì nữa, có cần giấy tờ gì không, hoặc bà lo nhất điều gì.",
+     "k": 1,
+     "y": "Lý do thật: xin giấy khám sức khỏe"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt. Niêm mạc hồng, không vàng da, không phù. BMI 22,2. Không sờ thấy hạch ngoại biên.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, ấn tức nhẹ quanh rốn, không phản ứng thành bụng, không sờ thấy khối, gan lách không to.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, sức cơ tứ chi 5/5, không dấu thần kinh khu trú, không dấu màng não.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 70 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 1,
+     "hien": "Tim đều, tần số 70 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai phế trường, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "da": {
+     "a": "Không sờ thấy nốt cứng dưới da, không bầm tím, không ban.",
+     "k": 0
+    },
+    "truc_trang": {
+     "a": "Quanh hậu môn không thấy đốt sán, không vết gãi. Phân vàng, không máu, không khối.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "Hb 131 g/L · MCV 89 fL · BC 7,2 G/L (ưa acid 8,4%, 0,60 G/L) · TC 236 G/L",
+     "n": "Hb trên ngưỡng 120 g/L của nữ không mang thai (WHO 2024 Bảng 2, nhóm 15–65 tuổi), MCV bình thường. Ưa acid tăng nhẹ: công thức máu trong bệnh sán dây có thể tăng bạch cầu ưa acid (QĐ 1202/QĐ-BYT 2022). Đang dùng chống đông, cần mốc Hb.",
+     "bang": {
+      "wbc": 7.2,
+      "neu_pct": 55,
+      "neu": 3.96,
+      "lym_pct": 30,
+      "lym": 2.16,
+      "mono_pct": 6,
+      "mono": 0.43,
+      "eos_pct": 8.4,
+      "eos": 0.6,
+      "baso_pct": 0.6,
+      "baso": 0.04,
+      "rbc": 4.37,
+      "hgb": 131,
+      "hct": 0.39,
+      "mcv": 89.2,
+      "mch": 30.0,
+      "mchc": 336,
+      "rdw": 13.2,
+      "plt": 236
+     }
+    },
+    "ferritin_sat": {
+     "v": "e",
+     "r": "Ferritin 64 µg/L · sắt huyết thanh 15 µmol/L · độ bão hòa transferrin 27%",
+     "n": "Để loại thiếu sắt: ferritin < 15 µg/L rất đặc hiệu cho thiếu sắt, ngưỡng 45 µg/L cân bằng tốt độ nhạy và đặc hiệu (BSG 2021, mục định nghĩa thiếu sắt). 64 µg/L: không thiếu sắt."
+    },
+    "soi_phan": {
+     "v": "e",
+     "r": "Soi phân một mẫu (trực tiếp và tập trung): không thấy trứng giun sán, không thấy đốt sán; không hồng cầu, bạch cầu.",
+     "n": "Âm tính KHÔNG loại trừ: nên soi 3 mẫu lấy các ngày khác nhau (CDC, Clinical Overview of Taeniasis), lại vừa uống mebendazol 5 ngày trước. Cần dặn bà mang đốt sán."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 5,0 mmol/L · Creatinin 70 µmol/L · eGFR 83 mL/ph/1,73m² (CrCl ước tính theo Cockcroft–Gault khoảng 58 mL/ph)",
+     "n": "Liều rivaroxaban giảm còn 15 mg khi CrCl 15–49 mL/ph (ESC 2024 Bảng 11); suy thận là chống chỉ định praziquantel (QĐ 1202/QĐ-BYT 2022).",
+     "bang": {
+      "ure": 5.0,
+      "creat": 70,
+      "egfr": 83
+     }
+    },
+    "liver": {
+     "v": "u",
+     "r": "AST 22 · ALT 19 U/L",
+     "n": "Suy gan là chống chỉ định praziquantel (QĐ 1202/QĐ-BYT 2022); biết trước trước khi tẩy."
+    },
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang 70 l/p, không biến đổi ST–T.",
+     "n": "Rung nhĩ từng cơn đang uống chống đông không đều: ghi lại nhịp hiện tại. Đang nhịp xoang không phải lý do ngưng chống đông: không dùng kiểu rung nhĩ (cơn, dai dẳng) để quyết định chống đông (ESC 2024, Bảng khuyến cáo 6, nhóm III)."
+    },
+    "bang_keo_hau_mon": {
+     "v": "a",
+     "r": "Không thấy trứng giun, sán trên băng keo.",
+     "n": "QĐ 3312/2015 (mục bệnh sán dây): không thấy trong phân thì có thể dán băng keo hậu môn như tìm giun kim."
+    },
+    "elisa_giun_luon": {
+     "v": "a",
+     "r": "ELISA kháng Strongyloides âm tính.",
+     "n": "Ưa acid tăng ở người làm ruộng: giun lươn là khả năng đi kèm; huyết thanh có giá trị (QĐ 1384/QĐ-BYT 2022 mục 3.1). Không bắt buộc khi đã có đốt sán giải thích."
+    },
+    "inr": {
+     "v": "n",
+     "n": "Đang dùng rivaroxaban: chống đông đường uống trực tiếp không cần theo dõi INR thường quy (ESC 2024, phần chống đông)."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Gan, mật, tụy, thận bình thường.",
+     "n": "Không cần để tìm sán; chấp nhận nếu muốn loại bệnh gan mật đi kèm."
+    },
+    "noi_soi_dt": {
+     "v": "n",
+     "n": "Không đổi thói quen đi cầu, không máu, không thiếu máu: chưa có dấu hiệu chuyển (BSG 2021 IBS, Box 1)."
+    },
+    "ct_nao": {
+     "v": "n",
+     "n": "Không co giật, đau đầu, rối loạn thị giác: chưa có lý do chụp. Nếu có thì chuyển tuyến vì cơ sở không có CT."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nhiễm giun sán đường ruột – nghi sán dây (Taenia), chưa xác định loài",
+     "ok": 1,
+     "n": "Đốt trắng dẹt trong phân và tự bò ra, ăn bò tái, nem, tiết canh, nuôi bò, ưa acid 8,4%. Đúng mức 'trường hợp nghi ngờ' theo QĐ 1202/QĐ-BYT 2022; chẩn đoán xác định cần trứng hoặc đốt sán. Soi một mẫu âm tính sau mebendazol không loại trừ."
+    },
+    {
+     "t": "Hội chứng ruột kích thích (IBS)",
+     "n": "Rome IV cần đau bụng tái diễn ≥ 1 ngày/tuần trong 3 tháng, kèm ≥ 2: liên quan đi cầu, đổi số lần, đổi hình dạng phân; khởi phát ≥ 6 tháng (ACG 2021 IBS, Bảng 1). Bà không đau liên quan đi cầu, phân không đổi, mới 3 tháng; đã có dấu hiệu ký sinh trùng."
+    },
+    {
+     "t": "Thiếu máu thiếu sắt",
+     "n": "Hb 131 g/L, MCV 89, ferritin 64 µg/L (WHO 2024 Bảng 2; BSG 2021)."
+    },
+    {
+     "t": "Tác dụng phụ tiêu hóa của rivaroxaban",
+     "n": "Trùng thời điểm đổi thuốc nhưng thuốc không giải thích được đốt trắng tự bò ra và ưa acid tăng. Không được ngưng thuốc vì suy đoán này."
+    },
+    {
+     "t": "Bệnh ấu trùng sán dây lợn kèm theo",
+     "n": "Không co giật, đau đầu, rối loạn mắt, không nốt dưới da (QĐ 1383/QĐ-BYT 2022). Chưa loại hẳn loài T. solium: phải định loài."
+    },
+    {
+     "t": "Nhiễm giun kim hoặc giun đũa",
+     "n": "Vật bà tả là miếng dẹt từng khúc, tự bò ra: kiểu đốt sán (QĐ 1202/QĐ-BYT 2022; CDC DPDx), không phải giun tròn."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Thu đốt sán (bỏ lọ sạch có nắp) và mẫu phân vào các ngày khác nhau gửi soi để xác định và định loài; hẹn lại trong 1–2 tuần hoặc ngay khi có đốt",
+     "v": "c",
+     "n": "QĐ 1202/QĐ-BYT 2022: xác định bằng trứng trong phân hoặc soi tươi đốt sán (lấy trong phân hoặc ở hậu môn). CDC: 3 mẫu phân các ngày khác nhau; chỉ đốt già hoặc đầu sán định được loài. Mốc hẹn 1–2 tuần là lựa chọn của ca; cách bảo quản bệnh phẩm không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn không tự mua thêm thuốc giun, thuốc xổ; giải thích một viên Fugacar không đủ trị sán dây, vài ngày không thấy đốt chưa phải đã khỏi",
+     "v": "c",
+     "n": "Thuốc đặc hiệu sán dây là praziquantel hoặc niclosamid (QĐ 1202/QĐ-BYT 2022). Một liều mebendazol chỉ sạch Taenia ở khoảng một nửa số người trong một thử nghiệm cỡ nhỏ (Steinmann 2011, PLoS ONE)."
+    },
+    {
+     "t": "Uống lại rivaroxaban 20 mg đều mỗi tối trong bữa ăn, không uống cách ngày, không tự ngưng; quên thì uống ngay trong ngày hôm đó",
+     "v": "c",
+     "n": "Rung nhĩ, điểm CHA2DS2-VA 2 (tăng huyết áp 1, tuổi 65–74 1): khuyến cáo chống đông (ESC 2024, Bảng khuyến cáo 6, nhóm I). Ngưng sớm thuốc chống đông làm tăng biến cố huyết khối (nhãn Xarelto, FDA, cảnh báo đóng khung; mục 2.2, 2.4, 2.9)."
+    },
+    {
+     "t": "Dặn đi cấp cứu ngay nếu co giật, đau đầu dữ dội, nhìn mờ, nhìn đôi, yếu liệt, nói khó, đau bụng dữ dội, nôn liên tục, đi cầu phân đen hay ra máu",
+     "v": "c",
+     "n": "Ấu trùng sán lợn ở não hay gặp nhất là động kinh, kèm đau đầu, nôn; ở mắt gây giảm thị lực, nhìn mờ, nhìn đôi (QĐ 1383/QĐ-BYT 2022). Rung nhĩ uống thuốc không đều có nguy cơ đột quỵ (ESC 2024); phân đen, ra máu khi đang dùng chống đông phải xử trí ngay. Không có CT nên phải đi thẳng tuyến có CT."
+    },
+    {
+     "t": "Hướng dẫn vệ sinh: rửa tay xà phòng sau đi cầu và trước khi ăn, nấu; đi cầu vào nhà tiêu, không đi ngoài ruộng; không ăn bò, lợn tái, nem sống, tiết canh",
+     "v": "c",
+     "n": "QĐ 1202/QĐ-BYT 2022, mục Phòng bệnh (không ăn thịt tái, quản lý phân tươi). Trứng T. solium cũng lây cho người qua đường phân – miệng (WHO, fact sheet Taeniasis/cysticercosis)."
+    },
+    {
+     "t": "Chưa ký kết luận giấy khám sức khỏe hôm nay; giải thích ghi đúng thực tế, đang chờ xác định sán; khuyên chưa đứng bếp nấu cho trẻ đến khi định loài và điều trị; cho giấy hẹn để xin lùi hạn",
+     "v": "c",
+     "n": "Người mang sán dây lợn trưởng thành thải trứng là nguồn gây bệnh ấu trùng (QĐ 1383/QĐ-BYT 2022 mục 1.2; WHO). Mẫu và thủ tục giấy khám sức khỏe, điều kiện sức khỏe người chế biến thực phẩm: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tẩy sán ngay bằng praziquantel theo kinh nghiệm (bệnh sử đốt sán rõ), vẫn gửi bệnh phẩm",
+     "v": "a",
+     "n": "Một liều: 600 mg (10–15 mg/kg, QĐ 1202) hoặc 450 mg (5–10 mg/kg, CDC). Có thể chấp nhận vì QĐ 1202 khuyên tẩy sớm, nhất là sán lợn; nhược: chưa xác định, chưa định loài; thận trọng praziquantel khi nghi ấu trùng sán lợn (CDC)."
+    },
+    {
+     "t": "Mời chồng, con trai cùng ăn bò tái đến khám nếu thấy đốt sán; nhắc tầm soát ung thư đại trực tràng theo chương trình",
+     "v": "a",
+     "n": "QĐ 1202/QĐ-BYT 2022: phát hiện, tẩy sán sớm. BSG 2021 IBS: theo hướng dẫn tầm soát ung thư đại trực tràng của địa phương."
+    },
+    {
+     "t": "Cho ngưng rivaroxaban, hoặc đổi sang aspirin, vì nghĩ thuốc gây cồn bụng",
+     "v": "h",
+     "n": "Thuốc kháng tiểu cầu không được khuyên thay chống đông ở rung nhĩ (ESC 2024, nhóm III); ngưng chống đông tăng nguy cơ đột quỵ."
+    },
+    {
+     "t": "Ký giấy 'đủ sức khỏe' hôm nay cho kịp hạn, chờ xổ sán sau",
+     "v": "w",
+     "n": "Ghi sai tình trạng khi đang nghi nhiễm sán, bà sắp nấu ăn cho trẻ. Chỉ ghi đúng thực tế khám."
+    },
+    {
+     "t": "Kê thêm một liều mebendazol hoặc albendazol rồi cho về, không xét nghiệm",
+     "v": "w",
+     "n": "Không phải thuốc đặc hiệu sán dây theo QĐ 1202/QĐ-BYT 2022; liều đơn hay thất bại (Steinmann 2011); mất cơ hội định loài."
+    },
+    {
+     "t": "Chẩn đoán đại tràng co thắt, kê thuốc chống co thắt, hẹn khi cần",
+     "v": "w",
+     "n": "Không đủ tiêu chuẩn Rome IV (ACG 2021 IBS, Bảng 1) và đã có dấu hiệu ký sinh trùng."
+    },
+    {
+     "t": "Kê viên sắt vì lớn tuổi, đang uống thuốc loãng máu",
+     "v": "w",
+     "n": "Ferritin 64 µg/L, Hb 131 g/L: không thiếu sắt, không có chỉ định (BSG 2021)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nghi nhiễm giun sán đường ruột do sán dây (Taenia), chưa xác định loài",
+     "Mebendazol tự uống 5 ngày trước, chưa loại trừ nhiễm sán",
+     "Không IBS, không thiếu máu thiếu sắt",
+     "Chưa có dấu ấu trùng sán lợn (thần kinh, mắt, dưới da)",
+     "Bệnh kèm: rung nhĩ từng cơn, tăng huyết áp; rivaroxaban uống không đều"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: hỏi thẳng 'có thấy giun, đốt trắng trong phân hay trong quần không' và 'mấy hôm nay tự mua thuốc gì'. Hai câu này mở cả ca: miếng dẹt tự bò ra và viên Fugacar. Rồi hỏi thịt tái, chăn nuôi, nơi đi cầu, triệu chứng thần kinh, thuốc chống đông uống ra sao, và cần giấy gì.",
+     "Khám: bụng mềm, tức nhẹ quanh rốn, không khối; thần kinh bình thường; không nốt dưới da. Triệu chứng sán dây thường không điển hình (QĐ 1202/QĐ-BYT 2022), nên bệnh sử đốt sán quan trọng hơn khám.",
+     "Cận lâm sàng: công thức máu, ferritin để loại thiếu máu thiếu sắt; soi phân; chức năng thận, gan phục vụ liều thuốc và chống chỉ định praziquantel. Soi âm tính một mẫu không phủ định bệnh sử đốt sán.",
+     "Vì sao sán dây: đốt tách khỏi thân, di chuyển tới hậu môn hoặc theo phân (CDC DPDx); triệu chứng điển hình là khó chịu thượng vị nhẹ, buồn nôn, đầy hơi, cảm giác đói (CDC). QĐ 1202/QĐ-BYT 2022: ăn bò, lợn chưa chín + triệu chứng là 'nghi ngờ'; xác định cần trứng hoặc đốt sán.",
+     "Vì sao phải định loài: sán lợn có thể gây bệnh ấu trùng ở người, sán bò thì không (WHO). Trứng hai loài giống nhau; đốt già (nhánh tử cung) mới phân biệt được (CDC DPDx).",
+     "Loại IBS và thiếu máu thiếu sắt: xem bảng chẩn đoán. Ở người 65 tuổi, triệu chứng tiêu hóa mới chưa nên dán nhãn chức năng khi còn một nguyên nhân thực thể rõ."
+    ],
+    "phan_tich_xu_tri": [
+     "Ưu tiên 1: xác định và định loài bằng bệnh phẩm, không tẩy mù thêm lần nữa. Tẩy praziquantel theo kinh nghiệm được chấp nhận (QĐ 1202 khuyên tẩy sớm) nhưng phải vẫn lấy bệnh phẩm.",
+     "Ưu tiên 2: cứu thuốc chống đông. Uống cách ngày là lỗi nguy hiểm hơn chính con sán (ESC 2024).",
+     "Không có CT: sàng lọc thần kinh, mắt, da bằng hỏi và khám; chỉ cần CT/MRI khi có dấu hiệu, khi đó chuyển tuyến (QĐ 1383/QĐ-BYT 2022).",
+     "Giấy khám sức khỏe là lý do thật: nói rõ, thấu cảm, không ký sai, đưa hẹn cụ thể để bà xin lùi hạn."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Rivaroxaban (đang dùng)",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Trong bữa ăn tối, đúng giờ mỗi ngày",
+      "so_ngay": "Dùng lâu dài",
+      "ghi_chu": "Giữ liều 20 mg vì CrCl khoảng 58 mL/ph (ESC 2024 Bảng 11; nhãn Xarelto mục 2.2, 2.4). Lượt này KHÔNG kê thuốc tẩy sán, chờ bệnh phẩm."
+     },
+     {
+      "thuoc": "Bisoprolol (đang dùng)",
+      "ham_luong": "2,5 mg",
+      "lieu": "2,5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Theo bác sĩ tim",
+      "ghi_chu": "Thuốc đang dùng, giữ nguyên trong lượt này."
+     },
+     {
+      "thuoc": "Amlodipin (đang dùng)",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Theo bác sĩ tim",
+      "ghi_chu": "Thuốc đang dùng, giữ nguyên; HA 132/80 mmHg."
+     }
+    ],
+    "dan_do": [
+     "Thấy miếng trắng thì gắp bỏ lọ sạch đậy nắp, mang đến ngay; gom thêm phân các ngày khác nhau.",
+     "Không tự mua thuốc giun, thuốc xổ trong khi chờ kết quả.",
+     "Uống rivaroxaban mỗi tối trong bữa cơm, không bỏ, không uống cách ngày.",
+     "Rửa tay xà phòng sau đi cầu; đi cầu vào nhà tiêu; bỏ bò tái, tiết canh, nem sống.",
+     "Đi cấp cứu ngay: co giật, đau đầu dữ dội, nhìn mờ, yếu liệt, nói khó, đau bụng dữ dội, phân đen hay ra máu.",
+     "Hẹn lại 1–2 tuần hoặc ngay khi có đốt sán (mốc hẹn không có trong tài liệu đã tải)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 10 ngày",
+   "tiep_don": "Bà Xoan tái khám sau 10 ngày, mang theo một lọ nhỏ đậy nắp. Bụng vẫn khó chịu như trước. Sinh hiệu: HA 130/78 mmHg, mạch 68 l/p, nhiệt độ 36,7 °C, nhịp thở 16 l/p, SpO₂ 98%. Cân 52 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Praziquantel cho sán dây là một liều uống duy nhất, điều trị ngoại trú (QĐ 1202/QĐ-BYT 2022). Cho bà Xoan, sinh hiệu ổn, không dấu thần kinh, nhập viện chỉ làm bà tốn tiền, bỏ mùa gặt và đàn bò; thứ bà cần là liều đúng, được dặn nghỉ, không đi xe và hẹn soi phân lại.",
+    "chuyen_tuyen": "Chuyển lên tỉnh chỉ vì thấy sán là chưa cần khi đã có đốt sán để định loài, chức năng gan thận bình thường và không có triệu chứng thần kinh. Bà mất thêm ngày đi lại, chậm uống thuốc, đốt sán tiếp tục rụng ra ruộng nơi bò ăn cỏ (CDC DPDx, vòng đời Taenia). Chỉ chuyển khi nghi ấu trùng sán lợn hoặc có biến chứng bụng."
+   },
+   "loi_mo": "Bác sĩ ơi, bụng tôi vẫn cồn cào y như cũ. Cái bác sĩ dặn, tôi để dành trong lọ đây.",
+   "sinh_hieu": {
+    "mach": 68,
+    "ha": "130/78",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "khong_do",
+     "noi_dung": "Mười ngày qua vẫn lâm râm quanh rốn, cồn cào lúc đói, không đỡ hơn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến: không đỡ"
+    },
+    {
+     "id": "dot_moi",
+     "noi_dung": "Hôm qua đang nhổ cỏ thì một khúc trắng dẹt tự bò ra hậu môn, không phải lúc đi cầu, nhột nhột; bà bỏ vào lọ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đốt sán tự bò ra"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Mười ngày nay uống rivaroxaban đều mỗi tối trong bữa cơm, không uống thêm thuốc giun, thuốc xổ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã tuân thủ theo dặn"
+    },
+    {
+     "id": "bao_dong2",
+     "noi_dung": "Không đau bụng dữ dội, không nôn, không phân đen, không đi cầu ra máu, không sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không biến chứng tiêu hóa"
+    },
+    {
+     "id": "than_kinh2",
+     "noi_dung": "Không co giật, không đau đầu, không nhìn mờ, không yếu liệt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu thần kinh"
+    },
+    {
+     "id": "thuoc_moi",
+     "noi_dung": "Không thêm thuốc mới nào, không thuốc lao, thuốc nấm hay kháng sinh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rà tương tác praziquantel"
+    },
+    {
+     "id": "sinh_hoat",
+     "noi_dung": "Đi xe máy ra đồng và đi chợ. Tối nay nhà có đám giỗ, bà định uống ly rượu nếp; mai định ra gặt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cần dặn nghỉ, không đi xe, không rượu"
+    },
+    {
+     "id": "chong",
+     "noi_dung": "Ông nhà nói cũng từng thấy miếng trắng trong phân mà không để ý.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Người nhà cần được xét nghiệm"
+    },
+    {
+     "id": "nha_tieu",
+     "noi_dung": "Con trai hứa xây lại nhà tiêu, mà trước mắt ngoài ruộng vẫn chưa có chỗ đi cầu.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "giay",
+     "noi_dung": "Trường cho lùi hạn hai tuần. Bà sợ giấy ghi 'sán' thì phụ huynh xì xào, muốn bác sĩ ghi 'khỏe mạnh' thôi.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chuyện giấy khám, công việc hoặc bà còn lo gì.",
+     "k": 1,
+     "y": "Lý do thật vẫn còn"
+    },
+    {
+     "id": "lo_nao",
+     "noi_dung": "Coi trên ti vi thấy sán lên não nên mấy đêm lo mất ngủ.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, niêm mạc hồng, không vàng da, không phù.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn tức nhẹ quanh rốn, không phản ứng, không sờ thấy khối.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Không dấu thần kinh khu trú, không dấu màng não.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 68 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 1,
+     "hien": "Tim đều, tần số 68 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai phế trường, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "da": {
+     "a": "Không nốt dưới da.",
+     "k": 0
+    },
+    "truc_trang": {
+     "a": "Quanh hậu môn không thấy đốt sán lúc khám; phân vàng, không máu.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "soi_phan": {
+     "v": "e",
+     "r": "Đốt sán trong lọ: đốt già dẹt, dài hơn rộng, tử cung đầy trứng, đếm khoảng 19 nhánh bên chính mỗi phía: Taenia saginata (sán dây bò). Soi phân: có trứng Taenia spp.",
+     "ab": 1,
+     "n": "T. saginata có 12–30 nhánh tử cung bên, T. solium 7–13; trứng hai loài giống nhau nên phải dựa đốt (CDC DPDx). Đủ tiêu chuẩn xác định (QĐ 1202/QĐ-BYT 2022)."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Hb 130 g/L · BC 6,9 G/L · ưa acid 7,9% · TC 240 G/L",
+     "n": "Mới làm 10 ngày trước, không chảy máu: không cần lặp lại.",
+     "bang": {
+      "wbc": 6.9,
+      "neu_pct": 56,
+      "neu": 3.86,
+      "lym_pct": 30,
+      "lym": 2.07,
+      "mono_pct": 5.5,
+      "mono": 0.38,
+      "eos_pct": 7.9,
+      "eos": 0.55,
+      "baso_pct": 0.6,
+      "baso": 0.04,
+      "rbc": 4.34,
+      "hgb": 130,
+      "hct": 0.39,
+      "mcv": 89.9,
+      "mch": 30.0,
+      "mchc": 333,
+      "rdw": 13.2,
+      "plt": 240
+     }
+    },
+    "elisa_giun_luon": {
+     "v": "a",
+     "r": "ELISA kháng Strongyloides âm tính.",
+     "n": "Chấp nhận nếu chưa làm (ưa acid còn tăng); QĐ 1384/QĐ-BYT 2022 mục 3.1."
+    },
+    "ferritin_sat": {
+     "v": "n",
+     "n": "Đã loại thiếu sắt 10 ngày trước (ferritin 64 µg/L)."
+    },
+    "creat": {
+     "v": "n",
+     "n": "Vừa làm, bình thường."
+    },
+    "liver": {
+     "v": "n",
+     "n": "Vừa làm, bình thường."
+    },
+    "ct_nao": {
+     "v": "n",
+     "n": "Sán dây bò không gây bệnh ấu trùng ở người (WHO), không có triệu chứng thần kinh. Cơ sở cũng không có CT."
+    },
+    "noi_soi_dt": {
+     "v": "n",
+     "n": "Đã rõ nguyên nhân; không có dấu báo động."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nhiễm sán dây bò (Taenia saginata) – nhiễm giun sán đường ruột",
+     "ok": 1,
+     "n": "Đốt già 19 nhánh tử cung bên, tự bò ra hậu môn, ăn bò tái, nuôi bò; không đỡ vì mới chỉ uống mebendazol một liều."
+    },
+    {
+     "t": "Sán dây lợn (T. solium) hoặc bệnh ấu trùng sán lợn",
+     "n": "Định loài là sán bò; không dấu thần kinh, mắt, da."
+    },
+    {
+     "t": "Hội chứng ruột kích thích (IBS)",
+     "n": "Có nguyên nhân thực thể xác định; không đau liên quan đi cầu (ACG 2021 IBS, Bảng 1)."
+    },
+    {
+     "t": "Thiếu máu thiếu sắt",
+     "n": "Hb 130–131 g/L, ferritin 64 µg/L."
+    },
+    {
+     "t": "Tác dụng phụ của rivaroxaban",
+     "n": "Uống đều 10 ngày, triệu chứng không đổi; có nguyên nhân rõ khác."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Praziquantel một liều duy nhất 600 mg (10–15 mg/kg) hoặc 450 mg (5–10 mg/kg), hoặc niclosamid 2 g một liều",
+     "v": "c",
+     "n": "Praziquantel 10–15 mg/kg hoặc niclosamid 2 g ở người lớn (QĐ 1202/QĐ-BYT 2022). Praziquantel 5–10 mg/kg (CDC, Clinical Treatment of Taeniasis; QĐ 3312/2015 mục sán dây, tài liệu trẻ em). Hai khoảng liều khác nhau, đều đúng; 52 kg: 600 mg ≈ 11,5 mg/kg, 450 mg (3/4 viên) ≈ 8,7 mg/kg. Không có chống chỉ định: gan, thận bình thường, không nhiễm trùng cấp, không rifampicin."
+    },
+    {
+     "t": "Dặn hôm uống: nghỉ tại chỗ ít nhất 24 giờ, không đi xe máy hôm đó và hôm sau, không lao động, không rượu bia",
+     "v": "c",
+     "n": "QĐ 1202/QĐ-BYT 2022: nghỉ tại chỗ, không tự đi xe, đi xa, lao động ít nhất 24 giờ; kiêng rượu bia. Nhãn praziquantel (FDA): không lái xe, vận hành máy trong ngày uống và ngày hôm sau (thận trọng hơn)."
+    },
+    {
+     "t": "Tiếp tục rivaroxaban 20 mg mỗi tối, không ngưng để uống thuốc sán",
+     "v": "c",
+     "n": "Mục tương tác của nhãn praziquantel (FDA) không nêu thuốc chống đông; chỉ nêu các chất cảm ứng CYP3A, ức chế CYP450 và nước ép bưởi chùm. Ngưng sớm chống đông làm tăng nguy cơ huyết khối (nhãn Xarelto, FDA 2018)."
+    },
+    {
+     "t": "Hẹn soi phân lại sau 1 tháng và 3 tháng; thấy lại đốt sán thì đến ngay; còn trứng hoặc đốt sau 1 tháng thì điều trị lần 2",
+     "v": "c",
+     "n": "Khỏi khi sau 1 tháng phân không còn trứng, không còn đốt; còn thì lặp lại liều (QĐ 1202/QĐ-BYT 2022). CDC soi lại lúc 1 và 3 tháng. Đốt, trứng chỉ bắt đầu thải ra khoảng 2–3 tháng sau khi sán trưởng thành bám ở ruột (CDC, Clinical Overview), nên soi 1 tháng âm tính chưa chắc đã hết."
+    },
+    {
+     "t": "Phòng tái nhiễm: thịt bò, lợn nấu chín kỹ; bỏ đi cầu ngoài ruộng nơi bò ăn cỏ; rửa tay; chồng, con trai đến xét nghiệm phân",
+     "v": "c",
+     "n": "Bò nhiễm do ăn cỏ dính trứng, đốt sán; người nhiễm do ăn thịt chưa chín (CDC DPDx). QĐ 1202/QĐ-BYT 2022: ăn chín, quản lý phân tươi, phát hiện và tẩy sán sớm."
+    },
+    {
+     "t": "Giấy khám sức khỏe ghi đúng: sán dây bò, đã điều trị, còn hẹn kiểm tra; giải thích sán bò không gây bệnh ấu trùng ở người, không ghi 'khỏe mạnh' bỏ qua chẩn đoán",
+     "v": "c",
+     "n": "WHO: T. saginata không gây bệnh ấu trùng ở người. Quyết định bà có được nhận việc thuộc bên tuyển dụng theo quy định; mẫu giấy và quy định sức khỏe người chế biến thực phẩm không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Gom phân 3 ngày sau uống thuốc để tìm đầu sán, đốt sán",
+     "v": "a",
+     "n": "Có thể thu phân trong 3 ngày sau điều trị để tìm đốt, đầu sán (CDC, Clinical Treatment of Taeniasis – nguồn bổ sung)."
+    },
+    {
+     "t": "Nếu đau quặn hay táo bón sau uống: thuốc chống co thắt, chống táo bón",
+     "v": "a",
+     "n": "QĐ 1202/QĐ-BYT 2022: điều trị triệu chứng tùy biểu hiện."
+    },
+    {
+     "t": "Uống thêm một liều mebendazol hay albendazol như lần trước",
+     "v": "w",
+     "n": "Không phải thuốc đặc hiệu theo QĐ 1202/QĐ-BYT 2022; liều đơn hay thất bại (Steinmann 2011) và đã thất bại ở chính bà."
+    },
+    {
+     "t": "Cho ngưng rivaroxaban vài ngày để uống thuốc sán cho an toàn",
+     "v": "h",
+     "n": "Không có tương tác được nêu; ngưng chống đông ở rung nhĩ tăng nguy cơ đột quỵ (ESC 2024)."
+    },
+    {
+     "t": "Uống thuốc xong ký ngay 'không mắc bệnh', không hẹn soi lại",
+     "v": "w",
+     "n": "Chưa chứng minh sạch sán; tiêu chuẩn khỏi cần soi sau 1 tháng (QĐ 1202/QĐ-BYT 2022)."
+    },
+    {
+     "t": "Chuyển tuyến chụp CT não để loại sán lên não",
+     "v": "w",
+     "n": "Loài là sán bò, không có triệu chứng thần kinh; chỉ tốn công đi lại."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nhiễm giun sán đường ruột: sán dây bò (Taenia saginata)",
+     "Không đỡ vì mebendazol một liều không trị được sán dây; chưa được dùng thuốc đặc hiệu",
+     "Không IBS, không thiếu máu thiếu sắt, không bệnh ấu trùng",
+     "Chồng có khả năng cùng nhiễm, cần xét nghiệm",
+     "Rung nhĩ từng cơn, tăng huyết áp; rivaroxaban uống lại đều"
+    ],
+    "phan_tich_chan_doan": [
+     "Không đỡ: đi theo thứ tự sai chẩn đoán – sai thuốc – không tuân thủ – biến chứng – đề kháng. Ở đây là 'sai thuốc' (mebendazol một liều, tự mua) và chưa điều trị đặc hiệu; đã uống chống đông đều, không dấu biến chứng.",
+     "Hỏi lại: đốt ra lúc nào (tự bò ra ngoài lúc không đi cầu), thuốc đã uống thêm, triệu chứng thần kinh, thuốc mới có thể tương tác, lịch làm việc và uống rượu sắp tới, người nhà.",
+     "Khám: bụng mềm, thần kinh bình thường. Không dấu biến chứng.",
+     "Cận lâm sàng quyết định là đốt sán: 19 nhánh tử cung bên → T. saginata (12–30), không phải T. solium (7–13) (CDC DPDx). Không cần lặp lại máu, không cần CT.",
+     "Đốt tự bò ra ngoài lúc không đi cầu hợp sán bò: DPDx mô tả đốt T. saginata ra chủ động và thụ động, T. solium chủ yếu thụ động."
+    ],
+    "phan_tich_xu_tri": [
+     "Praziquantel một liều: hai khoảng liều (QĐ 1202: 10–15 mg/kg; CDC, QĐ 3312: 5–10 mg/kg) đều dùng được. Uống xa bữa ăn (QĐ 1202) hoặc trong bữa ăn với nước (nhãn FDA), đều được; nuốt nguyên, không nhai.",
+     "Không có chống chỉ định; QĐ 1202 dặn thận trọng người già yếu, rối loạn tiền đình: bà 65 tuổi, lao động khỏe, vẫn cho nghỉ và không đi xe.",
+     "Thuốc chống đông giữ nguyên. Theo dõi: soi phân sau 1 tháng và 3 tháng (QĐ 1202/QĐ-BYT 2022; CDC), còn trứng, đốt thì điều trị lại.",
+     "Cắt vòng lây: thịt chín, không đi cầu ngoài ruộng, xét nghiệm người cùng mâm. Đây là chỗ quyết định bà có tái phát hay không.",
+     "Giấy khám: ghi đúng thực tế; giải thích để bà không xấu hổ, không xin ghi khác."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Praziquantel",
+      "ham_luong": "Viên 600 mg (khía chia 4, mỗi phần 150 mg)",
+      "lieu": "600 mg (1 viên) một lần duy nhất; hoặc 450 mg (3/4 viên)",
+      "duong": "Uống",
+      "thoi_diem": "Nuốt với nước, không nhai; xa bữa ăn (QĐ 1202) hoặc trong bữa ăn (nhãn FDA)",
+      "so_ngay": "1 liều",
+      "ghi_chu": "600 mg theo QĐ 1202/QĐ-BYT 2022 (10–15 mg/kg); 450 mg theo CDC và QĐ 3312/2015 (5–10 mg/kg). Chống chỉ định theo QĐ 1202: thai 3 tháng đầu, nhiễm trùng cấp, suy gan, thận, rối loạn tâm thần, dị ứng; nhãn FDA: không dùng cùng rifampicin. Thuốc thay thế: niclosamid 2 g một liều, sau 2 giờ magnesium sulfat 30 mg/kg (khoảng 1,6 g) với 1,5–2 L nước (QĐ 1202)."
+     },
+     {
+      "thuoc": "Rivaroxaban (đang dùng)",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Trong bữa ăn tối",
+      "so_ngay": "Dùng lâu dài",
+      "ghi_chu": "Giữ nguyên (ESC 2024 Bảng 11; nhãn Xarelto)."
+     },
+     {
+      "thuoc": "Bisoprolol (đang dùng)",
+      "ham_luong": "2,5 mg",
+      "lieu": "2,5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Theo bác sĩ tim",
+      "ghi_chu": "Thuốc đang dùng, giữ nguyên."
+     },
+     {
+      "thuoc": "Amlodipin (đang dùng)",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Theo bác sĩ tim",
+      "ghi_chu": "Thuốc đang dùng, giữ nguyên."
+     }
+    ],
+    "dan_do": [
+     "Uống đúng một liều thuốc sán, không nhai; hôm đó nghỉ ở nhà, không gặt, không đi xe máy đến hết ngày hôm sau, không uống rượu.",
+     "Đám giỗ tối nay: không uống rượu, không ăn bò tái.",
+     "Vẫn uống rivaroxaban mỗi tối.",
+     "Đốt sán ra sau uống thuốc thì gom bỏ vào nhà tiêu, rửa tay xà phòng.",
+     "Soi phân lại sau 1 tháng và 3 tháng (QĐ 1202/QĐ-BYT 2022; CDC); thấy đốt trắng thì đến ngay.",
+     "Chồng và con trai đến xét nghiệm phân; cả nhà ăn thịt chín, đi cầu vào nhà tiêu.",
+     "Đi cấp cứu nếu co giật, đau đầu dữ dội, yếu liệt, đau bụng dữ dội, nôn liên tục."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chiều hôm đó, sau bữa cơm, bà Xoan uống praziquantel, nghỉ ở nhà và cáo lỗi ly rượu đám giỗ. Một đoạn sán dài ra theo phân. Một tháng sau soi phân không còn trứng, bà bớt cồn cào, nộp giấy khám ghi đúng tình trạng và được nhận vào phụ bếp sau khi nhà trường đọc kết quả. Chồng bà xét nghiệm cũng có đốt sán bò và được điều trị. Mùa gặt, bà bỏ lỡ lần soi ba tháng; khoảng sáu tuần sau uống thuốc, ở đám cưới trong xóm bà còn 'ăn thử một miếng' bò tái. Gần bốn tháng sau khi uống thuốc, bà lại thấy đốt trắng trong quần. Soi đốt: vẫn T. saginata, không thể phân biệt sán cũ còn đầu với nhiễm mới. Bà được điều trị lại praziquantel, được hướng dẫn gom phân tìm đầu sán; con trai xây xong nhà tiêu và cả nhà bỏ món tái. Ba tháng sau soi phân sạch.",
+ "nhieu": [
+  "Đổi thuốc chống đông đúng lúc khó chịu: bà đổ cho thuốc và uống cách ngày. Trùng thời gian không phải nhân quả; đốt sán và ưa acid tăng không giải thích được bằng thuốc.",
+  "'Đại tràng co thắt' theo lời nhà thuốc: phân không đổi, không đau liên quan đi cầu, mới 3 tháng.",
+  "Mấy ngày sau Fugacar không thấy đốt: khiến bà tưởng khỏi; soi một mẫu cũng âm tính. Cả hai không loại được sán dây.",
+  "Bạch cầu ưa acid 8,4% ở người làm ruộng dễ kéo sang giun lươn; làm ELISA được nhưng đốt sán đã trả lời.",
+  "Thiếu máu: người lớn tuổi uống thuốc loãng máu dễ bị nghĩ tới, nhưng Hb, ferritin bình thường."
+ ],
+ "bai_hoc_bien": [
+  "Nông dân nuôi bò, đi cầu ngoài ruộng, ăn bò tái: vòng lây khép kín của sán dây bò; không sửa được thì tái phát.",
+  "Đổi thuốc điều trị: triệu chứng xuất hiện cùng lúc dễ bị đổ cho thuốc mới; phải tìm nguyên nhân khác và kiểm xem người bệnh có tự bỏ thuốc không.",
+  "Thuốc kháng đông đang dùng: hỏi 'uống đều không' là việc của mọi lượt; rà tương tác trước khi thêm thuốc.",
+  "Tự uống thuốc trước 5 ngày: hỏi tên thuốc, liều, ngày uống; thuốc giun một liều làm bà tưởng khỏi nhưng không trị sán dây.",
+  "Lý do thật là giấy khám sức khỏe: hỏi 'hôm nay còn cần gì'; ghi đúng thực tế, đưa lịch cụ thể thay vì ký đại.",
+  "Không đỡ: kiểm lại chẩn đoán, thuốc đã uống, tuân thủ, biến chứng; ở đây là chưa dùng thuốc đặc hiệu.",
+  "Tái phát: thường do nguồn lây chưa xử lý (thịt tái, phân ngoài ruộng) hoặc còn đầu sán.",
+  "Không có CT: sàng lọc dấu thần kinh, mắt, da; chỉ chuyển chụp khi có dấu."
+ ],
+ "diem_nho": [
+  "Đốt trắng dẹt tự bò ra hậu môn + ăn bò tái: nghĩ sán dây bò, xác định bằng đốt hoặc trứng (QĐ 1202/QĐ-BYT 2022).",
+  "Praziquantel một liều: 10–15 mg/kg (QĐ 1202) hoặc 5–10 mg/kg (CDC; QĐ 3312); niclosamid 2 g thay thế.",
+  "Khỏi khi phân sạch sau 1 tháng; soi lại cả lúc 3 tháng (CDC).",
+  "T. solium gây bệnh ấu trùng ở người, T. saginata thì không (WHO).",
+  "Không ngưng chống đông để 'đỡ cồn bụng'."
+ ],
+ "nguon": [
+  "QĐ 1202/QĐ-BYT ngày 16/5/2022 – Hướng dẫn chẩn đoán, điều trị và phòng bệnh sán dây (nguồn bổ sung tự tìm) – https://luatvietnam.vn/y-te/quyet-dinh-1202-qd-byt-221142-d1.html ; bản đăng lại https://benhviendakhoatinhphutho.vn/huong-dan-chan-doan-dieu-tri-va-phong-benh-san-day/",
+  "QĐ 1383/QĐ-BYT ngày 30/5/2022 – ấu trùng sán dây lợn (nguồn bổ sung tự tìm) – https://luatvietnam.vn/y-te/quyet-dinh-1383-qd-byt-221812-d1.html",
+  "CDC – Clinical Treatment of Taeniasis (nguồn bổ sung tự tìm) – https://www.cdc.gov/taeniasis/hcp/clinical-care/index.html",
+  "CDC – Clinical Overview of Taeniasis (nguồn bổ sung tự tìm) – https://www.cdc.gov/taeniasis/hcp/clinical-overview/index.html",
+  "CDC DPDx – Taeniasis (nguồn bổ sung tự tìm) – https://www.cdc.gov/dpdx/taeniasis/index.html",
+  "WHO – Fact sheet Taeniasis/cysticercosis (nguồn bổ sung tự tìm) – https://www.who.int/news-room/fact-sheets/detail/taeniasis-cysticercosis",
+  "Nhãn thuốc praziquantel, DailyMed/FDA (nguồn bổ sung tự tìm) – https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=16f2b9c4-a260-4a31-bd52-e5945913246c&type=display",
+  "Nhãn Xarelto (rivaroxaban), FDA 2018 (nguồn bổ sung tự tìm) – https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/022406s028lbl.pdf",
+  "Steinmann P. và cs. 2011, PLoS ONE – albendazol, mebendazol liều đơn và ba liều (nguồn bổ sung tự tìm) – https://pmc.ncbi.nlm.nih.gov/articles/PMC3181256",
+  "ESC 2024 – Management of atrial fibrillation (TL-0303)",
+  "ACG 2021 – Management of irritable bowel syndrome (kho cũ), Bảng 1 Rome IV",
+  "BSG 2021 – Management of irritable bowel syndrome (TL-0220), Box 1",
+  "BSG 2021 – Iron deficiency anaemia (TL-0219)",
+  "WHO 2024 – Haemoglobin cutoffs to define anaemia (TL-0244), Bảng 2",
+  "QĐ 3312/2015 – bệnh thường gặp ở trẻ em, mục nhiễm sán (chỉ dùng liều praziquantel và băng keo)",
+  "QĐ 1384/QĐ-BYT 2022 – giun lươn (TL-0165), mục 3.1"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 25/12/2026.",
+  "Tài liệu đã đọc: TL-0303 (chống đông rung nhĩ: Bảng 11, Bảng khuyến cáo 6), TL-0220 (Box 1, Rome IV), ACG 2021 IBS (Bảng 1), TL-0219 (ferritin), TL-0244 (Bảng 2), TL-0165 (mục 3.1), TL-0173 (tẩy giun cộng đồng, không áp dụng cho sán), QĐ 3312/2015 mục sán, và nguồn web ở mục nguon.",
+  "Trang web QĐ 1202, QĐ 1383, CDC, WHO đọc qua công cụ đọc trang (bản lưu); nên đối chiếu văn bản gốc.",
+  "Thiếu tài liệu: quy định giấy khám sức khỏe và sức khỏe người chế biến thực phẩm; thời điểm hẹn lại lượt 1; cách bảo quản đốt sán; khả năng cung ứng niclosamid ở Việt Nam.",
+  "Quyết định thiết kế: nghi sán dây ở lượt 1 và chưa tẩy là đáp án chính để định loài; tẩy theo kinh nghiệm chấm a. Lượt 2 'không đỡ' do mới uống mebendazol một liều. Soi phân lượt 1 âm tính là phù hợp, không phải lỗi phòng xét nghiệm. Tim dùng âm thanh nhịp đều vì rung nhĩ từng cơn đang ở nhịp xoang."
+ ]
+}
