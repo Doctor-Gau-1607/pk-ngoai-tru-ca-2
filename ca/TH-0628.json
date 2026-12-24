@@ -1,0 +1,578 @@
+{
+ "ma_ca": "TH-0628",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết mới (2026-12-24)",
+ "benh": "TH_tieu_chay_cap_nhiem_trung",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Tiêu chảy cấp nhiễm trùng",
+  "chan_doan_phai_loai_tru": [
+   "Tả",
+   "Lỵ trực trùng",
+   "Viêm ruột thừa"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "nghe_nghiep": "Buôn bán nhỏ",
+  "yeu_to_khoi_phat": "Không rõ yếu tố khởi phát",
+  "thuoc_dang_dung": "Thuốc hạ áp đang dùng",
+  "ly_do_that_su_den_kham": "Gia đình thúc ép đi khám",
+  "loai_ket_cuc": "Xử trí ẩu nhưng may mắn không sao"
+ },
+ "benh_nhan": {
+  "ten": "Phùng Văn Thiệm",
+  "tuoi": 82,
+  "gioi": "Nam",
+  "nghe": "Buôn bán nhỏ: bày sạp hương, đèn, đồ lễ ở cổng chùa làng",
+  "can_nang": 52,
+  "chieu_cao": 162,
+  "xung_ho": "Bác sĩ gọi ông là 'cụ'. Ông tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'; gọi con gái là 'cái Miên'.",
+  "tinh_cach": "Chịu đựng, tiết kiệm, tự lập, nói ngắn, hay gạt đi 'có gì đâu'. Nhớ rõ ngày rằm, mồng một; ngại tốn tiền và ngại nghỉ bán. Trả lời thật khi được hỏi cụ thể.",
+  "kieu_nhieu": "Tự uống thuốc trước 5 ngày: hỏi chung chỉ đáp 'uống mấy viên cầm đi thôi'. Tên thuốc, số viên, số ngày chỉ ra khi hỏi cụ thể hoặc khi bác sĩ bảo đưa vỉ, túi thuốc ra xem.",
+  "nguoi_nha": "Con gái, chị Phùng Thị Miên, thợ may ở cùng làng, giữ túi thuốc của bố. Chị xưng 'tôi', gọi bố là 'bố tôi'. Chị biết: bố đi ngoài mấy ngày, ăn ít, sáng nay đứng dậy phải vịn cửa; túi thuốc bố mua ở quầy thuốc đầu chợ; bố vẫn uống thuốc huyết áp. Chị sợ bố ngã một mình và đoán do xôi oản lộc chùa để lâu. Cụ tự trả lời là chính (nguoi_noi = benh_nhan); chị trả lời khi bác sĩ hỏi chị, hỏi thuốc hoặc hỏi người chăm sóc (nguoi_noi = nguoi_nha).",
+  "ten_nguoi_nha": "Chị Miên",
+  "ngoai_hinh": {
+   "da": "#b98963",
+   "toc": "#d8d5cf",
+   "kieuToc": "hoi",
+   "ao": "#7a5a45",
+   "aoKieu": "baba",
+   "kinh": true,
+   "nep": 2,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#cf9d7a",
+    "toc": "#2a201b",
+    "kieuToc": "bui",
+    "ao": "#4f7a86",
+    "aoKieu": "so_mi"
+   }
+  }
+ },
+ "ly_do_kham": "Đi ngoài phân lỏng mấy ngày, mệt, sáng nay đứng dậy choáng",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám chỉ làm được xét nghiệm cơ bản: công thức máu, đường huyết, ure – creatinin, điện giải đồ, tổng phân tích nước tiểu và điện tim. Không CRP, không marker chuyên sâu, không soi, cấy phân hay xét nghiệm C. difficile tại chỗ (mẫu gửi bệnh viện huyện cách 10 km); không X-quang, siêu âm, CT, nội soi. Có oresol, dịch truyền và giường theo dõi trong ngày, không lưu qua đêm."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Cụ Phùng Văn Thiệm, 82 tuổi, bán hương đèn ở cổng chùa làng, được con gái đưa đến lúc 8 giờ sáng vì đi ngoài phân lỏng mấy ngày, mệt, sáng nay đứng dậy thì choáng. Sinh hiệu: HA 112/68 mmHg, mạch 96 l/p, nhiệt độ 37,4 °C, nhịp thở 18 l/p, SpO₂ 96%.",
+   "ket_luan": "theo_doi",
+   "neu_sai": {
+    "ve_hen": "Cụ Thiệm 82 tuổi còn tụt huyết áp khi đứng, tiểu ít, đang uống perindopril/indapamid; cho về ngay với gói oresol thì nhiều khả năng chiều cụ lại ra cổng chùa, uống cầm chừng và sáng mai uống tiếp viên huyết áp, dễ ngã (suy luận), hạ kali, suy thận cấp (biến chứng nêu ở QĐ 5642/2015, bài Tiêu chảy do vi khuẩn mục 5). Người già là nhóm chiếm phần lớn tử vong liên quan tiêu chảy (hơn 80% ở Hoa Kỳ, ACG 2016, phần bằng chứng khuyến cáo 5). Không đo lại thì không biết cụ có uống được đủ hay không.",
+    "nhap_vien": "Cụ tỉnh, hết nôn, uống được, mạch nằm dưới 100, bụng mềm, chưa có chỉ định truyền dịch (QĐ 5642/2015 mục 4.2.3a; IDSA 2017 khuyến cáo 41). Nằm viện ngay khiến cụ tốn tiền, chị Miên phải bỏ việc may, cụ dễ mất ngủ, lú lẫn và lây nhiễm trong buồng bệnh (suy luận); theo dõi vài giờ rồi chỉ chuyển khi không đạt là đủ.",
+    "chuyen_tuyen": "Chuyển thẳng cụ lên bệnh viện huyện khi chưa thử bù đường uống là sớm quá: cụ còn uống được, mất nước độ 1, phòng khám đủ oresol, xét nghiệm cơ bản và giường theo dõi (QĐ 5642/2015 mục 4.2.3a). Đi 10 km trên xe khi đang choáng, chưa uống gì dễ xỉu dọc đường, rồi chờ lâu; chị Miên mất việc (suy luận). Vẫn phải chuyển ngay nếu sau vài giờ không đạt.",
+    "cap_cuu": "Cụ không sốc, không lú lẫn, mạch và nhiệt độ chưa báo động, bụng không có phản ứng thành bụng; gọi xe cấp cứu và truyền nhanh là quá mức (IDSA 2017 khuyến cáo 41 dành cho mất nước nặng, sốc, rối loạn ý thức). Ở người 82 tuổi đang điều trị tăng huyết áp, truyền nhanh còn có thể quá tải dịch (suy luận), trong khi oresol uống đúng cách đã đủ."
+   },
+   "loi_mo": "Chào bác sĩ. Cái Miên nhà tôi nó cứ lôi tôi đi đấy, chứ đi ngoài mấy hôm thì ai chẳng bị. Người hơi mệt, sáng dậy xây xẩm tí thôi. Mai mồng một, tôi còn phải dọn hàng.",
+   "sinh_hieu": {
+    "mach": 96,
+    "ha": "112/68",
+    "nhiet": "37,4",
+    "nhip_tho": 18,
+    "spo2": 96,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đi ngoài phân lỏng mấy hôm nay chưa dứt, mệt, sáng nay đứng dậy xây xẩm. Con gái bắt đi khám.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Bắt đầu từ chập tối cách đây 5 hôm, tự nhiên đau bụng rồi đi lỏng. Không nhớ ăn gì lạ: cơm nhà, rau, cá kho; nước giếng khoan đun sôi mới uống. Trong nhà, hàng xóm, người bán cạnh sạp không ai bị.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thời điểm khởi phát, không rõ yếu tố khởi phát, không ổ dịch"
+    },
+    {
+     "id": "tinh_chat_phan",
+     "noi_dung": "Phân lỏng, màu vàng nâu, lợn cợn, mỗi lần chừng nửa bát; sáng nay đã 4 lần. Không có máu, không nhầy, không trắng đục như nước vo gạo, không đen, không mót rặn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phân nước, không máu: loại lỵ và tả"
+    },
+    {
+     "id": "dau_bung",
+     "noi_dung": "Đau quặn âm ỉ quanh rốn và bụng dưới trước mỗi lần đi, đi xong thì đỡ. Không đau cố định một chỗ, không chuyển xuống bên phải; đi lại, ho không đau tăng. Từ lúc uống viên cầm thì bụng hơi đầy; vẫn trung tiện được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau bụng: loại viêm ruột thừa, liệt ruột"
+    },
+    {
+     "id": "sot_non",
+     "noi_dung": "Tối đầu thấy gai gai lạnh, buồn nôn, nôn một lần. Từ đó không nôn, không rét run; không cặp nhiệt độ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt, nôn"
+    },
+    {
+     "id": "thuoc_tu_uong",
+     "noi_dung": "Có uống mấy viên cầm đi ngoài với thuốc người ta bán. Uống vào thì đi ít hơn, tối qua hết viên cầm, sáng nay lại đi nhiều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã tự uống thuốc; thuốc cầm làm giảm giả số lần đi ngoài"
+    },
+    {
+     "id": "thuoc_chi_tiet",
+     "noi_dung": "Chị Miên đưa túi thuốc ra: berberin có sẵn ở nhà, uống từ tối đầu; từ hôm sau mua ở quầy thuốc đầu chợ: ciprofloxacin 500 mg sáng 1 tối 1 trong 3 ngày (đã hết 6 viên, viên cuối tối hôm kia), loperamid 2 mg 'đi lần nào uống lần ấy', ngày 3–5 viên, 4 ngày liền, viên cuối 9 giờ tối qua. Người bán không hỏi tuổi, không hỏi đang uống thuốc gì.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Khi bác sĩ hỏi tên thuốc, số viên, số ngày, mua ở đâu, hoặc bảo đưa vỉ, túi thuốc ra xem.",
+     "k": 1,
+     "y": "Kháng sinh dở dang và loperamid quá 48 giờ"
+    },
+    {
+     "id": "thuoc_ha_ap",
+     "noi_dung": "Tăng huyết áp 10 năm, sáng nào cũng uống 1 viên lấy ở trạm (vỉ ghi perindopril 4 mg/indapamid 1,25 mg), sáng nay vẫn uống. Ở trạm thường đo 135–145/80. Ba tháng trước khám định kỳ, giấy ghi creatinin 96 µmol/L, kali 4,0 mmol/L.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc hạ áp có lợi tiểu, ức chế men chuyển vẫn uống khi mất nước; mốc nền thận"
+    },
+    {
+     "id": "uong_nuoc",
+     "noi_dung": "Sợ uống vào lại đi nên mấy hôm uống rất ít, ăn lưng bát cháo. Khát, miệng khô. Từ tối qua mới đi tiểu 1 lần, nước vàng sậm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mất nước: uống ít, tiểu ít"
+    },
+    {
+     "id": "choang",
+     "noi_dung": "Sáng nay đang nằm đứng dậy thì tối sầm mặt mấy giây, phải vịn cửa. Chưa ngã, không ngất; không yếu tay chân, không nói khó, không đau ngực, không hồi hộp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hạ huyết áp tư thế có triệu chứng"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Không mổ bụng bao giờ, không đái tháo đường, không bệnh tim, không bệnh thận đã biết. Không uống thuốc đau nhức, corticoid hay thuốc nam. Năm nay chưa nằm viện.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Cụ bà mất 3 năm, cụ ở một mình. Chị Miên ở cách mấy nhà, tối nay sang ngủ được. Tối qua chị mang cơm sang thấy bố xanh xao, sáng nay thấy bố đứng không vững thì nhất định đưa đi; cụ còn bảo 'có gì đâu'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lý do thật: gia đình thúc ép; có người chăm tại nhà"
+    },
+    {
+     "id": "muon_ban",
+     "noi_dung": "Sạp hương đèn ở cổng chùa, xa nhà vệ sinh; mồng một, rằm mới bán được. Uống viên cầm là để ngồi được ở sạp. Cụ định chiều nay ra dọn hàng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Khi bác sĩ hỏi cụ lo gì, định làm gì sau khi khám, hoặc vì sao uống thuốc cầm nhiều thế.",
+     "k": 1,
+     "y": "Động cơ tự uống thuốc cầm; khó tuân thủ nghỉ ngơi"
+    },
+    {
+     "id": "con_doan",
+     "noi_dung": "Chị Miên đoán bố ăn xôi oản lộc chùa để từ hôm trước; nhưng mấy bà trong hội cùng ăn không ai bị, và cụ cũng không chắc hôm đó có ăn.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, trả lời đúng ngày giờ, hơi mệt. Da niêm hồng, không vàng da. Môi khô, lưỡi khô, mắt hơi trũng; véo da trở lại chậm (ở người 82 tuổi dấu da kém tin cậy). Đầu chi ấm, làm đầy mao mạch dưới 2 giây. Không phù. Cân 52 kg (tháng trước cân ở trạm 54 kg), cao 162 cm.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 114/70 mmHg, mạch 96 l/p; đứng 1 phút 92/60 mmHg, mạch 110 l/p; đứng 3 phút 94/62 mmHg, mạch 108 l/p, xây xẩm, phải vịn bàn. Tâm thu giảm 20 mmHg: hạ huyết áp tư thế (ESH 2023 mục 14.9: giảm ≥ 20 tâm thu hoặc ≥ 10 tâm trương trong 3 phút).",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng chướng nhẹ, mềm; ấn tức nhẹ lan tỏa quanh rốn và hạ vị, không phản ứng thành bụng, không cảm ứng phúc mạc, không điểm đau khu trú; McBurney không đau, ấn hố chậu trái không đau dội sang phải. Nhu động ruột nghe được, hơi tăng. Gan lách không to, không khối, không cầu bàng quang.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Bóng trực tràng có ít phân lỏng vàng nâu, không máu, không nhầy, không khối, không khối phân cứng. Tuyến tiền liệt to nhẹ, nhẵn, không đau.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 96 l/p, T1 T2 rõ, không âm thổi.",
+     "hien": "Tim đều, tần số 96 l/p.",
+     "k": 0,
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm, không ran. Nhịp thở 18 l/p.",
+     "hien": "Lồng ngực cân đối, gõ trong hai bên. Nhịp thở 18 l/p.",
+     "k": 0,
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      }
+     ]
+    },
+    "than_kinh": {
+     "a": "Tỉnh, nói rõ, không méo miệng, sức cơ tứ chi 5/5, không dấu thần kinh khu trú.",
+     "k": 0
+    },
+    "sang_loc_sang": {
+     "a": "4AT 0 điểm: tỉnh táo, định hướng đúng, chú ý tốt, không thay đổi cấp tính.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "BC 10,6 G/L · Neutrophil 76% · Hb 148 g/L · Hct 0,44 · TC 228 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 10.6,
+      "neu_pct": 76.0,
+      "neu": 8.06,
+      "lym_pct": 17.0,
+      "lym": 1.8,
+      "mono_pct": 6.0,
+      "mono": 0.64,
+      "eos_pct": 1.0,
+      "eos": 0.11,
+      "baso_pct": 0.0,
+      "baso": 0.0,
+      "rbc": 4.8,
+      "hgb": 148,
+      "hct": 0.44,
+      "mcv": 91.7,
+      "mch": 30.8,
+      "mchc": 336,
+      "rdw": 13.6,
+      "plt": 228
+     },
+     "n": "Bạch cầu và neutrophil tăng nhẹ: một tiêu chí QĐ 5642/2015 mục 4.2.1 để cân nhắc kháng sinh, và là dữ kiện cần đặt cạnh khám bụng khi loại ruột thừa. Hb 148 g/L gợi ý cô đặc nhẹ (không có Hb nền, suy luận)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 10,4 mmol/L · Creatinin 118 µmol/L · eGFR 53 mL/ph/1,73m²",
+     "ab": 1,
+     "bang": {
+      "ure": 10.4,
+      "creat": 118,
+      "egfr": 53
+     },
+     "n": "Người 82 tuổi mất dịch đang uống ức chế men chuyển kèm lợi tiểu: bắt buộc. Creatinin 96 → 118 µmol/L sau 3 tháng (tăng 22 µmol/L, 1,23 lần), ure tăng: hướng trước thận (suy luận). Chưa đủ để kết luận tổn thương thận cấp vì không có giá trị nền trong 48 giờ hay 7 ngày (tiêu chuẩn: tăng ≥ 26,5 µmol/L trong 48 giờ hoặc ≥ 1,5 lần trong 7 ngày, QĐ 2388/2024 Bảng 30, tiêu chuẩn KDIGO 2012): đo lại sau bù dịch. Độ thanh thải creatinin ước tính (Cockcroft-Gault) khoảng 31 mL/ph, sát ngưỡng 30 phải giảm liều ciprofloxacin (AGS Beers 2023 Bảng 6)."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 133 · K 3,3 · Cl 99 mmol/L",
+     "ab": 1,
+     "bang": {
+      "na": 133,
+      "k": 3.3,
+      "cl": 99
+     },
+     "n": "Hạ kali và natri nhẹ do mất qua phân, cộng indapamid (lợi tiểu cần theo dõi natri ở người già, AGS Beers 2023 Bảng 4). Tiêu chảy do vi khuẩn có thể gây rối loạn điện giải (QĐ 5642/2015 mục 3.3, 5)."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "6,4 mmol/L",
+     "n": "Người già choáng, ăn ít: loại hạ đường huyết tại giường."
+    },
+    "ua": {
+     "v": "u",
+     "r": "SG 1,028 · Ceton 1+ · Bạch cầu, nitrit, hồng cầu, protein, glucose âm tính",
+     "ab": 1,
+     "bang": {
+      "u_sg": 1.028,
+      "u_ph": 5.5,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Âm tính",
+      "u_glu": "Âm tính",
+      "u_ket": "1+",
+      "u_bil": "Âm tính",
+      "u_ery": "Âm tính"
+     },
+     "n": "Nước tiểu cô đặc, ceton do ăn ít; không gợi ý nhiễm khuẩn tiết niệu (ở người rất già, nhiễm khuẩn có thể biểu hiện mệt, choáng, suy luận)."
+    },
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang 96 l/p, không rối loạn nhịp, không ST chênh, sóng T hơi dẹt ở V4–V6, QTc 440 ms.",
+     "n": "Cụ choáng, K 3,3, vừa uống ciprofloxacin: nên có điện tim (suy luận: hạ kali và quinolon cùng có thể kéo dài QT). Loại rối loạn nhịp gây choáng."
+    },
+    "soi_phan": {
+     "v": "a",
+     "r": "(Phòng khám không soi phân. Gửi bệnh viện huyện: kết quả sau vài giờ, không đổi xử trí hôm nay.)",
+     "n": "IDSA 2017 khuyến cáo 8 chỉ bắt buộc xét nghiệm phân khi sốt, phân nhầy máu, đau quặn nhiều hoặc dấu nhiễm khuẩn huyết; ACG 2016 khuyến cáo 2 cho phép khi bệnh vừa–nặng hoặc > 7 ngày, Hình 1 gợi ý cân nhắc khi quá 72 giờ. Bạch cầu trong phân không dùng để tìm căn nguyên (IDSA khuyến cáo 20)."
+    },
+    "cay_phan": {
+     "v": "a",
+     "r": "(Phòng khám không cấy phân. Nếu gửi huyện: kết quả sau 2–3 ngày.)",
+     "n": "Không bắt buộc hôm nay (không sốt cao, không máu). Đã uống ciprofloxacin 3 ngày nên cấy dễ âm tính giả (suy luận); nếu gửi phải ghi thuốc đã dùng. Cần cấy nếu xuất hiện sốt, phân máu hoặc kéo dài (QĐ 5642/2015 mục 3.4)."
+    },
+    "cdiff": {
+     "v": "a",
+     "r": "(Phòng khám không làm được. Gửi bệnh viện huyện nếu tiêu chảy còn hoặc nặng lên sau khi ngừng kháng sinh.)",
+     "n": "IDSA 2017 khuyến cáo 18: cân nhắc tìm C. difficile khi tiêu chảy sau dùng kháng sinh; quinolon thuộc nhóm liên quan mạnh. Ở đây tiêu chảy có trước kháng sinh nên chưa nghi ngay."
+    },
+    "crp": {
+     "n": "Phòng khám không làm CRP (marker chuyên sâu ngoài khả năng); không đổi xử trí hôm nay."
+    },
+    "abdus": {
+     "n": "Không có siêu âm; không có chỉ định khi bụng mềm, không điểm đau khu trú. Nếu nghi ruột thừa ở người già phải chuyển chụp CT (WSES 2025 khuyến cáo 3.4)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tiêu chảy cấp nhiễm trùng (phân nước, căn nguyên chưa rõ), mất nước nhẹ–vừa có hạ huyết áp tư thế, hạ kali – natri nhẹ, ở cụ 82 tuổi tăng huyết áp đang uống perindopril/indapamid, đã tự uống ciprofloxacin và loperamid",
+     "ok": 1,
+     "n": "Đi lỏng 5 ngày, gai lạnh và nôn lúc đầu, phân nước không máu, bụng mềm không khu trú, mất nước độ 1 theo QĐ 5642/2015 mục 3.1 (mạch nằm < 100, huyết áp nằm còn giữ) nhưng tụt huyết áp khi đứng, choáng."
+    },
+    {
+     "t": "Bệnh tả",
+     "n": "Tả khởi phát nhanh, đi liên tục số lượng lớn, phân trắng đục như nước vo gạo, nôn dễ dàng, thường không sốt (QĐ 4178/2007 mục II.1a; QĐ 5642/2015 mục 3.2). Cụ đi phân vàng nâu, không ồ ạt, không ổ dịch, không ăn hải sản sống."
+    },
+    {
+     "t": "Lỵ trực khuẩn (Shigella)",
+     "n": "Không có hội chứng lỵ: không sốt cao, không mót rặn, không phân nhầy máu (QĐ 5642/2015, bài Lỵ trực khuẩn mục 3.3a). Shigella thể nhẹ có thể chỉ phân nước (mục 1), nên vẫn dặn quay lại khi có máu."
+    },
+    {
+     "t": "Viêm ruột thừa",
+     "n": "Đau quanh rốn và bụng dưới, đỡ sau đi ngoài, không chuyển hố chậu phải, McBurney không đau, không phản ứng. Người già dễ biểu hiện không điển hình và tỉ lệ thủng cao (WSES 2020, phần Introduction): dặn đau khu trú là quay lại ngay."
+    },
+    {
+     "t": "Tiêu chảy do C. difficile sau kháng sinh",
+     "n": "Tiêu chảy có trước ciprofloxacin; chưa nghi ngay. Còn đi hoặc nặng lên sau ngừng kháng sinh thì xét nghiệm (IDSA 2017 khuyến cáo 18)."
+    },
+    {
+     "t": "Liệt ruột/đại tràng giãn do loperamid",
+     "n": "Bụng chướng nhẹ nhưng còn trung tiện, nhu động nghe được; theo dõi vì thuốc giảm nhu động có thể gây giãn đại tràng khi viêm (ACG 2016 mục Non-antibiotic therapies)."
+    },
+    {
+     "t": "Tai biến mạch não hoặc rối loạn nhịp gây choáng",
+     "n": "Choáng chỉ khi đứng, khám thần kinh bình thường, điện tim nhịp xoang: giải thích được bằng mất dịch và thuốc hạ áp."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giữ cụ lại theo dõi 3–4 giờ: uống oresol áp lực thẩm thấu thấp từng ngụm, đo lại mạch, huyết áp nằm – đứng, lượng tiểu, số lần đi ngoài trước khi cho về",
+     "v": "c",
+     "n": "Mất nước độ 1, uống được: bù đường uống bằng oresol (QĐ 5642/2015 mục 4.2.3a; IDSA 2017 khuyến cáo 39: ORS giảm thẩm thấu đầu tay). Về khi uống được, có tiểu, hết choáng khi đứng (mốc theo dõi là lựa chọn của ca)."
+    },
+    {
+     "t": "Tạm ngưng perindopril/indapamid từ sáng mai; ghi rõ cho cụ và chị Miên thời điểm khám lại để dùng lại",
+     "v": "c",
+     "n": "Đang hạ huyết áp tư thế: cân nhắc giảm hoặc ngưng thuốc hạ áp (ESH 2023 mục 15.3, khuyến cáo cho người cao tuổi; mục 14.9). Bệnh cấp mất nước: tạm ngưng ức chế men chuyển, lợi tiểu, kèm kế hoạch dùng lại (KDIGO 2024 mục 4.3, sick day rules và điểm thực hành 4.3.2; viết cho bệnh thận mạn, chứng cứ còn ít). Viên sáng nay đã uống nên giữ cụ lại đo lại."
+    },
+    {
+     "t": "Ngưng loperamid",
+     "v": "c",
+     "n": "Đã uống 4 ngày, quá mốc 48 giờ và có ngày quá 8 mg (ACG 2016: tối đa 8 mg/ngày, không quá 48 giờ). IDSA 2017 khuyến cáo 46: thuốc giảm nhu động chỉ cân nhắc khi đã đủ nước, không thay bù dịch; khuyến cáo 47: tránh khi sốt hoặc viêm. QĐ 5642/2015 mục 4.2.3b: không lạm dụng."
+    },
+    {
+     "t": "Ngưng ciprofloxacin tự mua, không kê thêm kháng sinh, hẹn khám lại sớm; HOẶC cân nhắc một đợt đủ liều vì là người già (azithromycin 0,5 g/ngày × 5 ngày)",
+     "v": "c",
+     "n": "Hai cách đều đúng. (1) IDSA 2017 khuyến cáo 36 và ACG 2016 khuyến cáo 9–10: tiêu chảy phân nước cộng đồng, không sốt cao, không máu thì không dùng kháng sinh kinh nghiệm (ACG Hình 1: quá 72 giờ thì cân nhắc xét nghiệm phân rồi điều trị theo căn nguyên). (2) QĐ 5642/2015 mục 4.2.1: cân nhắc kháng sinh ở người già, bạch cầu trung tính tăng; mục 4.2.2a: ciprofloxacin 0,5 g × 2 lần/ngày × 5 ngày, thay thế azithromycin 0,5 g/ngày × 5 ngày. Vế 2 chọn azithromycin vì cụ đã uống quinolon dở dang và độ thanh thải creatinin sát 30 (suy luận); bù kali và xem điện tim trước."
+    },
+    {
+     "t": "Ăn lại sớm, chia bữa nhỏ (cháo, súp, chuối), uống oresol bù sau mỗi lần đi ngoài cho đến khi hết tiêu chảy",
+     "v": "c",
+     "n": "Ăn lại chế độ bình thường theo tuổi trong hoặc ngay sau bù dịch (IDSA 2017 khuyến cáo 45); bù lượng mất bằng ORS đến khi hết tiêu chảy, nôn (khuyến cáo 43)."
+    },
+    {
+     "t": "Hẹn khám lại sáng mai: cân, huyết áp nằm – đứng, creatinin, điện giải",
+     "v": "c",
+     "n": "Đánh giá lại nước – điện giải, đáp ứng và quyết định dùng lại thuốc huyết áp. Mốc 24 giờ là lựa chọn của ca (rất cao tuổi, đang giữ thuốc), không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn cụ và chị Miên các dấu hiệu quay lại ngay: phân máu, sốt, đau bụng khu trú hoặc tăng dần, bụng chướng, không trung tiện, nôn không uống được, không đi tiểu 6 giờ, ngã, ngất, lơ mơ, tiêu chảy kéo dài",
+     "v": "c",
+     "n": "Người cao tuổi là nhóm nguy cơ biến chứng, cần được hướng dẫn (IDSA 2017 khuyến cáo 55). Không tiểu, mệt lả gợi ý mất nước nặng lên; đau khu trú gợi ý ngoại khoa."
+    },
+    {
+     "t": "Chị Miên ở cùng tối nay, đỡ cụ khi đứng dậy từ từ; cụ nghỉ bán mồng một, rửa tay xà phòng, không chế biến đồ ăn cho người khác khi còn đi ngoài",
+     "v": "c",
+     "n": "Đang hạ huyết áp tư thế, dễ ngã (suy luận); ESH 2023 mục 14.9 gắn hạ huyết áp tư thế với tăng tử vong và biến cố tim mạch. Vệ sinh tay, an toàn thực phẩm (IDSA 2017 khuyến cáo 52, 54)."
+    },
+    {
+     "t": "Ngưng berberin, gom túi thuốc mua ngoài đem theo lần khám sau",
+     "v": "a",
+     "n": "Berberin, liều và hiệu quả: không có trong tài liệu đã tải; ngừng cho gọn đơn và dễ theo dõi (suy luận)."
+    },
+    {
+     "t": "Diosmectit (smecta) hỗ trợ",
+     "v": "a",
+     "n": "QĐ 5642/2015 mục 4.2.3b nêu smecta làm săn niêm mạc ruột; liều người lớn không có trong tài liệu đã tải. Nếu dùng, uống cách xa thuốc khác (suy luận)."
+    },
+    {
+     "t": "Men vi sinh",
+     "v": "a",
+     "n": "IDSA 2017 khuyến cáo 49: có thể dùng ở người lớn (yếu). ACG 2016 khuyến cáo 6: không khuyến cáo, trừ bệnh sau kháng sinh (cụ vừa dùng kháng sinh). Hai cách đều chấp nhận."
+    },
+    {
+     "t": "Truyền dịch ngay cho chắc",
+     "v": "w",
+     "n": "Mất nước độ 1, uống được thì bù đường uống; truyền khi độ II trở lên hoặc không uống được (QĐ 5642/2015 mục 4.2.3a), mất nước nặng, sốc, rối loạn ý thức, uống thất bại hoặc liệt ruột (IDSA 2017 khuyến cáo 41)."
+    },
+    {
+     "t": "Cho uống tiếp viên huyết áp như mọi ngày vì 'thuốc bỏ một hôm là lên'",
+     "v": "w",
+     "n": "Lợi tiểu và ức chế men chuyển khi mất dịch gây hạ huyết áp, tổn thương thận cấp (KDIGO 2024 Bảng 32, mục 4.3); đang hạ huyết áp tư thế (ESH 2023 mục 15.3)."
+    },
+    {
+     "t": "Cho thêm loperamid 'cho khỏi đi để cụ ra sạp'",
+     "v": "w",
+     "n": "Đã quá 48 giờ; giảm nhu động làm che mất lượng mất và có thể giãn đại tràng khi viêm (ACG 2016). Không thay được bù dịch (IDSA 2017 khuyến cáo 46)."
+    },
+    {
+     "t": "Kê kháng sinh tiêm (ceftriaxon) ngoại trú 'cho mạnh'",
+     "v": "w",
+     "n": "Đường truyền chỉ dùng khi nặng có nhiễm khuẩn toàn thân (QĐ 5642/2015 mục 4.2.2); cụ không có."
+    },
+    {
+     "t": "Thêm thuốc giảm co thắt kháng cholinergic mạnh (atropin, hyoscyamin, scopolamin) để đỡ quặn",
+     "v": "w",
+     "n": "AGS Beers 2023 Bảng 2: tránh ở người già (kháng cholinergic mạnh, hiệu quả không chắc)."
+    },
+    {
+     "t": "Thêm thuốc kháng viêm không steroid (diclofenac, ibuprofen) để đỡ quặn, đỡ gai lạnh",
+     "v": "h",
+     "n": "Mất dịch, đang dùng ức chế men chuyển và lợi tiểu: thuốc kháng viêm không steroid thuộc nhóm phải tạm ngưng khi bệnh mất nước vì nguy cơ tổn thương thận cấp (KDIGO 2024 mục 4.3, Bảng 32)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tiêu chảy cấp nhiễm trùng phân nước, căn nguyên chưa xác định (ngày thứ 6)",
+     "Mất nước nhẹ–vừa, hạ huyết áp tư thế có triệu chứng",
+     "Hạ kali 3,3 và natri 133 mmol/L; creatinin tăng so với 3 tháng trước, hướng trước thận",
+     "Yếu tố làm nặng: tuổi 82, sống một mình, uống ít, perindopril/indapamid vẫn dùng",
+     "Đã tự dùng ciprofloxacin 3 ngày và loperamid 4 ngày",
+     "Tăng huyết áp đang điều trị; không tả, không hội chứng lỵ, không dấu viêm ruột thừa"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự làm việc: hỏi phân và bụng (tính chất, số lần, máu, đau ở đâu) → hỏi thuốc tự uống từ tên, số viên, số ngày → hỏi thuốc nền và lượng uống, lượng tiểu → đo huyết áp nằm và đứng → khám bụng, thăm trực tràng → công thức máu, creatinin, điện giải.",
+     "Chẩn đoán dựa vào đi lỏng cấp kèm gai lạnh, nôn lúc đầu, phân nước không máu, bụng mềm. Căn nguyên chưa xác định được; xét nghiệm cổ điển cũng thường không tìm ra (ACG 2016 khuyến cáo 3), và xét nghiệm phân chủ yếu dành cho ca có sốt, phân máu, đau quặn nhiều hoặc dấu nhiễm khuẩn huyết (IDSA 2017 khuyến cáo 8).",
+     "Số lần đi ngoài giảm khi uống loperamid không phải là đỡ: thuốc làm chậm ruột (ACG 2016), sáng nay đi lại khi hết thuốc. Kháng sinh dở dang làm sai lệch cấy (suy luận).",
+     "Mất nước ở người 82 tuổi đọc dè dặt: dấu da kém tin cậy, mạch nằm dưới 100 và huyết áp nằm còn giữ (độ 1, QĐ 5642/2015 mục 3.1) nhưng đứng thì tâm thu giảm 20 mmHg (ESH 2023 mục 14.9), mạch tăng 12 nhịp. Không đo tư thế là bỏ sót.",
+     "Tả: không phân nước vo gạo, không đi ồ ạt, không dịch tễ (QĐ 4178/2007 mục II.1). Lỵ: không sốt cao, không mót rặn, không nhầy máu (QĐ 5642/2015 lỵ mục 3.3a). Ruột thừa: đau lan tỏa, đỡ sau đi ngoài, không khu trú, không phản ứng; bạch cầu 10,6 chỉ là dữ kiện phụ.",
+     "Dừng lại tự hỏi (diagnostic timeout): điều gì chưa khớp? Choáng có thể do tim, não hoặc hạ đường huyết: đã loại bằng khám, điện tim, đường máu. Bụng chướng có thể do loperamid: còn trung tiện, theo dõi. Mình có đang tin lời 'uống mấy viên cầm' mà chưa xem vỉ thuốc không?",
+     "Lưu ý áp dụng cho ≥ 75 tuổi: khuyến cáo về kháng sinh của IDSA 2017 và ACG 2016 viết cho người lớn nói chung, không tách nhóm rất cao tuổi; QĐ 5642/2015 mục 4.2.1 lại xếp người già vào nhóm cân nhắc kháng sinh."
+    ],
+    "phan_tich_xu_tri": [
+     "Nơi xử trí: theo dõi tại phòng khám trong ngày, chưa cần nhập viện. Chuyển bệnh viện huyện khi sau 3–4 giờ không uống được, còn choáng khi đứng, không tiểu, nôn lại, lơ mơ, đau bụng khu trú, sốt hoặc phân máu; mất nước độ II trở lên hay không uống được thì truyền (QĐ 5642/2015 mục 4.2.3a; IDSA 2017 khuyến cáo 41). Ngưỡng nhập viện riêng cho người rất cao tuổi mất nước: không có trong tài liệu đã tải; ở cụ 82 tuổi sống một mình, hạ ngưỡng chuyển nếu không có người ở cùng đêm (suy luận).",
+     "Bù dịch là chính: ORS giảm thẩm thấu (IDSA 2017 khuyến cáo 39), khoảng 2–4 L cho đợt bù ở người ≥ 30 kg (IDSA 2017 Bảng 7); với cụ 82 tuổi cho uống từng ngụm, theo dõi phù, khó thở (suy luận). Kali bù qua oresol và thức ăn; liều kali viên không có trong tài liệu đã tải.",
+     "Thuốc huyết áp: tạm ngưng cả viên phối hợp khi đang hạ huyết áp tư thế (ESH 2023 mục 14.9, 15.3; KDIGO 2024 mục 4.3). Ngưng phải kèm ngày dùng lại: vấn đề hay gặp nhất là quên dùng lại (KDIGO 2024 mục 4.3). Ngưỡng huyết áp cụ thể để dùng lại sau đợt này: không có trong tài liệu đã tải; khi hết choáng, ăn uống được, creatinin và điện giải ổn, huyết áp trở lại cao thì dùng lại.",
+     "Kháng sinh: ghi cả hai cách (IDSA 2017 khuyến cáo 36, ACG 2016 khuyến cáo 9–10 so với QĐ 5642/2015 mục 4.2.1–4.2.2a). Không tiếp tục kiểu chia gói của quầy thuốc, không đổi sang tiêm.",
+     "Theo dõi C. difficile sau kháng sinh: tiêu chảy còn hoặc nặng lên thì gửi xét nghiệm (IDSA 2017 khuyến cáo 18); QĐ 5642/2015 mục 4.2.2b có phác đồ metronidazol hoặc vancomycin khi xác định.",
+     "Lần khám lại: cân, huyết áp tư thế, creatinin, điện giải; nhắc trạm y tế xem lại có cần lợi tiểu indapamid lâu dài ở cụ có natri thấp (AGS Beers 2023 Bảng 4: lợi tiểu dùng thận trọng ở người già, theo dõi natri)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oresol áp lực thẩm thấu thấp",
+      "ham_luong": "Gói, pha đúng lượng nước ghi trên gói",
+      "lieu": "Đợt bù 2–4 L uống trong ngày theo sức; sau đó uống bù lượng mất, tự do đến khoảng 2 L/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Ngay tại phòng khám, từng ngụm nhỏ; sau mỗi lần đi ngoài",
+      "so_ngay": "Đến khi hết tiêu chảy",
+      "ghi_chu": "IDSA 2017 khuyến cáo 39, 43, Bảng 7; QĐ 5642/2015 mục 4.2.3a. Oresol cổ điển 1 gói/1 L: NaCl 3,5 g, NaHCO3 2,5 g, KCl 1,5 g, glucose 20 g (QĐ 4178/2007 mục III.2a) dùng khi không có loại giảm thẩm thấu."
+     },
+     {
+      "thuoc": "Kháng sinh (chọn 1 trong 2 cách)",
+      "ham_luong": "Azithromycin 500 mg nếu chọn cách kê",
+      "lieu": "Cách 1: không kê. Cách 2: azithromycin 500 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn (suy luận)",
+      "so_ngay": "Cách 2: 5 ngày",
+      "ghi_chu": "Cách 1: IDSA 2017 khuyến cáo 36; ACG 2016 khuyến cáo 9–10. Cách 2: QĐ 5642/2015 mục 4.2.1, 4.2.2a (azithromycin thuộc nhóm thay thế). Ngừng viên ciprofloxacin mua ngoài."
+     },
+     {
+      "thuoc": "Perindopril/indapamid (đang dùng) – TẠM NGƯNG",
+      "ham_luong": "4 mg/1,25 mg",
+      "lieu": "Không uống",
+      "duong": "Uống",
+      "thoi_diem": "Từ sáng mai đến lần khám lại",
+      "so_ngay": "Đến khi bác sĩ cho dùng lại (xét ở lần khám sáng mai)",
+      "ghi_chu": "KDIGO 2024 mục 4.3, điểm thực hành 4.3.2; ESH 2023 mục 14.9, 15.3. Ghi giấy rõ ngày xét dùng lại."
+     },
+     {
+      "thuoc": "Loperamid, berberin (tự mua) – NGƯNG",
+      "ham_luong": "Loperamid 2 mg",
+      "lieu": "Không uống",
+      "duong": "Uống",
+      "thoi_diem": "Từ bây giờ",
+      "so_ngay": "Ngừng hẳn đợt này",
+      "ghi_chu": "ACG 2016: loperamid không quá 48 giờ, tối đa 8 mg/ngày; QĐ 5642/2015 mục 4.2.3b. Berberin: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Uống oresol từng ngụm, pha đúng lượng nước trên gói, uống thêm sau mỗi lần đi ngoài cho đến khi hết tiêu chảy (IDSA 2017 khuyến cáo 43). Ăn cháo, súp, chuối, chia nhiều bữa (khuyến cáo 45).",
+     "Không uống thuốc cầm đi ngoài, không uống lại ciprofloxacin còn hay mua thêm; không tự uống thuốc đau nhức, cảm (KDIGO 2024 mục 4.3).",
+     "Tạm ngưng viên huyết áp perindopril/indapamid từ sáng mai; sáng mai khám lại, bác sĩ quyết ngày uống lại. Đừng quên hỏi việc này (KDIGO 2024 điểm thực hành 4.3.2).",
+     "Đứng dậy từ từ: ngồi ở mép giường một lúc rồi mới đứng, có chị Miên đỡ (ESH 2023 mục 14.9: hạ huyết áp tư thế; thao tác cụ thể là suy luận).",
+     "Đến ngay hoặc gọi người chở khi: phân máu, sốt, bụng đau một chỗ hoặc đau tăng, bụng chướng không trung tiện, nôn không uống được, 6 giờ không đi tiểu (tiểu ít là một tiêu chuẩn tổn thương thận cấp, QĐ 2388/2024 Bảng 30), ngã, ngất, lơ mơ; vẫn đi lỏng hoặc đi nhiều hơn dù đã ngừng kháng sinh (để tính xét nghiệm C. difficile, IDSA 2017 khuyến cáo 18).",
+     "Nghỉ bán mồng một; rửa tay xà phòng sau đi vệ sinh, không bày đồ ăn cho người khác khi còn đi ngoài (IDSA 2017 khuyến cáo 52, 54)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Sau 3 giờ rưỡi ở phòng khám, cụ uống được khoảng 1,7 lít oresol, đi tiểu một lần, đứng dậy không còn tối sầm (đứng 108/66 mmHg), chị Miên đưa về và ở lại đêm. Sáng hôm sau: huyết áp nằm 126/74, đứng 118/70, kali 3,6, natri 135 mmol/L, creatinin 102 µmol/L. Tiêu chảy thưa dần, hết vào ngày thứ 4 sau khám, không phải gửi mẫu; một tuần sau cụ uống lại viên huyết áp và đã dọn hàng ngày rằm. Cả nhà bảo 'có gì đâu', nhưng đó là may mắn (near miss): người bán ở quầy thuốc đưa ciprofloxacin và loperamid cho một cụ 82 tuổi mà không hỏi tuổi, không hỏi thuốc đang uống, không hỏi phân có máu; cụ uống loperamid 4 ngày, uống ít nước và vẫn đều viên lợi tiểu. Chỉ cần thêm vài giờ choáng một mình, hoặc một đợt tiêu chảy viêm mà bị cầm lại, hậu quả đã có thể là ngã gãy xương, suy thận cấp hay giãn đại tràng. Cụ không bị gì không chứng minh cách làm đó đúng. (Diễn tiến sau khám do người viết dựng.)",
+ "nhieu": [
+  "Thuốc tự uống: 'đi ít hơn' nhờ loperamid che mất mức mất dịch; ciprofloxacin 3 ngày làm khó đọc cấy. Phải xem tận vỉ thuốc.",
+  "Đau quặn bụng dưới, bạch cầu 10,6 ở người rất già: kéo nghĩ tới ruột thừa; đau lan tỏa, đỡ sau đi ngoài, bụng mềm thì loại dần nhưng dặn theo dõi.",
+  "Chị Miên đổ cho xôi oản lộc chùa: cùng người ăn không ai bệnh, không xác định được yếu tố khởi phát; đừng gán căn nguyên khi chưa có bằng chứng.",
+  "Choáng khi đứng làm người nhà sợ tai biến: khám thần kinh bình thường, choáng chỉ khi đứng, liên quan mất dịch và thuốc hạ áp."
+ ],
+ "bai_hoc_bien": [
+  "Rất cao tuổi (82 tuổi): mất nước biểu hiện kín đáo, dấu da kém tin cậy; đo huyết áp tư thế và creatinin mới thấy. Ít được đưa vào thử nghiệm: áp dụng khuyến cáo phải cân nhắc, kế hoạch theo dõi sát.",
+  "Điển hình: bài quen, giá trị ở quy trình đủ bước (phân, thuốc tự uống, thuốc nền, tư thế, khám bụng, thăm trực tràng) và khoảng dừng tự hỏi điều chưa khớp.",
+  "Tự uống thuốc 5 ngày: hỏi tên, số viên, số ngày, ai bán; thuốc cầm làm sai số lần đi ngoài, kháng sinh làm sai kết quả cấy, và thêm nguy cơ C. difficile.",
+  "Thuốc hạ áp đang dùng: hỏi từng viên; có lợi tiểu thì càng mất dịch, mất natri – kali. Tạm ngưng phải có ngày xét dùng lại.",
+  "Chỉ có xét nghiệm cơ bản: công thức máu, creatinin, điện giải, nước tiểu, điện tim đủ để quyết định; không cần marker chuyên sâu.",
+  "Buôn bán nhỏ, không rõ khởi phát: nhu cầu ngồi sạp khiến cụ lạm dụng thuốc cầm; tư vấn nghỉ bán ngắn ngày và vệ sinh tay, không đoán căn nguyên thiếu bằng chứng.",
+  "Gia đình thúc ép đi khám: người bệnh giảm nhẹ triệu chứng ('có gì đâu'); lắng nghe con gái và giao cho chị phần theo dõi.",
+  "Xử trí ẩu nhưng may mắn không sao: kết cục tốt không hợp thức hóa việc quầy thuốc bán kháng sinh, thuốc cầm không hỏi bệnh, và thói quen uống thuốc như mọi ngày khi đang mất nước."
+ ],
+ "diem_nho": [
+  "Người già tiêu chảy: luôn đo huyết áp nằm – đứng; giảm ≥ 20 tâm thu hoặc ≥ 10 tâm trương trong 3 phút là hạ huyết áp tư thế (ESH 2023 mục 14.9).",
+  "Mất nước độ 1, uống được: oresol (QĐ 5642/2015 mục 4.2.3a; IDSA 2017 khuyến cáo 39).",
+  "Đang mất dịch mà dùng ức chế men chuyển, lợi tiểu: tạm ngưng kèm kế hoạch dùng lại (KDIGO 2024 mục 4.3).",
+  "Loperamid: tối đa 8 mg/ngày, không quá 48 giờ, tránh khi sốt hoặc nghi viêm (ACG 2016; IDSA 2017 khuyến cáo 47).",
+  "Tiêu chảy phân nước không sốt, không máu ở người già: không kháng sinh (IDSA, ACG) hoặc cân nhắc vì tuổi (QĐ 5642/2015 mục 4.2.1).",
+  "Tiêu chảy còn hoặc nặng sau kháng sinh: nghĩ C. difficile (IDSA 2017 khuyến cáo 18)."
+ ],
+ "nguon": [
+  "BYT QĐ 5642/2015 – Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm – TL-0038 – Bệnh tiêu chảy do vi khuẩn (mục 3.1–3.5, 4.2.1–4.2.3, 5); Bệnh lỵ trực khuẩn (mục 1, 3.3a, 4.2)",
+  "BYT QĐ 4178/2007 – Hướng dẫn chẩn đoán và điều trị bệnh tả – TL-0176 – mục II.1a, III.2a, III.2b",
+  "IDSA 2017 – Infectious diarrhea (Clin Infect Dis 2017;65:e45) – TL-0230 – khuyến cáo 8, 18, 20, 36, 39, 41, 43, 45–47, 49, 52, 54, 55; Bảng 7",
+  "ACG 2016 – Acute diarrheal infections in adults (Am J Gastroenterol 2016;111:602) – TL-0233 – khuyến cáo 2, 3, 6, 9, 10; Hình 1; mục Non-antibiotic therapies",
+  "ESH 2023 – Tăng huyết áp – TL-0312 – mục 14.9, 15.3",
+  "KDIGO 2024 – CKD – TL-0308 – mục 4.3, điểm thực hành 4.3.2, Bảng 32",
+  "AGS Beers 2023 – TL-0022 – Bảng 2, 4, 6",
+  "BYT QĐ 2388/2024 – Bệnh thận mạn – mục 4.11.5 (Bảng 30)",
+  "WSES 2020 – TL-0263 – phần Introduction; WSES 2025 – TL-0053 – khuyến cáo 3.4",
+  "Không có trong tài liệu đã tải: ngưỡng nhập viện riêng cho người rất cao tuổi mất nước, mốc khám lại sau 24 giờ, ngưỡng huyết áp để dùng lại thuốc sau đợt mất dịch, liều kali uống, liều diosmectit và berberin cho người lớn."
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-24 (bản 1): ca viết mới theo sổ cái TH-0628 (tiêu chảy cấp nhiễm trùng, nam 82 tuổi, 1 lượt, tự uống thuốc 5 ngày, chỉ xét nghiệm cơ bản, thuốc hạ áp, gia đình thúc ép; xử trí ẩu nhưng may mắn không sao: bên ẩu là quầy thuốc và việc tự dùng thuốc trước khám, đáp án là xử trí đúng).",
+  "Tài liệu đã đọc: TL-0038 (tiêu chảy do vi khuẩn mục 1–6, lỵ trực khuẩn); TL-0176 (mục II–III); TL-0230 (khuyến cáo 3–55, Bảng 7, mục C. difficile); TL-0233 (khuyến cáo, Hình 1, loperamid, kháng sinh); TL-0312 (14.9, 15.3); TL-0308 (4.3); TL-0022 (Bảng 2, 4, 6); QĐ 2388/2024 (4.11.5, Bảng 30); TL-0263, TL-0053.",
+  "Kháng sinh kinh nghiệm ở người già: theo mục sổ mâu thuẫn TH-0614 (IDSA/ACG không kê so với QĐ 5642 cân nhắc); men vi sinh theo mục TH-0624; loperamid theo mục TH-0624 (ở đây đã quá 48 giờ nên ngưng là c, cho thêm là w).",
+  "Chỗ không có nguồn và suy luận đã ghi rõ trong ca; C. difficile chỉ đặt ra nếu kéo dài (chấm a cho xét nghiệm)."
+ ]
+}
