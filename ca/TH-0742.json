@@ -1,0 +1,643 @@
+{
+ "ma_ca": "TH-0742",
+ "phien_ban_kho": "0.3",
+ "benh": "TH_ngo_doc_thuc_pham",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Ngộ độc thực phẩm",
+  "chan_doan_phai_loai_tru": [
+   "Tả",
+   "Viêm ruột thừa",
+   "Nhiễm khuẩn huyết"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Bệnh nhân hợp tác tốt",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "nghe_nghiep": "Nông dân",
+  "yeu_to_khoi_phat": "Sau nhiễm siêu vi",
+  "thuoc_dang_dung": "Men tiêu hóa tự mua",
+  "ly_do_that_su_den_kham": "Muốn được truyền dịch",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Trương Văn Kỳ",
+  "tuoi": 68,
+  "gioi": "Nam",
+  "nghe": "Nông dân (trồng cà phê xen tiêu, nuôi vài con heo)",
+  "can_nang": 55,
+  "chieu_cao": 164,
+  "xung_ho": "Bác sĩ gọi ông là 'bác'. Ông tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Hiền, thật thà, kể rõ ràng, hỏi gì trả lời nấy. Quen làm việc, không chịu nằm yên. Tin chai 'nước biển' làm người khỏe nhanh.",
+  "kieu_nhieu": "Bệnh nhân hợp tác tốt: trả lời đúng trọng tâm khi được hỏi cụ thể; điều mình mong (truyền dịch) thì chỉ nói khi bác sĩ hỏi ông mong gì hoặc lo gì.",
+  "nguoi_nha": "Vợ, bà Lụa, làm vườn cùng ông; thật thà, lo ông làm quá sức. Bà xưng 'tôi', gọi chồng là 'ông nhà tôi'. Bà biết: ông ói và đi ngoài từ tối qua, bữa gà luộc xé từ sáng để trên bàn đến tối, bà cũng buồn nôn và đi ngoài 2 lần, ông bị cảm khoảng 10 ngày trước, và bà còn giữ phiếu khám có creatinin cũ. Chuyện ngón tay bà bị đứt có mủ chỉ nói khi bác sĩ hỏi ai nấu, ai xé gà hay tay người chế biến có vết thương. Ông tự trả lời là chính (nguoi_noi = benh_nhan); bà trả lời khi bác sĩ hỏi bà hoặc hỏi chuyện nấu ăn (nguoi_noi = nguoi_nha).",
+  "ten_nguoi_nha": "Bà Lụa",
+  "ngoai_hinh": {
+   "da": "#b9855f",
+   "toc": "#9b948c",
+   "kieuToc": "ngan",
+   "ao": "#6f7f5a",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 2,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#c49271",
+    "toc": "#6d645d",
+    "kieuToc": "bui",
+    "ao": "#8b5e6b",
+    "aoKieu": "baba"
+   }
+  }
+ },
+ "ly_do_kham": "Nôn và đi ngoài phân lỏng từ tối qua, xây xẩm khi đứng dậy",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám tuyến cơ sở chỉ làm được xét nghiệm cơ bản: công thức máu, đường huyết, ure – creatinin, điện giải đồ, tổng phân tích nước tiểu và điện tim. Không CRP, không procalcitonin, không soi hay cấy phân tại chỗ (mẫu gửi bệnh viện huyện cách 18 km, kết quả sau 2–3 ngày); không X-quang, siêu âm, CT."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Ông Trương Văn Kỳ, 68 tuổi, nông dân trồng cà phê, đến lúc 7 giờ 30 cùng vợ vì nôn và đi ngoài phân lỏng từ tối qua. Sinh hiệu: HA 112/70 mmHg, mạch 96 l/p, nhiệt độ 37,4 °C, nhịp thở 18 l/p, SpO₂ 97%.",
+   "ket_luan": "theo_doi",
+   "neu_sai": {
+    "ve_hen": "Ông Kỳ 68 tuổi về ngay với toa thuốc mà chưa uống thử oresol và chưa được đo lại: ông đang khát, đứng dậy mạch vọt lên, vẫn uống losartan và đang định ra rẫy hái cà phê giữa nắng. Uống không đủ có thể dẫn tới tụt huyết áp, ngã, suy thận cấp (QĐ 5642/2015, Tiêu chảy do vi khuẩn, mục 5). Chưa được giải đáp chuyện truyền dịch, ông dễ tìm nơi khác truyền cho bằng được.",
+    "nhap_vien": "Ông tỉnh, uống được, mạch dưới 100 l/p lúc nằm, mất nước độ 1: chưa có lý do nhập viện hay đặt đường truyền (QĐ 5642/2015 mục 4.2.3a; IDSA 2017 khuyến cáo 41). Nằm viện làm ông tốn kém, lỡ mùa hái, bà Lụa đang mệt cũng phải đi theo chăm, và ông càng tin rằng tiêu chảy là phải truyền nước.",
+    "chuyen_tuyen": "Chuyển ông lên bệnh viện huyện vì sợ tả, ruột thừa hay nhiễm khuẩn huyết khi chưa có dữ kiện nào ủng hộ là quá tay: phân không kiểu nước vo gạo, bụng không đau khu trú, qSOFA 0 điểm (QĐ 4178/2007; Sepsis-3 2016). Ông mất nửa ngày đi 18 km, trên đường không được bù dịch đều, tốn tiền xe, trong khi việc cần làm ngay là oresol và theo dõi vài giờ tại chỗ."
+   },
+   "loi_mo": "Chào bác sĩ. Từ tối hôm qua tôi ói, rồi đi cầu lỏng mấy bận, sáng nay đứng dậy thấy xây xẩm, người rã rời. Bà nhà bắt đi khám.",
+   "sinh_hieu": {
+    "mach": 96,
+    "ha": "112/70",
+    "nhiet": "37,4",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Từ tối qua ói nhiều lần rồi đi cầu lỏng, sáng nay đứng dậy xây xẩm, mệt.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Ăn tối lúc 18 giờ. Khoảng 21 giờ 30 bắt đầu buồn nôn, ói 5–6 lần (thức ăn rồi nước vàng); lần cuối lúc 5 giờ sáng. Từ 23 giờ đau quặn bụng, đi cầu lỏng 6 lần đến giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát: thời gian ủ bệnh, nôn trước tiêu chảy"
+    },
+    {
+     "id": "bua_an",
+     "noi_dung": "Tối qua ăn gà xé phay và cháo gà. Gà luộc và xé từ 10 giờ sáng, trộn rau răm, để trên bàn đậy lồng bàn đến tối, không để tủ lạnh. Không ăn nấm, hải sản, mắm tôm, tiết canh hay đồ hộp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bữa ăn nghi ngờ"
+    },
+    {
+     "id": "nguoi_cung_an",
+     "noi_dung": "Bà Lụa ăn ít hơn, tối qua buồn nôn, sáng nay đi cầu lỏng 2 lần, vẫn làm được việc nhà. Con cái ở riêng, không ai ăn cùng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Người cùng ăn cũng bị (vụ ngộ độc)"
+    },
+    {
+     "id": "che_bien",
+     "noi_dung": "Bà Lụa bị đứt ngón trỏ từ mấy hôm trước, chỗ đó sưng có mủ, vẫn đeo băng dán mà xé gà.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi ai nấu, ai xé gà, tay người chế biến có vết thương hay mụn mủ không.",
+     "k": 0,
+     "y": "Nguồn nhiễm có thể từ tay người chế biến"
+    },
+    {
+     "id": "phan",
+     "noi_dung": "Phân lỏng toàn nước, màu vàng nâu, lợn cợn bã thức ăn, mỗi lần chừng một chén. Không máu, không nhầy, không trắng đục như nước vo gạo, không mót rặn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tính chất phân"
+    },
+    {
+     "id": "dau_bung",
+     "noi_dung": "Đau quặn từng cơn quanh rốn, đi cầu xong thì đỡ. Không đau cố định một chỗ, không chuyển xuống bên phải dưới; đi lại, ho không đau tăng. Vẫn trung tiện được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm đau bụng (phân biệt viêm ruột thừa)"
+    },
+    {
+     "id": "nuoc",
+     "noi_dung": "Miệng khô, khát. Từ nửa đêm chỉ tiểu một lần lúc 5 giờ, ít, vàng sậm. Từ 6 giờ uống nước từng ngụm thì giữ được, không ói thêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mất nước và khả năng uống"
+    },
+    {
+     "id": "toan_than",
+     "noi_dung": "Không rét run, không thấy nóng sốt, không khó thở, không nổi ban, không ngất. Bà Lụa: ông vẫn tỉnh, nói chuyện bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nhiễm khuẩn huyết âm tính"
+    },
+    {
+     "id": "cam_cum",
+     "noi_dung": "Khoảng 10 ngày trước bị cảm: sốt, đau họng, sổ mũi, ho 3–4 ngày; hết sốt đã gần một tuần, còn ho khan lác đác, ăn kém. Vì vậy bà nhà mới mua gà bồi bổ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sau nhiễm siêu vi"
+    },
+    {
+     "id": "men",
+     "noi_dung": "Từ đợt cảm uống 'men tiêu hóa' dạng gói mua ở tiệm thuốc để ăn cho ngon; tối qua uống thêm 2 gói tưởng cầm được đi cầu. Lúc cảm uống paracetamol vài ngày. Không uống kháng sinh, thuốc đau nhức, thuốc cầm tiêu chảy hay thuốc nam.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng: men tiêu hóa tự mua; không kháng sinh"
+    },
+    {
+     "id": "tha",
+     "noi_dung": "Tăng huyết áp 5 năm, uống losartan 50 mg mỗi sáng, đo ở trạm thường 130–135/80. Ba tháng trước khám định kỳ: creatinin 92 µmol/L (bà Lụa còn giữ phiếu). Sáng nay chưa uống thuốc vì sợ ói. Không đái tháo đường, không bệnh tim, không dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh nền, thuốc, mốc huyết áp và creatinin"
+    },
+    {
+     "id": "dich_te",
+     "noi_dung": "Trong xóm không ai tiêu chảy hàng loạt, không nghe thông báo dịch tả. Không đi xa, không khách từ nơi khác. Nước giếng khoan, đun sôi mới uống.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dịch tễ tả"
+    },
+    {
+     "id": "thuoc_sau",
+     "noi_dung": "Cả tuần nay không pha, không xịt thuốc trừ sâu; thuốc cất kho riêng, xa bếp. Không chảy nước miếng, không vã mồ hôi, không tức ngực.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại ngộ độc thuốc bảo vệ thực vật"
+    },
+    {
+     "id": "than_kinh_am",
+     "noi_dung": "Không nhìn đôi, không sụp mi, không nói khó, nuốt khó hay yếu tay chân.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Dấu thần kinh (botulinum)"
+    },
+    {
+     "id": "mo_bung",
+     "noi_dung": "Chưa mổ bụng lần nào.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử ngoại khoa"
+    },
+    {
+     "id": "cong_viec",
+     "noi_dung": "Đang giữa mùa hái cà phê, thuê thêm người hái, con trai đi làm xa; ông thấy mình phải có mặt ngoài rẫy.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Áp lực công việc"
+    },
+    {
+     "id": "muon_truyen",
+     "noi_dung": "Thật ra tôi muốn bác sĩ truyền cho chai nước biển với chai đạm. Đợt cảm vừa rồi ông hàng xóm ra phòng mạch truyền về khỏe liền. Mai tôi còn phải đi hái cà phê; già rồi mà ói, đi cầu vậy không truyền thì sợ kiệt sức.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi ông mong được làm gì hôm nay, lo điều gì nhất, hoặc khi nghe bác sĩ định cho uống oresol thay vì truyền.",
+     "k": 1,
+     "y": "Lý do thật: muốn được truyền dịch"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, trả lời đúng ngày giờ, mệt. Da niêm hồng, không vàng da. Môi khô, lưỡi khô; mắt không trũng; véo da bụng mất nhanh (người lớn tuổi, da kém đàn hồi nên đọc dè dặt). Đầu chi ấm, làm đầy mao mạch dưới 2 giây. Cân 55 kg (hôm kia cân ở nhà 58 kg, giảm khoảng 5%), cao 164 cm.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm: HA 112/70 mmHg, mạch 96 l/p. Đứng 1 phút: HA 102/64 mmHg, mạch 110 l/p, xây xẩm nhẹ, ngồi lại thì hết. Thấp hơn mức thường đo ở trạm (130–135/80).",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng không chướng, mềm; ấn tức nhẹ quanh rốn, không có điểm đau khu trú. Điểm McBurney không đau, không phản ứng dội, dấu Rovsing âm, không đề kháng, không sờ thấy khối; gan lách không to. Nhu động ruột tăng. Ho, nhón gót không đau thêm.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng tốt, không yếu liệt; đồng tử hai bên khoảng 3 mm, phản xạ ánh sáng tốt; không sụp mi, không rung giật bó cơ, nói và nuốt bình thường.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 96 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 96 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, đều, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 18 l/p, lồng ngực cân đối, không rút lõm, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "da": {
+     "a": "Không phát ban, không chấm xuất huyết, không nổi vân tím; không thấy ổ nhiễm trùng da.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng không đỏ, amidan không sưng, không giả mạc; tai mũi bình thường.",
+     "k": 0
+    },
+    "truc_trang": {
+     "a": "Không khối, túi cùng không đau; găng dính ít phân lỏng vàng nâu, không máu, không nhầy.",
+     "k": 0
+    },
+    "nuoc_tieu_mau": {
+     "a": "Mẫu nước tiểu ít, vàng sậm, trong.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "WBC 9,8 G/L · trung tính 76% · Hb 158 g/L · HCT 0,47 · tiểu cầu 245 G/L",
+     "bang": {
+      "wbc": 9.8,
+      "neu_pct": 76.0,
+      "neu": 7.45,
+      "lym_pct": 16.0,
+      "lym": 1.57,
+      "mono_pct": 6.5,
+      "mono": 0.64,
+      "eos_pct": 1.0,
+      "eos": 0.1,
+      "baso_pct": 0.5,
+      "baso": 0.05,
+      "rbc": 5.15,
+      "hgb": 158,
+      "hct": 0.47,
+      "mcv": 91.3,
+      "mch": 30.7,
+      "mchc": 336,
+      "rdw": 13.2,
+      "plt": 245
+     },
+     "n": "Cần để đánh giá nhiễm trùng và ruột thừa: bạch cầu không tăng, trung tính tăng nhẹ, không giảm tiểu cầu (mốc nhiễm khuẩn huyết của QĐ 5642/2015, bài Nhiễm khuẩn huyết mục 2.2: bạch cầu > 12 hoặc < 4 G/L, tiểu cầu < 100 G/L). Hb, HCT ở cận trên, hợp với cô đặc nhẹ (suy luận)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 8,6 mmol/L · Creatinin 112 µmol/L · eGFR 62 mL/ph/1,73m²",
+     "ab": 1,
+     "bang": {
+      "ure": 8.6,
+      "creat": 112,
+      "egfr": 62
+     },
+     "n": "Người 68 tuổi mất dịch, đang dùng losartan: cần biết chức năng thận. Creatinin tăng 20 µmol/L so với 92 của 3 tháng trước, ure tăng: hướng trước thận (suy luận). Kiểm lại sau khi bù đủ dịch."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 137 · K 3,5 · Cl 100 mmol/L",
+     "bang": {
+      "na": 137,
+      "k": 3.5,
+      "cl": 100
+     },
+     "n": "Nôn và tiêu chảy ở người cao tuổi dùng thuốc hạ áp: kiểm Na, K (QĐ 5642/2015 mục 3.3, 5: rối loạn điện giải). Kali sát giới hạn dưới, oresol có kali bù được."
+    },
+    "glu": {
+     "v": "u",
+     "r": "6,8 mmol/L (không nhịn đói)",
+     "bang": {
+      "glu": 6.8
+     },
+     "ghi_chu_mau": "Mẫu lấy lúc khám, người bệnh không nhịn đói.",
+     "n": "Loại hạ đường huyết hay tăng đường huyết làm xây xẩm, mệt."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Tỷ trọng 1,028 · pH 5,5 · bạch cầu, nitrit, protein, glucose, ceton, hồng cầu âm tính",
+     "bang": {
+      "u_sg": 1.028,
+      "u_ph": 5.5,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Âm tính",
+      "u_glu": "Âm tính",
+      "u_ket": "Âm tính",
+      "u_bil": "Âm tính",
+      "u_ubg": "Bình thường",
+      "u_ery": "Âm tính"
+     },
+     "n": "Nước tiểu cô đặc; không gợi ý nhiễm trùng tiết niệu (ổ nhiễm cần nghĩ tới ở người già, QĐ 5642/2015 bài Nhiễm khuẩn huyết mục 2.1)."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "6,9 mmol/L",
+     "n": "Làm nhanh tại giường được; đã có glucose máu thì không cần thêm."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 94 l/p, không ST chênh, không sóng Q, QT không kéo dài, không dấu hạ kali.",
+     "n": "Người 68 tuổi tăng huyết áp, nôn: ghi điện tim là hợp lý, không bắt buộc khi không đau ngực (lựa chọn lâm sàng)."
+    },
+    "cay_phan": {
+     "v": "a",
+     "r": "Gửi bệnh viện huyện; 3 ngày sau: không phân lập được Salmonella, Shigella, Campylobacter, Vibrio.",
+     "n": "IDSA 2017 khuyến cáo 8 chỉ định khi sốt, phân máu/nhầy, đau quặn nhiều hoặc nhiễm trùng huyết (ông không có); khuyến cáo 11 cho mở rộng khi nghi vụ bùng phát chung bữa ăn. Gửi hay không đều được; không chờ kết quả mới xử trí."
+    },
+    "soi_phan": {
+     "v": "a",
+     "r": "Phòng khám không soi được; nếu gửi huyện: không hồng cầu, bạch cầu, không thấy phẩy khuẩn di động.",
+     "n": "QĐ 4178/2007 mục II.1b: soi phân giúp chẩn đoán nhanh tả; ở ông chưa có dữ kiện nghi tả."
+    },
+    "crp": {
+     "v": "n",
+     "r": "Phòng khám không làm CRP.",
+     "n": "Không cần: không sốt, không ổ nhiễm, qSOFA 0 điểm; kết quả không đổi quyết định."
+    },
+    "cay": {
+     "v": "n",
+     "r": "Không cấy máu.",
+     "n": "Không sốt, không dấu nhiễm khuẩn huyết; IDSA 2017 dành cấy máu cho người có dấu nhiễm trùng huyết hoặc nghi sốt ruột."
+    },
+    "abdus": {
+     "v": "n",
+     "r": "Phòng khám không có siêu âm.",
+     "n": "Bụng không đau khu trú, điểm Alvarado thấp: theo dõi và khám lại là đủ (WSES 2025 khuyến cáo 1–2)."
+    },
+    "ct_bung": {
+     "v": "n",
+     "r": "Phòng khám không có CT.",
+     "n": "WSES 2025 khuyến cáo 3.4 ưu tiên CT ở người lớn tuổi NGHI viêm ruột thừa; ông nguy cơ thấp nên chưa cần chuyển đi chụp."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Ngộ độc thực phẩm do vi khuẩn (nghi độc tố tụ cầu từ gà xé để lâu), mất nước độ 1, ở người 68 tuổi tăng huyết áp đang dùng losartan, sau đợt nhiễm siêu vi",
+     "ok": 1,
+     "n": "Nôn khởi đầu 3–4 giờ sau ăn gà xé để ngoài cả ngày, sau đó tiêu chảy nước, không sốt, không máu; vợ cùng ăn cũng bị. Khớp độc tố tụ cầu: ủ bệnh 1–6 giờ, nôn, tiêu chảy nhiều nước, không sốt (QĐ 5642/2015, Tiêu chảy do vi khuẩn, mục 3.2)."
+    },
+    {
+     "t": "Tả",
+     "n": "Không: phân vàng nâu lợn cợn, không như nước vo gạo, có đau quặn, không hàng chục lít, không dịch tễ, không hải sản hay mắm tôm sống; tả điển hình không sốt, ít đau bụng, phân toàn nước trắng đục (QĐ 4178/2007 mục II.1)."
+    },
+    {
+     "t": "Viêm ruột thừa cấp",
+     "n": "Không: đau quặn quanh rốn, không chuyển hố chậu phải, McBurney không đau, không phản ứng dội; Alvarado tối đa 4 điểm kể cả tính mục nghi ngờ (< 5 đủ nhạy để loại, WSES 2020). Người già biểu hiện mờ nhạt nên dặn quay lại và khám bụng lại."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết",
+     "n": "Không có rối loạn chức năng cơ quan do nhiễm trùng: tỉnh, nhịp thở 18, HA tâm thu trên 100 mmHg cả khi đứng (qSOFA 0 điểm, Sepsis-3 2016), tiểu cầu và bạch cầu không đạt mốc. Mạch 96 l/p là tiêu chí nguy cơ vừa của NICE NG253, nên phải có chẩn đoán xác định và quyết định điều trị ngoài viện được (khuyến cáo 1.7.9), đo lại sau bù dịch."
+    },
+    {
+     "t": "Viêm dạ dày ruột do virus (liên quan đợt cảm)",
+     "n": "Ít nghĩ: đợt cảm đã qua gần một tuần, khởi phát trùng sát bữa gà để lâu, chỉ người cùng ăn bị. AWaRe 2022 chương 14: đa số tiêu chảy cấp do virus, điều trị chính cũng là bù dịch."
+    },
+    {
+     "t": "Tiêu chảy xâm nhập (lỵ, Salmonella, Campylobacter)",
+     "n": "Ít nghĩ: không sốt, không máu nhầy, không mót rặn, ủ bệnh quá ngắn (lỵ: sốt cao, phân nhầy máu; Salmonella: sốt cao, QĐ 5642/2015 mục 3.2). Sốt hoặc phân máu xuất hiện thì đánh giá lại."
+    },
+    {
+     "t": "Ngộ độc thuốc trừ sâu phospho hữu cơ (hoặc botulinum)",
+     "n": "Không: không phun thuốc gần đây, đồng tử 3 mm, không tăng tiết, không nhịp chậm (hội chứng muscarin, QĐ 3610/2015); không sụp mi, liệt đối xứng lan xuống (botulinum, QĐ 3875/2020)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Bù dịch đường uống ngay tại phòng khám: oresol áp lực thẩm thấu thấp, pha đúng lượng nước ghi trên gói, uống từng ngụm nhỏ (đợt đầu 2–4 lít), sau đó bù tiếp sau mỗi lần đi ngoài hoặc nôn; hoặc dịch/súp muối đủ lượng",
+     "v": "c",
+     "n": "Mất nước độ 1, uống được: oresol (QĐ 5642/2015 mục 4.2.3a); IDSA 2017 khuyến cáo 39, 43 và Bảng 7 (người lớn 2–4 L, sau đó tối đa khoảng 2 L/ngày); nôn thì uống từng ngụm (QĐ 4178/2007 mục III.2a). ACG 2016 khuyến cáo 5: người già tiêu chảy nặng nên dùng ORS cân bằng, đa số còn lại bù bằng nước, súp, bánh mặn được – ông đã mất nước nên ưu tiên oresol."
+    },
+    {
+     "t": "Lưu theo dõi tại phòng khám 2–4 giờ: đếm lượng uống, mạch, huyết áp nằm – đứng, tiểu tiện, bụng; đánh giá lại chẩn đoán trước khi cho về",
+     "v": "c",
+     "n": "Điểm dừng chẩn đoán: người già biểu hiện mờ, mạch đang cao; NICE NG253 khuyến cáo 1.7.9 yêu cầu quyết định có điều trị ngoài viện an toàn không. Mốc 2–4 giờ là lựa chọn lâm sàng."
+    },
+    {
+     "t": "Chưa truyền dịch; giải thích cho ông vì sao oresol đủ và nói rõ khi nào mới cần truyền (ói không uống được, mất nước từ độ 2, lơ mơ, sốc, uống oresol thất bại)",
+     "v": "c",
+     "n": "Truyền tĩnh mạch khi mất nước từ độ II trở lên, không uống được (QĐ 5642/2015 mục 4.2.3a); khi mất nước nặng, sốc, rối loạn tri giác, thất bại ORS hoặc liệt ruột (IDSA 2017 khuyến cáo 41). Ông không có mục nào."
+    },
+    {
+     "t": "Không kê kháng sinh (tiêu chảy nước, không máu, không sốt, nghi độc tố), dặn quay lại nếu sốt hay phân máu – HOẶC, theo QĐ 5642 vì người già, cân nhắc ciprofloxacin 500 mg × 2 lần/ngày × 5 ngày (thay thế azithromycin 500 mg/ngày × 5 ngày)",
+     "v": "c",
+     "n": "Hai nguồn khác nhau, cả hai được tính đúng. IDSA 2017 khuyến cáo 36, ACG 2016 khuyến cáo 9–10, AWaRe 2022 chương 14: không kháng sinh kinh nghiệm cho tiêu chảy nước ở người miễn dịch bình thường. QĐ 5642/2015 mục 4.2.1 nêu 'người già' là cơ địa cần cân nhắc kháng sinh, liều ở mục 4.2.2a (ghi nhận 2015, chưa xét nguy cơ fluoroquinolon)."
+    },
+    {
+     "t": "Tạm ngưng losartan trong lúc mất nước; ghi rõ cho ông khi nào uống lại (ăn uống được, hết xây xẩm, huyết áp về mức thường), đo huyết áp mỗi ngày",
+     "v": "c",
+     "n": "KDIGO 2024 tr. S251: quy tắc ngày ốm cho tạm ngưng ARB, ức chế men chuyển, lợi tiểu khi bệnh cấp gây mất nước, và PP 4.3.2 yêu cầu kế hoạch dùng lại rõ ràng. Khuyến cáo viết cho người bệnh thận mạn, bằng chứng ít; ở ông là ngoại suy. Thời điểm dùng lại là lựa chọn lâm sàng."
+    },
+    {
+     "t": "Ăn lại sớm: cháo, cơm mềm, thức ăn dễ tiêu ngay trong lúc bù dịch",
+     "v": "c",
+     "n": "IDSA 2017 khuyến cáo 45; QĐ 4178/2007 mục III.2c (ăn sớm, lỏng, dễ tiêu)."
+    },
+    {
+     "t": "Dặn dấu hiệu quay lại ngay (không uống được, ói liên tục; phân máu hoặc trắng đục ồ ạt; sốt ≥ 38,3 °C; đau bụng cố định hoặc tăng, nhất là hố chậu phải; lơ mơ, ngất; không tiểu trên 12 giờ) và hẹn khám lại sau 24–48 giờ",
+     "v": "c",
+     "n": "Sốt ≥ 38,3 °C, phân máu hoặc bệnh nặng là lúc cần xét nghiệm vi sinh và xem lại (ACG 2016 Hình 1); không tiểu 12–18 giờ là tiêu chí nguy cơ vừa (NICE NG253 Bảng 1). Mốc hẹn 24–48 giờ là lựa chọn lâm sàng."
+    },
+    {
+     "t": "Khai báo nghi ngộ độc thực phẩm (2 người cùng ăn) cho trạm y tế xã/cơ quan y tế có trách nhiệm ngay trong ngày; dặn giữ lại gà, cháo thừa để lấy mẫu; hỏi và xem lại bà Lụa",
+     "v": "c",
+     "n": "Người phát hiện, nhất là nhân viên y tế, phải khai báo ngay (Quy chế kèm QĐ 39/2006/QĐ-BYT, Điều 5; Luật An toàn thực phẩm 55/2010/QH12 Điều 52–53; nguồn bổ sung tự tìm). Vụ ngộ độc là từ 2 người cùng ăn bị (Quy chế, Điều 3)."
+    },
+    {
+     "t": "Tư vấn an toàn thực phẩm: rửa tay, thức ăn chín không để ngoài nhiều giờ, người có vết thương mưng mủ ở tay không chế biến; ăn chín uống sôi",
+     "v": "c",
+     "n": "IDSA 2017 khuyến cáo 52, 54; QĐ 5642/2015 mục 6. Vết mủ ở tay và gà để cả ngày là nguồn nghi của tụ cầu (suy luận)."
+    },
+    {
+     "t": "Men tiêu hóa/men vi sinh đang tự mua: không dùng tiếp, giải thích không thay được oresol",
+     "v": "a",
+     "n": "ACG 2016 khuyến cáo 6: không khuyến cáo probiotic điều trị tiêu chảy cấp người lớn (trừ sau kháng sinh)."
+    },
+    {
+     "t": "Men vi sinh: có thể dùng thêm nếu ông muốn, không thay bù dịch",
+     "v": "a",
+     "n": "IDSA 2017 khuyến cáo 49: có thể dùng để giảm mức nặng, thời gian ở người lớn miễn dịch bình thường (yếu). Hai nguồn khác nhau nên dùng hay không đều được."
+    },
+    {
+     "t": "Không dùng thuốc cầm tiêu chảy",
+     "v": "a",
+     "n": "QĐ 5642/2015 mục 4.2.3b: không lạm dụng thuốc cầm tiêu chảy như loperamide."
+    },
+    {
+     "t": "Loperamid ngắn ngày nếu đi ngoài quá nhiều, sau khi đã bù dịch: 4 mg lần đầu rồi 2 mg sau mỗi lần phân lỏng, tối đa 8 mg/ngày, không quá 48 giờ",
+     "v": "a",
+     "n": "ACG 2016 (tr. 609–610); IDSA 2017 khuyến cáo 46–47: người lớn tiêu chảy nước, không sốt, đã bù dịch. Có sốt hoặc phân máu thì không dùng."
+    },
+    {
+     "t": "Truyền 'nước biển', chai đạm ngay cho ông khỏe để mai đi hái",
+     "v": "w",
+     "n": "Không có chỉ định: uống được, mất nước độ 1 (QĐ 5642/2015 mục 4.2.3a; IDSA 2017 khuyến cáo 41). Thêm nguy cơ tai biến đường truyền và củng cố thói quen đòi truyền; chai đạm cho tiêu chảy cấp: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tiêm ceftriaxon hoặc phối hợp kháng sinh phổ rộng 'phòng nhiễm khuẩn huyết'",
+     "v": "w",
+     "n": "Không có dấu nhiễm khuẩn huyết; phác đồ phổ rộng tĩnh mạch chỉ cho nhiễm khuẩn huyết (QĐ 5642/2015, bài Nhiễm khuẩn huyết mục 3)."
+    },
+    {
+     "t": "Tiêm thuốc chống nôn metoclopramid cho hết ói",
+     "v": "w",
+     "n": "Đã ngừng ói và uống được; AGS Beers 2023: người cao tuổi tránh metoclopramid (ngoại trừ liệt dạ dày) vì tác dụng ngoại tháp."
+    },
+    {
+     "t": "Cho diclofenac hoặc NSAID để giảm đau quặn",
+     "v": "w",
+     "n": "NSAID dùng cùng thuốc ức chế men chuyển làm tăng nguy cơ tổn thương thận cấp (AHA/ACC 2025 Bảng 17); losartan cùng ức chế hệ renin – angiotensin (suy luận). KDIGO 2024 tr. S251 xếp cả ARB và NSAID vào nhóm tạm ngưng khi ốm mất nước."
+    },
+    {
+     "t": "Cho về nghỉ, uống nước ngọt có ga hay nước tăng lực cho lại sức, không cần oresol",
+     "v": "w",
+     "n": "Đồ uống ngọt đóng chai không dùng để bù dịch (IDSA 2017 Bảng 7 chú thích); gần như không có natri, kali (ACG 2016 tr. 607)."
+    },
+    {
+     "t": "Chuyển cấp cứu lên bệnh viện huyện để truyền dịch và chụp CT",
+     "v": "w",
+     "n": "Huyết động ổn, qSOFA 0 điểm (Sepsis-3 2016), Alvarado thấp (WSES 2020): chưa đạt tiêu chuẩn chuyển cấp cứu."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Ngộ độc thực phẩm do vi khuẩn, nghi độc tố tụ cầu (ICD-10 A05.9 khi chưa xác định tác nhân; A05.0 nếu xác định tụ cầu)",
+     "Mức độ: mất nước độ 1 (giảm khoảng 5% cân nặng), uống được; mạch tăng khi đứng, creatinin tăng nhẹ so nền",
+     "Bệnh nền: tăng huyết áp đang dùng losartan; vừa qua đợt nhiễm siêu vi đường hô hấp",
+     "Đã loại trừ ở thời điểm này: tả, viêm ruột thừa cấp, nhiễm khuẩn huyết",
+     "Vụ nghi ngộ độc thực phẩm (2 người cùng ăn): phải khai báo"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh theo thứ tự: giờ khởi phát so với bữa ăn, ăn gì và để thế nào, ai cùng ăn bị; tính chất phân; vị trí đau; uống được không, tiểu bao nhiêu; sốt, tri giác; đợt ốm trước, thuốc (cả men tự mua), bệnh nền; dịch tễ, thuốc trừ sâu; cuối cùng hỏi ông mong gì.",
+     "Khám: mất nước trước (khát, niêm mạc, mắt, véo da, mạch, huyết áp nằm – đứng, nước tiểu, cân nặng), rồi bụng tìm dấu ngoại khoa, tri giác và thần kinh. Người cao tuổi: véo da kém tin cậy, mạch có thể không tăng khi nhiễm trùng (NICE NG253 khuyến cáo 1.4.4) và huyết áp phải so với mức thường.",
+     "Phân độ mất nước theo QĐ 5642/2015 mục 3.1 (độ 1: khát ít, da bình thường, mạch < 100 l/p, huyết áp bình thường, tiểu ít, tay chân ấm, mất 5–6% cân nặng): ông khớp độ 1. AWaRe 2022 chương 14: mất nước nặng khi có ≥ 2 trong li bì, mắt trũng, không uống được, véo da mất rất chậm – ông không có.",
+     "Xét nghiệm cơ bản đủ: công thức máu, ure – creatinin, điện giải, đường huyết, nước tiểu. Không cần CRP, cấy máu, hình ảnh; cấy phân gửi huyện nếu muốn (IDSA 2017 khuyến cáo 8, 11).",
+     "Ngộ độc thực phẩm độc tố tụ cầu: ủ bệnh 1–6 giờ, nôn nổi bật, tiêu chảy nước, không sốt (QĐ 5642/2015 mục 3.2; QĐ 4178/2007 mục II.2d nêu khuynh hướng trụy mạch – vì vậy vẫn phải theo dõi huyết áp).",
+     "Loại tả: phân không kiểu nước vo gạo, có đau quặn, không dịch tễ (QĐ 4178/2007 mục II.1). Loại viêm ruột thừa: đau không di chuyển, không dấu phúc mạc, Alvarado (di chuyển đau, chán ăn, buồn nôn/nôn, ấn đau hố chậu phải 2 điểm, phản ứng dội, sốt, bạch cầu tăng 2 điểm, chuyển trái – Ohle 2011) tối đa 4 điểm; < 5 đủ nhạy để loại (WSES 2020), WSES 2025 khuyến cáo 1–2 ủng hộ dùng thang điểm để chọn ai cần hình ảnh.",
+     "Loại nhiễm khuẩn huyết: định nghĩa là rối loạn chức năng cơ quan đe dọa tính mạng do nhiễm trùng; qSOFA (nhịp thở ≥ 22, rối loạn tri giác, HA tâm thu ≤ 100 mmHg) 0 điểm (Sepsis-3 2016). qSOFA không dùng một mình để loại, nên đối chiếu thêm tiêu chí NICE NG253 Bảng 1 và đo lại sau bù dịch.",
+     "Điểm gây nhiễu: đợt cảm vừa qua và nhiệt độ 37,4 °C dễ kéo về 'nhiễm siêu vi tái phát' hay nhiễm khuẩn; gói men tự mua không phải thuốc cầm; đòi truyền dịch không phải dấu bệnh nặng."
+    ],
+    "phan_tich_xu_tri": [
+     "Trọng tâm là bù dịch đường uống và theo dõi tại chỗ vài giờ: oresol áp lực thẩm thấu thấp, 2–4 L đợt đầu rồi bù theo lượng mất (IDSA 2017 khuyến cáo 39, 43, Bảng 7; QĐ 5642/2015 mục 4.2.3a). Người 68 tuổi: uống đều, theo dõi phù, khó thở khi uống nhiều (suy luận).",
+     "Lý do thật là muốn được truyền: công nhận ông lo kiệt sức và lỡ mùa, giải thích oresol vào máu qua ruột đủ cho mức mất nước này, đo trước – sau để ông thấy mạch xuống, và nói rõ điều kiện nào sẽ truyền (IDSA 2017 khuyến cáo 41; QĐ 5642/2015 mục 4.2.3a).",
+     "Kháng sinh: hai cách đều tính đúng. Không kê theo IDSA 2017, ACG 2016, AWaRe 2022 (tiêu chảy nước, nghi độc tố); hoặc cân nhắc theo QĐ 5642/2015 mục 4.2.1 vì người già, ciprofloxacin 0,5 g × 2 lần/ngày × 5 ngày hoặc azithromycin 0,5 g/ngày × 5 ngày (mục 4.2.2a). Khác nhau vì văn bản 2015 xếp yếu tố cơ địa rộng, còn hướng dẫn quốc tế dựa trên người miễn dịch bình thường và lo kháng thuốc; fluoroquinolon có tác dụng phụ đáng kể: lú lẫn, rối loạn đường huyết, viêm hay đứt gân, bệnh thần kinh (AWaRe 2022 Bảng 14.6, ghi chú b).",
+     "Losartan: tạm ngưng khi đang mất nước, hẹn rõ lúc uống lại (KDIGO 2024 tr. S251, PP 4.3.2 – ngoại suy từ bệnh thận mạn). Tránh NSAID (KDIGO 2024 tr. S251; AHA/ACC 2025 Bảng 17).",
+     "Men vi sinh, loperamid: hai nguồn khác nhau, đều chấp nhận (ACG 2016 khuyến cáo 6 và IDSA 2017 khuyến cáo 49; QĐ 5642/2015 mục 4.2.3b và ACG 2016, IDSA 2017 khuyến cáo 47).",
+     "Khai báo ngộ độc thực phẩm và giữ mẫu thức ăn (QĐ 39/2006/QĐ-BYT; Luật An toàn thực phẩm Điều 52–53 – nguồn bổ sung tự tìm); tả phải thông báo dịch ngay nếu sau này nghi (QĐ 4178/2007 mục IV.1)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oresol áp lực thẩm thấu thấp",
+      "ham_luong": "Gói, pha đúng lượng nước ghi trên gói",
+      "lieu": "Đợt đầu 2–4 L, sau đó uống theo lượng mất, tối đa khoảng 2 L/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Ngay tại phòng khám, từng ngụm nhỏ; sau mỗi lần đi ngoài hoặc nôn",
+      "so_ngay": "Đến khi hết nôn và tiêu chảy",
+      "ghi_chu": "IDSA 2017 khuyến cáo 39, 43, Bảng 7; QĐ 5642/2015 mục 4.2.3a. Pha đặc hay loãng hơn đều không đúng."
+     },
+     {
+      "thuoc": "Losartan (đang dùng)",
+      "ham_luong": "50 mg",
+      "lieu": "Tạm ngưng",
+      "duong": "Uống",
+      "thoi_diem": "Uống lại buổi sáng khi ăn uống được, hết xây xẩm, huyết áp về mức thường",
+      "so_ngay": "Ngưng tạm, xem lại ở lần khám 24–48 giờ",
+      "ghi_chu": "KDIGO 2024 tr. S251, PP 4.3.2 (quy tắc ngày ốm, viết cho bệnh thận mạn). Không bỏ thuốc lâu dài."
+     },
+     {
+      "thuoc": "Kháng sinh",
+      "ham_luong": "Không kê (hoặc ciprofloxacin/azithromycin 500 mg)",
+      "lieu": "Không kê; nếu cân nhắc theo QĐ 5642: ciprofloxacin 500 mg × 2 lần/ngày hoặc azithromycin 500 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Không áp dụng khi không kê",
+      "so_ngay": "0 (hoặc 5 ngày theo QĐ 5642)",
+      "ghi_chu": "IDSA 2017 khuyến cáo 36; ACG 2016 khuyến cáo 9–10; AWaRe 2022 chương 14; QĐ 5642/2015 mục 4.2.1, 4.2.2a."
+     },
+     {
+      "thuoc": "Men tiêu hóa tự mua (đang dùng)",
+      "ham_luong": "Gói không rõ thành phần",
+      "lieu": "Không cần dùng tiếp (dùng cũng được nếu là men vi sinh)",
+      "duong": "Uống",
+      "thoi_diem": "Không áp dụng",
+      "so_ngay": "Không cần",
+      "ghi_chu": "ACG 2016 khuyến cáo 6; IDSA 2017 khuyến cáo 49. Không thay oresol; lần sau mang gói đến xem."
+     }
+    ],
+    "dan_do": [
+     "Uống oresol pha đúng như gói ghi, từng ngụm; nếu ói thì nghỉ một lát rồi uống chậm lại. Ăn cháo, cơm mềm khi muốn ăn (IDSA 2017 khuyến cáo 45).",
+     "Hôm nay và khi còn xây xẩm, đi ngoài: nghỉ ở nhà, chưa ra rẫy, đứng dậy từ từ; nhờ người hái thay (lựa chọn lâm sàng).",
+     "Tạm không uống losartan; đo huyết áp mỗi sáng ở trạm, hỏi bác sĩ trước khi uống lại. Không tự uống thuốc đau nhức (KDIGO 2024 tr. S251).",
+     "Đến ngay nếu: ói không uống được; phân có máu hoặc ồ ạt như nước vo gạo; sốt từ 38,3 °C; đau bụng cố định, tăng dần, nhất là bên phải dưới; lơ mơ, ngất; hơn 12 giờ không tiểu (ACG 2016 Hình 1; NICE NG253 Bảng 1).",
+     "Khám lại sau 24–48 giờ để xem bụng, huyết áp, uống lại losartan và hẹn kiểm creatinin (mốc này không có trong tài liệu đã tải).",
+     "Không tự đi truyền 'nước biển' ở ngoài; nếu thấy không uống nổi thì quay lại đây.",
+     "Đậy cất phần gà, cháo thừa trong tủ lạnh, đừng ăn, chờ cán bộ y tế đến lấy mẫu; bà Lụa cũng uống oresol, mệt nhiều thì đến khám; tay có mủ thì băng kín, chưa nấu ăn cho người khác.",
+     "Rửa tay xà phòng trước khi nấu, ăn và sau khi đi vệ sinh; nấu xong ăn ngay hoặc cất lạnh (IDSA 2017 khuyến cáo 52, 54)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ông đồng ý uống oresol sau khi nghe giải thích và được hẹn đo lại. Ba giờ sau ông uống được gần 2 lít, chỉ ói một lần lúc đầu, tiểu 2 lần; mạch 82 l/p, huyết áp 122/76 mmHg, đứng dậy không còn xây xẩm (mạch 90 l/p), bụng không đau khu trú. Ông về nhà với oresol, không kháng sinh, tạm ngưng losartan. Trạm y tế đến lấy mẫu gà còn lại, kết quả có Staphylococcus aureus sinh độc tố ruột; bà Lụa cũng khỏi trong ngày. Sang ngày thứ hai ông hết đi ngoài, ăn cơm lại; ngày thứ ba huyết áp 134/80, uống lại losartan. Một tuần sau creatinin 90 µmol/L, ông đã ra rẫy bình thường.",
+ "nhieu": [
+  "Đợt cảm siêu vi 10 ngày trước và nhiệt độ 37,4 °C: dễ nghĩ virus hoặc nhiễm khuẩn huyết; mốc thời gian sát bữa ăn và qSOFA 0 điểm (Sepsis-3 2016) giúp phân biệt.",
+  "Gói 'men tiêu hóa' tự mua, tối qua uống thêm với ý định cầm đi ngoài: không phải thuốc điều trị chính, không giải thích triệu chứng.",
+  "Đòi truyền 'nước biển', chai đạm: mong muốn của người bệnh, không phải chỉ định (QĐ 5642/2015 mục 4.2.3a).",
+  "Tiêu chảy sau bữa gà để lâu ở người già hái cà phê: nghề nông gợi ý thuốc trừ sâu, nhưng không tiếp xúc, không hội chứng muscarin."
+ ],
+ "bai_hoc_bien": [
+  "Cao tuổi: dấu mất nước và nhiễm trùng mờ nhạt; so huyết áp với mức thường, đo tư thế, cân nặng, xem thuốc hạ áp.",
+  "Ca điển hình: giá trị ở sự chặt chẽ – phân độ mất nước, loại tả, ruột thừa, nhiễm khuẩn huyết bằng dữ kiện, rồi có điểm dừng đánh giá lại sau bù dịch.",
+  "Chỉ có xét nghiệm cơ bản: công thức máu, ure – creatinin, điện giải, nước tiểu và khám lâm sàng đủ cho quyết định hôm nay; không chờ CRP hay cấy phân.",
+  "Sau nhiễm siêu vi: đợt ốm trước làm người ta ăn bồi bổ – chính món bồi bổ để lâu lại là nguồn bệnh.",
+  "Men tiêu hóa tự mua: hỏi tên, thành phần, kỳ vọng; đừng để người bệnh tưởng nó thay oresol.",
+  "Muốn truyền dịch: hỏi thẳng mong đợi, giải thích bằng tiêu chí, cho thấy kết quả sau uống; đừng truyền cho vừa lòng."
+ ],
+ "diem_nho": [
+  "Độc tố tụ cầu: ủ bệnh 1–6 giờ, nôn, tiêu chảy nước, không sốt (QĐ 5642/2015 mục 3.2).",
+  "Mất nước độ 1, uống được: oresol; độ 2 trở lên, không uống được: truyền Ringer lactat (QĐ 5642/2015 mục 4.2.3a).",
+  "IDSA 2017: ORS áp lực thẩm thấu thấp là đầu tay cho mất nước nhẹ – vừa; truyền khi nặng, sốc, rối loạn tri giác, thất bại ORS, liệt ruột (khuyến cáo 39, 41).",
+  "Người già uống ARB khi đang tiêu chảy: tạm ngưng, hẹn rõ lúc uống lại, tránh NSAID (KDIGO 2024 tr. S251).",
+  "Nghi ngộ độc thực phẩm từ 2 người trở lên: khai báo y tế ngay, giữ mẫu thức ăn (QĐ 39/2006/QĐ-BYT)."
+ ],
+ "nguon": [
+  "BYT QĐ 5642/QĐ-BYT 31/12/2015 – TL-0038 – Bệnh tiêu chảy do vi khuẩn (mục 2, 3.1–3.3, 4.2.1–4.2.3, 5, 6), Nhiễm khuẩn huyết (mục 2.1, 2.2, 3)",
+  "BYT QĐ 4178/QĐ-BYT 31/10/2007 bệnh tả – TL-0176 – mục II.1, II.2, III.2a, III.2c, IV.1",
+  "IDSA 2017 tiêu chảy nhiễm khuẩn – TL-0230 – khuyến cáo 5, 8, 11, 36, 39, 41, 43, 45–47, 49, 52, 54, Bảng 7",
+  "ACG 2016 tiêu chảy cấp người lớn – TL-0233 – khuyến cáo 5, 6, 9, 10, Hình 1, tr. 607, 609–610",
+  "WHO AWaRe 2022 – TL-0018 – chương 14 (tr. 169–172)",
+  "Sepsis-3 (JAMA 2016) – TL-0101 – định nghĩa, Box 4 qSOFA",
+  "NICE NG253 nghi nhiễm khuẩn huyết – TL-0057 – khuyến cáo 1.4.4, 1.7.9, Bảng 1",
+  "WSES 2025 viêm ruột thừa – TL-0053 – khuyến cáo 1, 2, 3.4; WSES 2020 – TL-0263 – Statement 1.2 và bàn luận (Alvarado < 5)",
+  "Ohle R et al. BMC Medicine 2011;9:139 (PMC3299622) – thành phần thang điểm Alvarado (nguồn bổ sung tự tìm) https://doi.org/10.1186/1741-7015-9-139",
+  "BYT QĐ 3610/QĐ-BYT 2015 – TL-0035 – ngộ độc phospho hữu cơ (hội chứng muscarin); QĐ 3875/QĐ-BYT 2020 – TL-0171 – botulinum",
+  "KDIGO 2024 CKD – TL-0308 – tr. S251 (sick day rules), PP 4.3.2; AHA/ACC 2025 – TL-0297 – Bảng 17; AGS Beers 2023 – TL-0022 – metoclopramide",
+  "TT ICD-10 (Bộ Y tế 2026) – TL-0001 – A05.0, A05.9",
+  "Nguồn bổ sung tự tìm: Quy chế điều tra ngộ độc thực phẩm (QĐ 39/2006/QĐ-BYT) Điều 3, 5 https://hethongphapluat.com/quyet-dinh-39-2006-qd-byt-ban-hanh-quy-che-dieu-tra-ngo-doc-thuc-pham-do-bo-truong-bo-y-te-ban-hanh.html",
+  "Nguồn bổ sung tự tìm: Luật An toàn thực phẩm 55/2010/QH12 Điều 52–53 https://luatvietnam.vn/y-te/luat-55-2010-qh12-quoc-hoi-53460-d1.html",
+  "Không có trong tài liệu đã tải: chỉ định truyền chai đạm cho tiêu chảy cấp; mốc theo dõi 2–4 giờ, hẹn 24–48 giờ; thời điểm dùng lại losartan; đường lây tụ cầu qua tay người chế biến."
+ ],
+ "phien_ban_ca": "1 (2026-12-24)",
+ "ghi_chu_bien_tap": [
+  "Viết 24/12/2026. Đọc: TL-0038 (tiêu chảy do vi khuẩn, nhiễm khuẩn huyết), TL-0176, TL-0230 (khuyến cáo, Bảng 7), TL-0233 (khuyến cáo 1–10, Hình 1), TL-0018 chương 14, TL-0101, TL-0057, TL-0053, TL-0263, TL-0035, TL-0171 (bản chữ OCR mất dấu), TL-0308, TL-0297, TL-0022, TL-0001.",
+  "Mâu thuẫn dùng lại từ sổ: kháng sinh tiêu chảy người già (QĐ 5642 và IDSA/ACG, TH-0624/TH-0772), men vi sinh, loperamid, dạng dịch bù (TH-0624); truyền dịch theo yêu cầu chấm w; KDIGO ngày ốm (TH-0670).",
+  "Chỗ thiếu: thư viện không có văn bản khai báo ngộ độc thực phẩm (dùng nguồn web QĐ 39/2006, Luật ATTP, đọc qua bản tóm tắt của công cụ tải trang, chưa chép được nguyên văn) và thành phần thang Alvarado (PMC)."
+ ]
+}
