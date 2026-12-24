@@ -1,0 +1,969 @@
+{
+ "ma_ca": "TH-1349",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – bản đầu (2026-12-24)",
+ "benh": "TH_viem_gan_a_cap",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Viêm gan A cấp",
+  "chan_doan_phai_loai_tru": [
+   "Viêm gan B/E cấp",
+   "Tắc mật"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "loai_ket_cuc": "Biến chứng do bỏ sót",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 3,
+  "nghe_nghiep": "Công nhân cao su",
+  "yeu_to_khoi_phat": "Tiếp xúc hóa chất",
+  "thuoc_dang_dung": "Vitamin, thực phẩm chức năng",
+  "ly_do_that_su_den_kham": "Nghi ngờ tác dụng phụ của thuốc"
+ },
+ "benh_nhan": {
+  "ten": "Trần Văn Lộc",
+  "tuoi": 46,
+  "gioi": "Nam",
+  "nghe": "Công nhân cao su (tổ đánh đông mủ ở xưởng chế biến của nông trường, dùng axit formic và amoniac)",
+  "can_nang": 62,
+  "chieu_cao": 166,
+  "xung_ho": "Bác sĩ gọi anh là 'anh'. Anh xưng 'tui', gọi 'bác sĩ'.",
+  "tinh_cach": "Thật thà, nói thẳng, hơi nóng ruột. Tin vào phỏng đoán của mình: thuốc tiệm làm vàng da. Sợ gan hư như ba mình, sợ mất lương và bị coi là người mang bệnh lây.",
+  "kieu_nhieu": "Tự uống thuốc trước 5 ngày: thuốc bọc trong bịch của tiệm, không nhớ tên, chỉ tả màu viên; không coi vitamin, viên bổ gan là thuốc. Gán mọi triệu chứng cho thuốc tiệm và hơi hóa chất; phải hỏi mốc từng triệu chứng so với viên thuốc đầu tiên.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c49a4e",
+   "toc": "#24201d",
+   "kieuToc": "ngan",
+   "ao": "#5d6e4c",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Vàng mắt, nước tiểu sẫm, nghi bị tác dụng phụ của thuốc",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Anh Trần Văn Lộc, 46 tuổi, công nhân cao su. Đến vì vàng mắt, nước tiểu sẫm, nghi bị phản ứng thuốc mua ở tiệm. Đi một mình. Sinh hiệu: HA 122/78 mmHg, mạch 76 l/p, nhiệt 37,3 °C, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Anh Lộc tỉnh, uống được, không chảy máu, INR 1,1: chưa có dấu hiệu nặng (chuyển ngay dành cho PT kéo dài hoặc bệnh não: ACG 2017, khuyến cáo 19). Viêm gan A không có điều trị đặc hiệu (QĐ 5447/2014 mục III.1); nằm viện tốn kém, mất lương, anh càng ngại khai thêm, còn việc hỏi người cùng tổ và phòng ngừa cho gia đình dễ bị bỏ quên.",
+    "chuyen_tuyen": "Chuyển anh lên chuyên khoa gan chỉ vì ALT hơn 1.000 U/L là chưa cần: cơ sở đủ huyết thanh, siêu âm, đông máu; INR 1,1 và anh tỉnh. Anh mất một ngày đi lại, kết quả và lời dặn phòng lây đến chậm, trong khi thời hạn tiêm phòng sau phơi nhiễm chỉ 2 tuần (WHO 2022, tr. 502)."
+   },
+   "loi_mo": "Chào bác sĩ. Tui uống thuốc tiệm có mấy bữa mà mắt vàng, nước tiểu đỏ như nước trà. Chắc tui bị thuốc hành rồi, bác sĩ coi giùm.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "122/78",
+    "nhiet": "37,3",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mắt vàng, nước tiểu sẫm, người mệt. Tui uống thuốc tiệm mấy ngày nay nên chắc bị phản ứng thuốc, muốn đổi thuốc khác hoặc xin thuốc giải.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Khoảng 10 ngày trước bắt đầu mệt rã rời, sốt nhẹ 2–3 ngày, chán ăn, buồn nôn, ngửi mùi thuốc lá cũng ghét, nặng tức dưới sườn phải. Lúc đó chưa uống thuốc tiệm nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Giai đoạn tiền vàng da có trước khi dùng thuốc"
+    },
+    {
+     "id": "nuoc_tieu",
+     "noi_dung": "Sáng hôm đi mua thuốc (5 ngày trước), trước khi uống viên đầu, vợ đã nói nước tiểu tui vàng sậm; tui tưởng uống ít nước. Hai hôm sau thì như nước trà đặc. Mắt vàng 3 ngày nay.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi mốc nước tiểu sẫm, vàng mắt so với ngày uống viên thuốc đầu tiên.",
+     "y": "Nước tiểu sẫm có trước thuốc: thuốc khó là nguyên nhân khởi đầu"
+    },
+    {
+     "id": "thuoc_tiem",
+     "noi_dung": "5 ngày nay uống bịch thuốc tiệm: viên nhộng đỏ vàng (ảnh vỉ vợ gửi: amoxicillin 500 mg) ngày 3 viên, viên tròn hồng (ibuprofen 400 mg) ngày 2–3 viên, thêm viên 'giải độc gan' ngày 4 viên. Không uống paracetamol vì nghe nói hại gan.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi chung 'uống thuốc gì' chỉ đáp 'thuốc tiệm'. Kể rõ khi bác sĩ hỏi từng loại, số viên, số ngày, có paracetamol không, hoặc nhờ người nhà chụp vỉ thuốc.",
+     "y": "Tự uống amoxicillin, ibuprofen, viên 'giải độc gan' 5 ngày; không paracetamol"
+    },
+    {
+     "id": "tpcn",
+     "noi_dung": "Hai tháng nay ngày nào cũng uống vitamin 3B, vitamin C và hộp 'bổ gan giải độc cho người làm hóa chất' vợ đặt trên mạng, không rõ thành phần. Tui không coi mấy thứ đó là thuốc.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi riêng vitamin, thực phẩm chức năng, thuốc nam, đồ mua trên mạng.",
+     "y": "Thực phẩm chức năng không rõ thành phần"
+    },
+    {
+     "id": "hoa_chat",
+     "noi_dung": "12 ngày trước can axit formic đổ, tui lau dọn không đeo khẩu trang, ho rát họng một ngày, không bỏng. Tui làm hóa chất này 6 năm chưa bị vậy. Trong kho không dùng dung môi lau máy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiếp xúc hóa chất (axit formic) trùng thời điểm khởi phát"
+    },
+    {
+     "id": "tram_yte",
+     "noi_dung": "Ngày thứ hai bị bệnh tui ghé phòng y tế nông trường, nói là vừa hít hóa chất. Họ bảo nhiễm hơi hóa chất với cảm, cho vitamin C, viên chống ói, nghỉ một ngày. Không coi mắt, không hỏi nước tiểu, không thử máu.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi đã đi khám ở đâu trước đó chưa.",
+     "y": "Lần khám trước bỏ sót (gán cho hóa chất và cảm)"
+    },
+    {
+     "id": "dong_nghiep",
+     "noi_dung": "Anh Tùng cùng tổ, ăn chung cơm, uống chung ca nước, cỡ 5 tuần trước cũng sốt, vàng mắt; cả tổ bảo 'say hơi mủ', nghỉ mấy bữa rồi đi làm lại. Chưa ai thử máu.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi có ai ở chỗ làm hay quanh anh vàng da, vàng mắt, mệt tương tự.",
+     "y": "Người cùng tổ vàng mắt: gợi ý chùm ca lây qua ăn uống"
+    },
+    {
+     "id": "nuoc_an",
+     "noi_dung": "Hồi tháng trước mưa lớn, giếng khoan ở lán bị đục; cả tổ vẫn múc bồn nước đó uống, không đun, chung một cái ca. Trưa ăn rau sống ở lán.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi nước uống, ăn uống ở chỗ làm 1–2 tháng nay.",
+     "y": "Nguồn nước, thức ăn nghi ô nhiễm trong thời gian ủ bệnh"
+    },
+    {
+     "id": "ngua_phan",
+     "noi_dung": "Hơi ngứa về đêm, phân màu nhạt hơn thường nhưng không trắng như phân cò. Không nổi mẩn, không lở miệng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ứ mật nhẹ; không có dấu dị ứng thuốc"
+    },
+    {
+     "id": "dau_bung",
+     "noi_dung": "Chỉ tức âm ỉ dưới sườn phải, không đau quặn từng cơn, không lan vai lưng, không sốt rét run. Sụt chừng 2 kg do ăn ít. Trước giờ chưa đau kiểu sỏi mật.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu tắc mật, viêm đường mật"
+    },
+    {
+     "id": "dau_nang",
+     "noi_dung": "Tỉnh, ngủ được, không lẫn; không chảy máu chân răng, không nôn máu, không phân đen; vẫn đi tiểu đều, uống được nước, ăn được cháo.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa có dấu suy gan"
+    },
+    {
+     "id": "xoan_khuan",
+     "noi_dung": "Đi làm mang ủng, không đau bắp chân, không đỏ mắt, không tiểu ít.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "nguy_co",
+     "noi_dung": "Chưa truyền máu, không xăm, không tiêm chích, chỉ quan hệ với vợ. Không nhớ đã tiêm viêm gan B hay A chưa. Chưa từng vàng da. Bia 2–3 lon cuối tuần, nghỉ từ khi bệnh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguy cơ viêm gan B/C thấp; rượu bia ít"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Ở với vợ (chị Duyên, 44 tuổi, khỏe), con trai Khôi 15 tuổi, con gái My 9 tuổi. Cả nhà ăn chung mâm, chủ nhật tui nấu. Chưa ai bị gì, chưa ai tiêm ngừa viêm gan A.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Người tiếp xúc trong nhà cần dự phòng"
+    },
+    {
+     "id": "noi_so",
+     "noi_dung": "Ba tui chết vì xơ gan. Tui sợ mấy viên thuốc làm cháy gan luôn rồi. Với lại sợ nông trường biết là bệnh lây thì cho nghỉ.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi anh lo nhất điều gì, hoặc vì sao anh nghĩ do thuốc.",
+     "y": "Lý do thật: nghi thuốc gây hại gan, sợ hư gan như ba"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, 62 kg/166 cm (BMI 22,5). Da vàng rõ vừa, không phù, không chấm hay mảng xuất huyết, không hạch to.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Củng mạc vàng hai bên, kết mạc không xung huyết, không nhợt.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm; gan dưới bờ sườn 2 cm, bờ tù, mềm, ấn tức nhẹ. Murphy âm tính, không sờ thấy túi mật, lách không to, không dịch cổ trướng, không tuần hoàn bàng hệ.",
+     "k": 1
+    },
+    "sang_loc_sang": {
+     "a": "4AT 0 điểm: tỉnh, định hướng đúng, đọc ngược tháng được, không thay đổi cấp.",
+     "k": 1
+    },
+    "da": {
+     "a": "Không ban, không mề đay, không trợt niêm mạc; không sao mạch, không lòng bàn tay son; vài vết gãi mờ ở cẳng tay.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù, bóp bắp chân không đau.",
+     "k": 0
+    },
+    "nuoc_tieu_mau": {
+     "a": "Nước tiểu nâu sẫm như nước trà đặc, lắc có bọt vàng.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 18 l/p, lồng ngực cân đối.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "liver": {
+     "v": "e",
+     "r": "AST 980 U/L · ALT 1.640 U/L (giới hạn trên của phòng xét nghiệm 40)",
+     "n": "ALT khoảng 41 lần giới hạn trên: tăng nặng, trên 15 lần (ACG 2017, mục Patterns; Hình 3). AST, ALT tăng trong viêm gan A (QĐ 5447/2014 mục II.2)."
+    },
+    "chuc_nang_gan": {
+     "v": "e",
+     "r": "Bilirubin toàn phần 112 µmol/L · trực tiếp 78 · ALP 168 U/L (giới hạn trên 120) · GGT 190 U/L · albumin 40 g/L · INR 1,1",
+     "n": "R = (1640/40)/(168/120) ≈ 29, lớn hơn 5: tổn thương tế bào gan (ACG 2017, mục Patterns, ghi chú 5). INR, albumin: chức năng tổng hợp còn giữ; PT kéo dài thì phải chuyển ngay (khuyến cáo 19)."
+    },
+    "huyet_thanh_hav_hev": {
+     "v": "e",
+     "r": "IgM anti-HAV DƯƠNG TÍNH · IgM anti-HEV âm tính · IgM anti-HBc âm tính",
+     "n": "Xác định viêm gan A cấp (QĐ 5447/2014 mục II.3; ACG 2017 khuyến cáo 4). HEV: thử ngay từ đầu (EASL 2018, mục Laboratory diagnosis, A1) hoặc sau khi A, B, C âm (ACG 2017 khuyến cáo 4); ở đây làm cùng gói. Anti-HEV IgM âm (tiêu chuẩn viêm gan E: QĐ 5450/2014 mục II.3)."
+    },
+    "virus_mau": {
+     "v": "e",
+     "r": "HBsAg âm tính · anti-HCV âm tính · HIV âm tính",
+     "n": "Viêm gan B cấp: anti-HBc IgM dương, HBsAg dương hoặc âm trong giai đoạn cửa sổ (QĐ 1740/2026, mục III.3.1), nên phải đọc cả hai; ACG 2017 khuyến cáo 3."
+    },
+    "abdus": {
+     "v": "e",
+     "r": "Gan to nhẹ, nhu mô giảm âm nhẹ đồng nhất, không ổ khu trú. Đường mật trong và ngoài gan không giãn, túi mật không sỏi, đầu tụy không u. Lách không to, không dịch.",
+     "n": "Loại tắc mật cơ giới (sỏi, u đầu tụy, u đường mật: QĐ 5447/2014 mục II.5; ACG 2017 Hình 3)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "WBC 4,4 G/L · lympho 48% · Hb 146 g/L · TC 205 G/L",
+     "n": "Nằm trong bộ đánh giá ban đầu (ACG 2017 Hình 3); lympho tương đối tăng không đặc hiệu.",
+     "bang": {
+      "wbc": 4.4,
+      "neu_pct": 40,
+      "neu": 1.76,
+      "lym_pct": 48,
+      "lym": 2.11,
+      "mono_pct": 9,
+      "mono": 0.4,
+      "eos_pct": 2,
+      "eos": 0.09,
+      "baso_pct": 1,
+      "baso": 0.04,
+      "rbc": 4.9,
+      "hgb": 146,
+      "hct": 0.43,
+      "mcv": 87.8,
+      "mch": 29.8,
+      "mchc": 340,
+      "rdw": 13.1,
+      "plt": 205
+     }
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 5,2 mmol/L · creatinin 98 µmol/L · eGFR 83",
+     "n": "Đã uống ibuprofen, ăn uống kém; creatinin còn góp phân biệt bệnh do xoắn khuẩn."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 137 · K 3,9 · Cl 101 mmol/L"
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Bilirubin (+++), urobilinogen (+), còn lại âm tính; tỷ trọng 1,022."
+    },
+    "paracetamol_mau": {
+     "v": "a",
+     "r": "Dưới ngưỡng phát hiện",
+     "n": "ALT trên 15 lần giới hạn trên: phải đánh giá ngộ độc acetaminophen (ACG 2017 khuyến cáo 18). Anh không uống paracetamol; định lượng là chấp nhận được, không bắt buộc."
+    },
+    "ana": {
+     "v": "a",
+     "r": "ANA âm tính",
+     "n": "ACG 2017 Hình 3 liệt kê tự kháng thể; IgM anti-HAV dương, khớp lâm sàng thì chưa cần."
+    },
+    "huyet_thanh_ebv": {
+     "v": "a",
+     "r": "IgM anti-VCA âm tính",
+     "n": "ACG 2017 Hình 3 liệt kê EBV; đã có nguyên nhân rõ."
+    },
+    "ct_bung": {
+     "n": "Không cần: siêu âm không giãn đường mật, không khối; thêm tia xạ và cản quang."
+    },
+    "mrcp": {
+     "n": "Không cần: đường mật không giãn, không đau quặn mật, kiểu tế bào gan."
+    },
+    "fibroscan": {
+     "n": "Không cần: viêm gan cấp, không nghi bệnh gan mạn."
+    },
+    "afp": {
+     "n": "Không cần: viêm gan cấp, siêu âm không khối."
+    },
+    "crp": {
+     "n": "Không cần: không có ổ nhiễm khuẩn; không đổi xử trí."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm gan A cấp thể vàng da, tổn thương tế bào gan, chưa suy gan (INR 1,1, tỉnh); đã tự uống amoxicillin, ibuprofen, viên 'giải độc gan' 5 ngày và dùng thực phẩm chức năng không rõ thành phần",
+     "ok": 1,
+     "n": "Dịch tễ, chán ăn, mệt, vàng mắt, IgM anti-HAV dương (QĐ 5447/2014 mục II.3)."
+    },
+    {
+     "t": "Viêm gan B/E cấp",
+     "n": "Loại: HBsAg, IgM anti-HBc, IgM anti-HEV âm."
+    },
+    {
+     "t": "Tắc mật (sỏi ống mật chủ, u đầu tụy, u đường mật)",
+     "n": "Loại: không đau quặn, không sốt rét run, siêu âm không giãn đường mật, R lớn hơn 5."
+    },
+    {
+     "t": "Tổn thương gan do thuốc (amoxicillin, ibuprofen) hoặc thực phẩm chức năng",
+     "n": "Khó là nguyên nhân khởi đầu: triệu chứng và nước tiểu sẫm có trước viên thuốc tiệm đầu tiên. Phần góp thêm, nhất là của thực phẩm chức năng 2 tháng, không loại được: ngưng hết (ACG 2017 khuyến cáo 11)."
+    },
+    {
+     "t": "Nhiễm độc gan do hóa chất nghề nghiệp",
+     "n": "Một lần hít axit formic, không tiếp xúc dung môi; đã có IgM anti-HAV. Độc tính gan của axit formic, amoniac: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Bệnh do xoắn khuẩn Leptospira, sốt rét",
+     "n": "Nguyên nhân vàng da khác (QĐ 5447/2014 mục II.5): không đau bắp chân, không xung huyết kết mạc, creatinin, tiểu cầu bình thường."
+    },
+    {
+     "t": "Viêm gan C cấp, viêm gan tự miễn",
+     "n": "Anti-HCV âm; không có gợi ý tự miễn khi đã có IgM anti-HAV."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Tìm nguyên nhân bằng xét nghiệm: IgM anti-HAV, HBsAg và IgM anti-HBc, anti-HCV, IgM anti-HEV (làm cùng lúc hoặc sau khi A, B, C âm), bilirubin – INR và siêu âm đường mật",
+     "v": "c",
+     "n": "Cả hai cách thử HEV đều đúng: thử ngay (EASL 2018, mục Laboratory diagnosis, A1) hoặc sau khi A, B, C âm (ACG 2017 khuyến cáo 4). IgM anti-HAV và IgM anti-HBc kèm HBsAg: khuyến cáo 3, 4; tắc mật cơ giới phải phân biệt (QĐ 5447/2014 mục II.5)."
+    },
+    {
+     "t": "Ngưng ngay amoxicillin, ibuprofen, viên 'giải độc gan' và hộp bổ gan mua mạng; không tự uống thêm thuốc nào khi chưa hỏi; không rượu bia",
+     "v": "c",
+     "n": "Hạn chế thuốc, hóa chất độc gan, không rượu bia (QĐ 5447/2014 mục III.2.1); kháng sinh, NSAID, sản phẩm bổ sung đều có thể gây tổn thương gan (ACG 2017, mục Drug and supplement-induced liver injury; khuyến cáo 11); bệnh gan nên tránh NSAID (QĐ 361/2014, Phụ lục NSAID mục 3.3)."
+    },
+    {
+     "t": "Giải thích: đây là viêm gan A do lây qua ăn uống, không phải 'cháy gan' vì thuốc hay hóa chất; thường khỏi hẳn, không thành mạn; vàng da có thể còn tăng vài tuần",
+     "v": "c",
+     "n": "Bệnh thường khỏi hoàn toàn (QĐ 5447/2014 mục I.1); triệu chứng thường hết trong 2–3 tháng, hồi phục hoàn toàn trong 6 tháng (CDC-ACIP 2020, tr. 5)."
+    },
+    {
+     "t": "Nghỉ việc, hoạt động nhẹ; ăn đủ đạm, giảm mỡ động vật, nhiều hoa quả; uống đủ nước",
+     "v": "c",
+     "n": "QĐ 5447/2014 mục III.2.1."
+    },
+    {
+     "t": "Cho về, hẹn 1 tuần làm lại men gan, bilirubin, INR; dặn đến ngay nếu lơ mơ, lẫn, ngủ gà, chảy máu, nôn nhiều không uống được",
+     "v": "c",
+     "n": "PT kéo dài hoặc bệnh não: chuyển ngay (ACG 2017 khuyến cáo 19); thể tối cấp: sốt cao, mệt lả, hôn mê (QĐ 5447/2014 mục II.4.2). Khoảng hẹn 1 tuần là lựa chọn của ca."
+    },
+    {
+     "t": "Phòng lây: rửa tay xà phòng sau đi vệ sinh và trước ăn; không nấu ăn cho người khác, không dùng chung ca cốc, bát đũa; đun sôi nước uống",
+     "v": "c",
+     "n": "QĐ 5447/2014 mục IV.2; đỉnh lây 2 tuần trước vàng da, đa số hết lây 1 tuần sau khi vàng da (CDC-ACIP 2020, tr. 5)."
+    },
+    {
+     "t": "Tiêm vắc xin viêm gan A ngay cho vợ và hai con (1 liều); vợ trên 40 tuổi cân nhắc thêm globulin miễn dịch nếu có; dặn cả nhà theo dõi triệu chứng tới 50 ngày",
+     "v": "c",
+     "n": "12 tháng–40 tuổi: 1 liều vắc xin; trên 40 tuổi: 1 liều, thêm globulin 0,1 mL/kg tùy đánh giá nguy cơ (CDC-ACIP 2020, Bảng 4). Trong 2 tuần kể từ phơi nhiễm, càng sớm càng tốt (WHO 2022, tr. 502); phơi nhiễm sớm hơn có thể đã quá hạn nên vẫn phải theo dõi. Ủ bệnh 15–50 ngày (CDC-ACIP 2020, tr. 4)."
+    },
+    {
+     "t": "Báo Trạm Y tế cấp xã trong 24 giờ: ca viêm gan A và người cùng tổ từng vàng mắt, nước giếng lán; đề nghị khám, xét nghiệm, tiêm phòng cho công nhân và xử lý nước",
+     "v": "c",
+     "n": "Người phát hiện ca bệnh truyền nhiễm thông báo cho Trạm Y tế cấp xã trong 24 giờ (TT 15/2026/TT-BYT Điều 10 khoản 1, nguồn bổ sung tự tìm). Người có nguy cơ phơi nhiễm khi làm việc nên tiêm (QĐ 5447/2014 mục IV.1)."
+    },
+    {
+     "t": "Kê thuốc hỗ trợ theo Bộ Y tế (nhóm BDD, L-ornithin L-aspartat, glutathione, thuốc lợi mật)",
+     "v": "a",
+     "n": "QĐ 5447/2014 mục III.2.2 liệt kê, không nêu liều; hướng dẫn quốc tế đã đọc chỉ điều trị triệu chứng (WHO 2022, tr. 496). Kê hay không đều chấp nhận."
+    },
+    {
+     "t": "Đổi sang kháng sinh khác, corticoid hoặc truyền dịch 'giải độc gan'",
+     "v": "w",
+     "n": "Không có điều trị đặc hiệu (QĐ 5447/2014 mục III.1); tránh thuốc độc gan (WHO 2022, tr. 496)."
+    },
+    {
+     "t": "Kết luận 'dị ứng thuốc' hoặc 'nhiễm độc hóa chất' rồi cho thuốc, không thử máu",
+     "v": "w",
+     "n": "Bỏ sót viêm gan A: cần IgM anti-HAV để xác định (QĐ 5447/2014 mục II.3); người tiếp xúc mất cơ hội dự phòng."
+    },
+    {
+     "t": "Kê paracetamol liều tối đa 4 g/ngày hoặc tiếp tục ibuprofen cho đỡ mệt, đau mỏi",
+     "v": "h",
+     "n": "Đang tăng men gan: không dùng paracetamol (QĐ 361/2014, Phụ lục thuốc giảm đau mục 3.1); bệnh gan: dưới 3 g/ngày, tránh NSAID (Phụ lục NSAID mục 3.3)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm gan A cấp (IgM anti-HAV dương), thể vàng da, ngày thứ 10 của bệnh",
+     "Tổn thương tế bào gan (ALT 1.640 U/L, R khoảng 29); chưa suy gan (INR 1,1, albumin 40 g/L, 4AT 0)",
+     "Đã tự uống amoxicillin, ibuprofen, viên 'giải độc gan' 5 ngày và thực phẩm chức năng 2 tháng: phần góp chưa loại, phải ngưng",
+     "Đã loại viêm gan B/E cấp và tắc mật",
+     "Dịch tễ: nước lán, người cùng tổ vàng mắt; vợ con là người tiếp xúc"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: mốc từng triệu chứng so với viên thuốc đầu → từng loại thuốc, cả vitamin, thực phẩm chức năng → đã khám đâu → hóa chất → ăn uống, người cùng tổ → dấu suy gan → khám mắt, gan, tri giác, nước tiểu → men gan, bilirubin, INR, huyết thanh, siêu âm.",
+     "Mấu chốt là thời gian: mệt, sốt, chán ăn rồi nước tiểu sẫm đều có trước viên thuốc tiệm đầu tiên. Đây là trình tự của viêm gan A: khởi phát đột ngột, vài ngày đến một tuần sau thì nước tiểu sẫm, vàng da (CDC-ACIP 2020, tr. 4–5).",
+     "Hóa chất chỉ là trùng thời điểm; lâm sàng không phân biệt được các viêm gan cấp (CDC-ACIP 2020, tr. 4) nên phải có huyết thanh.",
+     "Loại B/E: HBsAg, IgM anti-HBc, IgM anti-HEV âm. Loại tắc mật: không đau quặn, không rét run, siêu âm đường mật không giãn, R lớn hơn 5 (ACG 2017, mục Patterns).",
+     "Dừng lại kiểm: còn thuốc nào chưa biết tên; INR và tri giác; ai quanh anh đang bệnh hoặc còn kịp tiêm phòng."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về vì tỉnh, uống được, INR 1,1; chuyển ngay khi PT kéo dài hoặc bệnh não (ACG 2017 khuyến cáo 19). Không có thuốc đặc hiệu, chủ yếu chăm sóc (QĐ 5447/2014 mục III.1–III.2.1).",
+     "Gỡ nỗi sợ thuốc bằng mốc thời gian của chính anh, không chê anh tự uống; nhờ anh mang hết vỉ, hộp đến lần sau.",
+     "Việc dễ quên nhất là người khác: tiêm phòng trong 2 tuần (WHO 2022, tr. 502), báo trạm y tế trong 24 giờ (TT 15/2026 Điều 10, nguồn bổ sung tự tìm) để tìm ca ở tổ.",
+     "Về nỗi sợ mất việc: nói rõ đa số hết lây sau 1 tuần kể từ khi vàng da (CDC-ACIP 2020, tr. 5); đây là bệnh khỏi được."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Không kê thuốc đặc hiệu; ngưng amoxicillin, ibuprofen, viên 'giải độc gan', hộp bổ gan",
+      "ham_luong": "–",
+      "lieu": "Ngưng",
+      "duong": "–",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Đến khi bác sĩ cho phép",
+      "ghi_chu": "QĐ 5447/2014 mục III.1, III.2.1; ACG 2017 khuyến cáo 11. Thuốc hỗ trợ ở mục III.2.2 là tùy chọn, tài liệu không nêu liều."
+     }
+    ],
+    "dan_do": [
+     "Ngưng mọi thuốc tự mua, vitamin, viên bổ gan; không rượu bia (QĐ 5447/2014 mục III.2.1).",
+     "Nghỉ làm, ăn đủ đạm, ít mỡ, nhiều hoa quả, uống đủ nước.",
+     "Đến ngay nếu lơ mơ, nói lẫn, ngủ li bì, chảy máu, nôn ra máu, phân đen, nôn không uống được (ACG 2017 khuyến cáo 19; QĐ 5447/2014 mục II.4.2).",
+     "Rửa tay xà phòng; dùng riêng bát, ca; không nấu cho cả nhà; uống nước đun sôi (QĐ 5447/2014 mục IV.2).",
+     "Hôm nay hoặc mai đưa vợ và hai con đi tiêm vắc xin viêm gan A (CDC-ACIP 2020, Bảng 4); ai sốt, mệt, nước tiểu sẫm thì đi khám.",
+     "Tái khám sau 1 tuần, mang theo vỉ và hộp thuốc (khoảng hẹn là lựa chọn của ca, không có trong tài liệu đã tải)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 1 tuần",
+   "tiep_don": "Anh Lộc tái khám đúng hẹn, mang theo vỉ thuốc và hộp bổ gan. Mắt vàng đậm hơn, ngứa. Sinh hiệu: HA 116/74 mmHg, mạch 70 l/p, nhiệt 36,8 °C, SpO₂ 98%. Cân 60,5 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Anh Lộc: ALT giảm còn 760 U/L, INR 1,1, albumin 38 g/L, tỉnh, uống được. Bilirubin tăng khi men gan giảm chưa phải suy gan; chuyển ngay dành cho PT kéo dài hoặc bệnh não (ACG 2017, khuyến cáo 19). Nhập viện lúc này chỉ để 'truyền cho đỡ vàng' là quá tay, vì không có điều trị đặc hiệu (QĐ 5447/2014 mục III.1), tốn kém và thêm nguy cơ dùng thuốc không cần.",
+    "chuyen_tuyen": "Chuyển tuyến để chụp MRCP vì 'vàng tăng' là chưa cần: siêu âm lặp lại đường mật không giãn, không đau quặn, không sốt, R khoảng 10 vẫn là kiểu tế bào gan (ACG 2017, mục Patterns). Anh tốn một khoản lớn và tin rằng mình bị bệnh khác nặng hơn."
+   },
+   "loi_mo": "Bác sĩ, tui ngưng thuốc cả tuần rồi mà vàng thêm, ngứa nữa. Hay thuốc nó còn ở trong người?",
+   "sinh_hieu": {
+    "mach": 70,
+    "ha": "116/74",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Vàng hơn tuần trước, ngứa nhiều về đêm, ăn vẫn ít. Tui sợ thuốc tiệm còn đọng trong gan.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đỡ; vẫn nghi do thuốc"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Ngưng hết thuốc tiệm, vitamin, viên bổ gan từ hôm khám. Không uống nước lá, không paracetamol.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã ngưng mọi thuốc và sản phẩm bổ sung"
+    },
+    {
+     "id": "lam_viec",
+     "noi_dung": "Tổ thiếu người, sợ mất chuyên cần nên 3 hôm nay tui vô xưởng nửa buổi khuân can hóa chất, chiều về mệt nằm luôn.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi mấy hôm nay anh làm gì, có đi làm lại không.",
+     "y": "Chưa nghỉ ngơi đủ"
+    },
+    {
+     "id": "trieu_chung",
+     "noi_dung": "Nước tiểu vẫn sẫm, phân bạc hơn. Không sốt, không rét run, không đau quặn bụng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ứ mật tăng nhưng không có dấu tắc mật, nhiễm trùng đường mật"
+    },
+    {
+     "id": "dau_nang",
+     "noi_dung": "Đầu óc tỉnh, không chảy máu, không phân đen, chân không phù, bụng không to ra.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa có dấu suy gan"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Vợ con tiêm ngừa ngay hôm sau lần khám trước, tới giờ chưa ai kêu gì.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "to_cong_nhan",
+     "noi_dung": "Trạm y tế xã đã xuống lán lấy mẫu nước, lấy máu anh Tùng và mấy người, chưa có kết quả.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, da vàng đậm hơn lần trước, không phù, không xuất huyết da; cân 60,5 kg.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Củng mạc vàng đậm.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Mềm; gan dưới bờ sườn 2 cm, ấn tức nhẹ; Murphy âm, không sờ thấy túi mật, không cổ trướng.",
+     "k": 1
+    },
+    "sang_loc_sang": {
+     "a": "4AT 0 điểm; không run vỗ.",
+     "k": 1
+    },
+    "da": {
+     "a": "Nhiều vết gãi ở cẳng tay, cẳng chân; không ban, không nhiễm trùng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "liver": {
+     "v": "e",
+     "r": "AST 410 U/L · ALT 760 U/L",
+     "n": "Men gan giảm hơn một nửa."
+    },
+    "chuc_nang_gan": {
+     "v": "e",
+     "r": "Bilirubin toàn phần 196 µmol/L · trực tiếp 141 · ALP 236 U/L · GGT 232 U/L · albumin 38 g/L · INR 1,1",
+     "n": "R = (760/40)/(236/120) ≈ 10 (ACG 2017, mục Patterns, ghi chú 5). Bilirubin tăng, ALP gần 2 lần: ứ mật đang rõ dần; INR không đổi."
+    },
+    "abdus": {
+     "v": "u",
+     "r": "Đường mật trong và ngoài gan không giãn, không sỏi; gan to nhẹ, không khối, không dịch.",
+     "n": "ALP, bilirubin tăng thì xem lại đường mật (ACG 2017, mục Elevation of alkaline phosphatase level; Hình 4)."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "WBC 5,1 G/L · Hb 142 g/L · TC 232 G/L"
+    },
+    "creat": {
+     "v": "a",
+     "r": "Creatinin 90 µmol/L"
+    },
+    "huyet_thanh_hav_hev": {
+     "n": "Không làm lại: IgM anti-HAV dương đã xác định; kết quả huyết thanh không đổi xử trí."
+    },
+    "mrcp": {
+     "n": "Không cần: siêu âm lặp lại đường mật không giãn, không đau, không sốt."
+    },
+    "ct_bung": {
+     "n": "Không cần: không có khối, không giãn đường mật."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm gan A cấp đang ở pha ứ mật, chưa suy gan; chưa đỡ do diễn tiến tự nhiên, thêm việc đi làm nặng sớm",
+     "ok": 1,
+     "n": "Men gan giảm, bilirubin tăng, INR bình thường; vàng da tăng dần, người lớn thường rầm rộ và kéo dài hơn (QĐ 5447/2014 mục II.1)."
+    },
+    {
+     "t": "Viêm gan B/E cấp đồng mắc",
+     "n": "HBsAg, IgM anti-HBc, IgM anti-HEV âm ở lượt trước; men gan đang giảm."
+    },
+    {
+     "t": "Tắc mật xuất hiện thêm",
+     "n": "Loại: siêu âm lặp lại không giãn, không đau quặn, không sốt."
+    },
+    {
+     "t": "Tổn thương gan do thuốc còn tiếp diễn",
+     "n": "Đã ngưng hết 1 tuần, ALT giảm hơn nửa: không ủng hộ thuốc còn đang phá gan; theo dõi tiếp."
+    },
+    {
+     "t": "Suy gan cấp",
+     "n": "Không: INR 1,1, 4AT 0."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Rà đủ khi 'không đỡ': chẩn đoán đúng chưa, còn uống gì, có nghỉ không, có biến chứng (INR, tri giác), có tắc mật không",
+     "v": "c",
+     "n": "Huyết thanh đã rõ; hỏi lại thuốc (ACG 2017 khuyến cáo 11); INR, tri giác (khuyến cáo 19); siêu âm lại khi ALP, bilirubin tăng (ACG 2017 Hình 4)."
+    },
+    {
+     "t": "Nghỉ việc thật sự, không khuân vác, không vào xưởng; viết giấy xác nhận để anh xin nghỉ",
+     "v": "c",
+     "n": "Nghỉ ngơi, hoạt động nhẹ (QĐ 5447/2014 mục III.2.1)."
+    },
+    {
+     "t": "Giải thích men gan đang giảm, vàng da có thể còn kéo dài vài tuần đến 2–3 tháng; thuốc đã ngưng không 'đọng' làm gan hư thêm như anh nghĩ",
+     "v": "c",
+     "n": "Ứ mật kéo dài có thể 2–3 tháng, ít để lại hậu quả (QĐ 5447/2014 mục II.4.3); bilirubin, men gan thường về bình thường sau 2–3 tháng (CDC-ACIP 2020, tr. 5)."
+    },
+    {
+     "t": "Giảm ngứa: tắm mát, cắt móng, dưỡng ẩm, không gãi mạnh",
+     "v": "c",
+     "n": "Chăm sóc không dùng thuốc, lựa chọn của ca; ngứa nặng thì xem xét thuốc ở lần sau."
+    },
+    {
+     "t": "Cho về, hẹn 2 tuần với men gan, bilirubin, INR; đến ngay nếu lơ mơ, chảy máu, sốt, đau bụng dữ dội",
+     "v": "c",
+     "n": "Chuyển ngay khi PT kéo dài hoặc bệnh não (ACG 2017 khuyến cáo 19). Khoảng hẹn 2 tuần là lựa chọn của ca."
+    },
+    {
+     "t": "Thuốc lợi mật hoặc bảo vệ gan (chophytol, sorbitol, BDD)",
+     "v": "a",
+     "n": "QĐ 5447/2014 mục III.2.2, không nêu liều; không bắt buộc."
+    },
+    {
+     "t": "Cho rằng điều trị thất bại, thêm corticoid, kháng sinh hoặc truyền dịch",
+     "v": "w",
+     "n": "Không có điều trị đặc hiệu (QĐ 5447/2014 mục III.1)."
+    },
+    {
+     "t": "Đồng ý cho anh làm nửa buổi vì 'men gan đã giảm'",
+     "v": "w",
+     "n": "Còn vàng tăng, mệt; cần nghỉ (QĐ 5447/2014 mục III.2.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm gan A cấp, ngày thứ 17, pha ứ mật (bilirubin 196 µmol/L, ALP 236 U/L), men gan đang giảm",
+     "Chưa suy gan: INR 1,1, albumin 38 g/L, 4AT 0",
+     "Không tắc mật: siêu âm lặp lại đường mật không giãn",
+     "Chưa đỡ: diễn tiến tự nhiên và đi làm nặng sớm; thuốc đã ngưng"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: than phiền mới → còn uống gì → mấy hôm nay làm gì → dấu suy gan → khám → men gan, bilirubin, INR → siêu âm lại.",
+     "'Không đỡ' gồm năm câu: sai chẩn đoán, còn chất độc, không tuân thủ, biến chứng, hay tự nhiên. Ở đây: chẩn đoán đã xác nhận; thuốc đã ngưng; có đi làm; INR bình thường; vàng da tăng khi ALT giảm là pha ứ mật.",
+     "R từ khoảng 29 xuống khoảng 10: thành phần ứ mật tăng dần (ACG 2017, mục Patterns). Ứ mật trong gan hay ngoài gan phải phân bằng siêu âm xem đường mật (ACG 2017, mục Elevation of alkaline phosphatase level).",
+     "Bilirubin còn gắn albumin làm vàng da lui chậm trong giai đoạn hồi phục (ACG 2017, mục bilirubin)."
+    ],
+    "phan_tich_xu_tri": [
+     "Vẫn ngoại trú: INR 1,1, tỉnh (ACG 2017 khuyến cáo 19). Không đổi sang thuốc 'mạnh hơn' vì không có thuốc đặc hiệu (QĐ 5447/2014 mục III.1).",
+     "Việc làm nên hỏi không trách: anh lo mất chuyên cần, giấy xác nhận bệnh giúp anh nghỉ.",
+     "Nói trước đường đi: vàng còn kéo dài được 2–3 tháng (QĐ 5447/2014 mục II.4.3) để anh không tìm thầy, mua thuốc khác."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Không thêm thuốc; tiếp tục không dùng thuốc tự mua, vitamin, viên bổ gan",
+      "ham_luong": "–",
+      "lieu": "–",
+      "duong": "–",
+      "thoi_diem": "–",
+      "so_ngay": "Đến tái khám",
+      "ghi_chu": "QĐ 5447/2014 mục III.2.1; thuốc mục III.2.2 tùy chọn, tài liệu không nêu liều."
+     }
+    ],
+    "dan_do": [
+     "Nghỉ hẳn việc nặng, không vào xưởng hóa chất (QĐ 5447/2014 mục III.2.1).",
+     "Ăn chia nhiều bữa, đủ đạm, ít mỡ; không rượu bia; không tự mua thuốc ngứa, thuốc gan.",
+     "Đến ngay nếu lơ mơ, ngủ ngày thức đêm bất thường, chảy máu, phân đen, sốt, đau quặn bụng (ACG 2017 khuyến cáo 19).",
+     "Tái khám sau 2 tuần (khoảng hẹn là lựa chọn của ca, không có trong tài liệu đã tải); hỏi kết quả đợt lấy máu ở tổ."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 3 · sau 2 tuần",
+   "tiep_don": "Anh Lộc tái khám đúng hẹn, ngày thứ 31 của bệnh. Vẫn vàng, gãi nhiều, mất ngủ, muốn xin truyền nước. Sinh hiệu: HA 118/76 mmHg, mạch 68 l/p, nhiệt 36,7 °C, SpO₂ 98%. Cân 58,5 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển chuyên khoa gan để sinh thiết vì vàng quá một tháng là sớm: nguyên nhân đã rõ, đường mật không giãn, ALP mới 1,8 lần giới hạn trên (mức 1–2 lần được theo dõi khi tự kháng thể âm: ACG 2017, Hình 4; ở đây đã có nguyên nhân rõ), ứ mật do viêm gan A có thể kéo 2–3 tháng (QĐ 5447/2014 mục II.4.3). Anh chịu thủ thuật xâm lấn không cần thiết và tốn kém.",
+    "nhap_vien": "INR 1,1, tỉnh, ăn được: nhập viện vì ngứa, mất ngủ hay để truyền nước là không có chỉ định (ACG 2017, khuyến cáo 19). Ngứa điều trị ngoại trú được; nằm viện làm anh mất thêm thu nhập và không giải quyết việc ở nhà."
+   },
+   "loi_mo": "Bác sĩ, hơn tháng rồi tui vẫn vàng khè, ngứa gãi tới rướm máu, ngủ không được. Bác sĩ cho tui chai nước biển với thuốc nào mạnh đi.",
+   "sinh_hieu": {
+    "mach": 68,
+    "ha": "118/76",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Ngứa không ngủ được, vàng chưa bớt, muốn truyền nước cho mau khỏe để đi làm.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đỡ: ngứa ứ mật, muốn thuốc mạnh"
+    },
+    {
+     "id": "ngua",
+     "noi_dung": "Ngứa khắp người, nặng về đêm, mỗi đêm ngủ chừng 3 giờ. Mua viên chlorpheniramin uống chỉ buồn ngủ ban ngày, ngứa y nguyên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ngứa do ứ mật, kháng histamin không đỡ"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Nghỉ hẳn rồi. Ăn khá hơn tuần trước nhưng còn sụt, tổng cộng 3,5 kg. Không rượu, không thuốc nam, ngoài viên ngứa không uống gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã nghỉ, không dùng chất độc gan khác"
+    },
+    {
+     "id": "dau_nang",
+     "noi_dung": "Tỉnh, không lẫn, không chảy máu, không sốt, không đau quặn, bụng chân không phù.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa có dấu suy gan, nhiễm trùng đường mật"
+    },
+    {
+     "id": "con_trai",
+     "noi_dung": "Thằng Khôi 6 ngày nay sốt, ói, chán cơm, hôm kia tiểu vàng sậm; vợ tưởng nó thức khuya học thi, mua thuốc cảm cho uống. Nó tiêm ngừa rồi nên tui đâu nghĩ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Con trai nghi mắc viêm gan A dù đã tiêm sau phơi nhiễm"
+    },
+    {
+     "id": "to_cong_nhan",
+     "noi_dung": "Trạm xã báo anh Tùng với hai người nữa trong tổ thử dương tính viêm gan A; bồn nước lán đã thay.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chùm ca ở nơi làm việc"
+    },
+    {
+     "id": "mong_muon",
+     "noi_dung": "Nghỉ gần 3 tuần là mất lương, chừng nào tui đi làm lại được?",
+     "che_do": "giau",
+     "k": 0,
+     "dieu_kien_lo": "Chỉ hỏi khi bác sĩ hỏi anh còn lo gì.",
+     "y": "Lo thu nhập, ngày đi làm lại"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, gầy đi (58,5 kg), da vàng sậm, không phù, không xuất huyết.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Củng mạc vàng đậm.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Mềm; gan dưới bờ sườn 1 cm, không đau; không sờ thấy túi mật, lách không to, không cổ trướng.",
+     "k": 1
+    },
+    "sang_loc_sang": {
+     "a": "4AT 0 điểm; không run vỗ.",
+     "k": 1
+    },
+    "da": {
+     "a": "Vết gãi xước khắp tay, chân, lưng, vài chỗ rớm máu khô; không nhiễm trùng, không ban.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "liver": {
+     "v": "e",
+     "r": "AST 112 U/L · ALT 186 U/L",
+     "n": "Hoại tử tế bào gan đang lui."
+    },
+    "chuc_nang_gan": {
+     "v": "e",
+     "r": "Bilirubin toàn phần 214 µmol/L · trực tiếp 158 · ALP 220 U/L · GGT 176 U/L · albumin 36 g/L · INR 1,1",
+     "n": "R = (186/40)/(220/120) ≈ 2,5: kiểu hỗn hợp (2–5) (ACG 2017, mục Patterns, ghi chú 5). Bilirubin chững, ALP không tăng thêm, INR bình thường."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Đường mật không giãn, không sỏi; gan gần về kích thước bình thường, không dịch.",
+     "n": "Lặp lại là chấp nhận được khi vàng kéo dài; hai lần trước đường mật không giãn."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "WBC 5,4 G/L · Hb 138 g/L · TC 240 G/L"
+    },
+    "creat": {
+     "v": "a",
+     "r": "Creatinin 86 µmol/L"
+    },
+    "ana": {
+     "v": "a",
+     "r": "ANA âm tính",
+     "n": "Khi ứ mật không giãn đường mật, ACG 2017 Hình 4 gợi ý tự kháng thể; đã rõ nguyên nhân nên không bắt buộc."
+    },
+    "mrcp": {
+     "n": "Chưa cần: đường mật không giãn, đã có nguyên nhân giải thích được, ALP 1,8 lần giới hạn trên (ACG 2017 Hình 4: 1–2 lần và tự kháng thể âm thì theo dõi)."
+    },
+    "ct_bung": {
+     "n": "Chưa cần: không gợi ý khối hay tắc mật."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm gan A cấp thể ứ mật kéo dài, men gan đang lui, chưa suy gan; ngứa do ứ mật. Ngoài ra: con trai nghi mắc viêm gan A và chùm ca ở tổ",
+     "ok": 1,
+     "n": "Vàng kéo dài hơn 3 tuần, ALT giảm, INR 1,1; ứ mật kéo dài có thể 2–3 tháng (QĐ 5447/2014 mục II.4.3)."
+    },
+    {
+     "t": "Viêm gan B/E cấp",
+     "n": "Đã loại bằng huyết thanh; diễn tiến men gan lui đều."
+    },
+    {
+     "t": "Tắc mật",
+     "n": "Không đau quặn, không sốt, siêu âm đường mật không giãn."
+    },
+    {
+     "t": "Viêm gan A tái phát",
+     "n": "Chưa: tái phát là men gan tăng lại sau khi đã lui; ALT đang giảm (CDC-ACIP 2020, tr. 5; WHO 2022, tr. 495)."
+    },
+    {
+     "t": "Bệnh đường mật tự miễn, tổn thương gan do thuốc",
+     "n": "Chưa nghĩ tới khi diễn tiến còn khớp; xem lại nếu ALP tăng tiếp hoặc ứ mật quá 6 tháng (ACG 2017 Hình 4)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Trị ngứa: cholestyramin 4 g, bắt đầu 1–2 lần/ngày, tăng dần tối đa 4 lần; uống cách các thuốc khác ít nhất 4 giờ",
+     "v": "c",
+     "n": "Lựa chọn đầu tay cho ngứa do ứ mật: tới 4 g × 4 lần/ngày, cách thuốc khác 4 giờ (EASL 2009 mục 11.1, nguồn bổ sung tự tìm; viết cho bệnh gan ứ mật mạn, ở đây ngoại suy). Khởi đầu liều thấp là lựa chọn của ca."
+    },
+    {
+     "t": "Giữ ngoại trú, hẹn 2 tuần làm lại bilirubin, ALP, men gan, INR; chuyển chuyên khoa nếu INR tăng, lẫn lộn, bilirubin hoặc ALP tăng tiếp, hoặc ứ mật quá 3 tháng",
+     "v": "c",
+     "n": "Ứ mật 2–3 tháng ít để lại hậu quả (QĐ 5447/2014 mục II.4.3); PT kéo dài, bệnh não: chuyển ngay (ACG 2017 khuyến cáo 19). Mốc 3 tháng và 2 tuần là lựa chọn của ca."
+    },
+    {
+     "t": "Hẹn đưa cháu Khôi đến ngay hôm nay: khám, IgM anti-HAV, men gan, INR; ngưng thuốc cảm tự mua",
+     "v": "c",
+     "n": "Cần IgM anti-HAV để xác định (QĐ 5447/2014 mục II.3); tiêm sau khi phơi nhiễm quá 2 tuần có thể không kịp (WHO 2022, tr. 502)."
+    },
+    {
+     "t": "Rà lại vợ và con gái; dặn cả nhà vệ sinh tay, ăn uống riêng; báo trạm y tế ca nghi trong nhà",
+     "v": "c",
+     "n": "QĐ 5447/2014 mục IV.2; TT 15/2026 Điều 10 khoản 1 (nguồn bổ sung tự tìm)."
+    },
+    {
+     "t": "Giải thích không cần truyền dịch; chia sẻ mốc hồi phục và kế hoạch nghỉ, đi làm lại khi hết mệt, vàng lui, xét nghiệm cải thiện",
+     "v": "c",
+     "n": "Triệu chứng thường hết trong 2–3 tháng (CDC-ACIP 2020, tr. 5). Tiêu chí đi làm lại là lựa chọn của ca, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Thuốc lợi mật, bảo vệ gan theo danh mục Bộ Y tế; tiêm vitamin K khi INR bình thường",
+     "v": "a",
+     "n": "QĐ 5447/2014 mục III.2.2 (thuốc lợi mật khi vàng da; vitamin K để tăng yếu tố đông máu); INR 1,1 nên chưa cần vitamin K."
+    },
+    {
+     "t": "Chỉ kê kháng histamin rồi coi như đã trị ngứa",
+     "v": "w",
+     "n": "Không khuyến cáo kháng histamin cho ngứa do ứ mật vì kém hiệu quả (EASL 2009 mục 11.1, nguồn bổ sung tự tìm)."
+    },
+    {
+     "t": "Truyền dịch 'giải độc', corticoid hoặc kháng sinh",
+     "v": "w",
+     "n": "Không có điều trị đặc hiệu (QĐ 5447/2014 mục III.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm gan A thể ứ mật kéo dài, ngày thứ 31: bilirubin 214 µmol/L, ALT 186 U/L, R khoảng 2,5",
+     "Ngứa do ứ mật; sụt 3,5 kg; chưa suy gan (INR 1,1)",
+     "Không có bằng chứng tắc mật",
+     "Con trai nghi mắc viêm gan A sau tiêm phòng muộn; 3 người cùng tổ dương tính"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: ngứa, ngủ, thuốc đang uống → dấu suy gan → gia đình, tổ → khám → xét nghiệm, so đường đi của ALT, bilirubin, INR qua ba lượt.",
+     "ALT 1.640 → 760 → 186, INR giữ 1,1: tế bào gan đang hồi phục dù vàng chưa lui. Bilirubin gắn albumin thải chậm nên vàng kéo dài (ACG 2017, mục bilirubin).",
+     "Con trai tiêm vắc xin sau lần khám đầu nhưng đã phơi nhiễm từ hơn 2 tuần trước đó, lúc bố đang lây mạnh nhất (CDC-ACIP 2020, tr. 5): tiêm rồi không có nghĩa là loại được bệnh."
+    ],
+    "phan_tich_xu_tri": [
+     "Chưa chuyển: đường mật không giãn, nguyên nhân đã rõ, ALP 1,8 lần giới hạn trên (ACG 2017 Hình 4), INR bình thường (khuyến cáo 19).",
+     "Ngứa là việc phải làm thật: cholestyramin cách thuốc khác 4 giờ (EASL 2009 mục 11.1); thuốc bậc hai là việc của chuyên khoa.",
+     "Truy điểm gãy để không lặp lại: người cùng tổ vàng mắt không ai thử máu; phòng y tế gán cho hóa chất, không nhìn mắt, không hỏi nước tiểu; anh tự đổ cho thuốc; chẩn đoán muộn hơn một tuần làm lỡ cửa sổ 2 tuần tiêm phòng (WHO 2022, tr. 502). Phản hồi phòng y tế theo hướng cải tiến, không quy lỗi."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Cholestyramin",
+      "ham_luong": "Gói 4 g",
+      "lieu": "4 g/lần, 1–2 lần/ngày, tăng dần tối đa 4 lần/ngày theo ngứa",
+      "duong": "Uống, pha nước",
+      "thoi_diem": "Cách thuốc khác ít nhất 4 giờ",
+      "so_ngay": "2 tuần, đánh giá lại",
+      "ghi_chu": "EASL 2009 mục 11.1 (nguồn bổ sung tự tìm): tới 4 g × 4 lần/ngày, cách thuốc khác 4 giờ; ngoại suy từ bệnh gan ứ mật mạn. Cơ sở không có thì ghi đơn mua ngoài."
+     }
+    ],
+    "dan_do": [
+     "Uống gói cholestyramin cách mọi thuốc khác ít nhất 4 giờ (EASL 2009 mục 11.1).",
+     "Cắt móng, tắm mát, dưỡng ẩm; không tự mua thuốc ngứa, thuốc gan, không truyền dịch ngoài.",
+     "Đến ngay nếu lơ mơ, chảy máu, phân đen, sốt, đau quặn bụng (ACG 2017 khuyến cáo 19).",
+     "Đưa cháu Khôi đến khám hôm nay; vợ, con gái theo dõi sốt, mệt, nước tiểu sẫm tới 50 ngày kể từ lần phơi nhiễm cuối (CDC-ACIP 2020, tr. 4).",
+     "Tái khám sau 2 tuần; chưa đi làm lại cho tới khi bác sĩ đồng ý (mốc hẹn là lựa chọn của ca, không có trong tài liệu đã tải)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Cháu Khôi dương tính IgM anti-HAV, mệt và vàng da nhẹ, theo dõi tại nhà rồi khỏi sau vài tuần. Tổ của anh có thêm hai ca ngoài anh Tùng. Anh Lộc dùng cholestyramin đỡ ngứa sau một tuần; khoảng tuần thứ 10 bilirubin và men gan gần bình thường, anh đi làm lại, gia đình hụt hơn hai tháng lương. Biến chứng do bỏ sót ở đây là lây lan không được chặn: (1) anh Tùng vàng mắt mà cả tổ gọi là 'say hơi mủ', không xét nghiệm, không báo; (2) phòng y tế nghe 'vừa hít hóa chất' liền dừng ở đó, không nhìn mắt, không hỏi nước tiểu; (3) anh tự mua thuốc và đổ cho thuốc; (4) đến khi có chẩn đoán thì cửa sổ 2 tuần tiêm phòng cho phơi nhiễm đầu tiên của con đã qua. Vàng da kéo dài của anh là thể bệnh đã được mô tả (QĐ 5447/2014 mục II.4.3), tài liệu đã tải không cho phép nói nó do chẩn đoán muộn.",
+ "nhieu": [
+  "Tự uống amoxicillin, ibuprofen, viên 'giải độc gan' 5 ngày: dễ kết luận tổn thương gan do thuốc và dừng tìm; mốc thời gian gỡ ra.",
+  "Đổ axit formic đúng trước khi mệt: dễ gán cho nhiễm độc nghề nghiệp.",
+  "Không coi vitamin, viên bổ gan mua mạng là thuốc: phải hỏi riêng.",
+  "Sợ gan hư như ba và sợ mất việc: hỏi câu nào cũng quay về thuốc."
+ ],
+ "bai_hoc_bien": [
+  "Nghi tác dụng phụ của thuốc: trả lời bằng mốc thời gian và xét nghiệm, không gật theo cũng không gạt đi.",
+  "Đã tự uống thuốc: ghi tên, liều, số ngày từng loại, cả thực phẩm chức năng; hỏi riêng paracetamol.",
+  "Công nhân tiếp xúc hóa chất vẫn mắc bệnh thường gặp: đừng để phơi nhiễm nghề nghiệp đóng chẩn đoán sớm.",
+  "Nguồn lực đầy đủ không có nghĩa làm hết: huyết thanh, siêu âm, đông máu đủ; MRCP, CT, sinh thiết khi có lý do.",
+  "Chẩn đoán viêm gan A là việc của cả nhà và cả tổ: tiêm phòng, báo trạm y tế."
+ ],
+ "diem_nho": [
+  "Viêm gan A cấp: IgM anti-HAV dương (QĐ 5447/2014 mục II.3).",
+  "PT kéo dài hoặc bệnh não trong viêm gan cấp: chuyển ngay (ACG 2017 khuyến cáo 19).",
+  "R lớn hơn 5 tế bào gan, dưới 2 ứ mật, 2–5 hỗn hợp; kiểu có thể đổi theo ngày (ACG 2017, mục Patterns).",
+  "Tiêm phòng sau phơi nhiễm trong 2 tuần (WHO 2022, tr. 502; CDC-ACIP 2020, Bảng 4).",
+  "Ứ mật kéo dài 2–3 tháng có thể gặp trong viêm gan A (QĐ 5447/2014 mục II.4.3)."
+ ],
+ "nguon": [
+  "BYT QĐ 5447/QĐ-BYT ngày 30/12/2014 – Hướng dẫn chẩn đoán, điều trị bệnh viêm gan vi rút A – TL-0174 – mục I.1, II.1–II.5, III.1–III.2, IV.1–IV.2",
+  "ACG 2017 – Evaluation of Abnormal Liver Chemistries – TL-0231 – khuyến cáo 3, 4, 11, 18, 19; mục bilirubin, Patterns, Drug and supplement-induced liver injury, Elevation of alkaline phosphatase; Hình 3, 4",
+  "CDC-ACIP 2020 – Prevention of hepatitis A virus infection (MMWR 69(5)) – tr. 4–5, Bảng 4",
+  "WHO 2022 – Hepatitis A vaccines: position paper – TL-0181 – tr. 495, 496, 502",
+  "EASL 2018 – Hepatitis E virus infection – TL-0227 – mục Laboratory diagnosis (khuyến cáo A1)",
+  "BYT QĐ 5450/QĐ-BYT 2014 – viêm gan vi rút E – TL-0175 – mục II.3",
+  "BYT QĐ 1740/QĐ-BYT 2026 – viêm gan vi rút B – TL-0164 – mục III.3.1",
+  "BYT QĐ 361/QĐ-BYT 2014 – bệnh cơ xương khớp – TL-0286 – Phụ lục thuốc giảm đau mục 3.1, Phụ lục NSAID mục 3.3",
+  "Nguồn bổ sung tự tìm: EASL 2009 – Management of cholestatic liver diseases (J Hepatol 2009;51:237–267), mục 11.1 – https://easl.eu/wp-content/uploads/2018/10/cholestatic-liver-English-report.pdf",
+  "Nguồn bổ sung tự tìm: TT 15/2026/TT-BYT quy định chi tiết Luật Phòng bệnh, Điều 10 – https://luatvietnam.vn/y-te/thong-tu-15-2026-tt-byt-quy-dinh-chi-tiet-luat-phong-benh-hieu-luc-tu-01-07-2026-434827-d1.html"
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (2026-12-24): viết mới. Ba lượt: ngày 10 (xác định), ngày 17 (vàng tăng, pha ứ mật), ngày 31 (ứ mật kéo dài, con trai mắc bệnh). 'Biến chứng do bỏ sót' dựng thành lây lan do chẩn đoán muộn trước lượt 1, không do đáp án của ca.",
+  "Tài liệu: TL-0174 (toàn văn), TL-0231, TL-0181, CDC-ACIP 2020, TL-0227, TL-0175, TL-0164, TL-0286; EASL 2009 và TT 15/2026 đọc qua công cụ tải trang (bản tóm trích).",
+  "Không có trong tài liệu đã tải: liều thuốc hỗ trợ ở QĐ 5447; độc tính gan của axit formic, amoniac; khoảng hẹn; tiêu chí đi làm lại.",
+  "Không dùng ảnh da: không có tổn thương da then chốt; vàng da mô tả bằng chữ."
+ ]
+}
