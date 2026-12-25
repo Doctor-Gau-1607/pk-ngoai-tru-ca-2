@@ -1,0 +1,809 @@
+{
+ "ma_ca": "TH-0975",
+ "phien_ban_kho": "0.3",
+ "benh": "TH_tri_noi_khong_dap_ung",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Trĩ",
+  "chan_doan_phai_loai_tru": [
+   "Ung thư trực tràng",
+   "Nứt hậu môn"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "loai_ket_cuc": "Tái phát",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Hưu trí",
+  "yeu_to_khoi_phat": "Khiêng vật nặng",
+  "thuoc_dang_dung": "Thuốc xịt hen đang dùng",
+  "ly_do_that_su_den_kham": "Sợ mắc lao"
+ },
+ "benh_nhan": {
+  "ten": "Chu Văn Đạt",
+  "tuoi": 67,
+  "gioi": "Nam",
+  "nghe": "Thợ tiện nhà máy cơ khí đã nghỉ hưu; ở nhà trồng mai kiểng bán Tết",
+  "can_nang": 63,
+  "chieu_cao": 165,
+  "xung_ho": "Ông tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'. Bác sĩ gọi ông là 'chú' hoặc 'ông'.",
+  "tinh_cach": "Ít nói, tự trọng, quen tự lo. Thương cháu ngoại, chiều nào cũng đón cháu. Ngại kể chuyện mình mua thuốc ngoài tiệm. Lo trong bụng nhiều hơn nói ra.",
+  "kieu_nhieu": "Tự uống thuốc trước 5 ngày: mua thuốc đau lưng và thuốc trĩ ở tiệm. Hỏi chung thì chỉ kể thuốc xịt hen và 'thuốc trĩ'; thuốc đau lưng chỉ kể khi hỏi cụ thể thuốc giảm đau.",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c79570",
+   "toc": "#9a958e",
+   "kieuToc": "ngan",
+   "ao": "#7c8b6a",
+   "aoKieu": "so_mi",
+   "kinh": true,
+   "nep": 2,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Đi cầu ra máu đỏ, có cục lòi ra hơn một tuần nay",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Buổi khám ngoài giờ, kỹ thuật viên đã về: tối nay không làm được xét nghiệm máu, phân, đờm, không chụp X-quang hay siêu âm; mẫu lấy sáng mai mới có kết quả, phải quyết định trước. Không có nội soi (bệnh viện tỉnh cách khoảng 30 km, làm giờ hành chính). Còn dùng được: ống nghe, huyết áp kế, SpO₂, lưu lượng đỉnh kế, găng thăm trực tràng, ống soi hậu môn dùng một lần."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Ông Chu Văn Đạt, 67 tuổi, thợ tiện nghỉ hưu, đến lúc 19 giờ 15 vì đi cầu ra máu và có cục lòi ra hơn một tuần nay. Tiền sử ghi ở phiếu: hen phế quản, đang dùng thuốc xịt. Điều dưỡng Linh báo kỹ thuật viên đã hết giờ. Sinh hiệu: HA 136/82 mmHg, mạch 84 l/p, nhiệt độ 36,7 °C, nhịp thở 18 l/p, SpO₂ 96%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Giữ ông Đạt nằm viện đêm nay chỉ vì ra máu là quá tay: mạch 84, HA 136/82, không choáng, máu chỉ nhỏ giọt sau đi cầu. Với chảy máu tiêu hóa dưới nguy cơ thấp, ACG 2023 (khuyến cáo 1) gợi ý cho về sớm và thăm dò ngoại trú. Nằm viện tốn kém, ông mất buổi đón cháu, mà việc cần làm vẫn là hỏi ra hết thuốc đã dùng và lên lịch thăm dò.",
+    "chuyen_tuyen": "Đẩy ông đi bệnh viện tỉnh ngay trong tối để nội soi cấp là quá mức: chảy máu ít, huyết động ổn, ngón tay không sờ thấy khối. Nội soi đại tràng cần làm (AGA 2026, phần bàn BPA 1; ASCRS 2024, khuyến cáo 2), nhưng người nguy cơ thấp được thăm dò ngoại trú (ACG 2023, khuyến cáo 1). Đi 30 km buổi tối rồi vẫn phải hẹn lại, ông dễ bỏ luôn."
+   },
+   "loi_mo": "Chào bác sĩ. Hơn tuần nay đi cầu tôi thấy máu đỏ, rặn thì lòi ra cục gì đó. Ban ngày bận, giờ mới đi được. Bác sĩ coi giùm tôi.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "136/82",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 96,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hơn một tuần nay đi cầu ra máu đỏ tươi; rặn thì có cục thịt mềm lòi ra, đi xong một lát tự co vô. Nặng, ngứa vùng hậu môn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Chảy máu, sa búi tự co"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Chín ngày trước ông cùng con rể khiêng tám chậu mai lớn ra sân, vừa khiêng vừa nín hơi. Tối đó đau lưng; hai hôm sau bắt đầu ra máu và lòi cục.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khiêng vật nặng rồi khởi phát"
+    },
+    {
+     "id": "mau",
+     "noi_dung": "Máu đỏ tươi nhỏ giọt sau phân hoặc dính giấy, không trộn trong phân, không máu cục, phân không đen.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kiểu chảy máu"
+    },
+    {
+     "id": "dau",
+     "noi_dung": "Đi cầu không đau nhói, không rát như dao cắt. Không có cục cứng sưng đau ở rìa hậu môn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phân biệt nứt hậu môn, trĩ tắc mạch"
+    },
+    {
+     "id": "thoi_quen",
+     "noi_dung": "Nhiều năm nay 2–3 ngày mới đi cầu, phân cứng, phải rặn. Ngồi cầu 15 phút đọc tin trên điện thoại. Uống chừng 1 lít nước mỗi ngày, ăn ít rau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Táo bón, rặn, ngồi lâu, ít nước, ít xơ"
+    },
+    {
+     "id": "tien_su_hau_mon",
+     "noi_dung": "Khoảng một năm trước có hai lần thấy máu trên giấy, nghĩ 'nóng trong' nên không đi khám. Chưa nội soi đại tràng lần nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Từng chảy máu, chưa nội soi"
+    },
+    {
+     "id": "tu_uong",
+     "noi_dung": "Năm ngày nay ông mua ở tiệm thuốc: ibuprofen 400 mg ngày 3 lần cho đau lưng, và diosmin–hesperidin ngày 2 viên 'thuốc trĩ'. Vỉ thuốc còn trong túi áo.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'đang dùng thuốc gì' chỉ nói thuốc xịt hen và 'thuốc trĩ'. Kể ibuprofen khi hỏi cụ thể thuốc giảm đau, thuốc đau lưng, hay thuốc mua ngoài tiệm mấy hôm nay.",
+     "k": 1,
+     "y": "Tự uống ibuprofen 5 ngày"
+    },
+    {
+     "id": "hen",
+     "noi_dung": "Hen khoảng 15 năm. Xịt budesonide–formoterol 160/4,5: sáng 1 hít, tối 1 hít, mệt thì hít thêm. Trước đợt này ít khi phải hít thêm. Một năm qua không nhập viện vì hen.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc xịt hen đang dùng"
+    },
+    {
+     "id": "hen_nang",
+     "noi_dung": "Năm ngày nay nặng ngực, khò khè, thường sau uống thuốc đau lưng chừng một tiếng. Ngày hít thêm 3–4 nhát, tuần này thức giấc vì khó thở ba đêm. Vẫn đi lại, làm việc nhẹ được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hen nặng lên sau ibuprofen"
+    },
+    {
+     "id": "nsaid_cu",
+     "noi_dung": "Vài năm trước uống một loại thuốc đau khớp cũng bị nặng ngực, khò khè; ông không để ý, không ai dặn gì.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nhớ ra khi bác sĩ hỏi trước đây uống thuốc giảm đau, aspirin có lần nào khó thở không.",
+     "k": 1,
+     "y": "Tiền sử phản ứng với thuốc giảm đau"
+    },
+    {
+     "id": "ho",
+     "noi_dung": "Ho đã ba tuần, bắt đầu từ đợt trở lạnh; ho khan, thỉnh thoảng ít đờm trắng, nhiều về đêm. Không ho ra máu, không sốt, không đổ mồ hôi đêm, không sụt cân. Chưa từng bị lao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ho trên 2 tuần"
+    },
+    {
+     "id": "so_lao",
+     "noi_dung": "Ông bạn đánh cờ tướng ở nhà văn hóa vừa phát hiện lao phổi tuần trước; hai người ngồi sát nhau mỗi tuần mấy buổi. Ông sợ mình mắc lao rồi lây cho cháu ngoại, và nghĩ thuốc xịt có 'corticoid' làm mình dễ mắc.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi ông lo nhất điều gì, hỏi có ai quen bị lao không, hoặc khi hỏi kỹ về cơn ho.",
+     "k": 1,
+     "y": "Lý do thật: sợ mắc lao"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Không đau bụng, không sụt cân, không chóng mặt, hình dạng phân không đổi. Trong nhà không ai ung thư đại tràng. Không uống aspirin, không thuốc chống đông.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu báo động, tiền sử gia đình, thuốc ảnh hưởng chảy máu"
+    },
+    {
+     "id": "hoan_canh",
+     "noi_dung": "Sống với vợ và gia đình con gái. Con rể có xe, chở đi bệnh viện tỉnh được nếu hẹn trước.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, niêm mạc mắt, môi hồng, lòng bàn tay hồng. Không vàng da, không phù, không hạch thượng đòn, hạch bẹn. Nặng 63 kg, cao 165 cm (BMI 23,1).",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 136/82 mmHg, mạch 84 l/p; đứng 1 phút 132/80 mmHg, mạch 88 l/p, không chóng mặt.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không điểm đau, không sờ thấy khối, gan lách không to.",
+     "k": 1
+    },
+    "quan_sat_hau_mon": {
+     "a": "Nằm nghiêng trái: da quanh hậu môn hơi đỏ. Một mẩu da thừa nhỏ ở 6 giờ. Không nứt, không lỗ rò, không cục sưng tím. Khi rặn, tổ chức đỏ mọng có nếp xuyên tâm sa ra, thôi rặn thì tự co vào.",
+     "k": 1,
+     "hien": "Da quanh hậu môn hơi đỏ, mẩu da thừa ở 6 giờ. Không cục sưng tím. Khi rặn có tổ chức sa ra rồi tự co."
+    },
+    "truc_trang": {
+     "a": "Trương lực cơ thắt bình thường, thăm không đau. Đoạn ngón tay với tới không khối, không loét. Găng dính ít máu đỏ tươi.",
+     "k": 1,
+     "hien": "Cơ thắt bình thường, không đau, không khối ở đoạn với tới. Găng dính ít máu đỏ tươi."
+    },
+    "soi_hau_mon": {
+     "a": "Ba búi trĩ nội ở 3, 7 và 11 giờ, niêm mạc sung huyết; búi 7 giờ đang rỉ máu. Sa khi rặn rồi tự co: Goligher độ II. Đường lược không nứt. Niêm mạc trực tràng thấp nhìn thấy hồng, không khối, không loét.",
+     "k": 1,
+     "hien": "Ba búi ở 3, 7, 11 giờ, niêm mạc đỏ mọng; búi 7 giờ rỉ máu. Đường lược không thấy vết rách."
+    },
+    "phoi": {
+     "a": "Ran rít rải rác cuối thì thở ra hai phổi, không ran nổ, không ran ẩm. Nói trọn câu, không co kéo cơ hô hấp phụ, SpO₂ 96%.",
+     "k": 1,
+     "hien": "Lồng ngực cân đối, nhịp thở 18 l/p, nói trọn câu, không co kéo. Gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-RIT-01",
+       "chu": "Ran rít thì thở ra."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-RAN-RIT-01",
+       "chu": "Ran rít thì thở ra."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 84 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 84 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "co_xuong_khop": {
+     "a": "Co cứng nhẹ cơ cạnh sống thắt lưng, ấn đau hai bên L4–L5, không đau nhói khi ấn mỏm gai. Lasègue âm tính, sức cơ và cảm giác hai chân bình thường.",
+     "k": 0
+    },
+    "ky_thuat_hit": {
+     "a": "Dùng bình hít bột Turbuhaler: không thở ra trước, hít nhẹ và ngắn, không nín thở, hít xong không súc miệng.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "pef": {
+     "v": "u",
+     "r": "340 L/phút; sổ hen ghi mức tốt nhất của ông là 420 L/phút (81%).",
+     "n": "Đo được ngay, không cần kỹ thuật viên. GINA 2026 (Bảng 9-2) lấy PEF dưới 60% mức tốt nhất làm một ví dụ để thêm corticoid uống khi không đáp ứng; ông còn 81%."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Tối nay chưa làm được (không có kỹ thuật viên). Lấy máu sáng mai, kết quả trong ngày.",
+     "n": "Xem đã thiếu máu chưa. Không chờ kết quả mới quyết định: sinh hiệu ổn, niêm mạc hồng."
+    },
+    "fit": {
+     "v": "a",
+     "r": "Tối nay chưa làm được. Gửi mẫu phân sáng mai, kết quả trong ngày.",
+     "n": "Giúp xếp mức khẩn: fHb ≥ 10 µg Hb/g thì chuyển theo đường khẩn (NICE: trong 2 tuần), theo ACPGBI/BSG 2022, khuyến cáo 2 và phần bàn. Không dùng FIT một mình để bỏ chuyển khám (khuyến cáo 3)."
+    },
+    "noi_soi_dt": {
+     "v": "e",
+     "r": "(Phòng khám không có nội soi đại tràng; làm ở bệnh viện tỉnh theo lịch.)",
+     "n": "Có chỉ định: 67 tuổi, chảy máu trực tràng, chưa từng nội soi, đang trong tuổi tầm soát 45–75 (USPSTF 2021)."
+    },
+    "xpert": {
+     "v": "e",
+     "r": "Tối nay chưa làm được. Sáng mai lấy đờm làm Xpert và soi AFB.",
+     "n": "Ho trên 2 tuần là triệu chứng nghi lao quan trọng nhất; xét nghiệm sinh học phân tử là xét nghiệm ban đầu (QĐ 162/2024, Bảng 1 và Sơ đồ 2)."
+    },
+    "cxr": {
+     "v": "e",
+     "r": "Tối nay không chụp được. Chụp sáng mai.",
+     "n": "Người nghi lao phổi cần X-quang ngực cùng xét nghiệm vi sinh (QĐ 162/2024, Sơ đồ 1)."
+    },
+    "ct_bung": {
+     "v": "n",
+     "r": "Tối nay không làm được.",
+     "n": "Không đau bụng, không khối; CT không thay được nội soi đại tràng."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Trĩ nội độ II (Goligher) đang chảy máu, bùng lên sau khiêng nặng trên nền táo bón, ít nước, ngồi cầu lâu; kèm hen kiểm soát một phần, nặng lên sau ibuprofen; ho 3 tuần cần loại lao",
+     "ok": 1,
+     "n": "Máu đỏ tươi không đau, búi sa tự co, soi thấy búi 7 giờ rỉ máu (AGA 2026, BPA 1 và Bảng 1; ASCRS 2024, mục Evaluation). Chưa nội soi đại tràng."
+    },
+    {
+     "t": "Ung thư trực tràng (và đại tràng)",
+     "n": "Chưa loại trừ được: ngón tay và ống soi hậu môn chỉ thấy đoạn thấp. Chảy máu không được tự quy cho trĩ (ASCRS 2024, khuyến cáo 2)."
+    },
+    {
+     "t": "Nứt hậu môn",
+     "n": "Không đau nhói khi đi cầu, thăm không đau, đường lược không nứt (AGA 2026, BPA 1)."
+    },
+    {
+     "t": "Trĩ ngoại tắc mạch / sa trực tràng",
+     "n": "Không cục sưng tím đau; tổ chức sa có nếp xuyên tâm, không phải nếp tròn của sa trực tràng (AGA 2026, phần bàn BPA 1)."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Ho 3 tuần, người trên 65 tuổi, có bạn chơi cờ mắc lao: nghi lao, phải làm đờm và X-quang. Không sốt, không sụt cân, nhưng chưa đủ để loại (QĐ 162/2024, Bảng 1)."
+    },
+    {
+     "t": "Cơn hen nặng",
+     "n": "Nói trọn câu, SpO₂ 96%, PEF 81% mức tốt nhất: đợt nặng lên nhẹ, xử trí ngoại trú được."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Tăng chất xơ, uống đủ nước, không rặn, không ngồi cầu lâu (bỏ đọc điện thoại, chừng 3 phút)",
+     "v": "c",
+     "n": "Điều trị đầu tay (ASCRS 2024, khuyến cáo 3, mạnh; AGA 2026, BPA 2). Tổng xơ 20–30 g/ngày (AGA-ACG 2023, Bảng 4; AGA 2026) hoặc từ 30 g (ACPGBI 2023, khuyến cáo 2)."
+    },
+    {
+     "t": "Ngưng ibuprofen; không dùng aspirin, NSAID khác; ghi phản ứng này vào hồ sơ; đau lưng dùng paracetamol",
+     "v": "c",
+     "n": "Hen nặng lên sau NSAID: ngưng thuốc (GINA 2026, mục 3; QĐ 1851/QĐ-BYT 2020). Từng phản ứng trước đó rất gợi ý bệnh hô hấp do aspirin/NSAID (GINA 2026). NSAID còn là yếu tố nguy cơ chảy máu tiêu hóa dưới (ACG 2023)."
+    },
+    {
+     "t": "Đề nghị nội soi đại tràng toàn bộ và viết giấy giới thiệu ngay đợt này; hoặc điều trị bảo tồn có mốc rồi nội soi nếu còn chảy máu",
+     "v": "c",
+     "n": "Cả hai được chấp nhận: AGA 2026 (phần bàn BPA 1) nên cân nhắc soi toàn bộ khi chảy máu trực tràng; ASCRS 2024 (khuyến cáo 2) soi chọn lọc, gồm người còn chảy máu sau điều trị và người đến hạn tầm soát. Ông 67 tuổi chưa soi lần nào nên ca đặt lịch ngay."
+    },
+    {
+     "t": "Tầm soát lao: sáng mai lấy đờm làm Xpert và chụp X-quang ngực; đeo khẩu trang, che miệng khi ho đến khi có kết quả",
+     "v": "c",
+     "n": "Ho trên 2 tuần là người nghi lao (QĐ 162/2024, Bảng 1, Sơ đồ 2). Khẩu trang, che miệng cho người nghi lao (QĐ 162/2024, phần kiểm soát lây nhiễm)."
+    },
+    {
+     "t": "Hen: giữ budesonide–formoterol duy trì và cắt cơn, sửa kỹ thuật hít, súc miệng sau hít; không đỡ sau 2–3 ngày thì khám lại để cân nhắc corticoid uống",
+     "v": "c",
+     "n": "Giữ liều duy trì, khi cần hít 1 nhát; quá 12 nhát/24 giờ phải đi khám; không đỡ sau 2–3 ngày thì cân nhắc corticoid uống (GINA 2026, Bảng 9-2). Turbuhaler: thở ra hết, hít mạnh sâu, nín thở 10 giây, súc miệng (QĐ 4235/QĐ-BYT 2012)."
+    },
+    {
+     "t": "Dặn dấu hiệu phải đi cấp cứu: máu nhiều hoặc có cục, chóng mặt, ngất, phân đen; khó thở chỉ nói được từng từ",
+     "v": "c",
+     "n": "Nói từng từ là đợt hen nặng, phải chuyển cấp cứu (QĐ 1851/QĐ-BYT 2020, mục 4.4). Ngưỡng lượng máu phải đi cấp cứu không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hẹn tái khám sau 4 tuần, mang kết quả nội soi, X-quang, đờm; gọi ông sớm nếu đờm dương tính hoặc FIT cao",
+     "v": "c",
+     "n": "Mốc 4 tuần là lựa chọn của ca, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Công thức máu và FIT sáng mai",
+     "v": "a",
+     "n": "FIT xếp mức khẩn nội soi (ACPGBI/BSG 2022, khuyến cáo 2, 3); công thức máu xem thiếu máu."
+    },
+    {
+     "t": "Ngâm hậu môn nước ấm; kem hoặc đạn có thuốc tê, corticoid ngắn ngày; tiếp tục diosmin–hesperidin",
+     "v": "a",
+     "n": "Ít hại, bằng chứng yếu (ASCRS 2024, khuyến cáo 4; AGA 2026, BPA 2, 3). Corticoid bôi không quá 2 tuần (BPA 3)."
+    },
+    {
+     "t": "Thêm polyethylene glycol 17 g/ngày nếu phân vẫn cứng",
+     "v": "a",
+     "n": "Liều khởi đầu trong táo bón mạn (AGA-ACG 2023, Bảng 4)."
+    },
+    {
+     "t": "Thắt vòng cao su hoặc tiêm xơ ngay trong đợt này",
+     "v": "w",
+     "n": "Thủ thuật dành cho trĩ còn triệu chứng sau bảo tồn (ASCRS 2024, khuyến cáo 5); chưa loại trừ nguyên nhân chảy máu khác."
+    },
+    {
+     "t": "Kê prednisolon uống ngay tối nay",
+     "v": "w",
+     "n": "PEF 81%, chưa thử đủ 2–3 ngày điều trị (GINA 2026, Bảng 9-2)."
+    },
+    {
+     "t": "Kê thuốc trĩ rồi cho về, không đề nghị nội soi, không hỏi tới cơn ho",
+     "v": "w",
+     "n": "Bỏ sót ung thư (ASCRS 2024, khuyến cáo 2) và bỏ sót người nghi lao (QĐ 162/2024, Bảng 1)."
+    },
+    {
+     "t": "Đổi ibuprofen sang diclofenac hoặc NSAID khác cho đỡ đau lưng",
+     "v": "h",
+     "n": "Người hen đã lên cơn sau NSAID: NSAID khác cũng phải tránh (QĐ 1851/QĐ-BYT 2020, bệnh hô hấp do aspirin)."
+    },
+    {
+     "t": "Cho ngưng thuốc xịt hen vì ông sợ 'corticoid' làm mắc lao",
+     "v": "h",
+     "n": "Corticoid hít là thuốc điều trị chính (QĐ 1851/QĐ-BYT 2020); ngưng khi đang khò khè dễ vào cơn nặng."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Trĩ nội độ II (Goligher) ba búi 3, 7, 11 giờ, đang chảy máu",
+     "Yếu tố thúc đẩy: khiêng nặng nín hơi; nền táo bón, rặn, ngồi cầu 15 phút, ít nước, ít xơ",
+     "Chưa loại trừ ung thư đại trực tràng: cần nội soi đại tràng",
+     "Hen phế quản kiểm soát một phần, nặng lên nhẹ sau ibuprofen (nghi bệnh hô hấp do NSAID), kỹ thuật hít sai",
+     "Ho 3 tuần ở người 67 tuổi: nghi lao phổi, cần đờm và X-quang",
+     "Đau thắt lưng cơ học sau khiêng nặng, không dấu hiệu chèn ép rễ"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: máu và búi sa (màu, cách ra, đau, tự co) → dấu báo động, đã nội soi chưa → thói quen đi cầu → thuốc tự dùng → hen → ho → điều ông lo nhất. Khám: sinh hiệu, HA tư thế, niêm mạc → phổi → bụng → quan sát hậu môn, thăm trực tràng, soi hậu môn → thắt lưng. Cận lâm sàng: PEF ngay; sáng mai đờm, X-quang, máu, phân; nội soi theo lịch.",
+     "Trĩ: chảy máu không đau khi đi cầu là dấu hiệu chính của trĩ nội (ASCRS 2024, mục Evaluation). Sa khi rặn, tự co là độ II (AGA 2026, Bảng 1). Đau nhói mới gợi nứt hậu môn (AGA 2026, BPA 1). Soi hậu môn: nên làm cho mọi người mới nghi trĩ nếu có thể (AGA 2026, BPA 4) hoặc có thể cân nhắc (ASCRS 2024, khuyến cáo 1).",
+     "Khiêng nặng là mốc khởi phát ông kể; bằng chứng riêng về khiêng nặng và trĩ không có trong tài liệu đã tải. Yếu tố có bằng chứng ở ông là táo bón, rặn, ngồi cầu lâu (ASCRS 2024, khuyến cáo 3; AGA 2026, BPA 2).",
+     "Ung thư: trĩ thấy rõ không loại trừ được tổn thương phía trên. Quy chảy máu cho trĩ là cơ hội chẩn đoán ung thư hay bị bỏ lỡ nhất (ASCRS 2024, khuyến cáo 2).",
+     "Hen: 4 tuần qua có triệu chứng ban ngày trên 2 lần/tuần và thức giấc đêm, không hạn chế hoạt động: kiểm soát một phần (GINA 2026, Bảng 2-2A; tiêu chí thuốc cắt cơn chỉ tính cho SABA). Nặng lên trong khoảng vài phút đến 1–2 giờ sau NSAID hợp với bệnh hô hấp do aspirin/NSAID (QĐ 1851/QĐ-BYT 2020).",
+     "Lao: ho trên 2 tuần đủ xếp người nghi lao, dù đã có hen (QĐ 162/2024, Bảng 1). Nhóm từ 65 tuổi có tỷ lệ mắc cao nhất (QĐ 162/2024, phần lao tiềm ẩn). Bạn chơi cờ không phải người 'tiếp xúc' theo định nghĩa sống, làm việc cùng phòng (mục 1.5), nhưng triệu chứng đã đủ để làm xét nghiệm."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về có hẹn: huyết động ổn, máu ít, không thiếu máu trên lâm sàng. ACG 2023 (khuyến cáo 1) gợi ý cho người nguy cơ thấp thăm dò ngoại trú; thang Oakland cần Hb, tối nay chưa có, nên dựa vào khám.",
+     "Ngoài giờ: hướng xử trí không chờ xét nghiệm. Đờm, X-quang, công thức máu, FIT lấy sáng mai.",
+     "Nội soi đại tràng: đặt lịch ngay. FIT sáng mai nếu ≥ 10 µg Hb/g thì xin lịch đường khẩn (ACPGBI/BSG 2022, khuyến cáo 2; NICE 2 tuần); dưới ngưỡng vẫn soi theo lịch thường vì ông chưa từng soi. Thấy khối hoặc loét hậu môn trực tràng thì chuyển khẩn không cần FIT (ACPGBI/BSG 2022, phần SCOPE).",
+     "Thuốc: ngưng ibuprofen là việc có ích cho cả phổi lẫn hậu môn. Paracetamol: đau thắt lưng cấp tối đa 4 g/ngày (QĐ 361/2014, Hội chứng đau thắt lưng mục 4.2.1); người cao tuổi nên dưới 3 g/ngày (Phụ lục NSAID mục 3.3). Ghi cả hai, ca kê dưới 3 g cho an toàn.",
+     "Hen đang nặng lên nhẹ: không đổi thuốc nền, sửa kỹ thuật hít; quá 12 nhát/24 giờ hoặc không đỡ 2–3 ngày phải khám lại (GINA 2026, Bảng 9-2). Nỗi sợ lao cần được gọi tên và trả lời bằng xét nghiệm, không trấn an suông. QĐ 162 nêu corticosteroid dùng kéo dài là yếu tố nguy cơ lao; mức nguy cơ của riêng corticoid hít không có trong tài liệu đã tải, và không vì thế mà ngưng thuốc hen."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Chất xơ hòa tan (psyllium, gói)",
+      "ham_luong": "Theo chế phẩm",
+      "lieu": "Đủ để tổng xơ (ăn + gói) 20–30 g/ngày, tăng dần",
+      "duong": "Uống",
+      "thoi_diem": "Mỗi gói kèm khoảng 240–300 ml nước",
+      "so_ngay": "Dùng lâu dài, không ngưng khi hết máu",
+      "ghi_chu": "AGA-ACG 2023, Bảng 4 và phần Fiber (8–10 ounce nước); ACPGBI 2023 khuyến cáo 2 (từ 30 g). Liều từng gói: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên mỗi lần, ngày tối đa 4–5 viên (dưới 3 g)",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau lưng, cách nhau ít nhất 4–6 giờ",
+      "so_ngay": "Vài ngày, hết đau thì ngưng",
+      "ghi_chu": "QĐ 361/2014: Hội chứng đau thắt lưng mục 4.2.1; khoảng cách 4–6 giờ theo thang giảm đau bậc 1 (chương Ung thư di căn xương); Phụ lục NSAID mục 3.3 (dưới 3 g/ngày)."
+     },
+     {
+      "thuoc": "Budesonide–formoterol (đang dùng)",
+      "ham_luong": "160/4,5 µg mỗi hít",
+      "lieu": "1 hít × 2 lần/ngày, thêm 1 hít khi khó thở; không quá 12 hít/24 giờ",
+      "duong": "Hít",
+      "thoi_diem": "Sáng, tối và khi cần; súc miệng sau hít",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "Giữ nguyên liều đang dùng. GINA 2026, Bảng 9-2."
+     },
+     {
+      "thuoc": "Diosmin + hesperidin (đang dùng), tùy chọn",
+      "ham_luong": "Theo hộp",
+      "lieu": "Giữ như đang uống (2 viên/ngày)",
+      "duong": "Uống",
+      "thoi_diem": "Theo tờ hướng dẫn",
+      "so_ngay": "Đợt ngắn, đánh giá lại khi tái khám",
+      "ghi_chu": "ASCRS 2024, mục Medical Treatment (giảm chảy máu, ngứa; không giảm đau); TT 20/2022 STT 732. Liều chuẩn không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Kem hoặc đạn hậu môn có hydrocortison, tùy chọn khi ngứa rát",
+      "ham_luong": "Theo chế phẩm",
+      "lieu": "Theo tờ hướng dẫn",
+      "duong": "Bôi/đặt hậu môn",
+      "thoi_diem": "Sau đi cầu, đã rửa và lau khô",
+      "so_ngay": "Không quá 2 tuần",
+      "ghi_chu": "AGA 2026, BPA 3."
+     }
+    ],
+    "dan_do": [
+     "Ngưng thuốc đau lưng ibuprofen. Từ nay không tự mua thuốc giảm đau kháng viêm, aspirin; đi khám nhớ báo 'uống thuốc đau nhức thì lên cơn hen'.",
+     "Uống nước đều, ăn thêm rau, trái cây, dùng gói xơ; không rặn, không mang điện thoại vào cầu, ngồi chừng 3 phút (AGA 2026, phần bàn BPA 2).",
+     "Tạm để con rể khiêng chậu; đỡ đau thì đi lại nhẹ nhàng (lời dặn theo suy luận lâm sàng; khuyến cáo riêng về khiêng nặng không có trong tài liệu đã tải).",
+     "Sáng mai đến lấy đờm, chụp phổi, lấy máu, nộp mẫu phân. Trong lúc chờ: đeo khẩu trang khi ở gần cháu, che miệng khi ho.",
+     "Bình hít: thở ra hết, ngậm kín, hít mạnh và sâu, nín thở 10 giây, súc miệng (QĐ 4235/2012). Cần quá 12 nhát trong 24 giờ: đi khám ngay (GINA 2026, Bảng 9-2). Khó thở chỉ nói được từng từ: đi cấp cứu (QĐ 1851/2020, mục 4.4).",
+     "Đi cấp cứu nếu máu chảy nhiều, ra cục, chóng mặt, ngất, phân đen. Cầm giấy giới thiệu đi nội soi đúng lịch; tái khám sau bốn tuần."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 4 tuần",
+   "tiep_don": "Ông Đạt tái khám đúng hẹn, cũng vào buổi tối, mang theo giấy nội soi đại tràng, phiếu X-quang, kết quả đờm và công thức máu. Ông nói máu vẫn còn ra. Sinh hiệu: HA 130/80 mmHg, mạch 76 l/p, nhiệt độ 36,6 °C, nhịp thở 16 l/p, SpO₂ 98%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Dặn ông kiên trì thêm hai tháng là trì hoãn: ông đã làm đúng 4 tuần mà vẫn chảy máu và búi 7 giờ nay phải đẩy vào. Trĩ trơ với bảo tồn là lúc làm thủ thuật (ASCRS 2024, khuyến cáo 5; AGA 2026, BPA 5). Kê thêm thuốc bôi, thuốc uống chỉ đỡ triệu chứng, bằng chứng hạn chế (ASCRS 2024, khuyến cáo 4); ông mất lòng tin, dễ quay sang thuốc đắp.",
+    "nhap_vien": "Nhập viện để 'mổ cho dứt' là quá tay: thắt vòng cao su làm được ở phòng thủ thuật, trong khi cắt trĩ dành cho người thất bại, không dung nạp thủ thuật, có trĩ ngoại kèm theo hoặc độ IV (ASCRS 2024, khuyến cáo 7; AGA 2026, BPA 10). Ông chịu đau nhiều hơn, nguy cơ biến chứng cao hơn và lỡ vụ mai Tết.",
+    "cap_cuu": "Gọi xe cấp cứu là không cần: mạch 76, HA 130/80, niêm mạc hồng, Hb trên phiếu 136 g/L, máu chỉ nhỏ giọt. Ông tốn tiền và phải chờ ở khoa cấp cứu, mà nơi đó không làm thủ thuật trĩ chương trình."
+   },
+   "loi_mo": "Bác sĩ ơi, tôi làm đúng như dặn mà máu vẫn ra. Mấy bữa nay đi cầu xong phải lấy tay đẩy cục đó vô.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "130/80",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "khong_do",
+     "noi_dung": "Một tuần vẫn ra máu đỏ 3–4 lần. Hơn một tuần nay búi phía sau bên trái không tự co, phải lấy tay đẩy vào.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đỡ, sa nặng hơn"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Uống gói xơ mỗi ngày, chừng 2 lít nước, phân mềm, ngày đi một lần, không rặn, không ngồi quá vài phút. Vỏ gói xơ còn mang theo.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ điều trị bảo tồn"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Ngưng hẳn ibuprofen; đau lưng chỉ uống paracetamol vài hôm rồi hết. Không kem tự mua, không thuốc nam. Chậu mai để con rể khiêng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không còn NSAID, không khiêng nặng"
+    },
+    {
+     "id": "noi_soi",
+     "noi_dung": "FIT sáng hôm sau 92 µg Hb/g nên bệnh viện xếp soi sớm. Giấy nội soi 2 tuần trước: soi tới manh tràng, ruột sạch; không u, không polyp, không viêm loét; trĩ nội. Công thức máu sáng hôm sau lần khám đầu: Hb 136 g/L.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nội soi loại trừ u"
+    },
+    {
+     "id": "lao",
+     "noi_dung": "Đờm Xpert: không phát hiện vi khuẩn lao; soi AFB âm. X-quang phổi không thấy tổn thương nghi lao. Ho hết từ hơn hai tuần nay.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kết quả tầm soát lao"
+    },
+    {
+     "id": "hen_on",
+     "noi_dung": "Hai tuần nay không thức giấc, không phải hít thêm, ban ngày không khò khè.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hen đã ổn"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Không sụt cân, không đau bụng, không phân đen, không chóng mặt, không sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu báo động mới"
+    },
+    {
+     "id": "mong_muon",
+     "noi_dung": "Muốn làm cho xong trước Tết. Nghe người ta nói cắt trĩ đau lắm, hỏi đau thì uống thuốc gì vì ông bị hen.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, niêm mạc hồng, không vàng da.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, không khối.",
+     "k": 0
+    },
+    "quan_sat_hau_mon": {
+     "a": "Da quanh hậu môn khô, mẩu da thừa nhỏ ở 6 giờ. Không nứt, không cục sưng tím. Khi rặn, búi 7 giờ sa ra và ở ngoài đến khi dùng tay đẩy vào; hai búi còn lại tự co.",
+     "k": 1,
+     "hien": "Khi rặn, một búi ở 7 giờ sa ra, không tự co, đẩy nhẹ thì vào. Không cục đau."
+    },
+    "truc_trang": {
+     "a": "Trương lực cơ thắt bình thường, không đau, không khối. Găng dính vệt máu.",
+     "k": 1,
+     "hien": "Cơ thắt bình thường, không khối. Găng dính vệt máu đỏ."
+    },
+    "soi_hau_mon": {
+     "a": "Búi 7 giờ lớn, niêm mạc trợt nông, rỉ máu: độ III. Búi 3 và 11 giờ nhỏ hơn lần trước, độ II. Đường lược không nứt; niêm mạc trực tràng thấp hồng.",
+     "k": 1,
+     "hien": "Búi 7 giờ lớn, rỉ máu; hai búi kia nhỏ hơn. Đường lược không rách."
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran. Nhịp thở 16 l/p.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, nhịp thở 16 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "ky_thuat_hit": {
+     "a": "Thở ra trước, hít mạnh và sâu, nín thở, súc miệng: đúng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "noi_soi_dt": {
+     "v": "n",
+     "r": "Không làm lại. Giấy bệnh viện tỉnh 2 tuần trước: soi toàn bộ tới manh tràng, không u, không polyp, không viêm loét; trĩ nội.",
+     "n": "Đại tràng đã được đánh giá đầy đủ (ASCRS 2024, khuyến cáo 2)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Tối nay không làm lại được. Phiếu 4 tuần trước (sáng sau lần khám đầu): Hb 136 g/L · MCV 89 fL · tiểu cầu 232 G/L.",
+     "n": "Xem phiếu cũ là đủ cho quyết định; ghi vào giấy chuyển."
+    },
+    "pef": {
+     "v": "u",
+     "r": "410 L/phút (98% mức tốt nhất 420).",
+     "n": "Ghi mức hen ổn trước thủ thuật."
+    },
+    "xpert": {
+     "v": "n",
+     "r": "Không làm lại. Kết quả 4 tuần trước: không phát hiện vi khuẩn lao.",
+     "n": "Ho đã hết; chỉ làm lại khi có triệu chứng nghi lao mới."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "Không chụp lại. Phim 4 tuần trước không có tổn thương nghi lao.",
+     "n": "Ho đã hết."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Trĩ nội không đáp ứng điều trị bảo tồn đúng 4 tuần: búi 7 giờ độ III, búi 3 và 11 giờ độ II, còn chảy máu; nội soi đại tràng không có u; hen ổn định; chưa thấy bằng chứng lao",
+     "ok": 1,
+     "n": "Tuân thủ tốt, đã bỏ NSAID, vẫn chảy máu và sa phải đẩy (AGA 2026, Bảng 1; ASCRS 2024, khuyến cáo 5)."
+    },
+    {
+     "t": "Ung thư trực tràng",
+     "n": "Nội soi toàn bộ đại tràng không u, không polyp; soi hậu môn trực tràng thấp hồng."
+    },
+    {
+     "t": "Nứt hậu môn",
+     "n": "Không đau khi đi cầu, đường lược không rách (AGA 2026, BPA 1)."
+    },
+    {
+     "t": "Không đỡ vì không tuân thủ hoặc còn thuốc gây hại",
+     "n": "Đã kiểm: xơ, nước, thói quen đi cầu đúng; không còn ibuprofen; không khiêng nặng."
+    },
+    {
+     "t": "Trĩ tắc mạch hoặc thiếu máu do mất máu",
+     "n": "Không cục tím đau; Hb 136 g/L, niêm mạc hồng."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển ngoại tiêu hóa hoặc hậu môn – trực tràng để thắt vòng cao su (hoặc đông hồng ngoại)",
+     "v": "c",
+     "n": "Độ I–II và độ III chọn lọc trơ với bảo tồn; thắt vòng hiệu quả nhất trong các thủ thuật phòng khám (ASCRS 2024, khuyến cáo 5, mạnh). Dùng trước khi mổ ở độ 1–3; thắt vòng bền hơn với trĩ sa, chảy máu tái phát (AGA 2026, BPA 5)."
+    },
+    {
+     "t": "Giấy chuyển ghi: nội soi, Hb, thời gian đã bảo tồn, hen và phản ứng với NSAID, không dùng thuốc chống đông",
+     "v": "c",
+     "n": "Tránh cho NSAID giảm đau sau thủ thuật (GINA 2026, mục 3); người dùng chống đông có nguy cơ chảy máu khác (ASCRS 2024, khuyến cáo 5)."
+    },
+    {
+     "t": "Giải thích trước thủ thuật: đau, chảy máu, hiếm gặp nhiễm khuẩn vùng chậu; sốt, rét run, đau dữ dội, bí tiểu, chảy máu nhiều thì vào cấp cứu ngay",
+     "v": "c",
+     "n": "AGA 2026, BPA 6. Nhiễm khuẩn chậu có thể xuất hiện 3–10 ngày sau thắt (AGA 2026); vòng rụng khoảng ngày 10–14 có thể chảy máu (ASCRS 2024, khuyến cáo 5)."
+    },
+    {
+     "t": "Giảm đau sau thủ thuật bằng paracetamol, không NSAID",
+     "v": "c",
+     "n": "AGA 2026 nêu paracetamol hoặc NSAID; ông có phản ứng hen với NSAID nên chỉ paracetamol, dưới 3 g/ngày (QĐ 361/2014, Phụ lục NSAID mục 3.3)."
+    },
+    {
+     "t": "Tiếp tục chất xơ, đủ nước, không rặn, cả sau khi búi đã hết",
+     "v": "c",
+     "n": "Điều trị nền không thay đổi (ASCRS 2024, khuyến cáo 3; AGA 2026, BPA 2)."
+    },
+    {
+     "t": "Báo ông chưa thấy lao, giữ thuốc xịt hen; ho lại trên 2 tuần, sốt, sụt cân thì đi khám",
+     "v": "c",
+     "n": "Xpert âm và X-quang không nghi lao; triệu chứng nghi lao theo QĐ 162/2024, Bảng 1."
+    },
+    {
+     "t": "Thuốc bôi hoặc flavonoid thêm trong lúc chờ lịch thủ thuật",
+     "v": "a",
+     "n": "Giảm triệu chứng, bằng chứng yếu (ASCRS 2024, khuyến cáo 4)."
+    },
+    {
+     "t": "Tiếp tục bảo tồn thêm, đổi thuốc trĩ khác, hẹn 2 tháng",
+     "v": "w",
+     "n": "Đã trơ với bảo tồn đúng cách (ASCRS 2024, khuyến cáo 5)."
+    },
+    {
+     "t": "Gửi mổ cắt trĩ ngay, bỏ qua thủ thuật",
+     "v": "w",
+     "n": "Phẫu thuật cho người thất bại hoặc không dung nạp thủ thuật, có trĩ ngoại kèm, độ IV (ASCRS 2024, khuyến cáo 7; AGA 2026, BPA 10)."
+    },
+    {
+     "t": "Bôi corticoid liên tục đến khi búi hết",
+     "v": "w",
+     "n": "Không quá 2 tuần mỗi đợt (AGA 2026, BPA 3)."
+    },
+    {
+     "t": "Kê ibuprofen hoặc diclofenac để sẵn giảm đau sau thắt",
+     "v": "h",
+     "n": "Người hen đã lên cơn sau NSAID (GINA 2026; QĐ 1851/QĐ-BYT 2020)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Trĩ nội: búi 7 giờ độ III, búi 3 và 11 giờ độ II, còn chảy máu",
+     "Không đáp ứng sau 4 tuần điều trị bảo tồn, tuân thủ tốt",
+     "Đã loại trừ u đại trực tràng bằng nội soi đại tràng toàn bộ; không nứt hậu môn",
+     "Hen phế quản kiểm soát tốt; tránh NSAID",
+     "Tầm soát lao: chưa thấy bằng chứng lao, hết ho"
+    ],
+    "phan_tich_chan_doan": [
+     "Gặp 'không đỡ' thì đi lần lượt: chẩn đoán có sai không (nội soi và soi hậu môn: vẫn là trĩ, không nứt) → dùng đúng và đủ không (xơ, nước, thói quen: đúng) → còn gì gây hại không (đã bỏ ibuprofen, không khiêng nặng) → biến chứng (không tắc mạch, không thiếu máu) → còn lại là bệnh trơ với bảo tồn.",
+     "Búi sa phải dùng tay đẩy vào là độ III (AGA 2026, Bảng 1); ca ghi độ theo từng búi.",
+     "Thời gian bảo tồn tối thiểu trước khi coi là thất bại không có trong tài liệu đã tải; ca lấy 4 tuần làm đúng kèm sa nặng hơn làm mốc.",
+     "Lao: Xpert không phát hiện, X-quang không nghi lao, ho hết sau khi ngưng ibuprofen và hít đúng: nghĩ nhiều tới ho do hen (QĐ 162/2024, Sơ đồ 2 yêu cầu đánh giá lại lâm sàng khi xét nghiệm âm)."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển làm thủ thuật, không phải cấp cứu: không thiếu máu, không đang chảy ồ ạt. Phòng khám không làm thắt vòng.",
+     "Thắt vòng cao su thành công 66–94% (AGA 2026, phần bàn BPA 5). Trong một loạt hồi cứu, 15,5% tái phát triệu chứng sau 2 năm (ASCRS 2024, khuyến cáo 5): phải giữ thói quen đi cầu.",
+     "Độ III thất bại thắt vòng hoặc có trĩ ngoại kèm thì hội chẩn phẫu thuật (AGA 2026, BPA 10).",
+     "Hen và NSAID: ghi rõ trong giấy chuyển để nơi làm thủ thuật không cho NSAID. Paracetamol dưới 3 g/ngày (QĐ 361/2014).",
+     "Trả lời nỗi sợ lao bằng kết quả cụ thể và dấu hiệu cần khám lại; không cắt corticoid hít."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Chất xơ hòa tan (psyllium, gói)",
+      "ham_luong": "Theo chế phẩm",
+      "lieu": "Giữ để tổng xơ 20–30 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Kèm khoảng 240–300 ml nước",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "AGA-ACG 2023, Bảng 4 (hoặc từ 30 g theo ACPGBI 2023, khuyến cáo 2)."
+     },
+     {
+      "thuoc": "Paracetamol (sau thủ thuật, khi đau)",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên mỗi lần, tối đa dưới 3 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau, cách 4–6 giờ",
+      "so_ngay": "Vài ngày",
+      "ghi_chu": "AGA 2026 (giảm đau sau thủ thuật); QĐ 361/2014, Phụ lục NSAID mục 3.3."
+     },
+     {
+      "thuoc": "Budesonide–formoterol (đang dùng)",
+      "ham_luong": "160/4,5 µg mỗi hít",
+      "lieu": "1 hít × 2 lần/ngày, thêm khi cần; không quá 12 hít/24 giờ",
+      "duong": "Hít",
+      "thoi_diem": "Sáng, tối; súc miệng",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "Giữ nguyên. GINA 2026, Bảng 9-2."
+     }
+    ],
+    "dan_do": [
+     "Cầm giấy chuyển đi thắt vòng; báo bác sĩ bị hen và lên cơn khi uống thuốc đau nhức, chỉ dùng paracetamol.",
+     "Sau thủ thuật: đau dữ dội, sốt, rét run, bí tiểu, chảy máu nhiều là vào cấp cứu ngay, không chờ (AGA 2026, BPA 6).",
+     "Khoảng ngày 10–14 vòng rụng có thể ra máu (ASCRS 2024, khuyến cáo 5); ra nhiều thì đi viện.",
+     "Giữ gói xơ và chai nước cả khi đã hết máu; không rặn, không ngồi lâu.",
+     "Ho lại quá 2 tuần, sốt về chiều, sụt cân, đổ mồ hôi đêm: đi khám lại (QĐ 162/2024, Bảng 1)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Sáng hôm sau lần khám đầu, ông lấy đờm, chụp phổi và nộp mẫu; không thấy lao. Nội soi đại tràng ở bệnh viện tỉnh chỉ có trĩ. Sau lượt 2, ông được thắt vòng cao su búi 7 giờ, giảm đau bằng paracetamol; ngày thứ mười vòng rụng, ra ít máu rồi ngưng, không lên cơn hen. Tết xong, thấy 'hết bệnh', ông bỏ gói xơ, uống ít nước và tự khiêng chậu mai về. Khoảng sáu tháng sau thủ thuật, máu và búi sa trở lại. Lần này ông đi khám sớm, mang theo vỏ thuốc và nói ngay mình kỵ thuốc đau nhức; bác sĩ khám lại hậu môn, khôi phục chế độ xơ – nước và gửi lại nơi thắt vòng. Diễn biến này do ca thiết kế.",
+ "nhieu": [
+  "Tự uống 5 ngày: ibuprofen cho đau lưng làm hen nặng lên và che bớt cái đau lưng; diosmin làm ông nghĩ mình 'đã uống thuốc trĩ'. Phải hỏi tên thuốc, liều, số ngày.",
+  "Ngoài giờ không có kỹ thuật viên: quyết định cho về và đặt lịch dựa vào khám; đờm, X-quang, máu, phân để sáng mai.",
+  "Cơn ho ở người hen dễ bị gán hết cho hen; ho ba tuần vẫn phải xét nghiệm lao."
+ ],
+ "bai_hoc_bien": [
+  "Khiêng vật nặng là mốc người bệnh nhớ; vẫn phải tìm nền táo bón, rặn, ngồi cầu lâu vì đó là thứ sửa được.",
+  "Đi khám vì trĩ nhưng điều ông sợ là lao: hỏi 'chú lo nhất điều gì' mới ra.",
+  "Người hen đang xịt thuốc: trước mọi thuốc giảm đau phải hỏi từng lên cơn sau NSAID chưa.",
+  "Chảy máu trực tràng ở người 67 tuổi chưa nội soi: trĩ thấy tận mắt vẫn phải đánh giá đại tràng.",
+  "Không đỡ: kiểm chẩn đoán, tuân thủ, thuốc gây hại, biến chứng rồi mới lên bậc điều trị.",
+  "Tái phát sau thủ thuật khi nguyên nhân nền quay lại: dặn giữ xơ và nước lâu dài."
+ ],
+ "diem_nho": [
+  "Goligher: I không sa; II sa, tự co; III phải đẩy; IV không đẩy được (AGA 2026, Bảng 1).",
+  "Trĩ chỉ đau nhiều khi tắc mạch; đau nhói lúc đi cầu nghĩ nứt hậu môn (AGA 2026, BPA 1).",
+  "Đầu tay: xơ, nước, không rặn, không ngồi lâu (ASCRS 2024, khuyến cáo 3; AGA 2026, BPA 2).",
+  "Trơ với bảo tồn: thắt vòng cao su trước khi nghĩ tới mổ (ASCRS 2024, khuyến cáo 5; AGA 2026, BPA 5).",
+  "Ho trên 2 tuần ở người lớn: nghi lao, làm xét nghiệm sinh học phân tử đờm và X-quang (QĐ 162/2024).",
+  "Người hen: hỏi phản ứng với NSAID trước khi kê; hen nặng lên thì ngưng (GINA 2026)."
+ ],
+ "nguon": [
+  "AGA 2026 – Clinical Practice Update on Hemorrhoids – TL-0183 – BPA 1–6, 10, Bảng 1, phần bàn BPA 1, 2, 5",
+  "ASCRS 2024 – Clinical Practice Guidelines for Hemorrhoids – TL-0205 – khuyến cáo 1–5, 7, mục Evaluation, Medical Treatment",
+  "ACPGBI/BSG 2022 – FIT khi nghi ung thư đại trực tràng – TL-0214 – khuyến cáo 2, 3; phần SCOPE và FIT in primary care",
+  "ACG 2023 – Acute Lower GI Bleeding – TL-0209 – khuyến cáo 1, mục Epidemiology",
+  "USPSTF 2021 – Colorectal Cancer Screening – TL-0221",
+  "AGA-ACG 2023 – táo bón mạn – TL-0208 – Bảng 4, mục Fiber; ACPGBI 2023 – nứt hậu môn – TL-0211 – khuyến cáo 2",
+  "GINA 2026 – TL-0137 – Bảng 2-2A, 9-2, mục 3 (NSAID), mục 4; BYT QĐ 1851/QĐ-BYT 2020 – hen phế quản – TL-0127",
+  "BYT QĐ 162/QĐ-BYT 2024 – bệnh lao – TL-0123 – Bảng 1, Sơ đồ 1, 2, kiểm soát lây nhiễm",
+  "BYT QĐ 4235/QĐ-BYT 2012 – bệnh hô hấp – TL-0131 – cách dùng Turbuhaler",
+  "BYT QĐ 361/QĐ-BYT 2014 – cơ xương khớp – TL-0286 – Hội chứng đau thắt lưng, Phụ lục NSAID mục 3.3",
+  "BYT TT 20/2022 – TL-0010 – STT 732 (diosmin + hesperidin)",
+  "Không có trong tài liệu đã tải: bằng chứng riêng về khiêng nặng và trĩ; liều diosmin và gói psyllium; ngưỡng máu cần cấp cứu; thời gian bảo tồn tối thiểu; nguy cơ lao riêng của corticoid hít; QĐ về trĩ của Bộ Y tế chưa có trong kho"
+ ],
+ "phien_ban_ca": 1,
+ "ghi_chu_bien_tap": [
+  "25/12/2026: viết TH-0975. Đã đọc TL-0183, TL-0205, TL-0214, TL-0209, TL-0221, TL-0208, TL-0137, TL-0127, TL-0123, TL-0131, TL-0286, TL-0010, TL-0211.",
+  "Theo sổ mâu thuẫn: nội soi đại tràng khi đã thấy búi trĩ (TH-0995), soi hậu môn (TH-0970), chất xơ 20–30 g hay từ 30 g (TH-1478), paracetamol người cao tuổi (TH-0295).",
+  "Thiếu tài liệu: hướng dẫn trĩ của Bộ Y tế; thời gian thử bảo tồn; liều flavonoid; khiêng nặng."
+ ]
+}
