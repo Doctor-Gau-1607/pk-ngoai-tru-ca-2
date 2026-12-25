@@ -1,0 +1,583 @@
+{
+ "ma_ca": "TH-1348",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "TH_viem_gan_a_cap",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Viêm gan A cấp",
+  "chan_doan_phai_loai_tru": [
+   "Viêm gan B/E cấp",
+   "Tắc mật"
+  ],
+  "nhom_tuoi": "Học sinh (6–15 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Từng khám 3 nơi không khỏi",
+  "rang_buoc_nguon_luc": "Không có xét nghiệm nào",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Học sinh",
+  "yeu_to_khoi_phat": "Sau tự uống kháng sinh",
+  "thuoc_dang_dung": "Thuốc bôi ngoài da không rõ",
+  "ly_do_that_su_den_kham": "Sợ đột quỵ"
+ },
+ "benh_nhan": {
+  "ten": "Cao Bảo Ngân",
+  "tuoi": 9,
+  "gioi": "Nữ",
+  "nghe": "Học sinh lớp 4",
+  "can_nang": 28,
+  "chieu_cao": 133,
+  "xung_ho": "Bác sĩ gọi bé là 'con'; bé Ngân xưng 'con', gọi 'bác sĩ'. Mẹ bé: bác sĩ gọi 'chị', chị Thắm xưng 'em', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Bé hiền, hơi rụt rè, đang mệt, trả lời ngắn nhưng kể được mình thấy gì. Mẹ thức mấy đêm, mệt và mất lòng tin sau ba nơi khám, nói nhiều lúc đầu, mang theo một túi nylon đựng vỏ thuốc.",
+  "kieu_nhieu": "Từng khám 3 nơi không khỏi: mẹ mệt mỏi, nghi ngờ ('mấy chỗ kia hỏi rồi', 'mỗi nơi nói một kiểu'), trả lời cụt khi thấy hỏi lại chuyện cũ. Dịu hẳn khi bác sĩ xem từng loại thuốc, sắp lại trình tự bệnh và nói rõ vì sao cần hỏi. Không tự kể chuyện thuốc bôi và chuyện ông ngoại nếu không được hỏi đúng chỗ.",
+  "nguoi_nha": "Mẹ bé, chị Thắm, 34 tuổi, bán tạp hóa, đưa con đến. Chị trả lời phần thuốc, ngày giờ, tiêm chủng, gia đình; bé trả lời khi được hỏi trực tiếp về chỗ đau, ngứa, đầu nhức, chuyện ở trường.",
+  "ten_nguoi_nha": "Mẹ bé (chị Thắm)",
+  "ngoai_hinh": {
+   "da": "#e2bd7c",
+   "toc": "#1c1410",
+   "kieuToc": "dai",
+   "ao": "#f4f4f0",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#dcab84",
+    "toc": "#261b15",
+    "kieuToc": "dai",
+    "ao": "#8fae9a",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Mệt, chán ăn hơn một tuần, nay vàng mắt; đã khám ba nơi không khỏi",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "sieu_am",
+   "tham_do"
+  ],
+  "loi_bao": "Phòng khám không làm được xét nghiệm nào: không máy xét nghiệm, không que thử, không siêu âm, không nhận mẫu gửi đi. Bệnh viện đa khoa huyện cách 12 km, có đủ, lấy máu buổi sáng thì trong ngày có phần lớn kết quả."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé gái 9 tuổi, học lớp 4, 28 kg, mẹ đưa đến lúc 8 giờ sáng vì mệt, chán ăn hơn một tuần, hôm qua thấy mắt vàng. Sinh hiệu: mạch 92 l/p, HA 100/62 mmHg, nhiệt 37,2 °C, thở 22 l/p, SpO₂ 99%. Bé tỉnh, tự đi vào phòng khám.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Cho bé Ngân về hẹn tuần sau thì không ai biết INR, trong khi đây là chỉ số để phát hiện suy gan cấp ở một trẻ đang vàng da (QĐ 3312/2015, Tiếp cận suy gan cấp ở trẻ em mục 2; ACG 2017 khuyến cáo 19). Chưa có IgM anti-HAV nên chưa khẳng định được bệnh, dự phòng cho bố mẹ và em trai dễ trễ quá mốc 2 tuần (WHO 2022, mục dự phòng sau phơi nhiễm; CDC/ACIP 2020, phụ lục B), và tắc mật vẫn chưa được loại. Chị Thắm mất nốt lòng tin, rất có thể lại đi nơi thứ năm và thêm một mớ thuốc.",
+    "theo_doi": "Giữ bé nằm lại phòng khám theo dõi vài giờ không trả lời được câu hỏi nào cần trả lời: nhìn bằng mắt không biết INR, men gan, bilirubin hay siêu âm đường mật, và viêm gan A cũng không có thuốc đặc hiệu để dùng tại đây (QĐ 5447/2014 mục III.1). Mẹ con còn lỡ giờ lấy máu buổi sáng ở bệnh viện huyện, nên kết quả dễ lùi sang hôm sau.",
+    "nhap_vien": "Cho nhập viện luôn hay truyền dịch khi chưa có một kết quả nào là vội: bé tỉnh, uống được, không chảy máu, sinh hiệu ổn, và bệnh thường diễn biến nhẹ, tự khỏi (QĐ 5447/2014 mục I.4, II.1). Trong tài liệu đã tải, dấu hiệu buộc chuyển chuyên khoa gan ngay là đông máu kéo dài hoặc bệnh não (ACG 2017 khuyến cáo 19), mà đông máu thì phải xét nghiệm mới biết. Nằm viện không cần thiết khiến bé nghỉ học lâu, mẹ đóng cửa tiệm, tốn kém thêm.",
+    "cap_cuu": "Gọi xe cấp cứu vì sợ đột quỵ là quá tay: bé tỉnh táo, nói rõ, không méo mặt, không yếu tay chân, đi lại bình thường, nhức đầu đã hết theo cơn sốt. Chụp CT não lúc này không có chỉ định, làm bé sợ, gia đình tốn kém và càng tin rằng con bị bệnh ở não, trong khi vấn đề đang ở gan bị bỏ lại phía sau."
+   },
+   "loi_mo": "Bác sĩ ơi, cháu bệnh hơn tuần nay rồi, em đưa đi ba chỗ, uống đủ thứ mà giờ mắt lại vàng. Em chẳng biết nghe ai nữa, bác sĩ coi kỹ cho cháu với.",
+   "sinh_hieu": {
+    "mach": 92,
+    "ha": "100/62",
+    "nhiet": "37,2",
+    "nhip_tho": 22,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Cháu mệt, không chịu ăn hơn một tuần. Đi ba nơi, uống thuốc không đỡ, hôm qua em thấy tròng trắng mắt cháu vàng.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, đã qua ba nơi"
+    },
+    {
+     "id": "trinh_tu",
+     "noi_dung": "Hôm nay là ngày thứ 10. Ngày 1 sốt 38,5 °C, mệt, nhức đầu, rát họng nhẹ. Ngày 3–5 chán ăn, buồn nôn, nôn vài lần, tức bụng bên phải. Ngày 6 hết sốt. Ngày 7 nước tiểu sẫm, bắt đầu ngứa. Ngày 9 (hôm qua) mắt vàng rõ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Trình tự: tiền vàng da, hết sốt rồi vàng da"
+    },
+    {
+     "id": "kham_truoc",
+     "noi_dung": "Ngày 3 phòng mạch gần nhà bảo viêm họng, dặn uống tiếp kháng sinh. Ngày 5 phòng khám tư ở thị trấn bảo rối loạn tiêu hóa do kháng sinh, cho men vi sinh và thuốc chống nôn. Ngày 8 ông lang trong xóm bảo nóng gan, dị ứng kháng sinh, dặn ngưng kháng sinh và bán cho tuýp thuốc bôi. Chưa nơi nào lấy máu hay siêu âm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ba nơi khám, ba nhãn chẩn đoán, chưa có xét nghiệm"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Ngày 2, tức là đã sốt mệt một ngày rồi, em tự ra hiệu thuốc mua amoxicillin gói 250 mg, cho uống ngày 3 gói. Uống đến ngày 8 thì ngưng. Trước đây uống thuốc này không bị sao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tự mua kháng sinh, bắt đầu SAU khi đã có triệu chứng"
+    },
+    {
+     "id": "paracetamol",
+     "noi_dung": "Thuốc hạ sốt là paracetamol gói 250 mg, mỗi lần một gói, ngày nhiều nhất 3 gói, từ ngày 1 đến ngày 6. Không uống thuốc cảm gói phối hợp nào khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Liều paracetamol (không quá liều)"
+    },
+    {
+     "id": "thuoc_boi",
+     "noi_dung": "Đang bôi ngày hai lần một tuýp kem trắng ông lang bán, vỏ không có nhãn, không biết là thuốc gì, bôi tay chân chỗ cháu gãi. Ông ấy còn dặn nấu nước lá cho uống nhưng em chưa nấu.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'cháu đang uống thuốc gì' thì chỉ kể thuốc uống. Chỉ kể khi bác sĩ hỏi thuốc bôi, thuốc nam, thuốc không nhãn, ngứa thì làm gì, hoặc khi khám thấy lớp kem trên da và hỏi.",
+     "k": 1,
+     "y": "Thuốc bôi ngoài da không rõ loại"
+    },
+    {
+     "id": "ngua_phan",
+     "noi_dung": "Con ngứa tay chân, ngứa nhiều về đêm. Nước tiểu màu như nước trà đậm. Sáng nay phân vàng nhạt hơn mọi khi nhưng vẫn vàng, không trắng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nước tiểu sẫm, ngứa, phân không bạc trắng"
+    },
+    {
+     "id": "dau_bung",
+     "noi_dung": "Con tức âm ỉ dưới sườn bên phải, ăn hay không ăn cũng vậy. Không đau quặn từng cơn, không đau dữ dội, không lan ra lưng. Trước giờ chưa từng đau kiểu này, bụng không có cục gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tức hạ sườn phải, không cơn đau quặn mật"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Cháu tỉnh, nói chuyện bình thường, ngủ nhiều hơn nhưng gọi là dậy ngay, không nói lẫn, không bứt rứt khác thường. Không chảy máu cam, chân răng, không bầm da. Uống nước, sữa được, sáng nay nôn một lần, đi tiểu đều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc dấu suy gan: không lơ mơ, không chảy máu"
+    },
+    {
+     "id": "nhuc_dau",
+     "noi_dung": "Con nhức đầu lúc sốt, hết sốt thì hết. Đứng dậy nhanh thì hơi choáng vì ăn ít. Không méo miệng, không yếu tay chân, không nói đớ, không nhìn một thành hai, không té hay đập đầu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nhức đầu theo sốt, không dấu thần kinh khu trú"
+    },
+    {
+     "id": "dich_te",
+     "noi_dung": "Con hay mua đá bào, kem que, xoài lắc ở xe đẩy trước cổng trường, khát thì uống trà đá ở đó. Ở nhà uống nước đun sôi. Cả nhà không đi đâu xa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn uống hàng rong trước cổng trường"
+    },
+    {
+     "id": "ban_hoc",
+     "noi_dung": "Bạn Khôi ngồi cùng bàn con nghỉ học từ ba tuần trước, cô nói bạn bị vàng da. Lớp còn một bạn nữa cũng nghỉ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bạn cùng lớp vàng da (nguồn phơi nhiễm)"
+    },
+    {
+     "id": "tiem_chung",
+     "noi_dung": "Sổ tiêm của cháu có mũi viêm gan B lúc mới sinh và đủ các mũi '5 trong 1'; chưa tiêm viêm gan A. Lúc mang thai em xét nghiệm viêm gan B âm tính. Cháu chưa từng truyền máu hay mổ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiêm chủng viêm gan B, chưa tiêm viêm gan A"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Nhà bốn người: vợ chồng em (em 34, anh 37 tuổi), cháu và thằng em 4 tuổi, ai cũng khỏe. Ăn chung mâm, chung nhà vệ sinh. Chưa ai tiêm viêm gan A, chưa ai bệnh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Người sống chung cần dự phòng"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Ông ngoại cháu bị đột quỵ hai tháng trước, giờ còn liệt nửa người. Hôm đầu ông cũng chỉ kêu mệt, nhức đầu rồi nằm ngủ, cả nhà tưởng cảm. Giờ cháu nhức đầu, ngủ suốt, mặt mũi đổi màu, em sợ con bị đột quỵ. Đêm qua em thức canh cháu.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chị lo nhất điều gì, sợ cháu bị bệnh gì, hoặc trong nhà gần đây có ai bệnh nặng.",
+     "k": 1,
+     "y": "Lý do thật: sợ con bị đột quỵ như ông ngoại"
+    },
+    {
+     "id": "mat_niem_tin",
+     "noi_dung": "Ba chỗ rồi, hết hơn một triệu, chỗ này bảo tại kháng sinh, chỗ kia bảo nóng gan. Giờ bác sĩ bảo gì em cũng phân vân.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Mệt mỏi, mất lòng tin"
+    },
+    {
+     "id": "thi_cu",
+     "noi_dung": "Tuần trước khi bệnh con thức khuya ôn thi học kỳ, mẹ bảo chắc học nhiều nên mệt.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Ôn thi, thức khuya"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Trước giờ cháu khỏe, không bệnh gan, không dị ứng thuốc, không uống thuốc gì lâu dài.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, trả lời đúng ngày, đúng tên lớp; mệt. Vàng da và niêm mạc mức vừa. Không chấm xuất huyết, không bầm tím, không phù. Môi hơi khô, uống được. Đưa hai tay ra trước không thấy run vẫy.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Củng mạc hai mắt vàng rõ, kết mạc không đỏ, không xuất huyết. Đồng tử đều, phản xạ ánh sáng tốt, nhìn không đôi.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng. Gan sờ được 2 cm dưới bờ sườn phải, mềm, bờ đều, ấn tức. Murphy âm tính, không sờ thấy túi mật hay khối dưới sườn. Lách không sờ thấy, không cổ trướng.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng. Mặt cân đối, nói rõ, sức cơ tứ chi đều hai bên, ngón tay chỉ mũi đúng, đi thẳng vững. Cổ mềm, không dấu màng não, không dấu thần kinh khu trú.",
+     "k": 1
+    },
+    "nuoc_tieu_mau": {
+     "a": "Nước tiểu mới màu nâu sẫm như nước trà đậm, trong, lắc có bọt vàng.",
+     "k": 1
+    },
+    "da": {
+     "a": "Da vàng. Vài vết gãi ở cẳng tay, cẳng chân, trên đó còn lớp kem trắng. Không sẩn mề đay, không mụn nước, không ban, không chấm xuất huyết.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng không đỏ, amidan không to, không giả mạc. Mũi thông.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Không sờ thấy hạch cổ to, tuyến giáp không to.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 100/62 mmHg, mạch 92 l/p; đứng 1 phút 96/60 mmHg, mạch 104 l/p, không choáng.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 92 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 92 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 22 l/p, không co lõm lồng ngực. Rì rào phế nang êm, phổi không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 22 l/p. Không co lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "nhan_tram_tre": {
+     "a": "Cân nặng 28 kg, cao 133 cm; mẹ nói trước ốm cân khoảng 29 kg.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "liver": {
+     "v": "e",
+     "r": "AST 890 U/L · ALT 1.150 U/L",
+     "ab": 1,
+     "n": "Cần để biết có tổn thương tế bào gan và mức độ (QĐ 5447/2014 mục II.2). Phòng khám không làm được: ghi vào giấy chuyển."
+    },
+    "chuc_nang_gan": {
+     "v": "e",
+     "r": "Bilirubin toàn phần 96 µmol/L, trực tiếp 68 µmol/L · ALP 310 U/L · GGT 85 U/L · Albumin 40 g/L · INR 1,1",
+     "ab": 1,
+     "n": "Phần quyết định an toàn: INR tìm suy gan (QĐ 3312/2015, suy gan cấp ở trẻ em mục 2; ACG 2017 khuyến cáo 19); bilirubin trực tiếp, ALP, GGT giúp xem kiểu tổn thương. ALP ở trẻ đang lớn cao sinh lý (ACG 2017, phần alkaline phosphatase)."
+    },
+    "huyet_thanh_hav_hev": {
+     "v": "e",
+     "r": "IgM anti-HAV dương tính · IgM anti-HEV âm tính · IgM anti-HBc âm tính",
+     "n": "Chẩn đoán xác định viêm gan A cần IgM anti-HAV (QĐ 5447/2014 mục II.3; WHO 2022, mục Diagnosis); IgM anti-HEV cho viêm gan E (QĐ viêm gan E 2014 mục II.3); HBsAg và IgM anti-HBc cho viêm gan B cấp (ACG 2017 khuyến cáo 3)."
+    },
+    "abdus": {
+     "v": "e",
+     "r": "Gan hơi to, nhu mô giảm âm nhẹ đều. Túi mật xẹp, thành hơi dày, không sỏi. Đường mật trong và ngoài gan không giãn, không thấy nang ống mật chủ. Lách không to, không dịch ổ bụng.",
+     "n": "Đường mật giãn gợi ý nguyên nhân ngoài gan, không giãn gợi ý trong gan, nhưng vài bệnh đường mật siêu âm không thấy (ACG 2017, phần alkaline phosphatase). Ở trẻ vàng da, siêu âm gan mật là bước tìm nang ống mật chủ, sỏi (QĐ 3312/2015, lưu đồ tiếp cận vàng da ứ mật)."
+    },
+    "virus_mau": {
+     "v": "u",
+     "r": "HBsAg âm tính · Anti-HCV âm tính · HIV âm tính",
+     "n": "HBsAg đi cùng IgM anti-HBc để loại viêm gan B cấp (ACG 2017 khuyến cáo 3)."
+    },
+    "inr": {
+     "v": "u",
+     "r": "INR 1,1",
+     "n": "INR nằm trong bộ chức năng gan đã ghi (ACG 2017 khuyến cáo 19)."
+    },
+    "que_nt": {
+     "v": "u",
+     "r": "Bilirubin (++), urobilinogen tăng, còn lại âm tính",
+     "ab": 1,
+     "n": "Ở đây không có que thử; quan sát màu nước tiểu bằng mắt."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Hb 126 g/L · BC 5,6 G/L (lympho 48%) · TC 230 G/L",
+     "n": "Không quyết định chẩn đoán; bệnh viện huyện có thể làm thêm."
+    },
+    "paracetamol_mau": {
+     "v": "n",
+     "r": "Dưới ngưỡng phát hiện",
+     "n": "Liều mẹ kể (250 mg mỗi lần, không quá 3 lần/ngày, đã ngưng 4 ngày) không gợi ý quá liều."
+    },
+    "ct_nao": {
+     "v": "n",
+     "r": "Không phát hiện bất thường",
+     "n": "Không có dấu thần kinh khu trú, không chấn thương đầu."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm gan A cấp thể vàng da (nghĩ nhiều, chờ IgM anti-HAV), chưa có dấu suy gan; không có dấu hiệu đột quỵ",
+     "ok": 1,
+     "n": "Sốt, mệt, chán ăn, nôn rồi hết sốt thì nước tiểu sẫm, vàng mắt, gan to mềm, ở trẻ học sinh chưa tiêm viêm gan A, có bạn cùng bàn vàng da (QĐ 5447/2014 mục I.3, II.1, II.3)."
+    },
+    {
+     "t": "Viêm gan B cấp",
+     "n": "Ít nghĩ: đã tiêm viêm gan B từ lúc sinh, mẹ HBsAg âm tính, không truyền máu, không mổ. Lâm sàng không phân biệt được các viêm gan vi rút, nên vẫn cần HBsAg và IgM anti-HBc (ACG 2017 khuyến cáo 3)."
+    },
+    {
+     "t": "Viêm gan E cấp",
+     "n": "Triệu chứng và đường ăn uống giống viêm gan A (QĐ viêm gan E 2014 mục II.1, II.3): chỉ phân biệt bằng IgM anti-HEV."
+    },
+    {
+     "t": "Tắc mật (sỏi ống mật chủ, nang ống mật chủ, khối chèn đường mật)",
+     "n": "Ít nghĩ: tức âm ỉ, không cơn quặn mật, phân không bạc trắng, không sờ thấy túi mật hay khối, có giai đoạn sốt giống nhiễm vi rút. Ngứa và phân nhạt vẫn gặp khi ứ mật trong gan (ACG 2017, phần bệnh sử) nên cần siêu âm và bilirubin."
+    },
+    {
+     "t": "Tổn thương gan do thuốc (amoxicillin, thuốc bôi không rõ, paracetamol quá liều)",
+     "n": "Ít nghĩ: sốt mệt có trước ngày uống amoxicillin; paracetamol khoảng 9 mg/kg/lần, không quá 27 mg/kg/ngày. Kháng sinh vẫn là nhóm thuốc có thể làm tăng men gan và cần hỏi mọi thuốc không kê đơn (ACG 2017, mục DILI, khuyến cáo 11)."
+    },
+    {
+     "t": "Đột quỵ não",
+     "n": "Không có méo mặt, yếu liệt, nói khó, thất điều (dấu FAST/BE-FAST – ERC 2025 First Aid); nhức đầu đi theo sốt; khám thần kinh bình thường."
+    },
+    {
+     "t": "Suy gan cấp, bệnh não gan",
+     "n": "Chưa có dấu lâm sàng: tỉnh, không kích động, không li bì, không chảy máu (QĐ 3312/2015, suy gan cấp ở trẻ em mục 4). Chỉ loại được khi có INR."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển bệnh viện đa khoa huyện (khám Nhi) ngay buổi sáng nay để xét nghiệm và siêu âm; mẹ đưa đi, không cần xe cấp cứu",
+     "v": "c",
+     "n": "Phòng khám không làm được xét nghiệm nào, mà chẩn đoán xác định cần IgM anti-HAV (QĐ 5447/2014 mục II.3) và an toàn cần INR (ACG 2017 khuyến cáo 19; QĐ 3312/2015, suy gan cấp mục 2). Bé tỉnh, không chảy máu, sinh hiệu ổn."
+    },
+    {
+     "t": "Viết giấy chuyển đầy đủ: trình tự ngày bệnh, ba nơi đã khám, tên – liều – ngày dùng từng thuốc, tuýp kem không nhãn, bạn cùng lớp vàng da; đề nghị AST, ALT, bilirubin toàn phần – trực tiếp, ALP, GGT, albumin, PT/INR, IgM anti-HAV, HBsAg, IgM anti-HBc, IgM anti-HEV, siêu âm bụng",
+     "v": "c",
+     "n": "Chỉ định đủ một lần để mẹ con không phải lấy máu lại (ACG 2017 khuyến cáo 3, 4, 11; QĐ 5447/2014 mục II.2)."
+    },
+    {
+     "t": "Không dùng lại kháng sinh; ngưng tuýp thuốc bôi không nhãn, không uống nước lá và thuốc chống nôn chưa rõ tên; mang tất cả vỏ, tuýp theo",
+     "v": "c",
+     "n": "Viêm gan A không có điều trị đặc hiệu và cần hạn chế thuốc, hóa chất gây độc gan (QĐ 5447/2014 mục III.1, III.2.1); hỏi và rà cả thuốc không kê đơn, thuốc dân gian (ACG 2017 khuyến cáo 11)."
+    },
+    {
+     "t": "Chưa cho thuốc hạ sốt, giảm đau thường quy (đang 37,2 °C); nếu sốt trước khi gặp bác sĩ bệnh viện: không dùng, hoặc paracetamol đơn chất liều thấp 10 mg/kg/lần (280 mg), cách ít nhất 6 giờ; không tự dùng ibuprofen",
+     "v": "c",
+     "n": "Hai cách theo sổ mâu thuẫn: đang hủy tế bào gan thì chống chỉ định (QĐ 361/2014, phụ lục thuốc giảm đau mục 3.1, viết cho bệnh cơ xương khớp), hoặc dùng liều hạn chế (QĐ 361/2014 phụ lục NSAID mục 3.3: dưới 3 g/ngày khi có bệnh gan, người lớn). Liều trẻ em 10–15 mg/kg mỗi 6 giờ (QĐ 3312/2015, Tay chân miệng mục 4.2.1); không dùng liều cao vì độc gan (cùng văn bản, phần Dengue suy gan)."
+    },
+    {
+     "t": "Nghỉ ngơi, hoạt động nhẹ; uống đủ nước, chia nhiều bữa nhỏ, đủ đạm và vitamin, thêm hoa quả, bớt mỡ động vật",
+     "v": "c",
+     "n": "QĐ 5447/2014 mục III.2.1 (chia bữa nhỏ là lời khuyên của người soạn vì bé đang buồn nôn). Không cần kiêng khem thêm."
+    },
+    {
+     "t": "Nghỉ học, rửa tay xà phòng sau đi vệ sinh và trước khi ăn, dùng riêng ly chén khăn, không để bé đụng vào đồ ăn của cả nhà và em",
+     "v": "c",
+     "n": "Đa số hết lây khoảng 1 tuần sau khi vàng da, riêng trẻ em có thể thải vi rút tới 10 tuần (CDC/ACIP 2020, Clinical Features) nên còn giữ vệ sinh sau khi đi học lại; rửa tay (QĐ 5447/2014 mục IV.2). Dùng riêng đồ ăn uống là lời dặn của người soạn."
+    },
+    {
+     "t": "Hẹn với gia đình: có IgM anti-HAV dương tính là bố, mẹ, em trai 4 tuổi tiêm 1 liều vắc xin viêm gan A ngay, không để quá 2 tuần từ lúc tiếp xúc",
+     "v": "c",
+     "n": "Vắc xin dự phòng sau phơi nhiễm càng sớm càng tốt, trong 2 tuần (WHO 2022); 12 tháng đến 40 tuổi khỏe mạnh: 1 liều, không cần globulin, mũi 2 sau ít nhất 6 tháng (CDC/ACIP 2020 Bảng 4)."
+    },
+    {
+     "t": "Báo trạm y tế và nhà trường vì trong lớp đã có bạn vàng da, để tìm nguồn chung (nước đá, hàng rong cổng trường)",
+     "v": "c",
+     "n": "Nhiều trẻ cùng trường mắc thì phải điều tra nguồn chung; dự phòng cho bạn học khi điều tra thấy có lây trong trường (CDC/ACIP 2020, mục Schools và phụ lục B)."
+    },
+    {
+     "t": "Nói thẳng về nỗi sợ đột quỵ: khám thần kinh bình thường, mệt và ngủ nhiều đi cùng bệnh gan; dạy mẹ nhận méo mặt, yếu tay chân, nói khó",
+     "v": "c",
+     "n": "Thang FAST/BE-FAST là công cụ nhận diện đột quỵ cho người sơ cứu (ERC 2025 First Aid)."
+    },
+    {
+     "t": "Dặn đi bệnh viện ngay, kể cả đang đêm, nếu: khó đánh thức, li bì, nói lẫn, kích động; chảy máu, bầm da; nôn liên tục không uống được; đau bụng tăng dữ dội; sốt cao lại; bụng hoặc chân phù; tiểu rất ít",
+     "v": "c",
+     "n": "Dấu suy gan, hôn mê gan ở trẻ: kích động, lơ mơ, ngủ gà, li bì, xuất huyết, phù, cổ trướng (QĐ 3312/2015, suy gan cấp mục 4; QĐ 5447/2014 mục II.4.2)."
+    },
+    {
+     "t": "Sắp lại cho mẹ thấy vì sao ba nơi trước khó nhận ra, nói rõ đang biết gì, chưa biết gì; hẹn gặp lại ngay sau khi có kết quả (trong 1–3 ngày)",
+     "v": "c",
+     "n": "Giai đoạn đầu giống cảm, rối loạn tiêu hóa (WHO 2022, mục Disease). Không chê nơi trước. Mốc 1–3 ngày là quyết định của người soạn, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kê thuốc hỗ trợ gan (BDD, glutathion, L-ornithin L-aspartat, lợi mật)",
+     "v": "a",
+     "n": "QĐ 5447/2014 mục III.2.2 nêu nhóm thuốc, không có liều; tài liệu quốc tế đã tải không có mục này (sổ mâu thuẫn: kê chấm chấp nhận, không kê là đáp án)."
+    },
+    {
+     "t": "Đổi sang kháng sinh khác hoặc cho uống lại amoxicillin vì còn mệt và từng sốt",
+     "v": "w",
+     "n": "Bệnh do vi rút, không có điều trị đặc hiệu (QĐ 5447/2014 mục III.1); họng đã bình thường."
+    },
+    {
+     "t": "Cho về uống nước lá, thuốc 'mát gan' và hẹn tuần sau, không xét nghiệm",
+     "v": "w",
+     "n": "Thuốc, hóa chất không rõ cần tránh (QĐ 5447/2014 mục III.2.1); bỏ lỡ IgM, INR và cửa sổ dự phòng cho người nhà."
+    },
+    {
+     "t": "Truyền dịch 'giải độc gan' tại phòng khám cho mau hết vàng",
+     "v": "w",
+     "n": "Bé uống được; điều trị của QĐ 5447/2014 mục III không có truyền dịch giải độc."
+    },
+    {
+     "t": "Chuyển cấp cứu chụp CT não để mẹ yên tâm",
+     "v": "w",
+     "n": "Không có dấu thần kinh khu trú hay chấn thương đầu; làm lệch trọng tâm khỏi bệnh gan."
+    },
+    {
+     "t": "Chờ bé vàng da đậm mới chuyển; người nhà chưa ai bệnh thì chưa cần làm gì",
+     "v": "w",
+     "n": "Người sống chung đã phơi nhiễm trong giai đoạn lây mạnh nhất là 2 tuần trước vàng da (CDC/ACIP 2020), dự phòng chỉ còn giá trị trong 2 tuần (WHO 2022)."
+    },
+    {
+     "t": "Cho paracetamol liều cao, đều mỗi 4 giờ, thêm gói thuốc cảm phối hợp cho hết nhức đầu",
+     "v": "h",
+     "n": "Quá liều thuốc hạ sốt giảm đau là nguyên nhân suy gan cấp thường gặp nhất ở trẻ (QĐ 3312/2015, suy gan cấp mục 3); thuốc cảm phối hợp dễ cộng liều trên gan đang tổn thương."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm gan vi rút A cấp, thể vàng da thông thường: nghĩ nhiều trên lâm sàng, chờ IgM anti-HAV để xác định (QĐ 5447/2014 mục II.3)",
+     "Chưa có dấu hiệu suy gan trên lâm sàng; INR chưa biết nên chưa kết luận chắc",
+     "Cần loại trừ viêm gan B cấp, viêm gan E cấp, tắc mật, tổn thương gan do thuốc bằng xét nghiệm và siêu âm ở tuyến huyện",
+     "Không có dấu hiệu đột quỵ hay bệnh thần kinh cấp",
+     "Vấn đề đi kèm: nguồn lây trong lớp học; bố, mẹ, em trai 4 tuổi là người tiếp xúc cần dự phòng; gia đình đã mất lòng tin sau ba nơi khám"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh – trình tự là chìa khóa: sốt, mệt, chán ăn, buồn nôn, tức hạ sườn phải vài ngày; hết sốt thì nước tiểu sẫm rồi vàng mắt. Đây là bệnh cảnh viêm gan vi rút cấp điển hình (QĐ 5447/2014 mục II.1; WHO 2022, mục Disease). Trẻ lớn và người lớn thường có triệu chứng, hơn 70% vàng da; trẻ dưới 6 tuổi phần lớn không triệu chứng (CDC/ACIP 2020).",
+     "Hỏi dịch tễ: bạn cùng bàn vàng da từ ba tuần trước, ăn đá, kem, trái cây xe đẩy, chưa tiêm viêm gan A. Ủ bệnh trung bình 28 ngày, khoảng 15–50 ngày (CDC/ACIP 2020) hoặc thường 14–28 ngày, có thể tới 50 ngày (WHO 2022). Nhiễm HAV hay gặp nhất ở lứa 5–14 tuổi (QĐ 5447/2014 mục I.3).",
+     "'Uống kháng sinh rồi vàng da' là bẫy tự nhiên của gia đình: amoxicillin bắt đầu từ ngày 2, khi bé đã sốt mệt từ ngày 1. Vẫn phải ghi đủ tên, liều, ngày dùng và tuýp kem không nhãn vì tổn thương gan do thuốc chỉ được gạt khi đã rà hết (ACG 2017 khuyến cáo 11). Không vội ghi 'dị ứng amoxicillin' vào sổ của bé: không có biểu hiện dị ứng nào.",
+     "Liều paracetamol: 250 mg / 28 kg ≈ 9 mg/kg/lần, tối đa 750 mg/ngày ≈ 27 mg/kg/ngày, dưới mức thường dùng cho trẻ 10–15 mg/kg mỗi 6 giờ (QĐ 3312/2015). Không quá liều.",
+     "Khám: vàng mắt, nước tiểu nâu sẫm, gan 2 cm dưới bờ sườn mềm, ấn tức, Murphy âm tính, không sờ thấy túi mật, lách không to. Tỉnh, không run vẫy, không chảy máu, không cổ trướng: chưa có dấu suy gan.",
+     "Tắc mật: không cơn quặn mật, không khối dưới sườn, phân vàng nhạt chứ không trắng. Ngứa, phân nhạt, nước tiểu sẫm cũng gặp khi ứ mật trong gan (ACG 2017, phần bệnh sử), nên lâm sàng không đủ để loại hẳn: cần bilirubin trực tiếp, ALP, GGT và siêu âm.",
+     "Viêm gan B và E: đã tiêm viêm gan B, mẹ HBsAg âm tính làm B ít khả năng; E lây đường ăn uống và biểu hiện giống hệt A (QĐ viêm gan E 2014). Lâm sàng và dịch tễ không phân biệt được các viêm gan vi rút (CDC/ACIP 2020, mục chẩn đoán): phải có huyết thanh.",
+     "Đột quỵ: nhức đầu đi cùng sốt, choáng khi đứng do ăn ít (HA tư thế không tụt), khám thần kinh bình thường. Phải khám thần kinh đầy đủ vì hai lẽ: trả lời được nỗi sợ thật của mẹ, và ngủ nhiều ở trẻ vàng da phải được phân biệt với bệnh não gan (QĐ 3312/2015, suy gan cấp mục 4).",
+     "Cận lâm sàng cần gì ở nơi có: AST, ALT, bilirubin tăng và IgM anti-HAV dương tính là đủ xác định (QĐ 5447/2014 mục II.2–II.3); PT/INR để tiên lượng. Suy gan cấp ở trẻ: tổn thương gan, không bệnh gan mạn, rối loạn đông máu không đáp ứng vitamin K, INR trên 1,5 nếu có hôn mê gan hoặc trên 2 nếu không (QĐ 3312/2015, suy gan cấp mục 2).",
+     "Dừng lại tự hỏi trước khi chốt: nếu không phải A thì là gì? Dữ kiện nào chưa giải thích (ngứa, phân nhạt)? Điều gì sẽ buộc đổi hướng (INR kéo dài, đường mật giãn, IgM anti-HAV âm tính)?"
+    ],
+    "phan_tich_xu_tri": [
+     "Vì sao chuyển trong ngày mà không cấp cứu: nơi đây không trả lời được ba câu (có phải A không, gan còn đủ chức năng không, đường mật có tắc không), còn lâm sàng chưa có dấu nặng. ACG 2017 khuyến cáo 19 yêu cầu chuyển chuyên khoa gan ngay khi PT kéo dài hoặc có bệnh não. Tài liệu đã tải không nêu tiêu chuẩn nhập viện riêng cho viêm gan A; bác sĩ bệnh viện quyết định sau khi có kết quả.",
+     "Không có thuốc đặc hiệu; chăm sóc hỗ trợ: nghỉ, ăn đủ đạm và vitamin, giảm mỡ động vật, tăng hoa quả, hạn chế thuốc độc gan (QĐ 5447/2014 mục III; WHO 2022: điều trị triệu chứng, theo dõi lâm sàng và xét nghiệm). Thuốc bảo vệ gan theo QĐ 5447 mục III.2.2 là tùy chọn.",
+     "Tiên lượng để nói với mẹ: thường khỏi hoàn toàn, miễn dịch bền, không thành viêm gan mạn (QĐ 5447/2014 mục I.4; WHO 2022). Thể tối cấp hiếm: 2% (QĐ 5447/2014 mục II.4.2) hoặc dưới 1% (CDC/ACIP 2020), khác nhau do định nghĩa và dân số. Có thể tái phát triệu chứng: 3–20% (WHO 2022) hoặc 10–15% kéo dài, tái phát tới 6 tháng (CDC/ACIP 2020).",
+     "Dự phòng cho người nhà không nên để trôi: lây mạnh nhất 2 tuần trước khi vàng da (CDC/ACIP 2020), nên bố mẹ và em đã phơi nhiễm. Có huyết thanh xác nhận thì tiêm ngay trong ngày: em 4 tuổi và bố mẹ đều thuộc nhóm 1 liều vắc xin, không cần globulin (CDC/ACIP 2020 Bảng 4).",
+     "Nghỉ học ít nhất hết tuần đầu kể từ khi vàng da (mốc người soạn đặt theo thời gian lây của CDC/ACIP 2020), đi học lại khi bác sĩ khám thấy khỏe; trẻ còn có thể thải vi rút tới 10 tuần nên vẫn rửa tay kỹ.",
+     "Lấy lại lòng tin: đổ túi thuốc ra, xếp từng thứ theo ngày, nói vì sao mỗi nơi nghĩ như vậy ở thời điểm đó (lúc đầu giống cảm, rồi giống rối loạn tiêu hóa), đang nghĩ gì, chờ gì, khi nào gặp lại. Không hứa 'uống là khỏi', không chê nơi trước.",
+     "Những việc sai: đổi hoặc uống lại kháng sinh; nước lá, thuốc mát gan rồi hẹn; truyền dịch giải độc; chụp CT não để trấn an; paracetamol đều tay và thuốc cảm phối hợp; chờ vàng đậm mới chuyển."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Không kê thuốc cho bé Ngân tại phòng khám",
+      "ham_luong": "—",
+      "lieu": "Ngưng kháng sinh, thuốc bôi không nhãn, nước lá, thuốc chống nôn chưa rõ tên",
+      "duong": "—",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Đến khi bác sĩ bệnh viện đánh giá",
+      "ghi_chu": "QĐ 5447/2014 mục III.1, III.2.1: không có điều trị đặc hiệu, hạn chế thuốc độc gan."
+     },
+     {
+      "thuoc": "Vắc xin viêm gan A bất hoạt cho em trai 4 tuổi (khi IgM anti-HAV của bé Ngân dương tính)",
+      "ham_luong": "Theo loại có tại điểm tiêm; ví dụ Havrix 720 đơn vị ELISA/0,5 mL",
+      "lieu": "1 liều 0,5 mL; mũi 2 sau ít nhất 6 tháng",
+      "duong": "Tiêm bắp",
+      "thoi_diem": "Càng sớm càng tốt, trong 2 tuần sau tiếp xúc",
+      "so_ngay": "Một lần lúc này",
+      "ghi_chu": "CDC/ACIP 2020 Bảng 1 (liều 1–18 tuổi), Bảng 4 (dự phòng sau phơi nhiễm); WHO 2022."
+     },
+     {
+      "thuoc": "Vắc xin viêm gan A bất hoạt cho bố và mẹ",
+      "ham_luong": "Theo loại có tại điểm tiêm; ví dụ Havrix 1.440 đơn vị ELISA/1 mL",
+      "lieu": "Mỗi người 1 liều 1 mL; mũi 2 sau ít nhất 6 tháng",
+      "duong": "Tiêm bắp",
+      "thoi_diem": "Cùng ngày với em, trong 2 tuần sau tiếp xúc",
+      "so_ngay": "Một lần lúc này",
+      "ghi_chu": "CDC/ACIP 2020 Bảng 1 (liều từ 19 tuổi), Bảng 4 (12 tháng–40 tuổi khỏe mạnh: 1 liều, không cần globulin)."
+     }
+    ],
+    "dan_do": [
+     "Sáng nay đưa bé lên bệnh viện đa khoa huyện, mang giấy chuyển, túi thuốc, tuýp kem và sổ tiêm.",
+     "Ngưng kháng sinh, thuốc bôi không nhãn, nước lá, thuốc chống nôn chưa rõ tên. Không tự mua thuốc cảm, thuốc hạ sốt, thuốc bổ gan.",
+     "Đang không sốt thì không cần thuốc hạ sốt. Nếu sốt trước khi gặp bác sĩ: lau mát, uống nước; nếu thật cần chỉ paracetamol đơn chất 280 mg một lần, cách ít nhất 6 giờ, hoặc không dùng (QĐ 3312/2015; QĐ 361/2014), và báo bác sĩ.",
+     "Ăn những món bé ăn được, chia nhiều bữa nhỏ, đủ thịt cá trứng sữa, rau quả, bớt đồ mỡ; không cần nhịn hay kiêng khem khắt khe (QĐ 5447/2014 mục III.2.1).",
+     "Ngứa: cắt ngắn móng tay, tắm mát, không bôi gì chưa rõ tên.",
+     "Nghỉ học; cả nhà rửa tay xà phòng sau đi vệ sinh và trước khi ăn; bé dùng riêng ly, chén, khăn (QĐ 5447/2014 mục IV.2; dùng đồ riêng là lời dặn thêm). Ăn chín, uống nước đun sôi.",
+     "Khi có kết quả viêm gan A: bố, mẹ và em trai đi tiêm 1 liều vắc xin ngay, không chờ quá 2 tuần (WHO 2022; CDC/ACIP 2020).",
+     "Báo cô giáo và trạm y tế: trong lớp đã có bạn vàng da.",
+     "Đi bệnh viện ngay, kể cả ban đêm: khó đánh thức, li bì, nói lẫn, bứt rứt kích động; chảy máu chân răng, mũi, bầm da; nôn liên tục; đau bụng dữ dội; sốt cao lại; phù, bụng to; tiểu rất ít (QĐ 3312/2015; QĐ 5447/2014).",
+     "Đột quỵ nhận ra bằng méo mặt, yếu hoặc liệt tay chân, nói khó: nếu thấy ở bất kỳ ai trong nhà, gọi cấp cứu 115 ngay (ERC 2025 First Aid). Lúc này bé không có dấu nào.",
+     "Quay lại gặp bác sĩ trong 1–3 ngày, sau khi có kết quả, mang theo phiếu (mốc do người soạn đặt, không có trong tài liệu đã tải)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Mẹ đưa Ngân lên bệnh viện huyện ngay sáng đó. AST 890, ALT 1.150 U/L, bilirubin 96 µmol/L (trực tiếp 68), INR 1,1; IgM anti-HAV dương tính, IgM anti-HEV và IgM anti-HBc âm tính; siêu âm không giãn đường mật. Bác sĩ Nhi cho chăm sóc tại nhà, hẹn làm lại xét nghiệm. Ngay trong tuần, bố, mẹ và em trai được tiêm vắc xin viêm gan A; trạm y tế cùng nhà trường ghi nhận ba học sinh trong lớp mắc và kiểm tra xe hàng, nguồn nước đá trước cổng trường. Hai tuần sau Ngân ăn ngon lại, hết ngứa; sau khoảng 8 tuần mắt trong, men gan và bilirubin về bình thường. Không ai trong nhà mắc bệnh. Chị Thắm bảo lần này chị hiểu con mình bệnh gì và phải canh điều gì.",
+ "nhieu": [
+  "'Uống kháng sinh rồi vàng da': trình tự ngày cho thấy bé đã bệnh trước khi uống viên đầu tiên.",
+  "Ba nhãn chẩn đoán trước (viêm họng, rối loạn tiêu hóa, nóng gan dị ứng thuốc): mỗi nhãn chỉ giải thích được một lát cắt của bệnh.",
+  "Nỗi sợ đột quỵ và nhức đầu, ngủ nhiều: nhức đầu theo sốt, khám thần kinh bình thường.",
+  "Ôn thi, thức khuya: giải thích được mệt nhưng không giải thích được vàng mắt, nước tiểu sẫm."
+ ],
+ "bai_hoc_bien": [
+  "Học sinh 9 tuổi: bé tự kể được chuyện cổng trường và bạn cùng bàn; hỏi thẳng bé, đừng chỉ hỏi mẹ.",
+  "Ca điển hình: giá trị ở trình tự hỏi – khám – loại trừ, không chốt 'viêm gan A' chỉ vì trong lớp có bạn vàng da.",
+  "Đã khám 3 nơi: đừng bắt đầu bằng phê phán hay thêm một toa; xem lại mọi thuốc, ghép thành một dòng thời gian, viết một giấy chuyển đủ để không ai phải làm lại.",
+  "Không có xét nghiệm nào: lâm sàng đủ để nghĩ đúng nhưng không đủ để xác định và đánh giá an toàn; biết mình thiếu gì và chuyển đúng mức.",
+  "Sau tự uống kháng sinh: hỏi ngày uống viên đầu so với ngày có triệu chứng đầu tiên.",
+  "Thuốc bôi không rõ: phải hỏi riêng thuốc bôi, thuốc nam, thuốc người ta bán không nhãn; xem da thấy lớp kem thì hỏi.",
+  "Sợ đột quỵ: nỗi lo nằm ở người mẹ vì chuyện ông ngoại; khám thần kinh trước mặt mẹ và nói rõ kết quả mới giải được.",
+  "Ổn định, khỏi bệnh: kết cục tốt đến từ chuyển đúng lúc, dự phòng người nhà và dặn dấu nguy hiểm rõ ràng."
+ ],
+ "diem_nho": [
+  "Viêm gan A cấp: xác định bằng IgM anti-HAV; không có điều trị đặc hiệu (QĐ 5447/2014 mục II.3, III.1).",
+  "Trẻ vàng da: tìm PT/INR và tri giác trước tiên; trong định nghĩa suy gan cấp ở trẻ, INR trên 1,5 nếu có hôn mê gan, trên 2 nếu không (QĐ 3312/2015, mục 2).",
+  "Ủ bệnh trung bình 28 ngày (CDC/ACIP 2020); lây mạnh nhất 2 tuần trước vàng da, đa số hết lây sau 1 tuần, trẻ có thể thải vi rút tới 10 tuần.",
+  "Dự phòng sau phơi nhiễm: 1 liều vắc xin trong 2 tuần (WHO 2022); 12 tháng–40 tuổi khỏe mạnh không cần globulin (CDC/ACIP 2020 Bảng 4).",
+  "Lâm sàng không phân biệt được viêm gan A, B, E; ứ mật trong gan cũng gây ngứa, phân nhạt: cần huyết thanh và siêu âm."
+ ],
+ "nguon": [
+  "BYT QĐ 5447/QĐ-BYT 2014 – Hướng dẫn chẩn đoán, điều trị viêm gan vi rút A – TL-0174 – mục I, II, III, IV",
+  "BYT 2014 – Hướng dẫn chẩn đoán, điều trị viêm gan vi rút E – TL-0175 – mục II",
+  "BYT QĐ 3312/QĐ-BYT 2015 – bệnh thường gặp ở trẻ em – TL-0037 – Tiếp cận suy gan cấp ở trẻ em (mục 2–4); Vàng da ứ mật (lưu đồ); Tay chân miệng mục 4.2.1 (liều paracetamol); Sốt xuất huyết Dengue (suy gan)",
+  "BYT QĐ 361/QĐ-BYT 2014 – bệnh cơ xương khớp – TL-0286 – phụ lục thuốc giảm đau mục 3.1, phụ lục NSAID mục 3.3",
+  "WHO 2022 – Hepatitis A vaccines: position paper – TL-0181 – Disease, Diagnosis and treatment, Post-exposure prophylaxis",
+  "CDC/ACIP 2020 – Prevention of hepatitis A virus infection – kho tltk-10000-ca – Transmission, Clinical Features, Schools, Bảng 1, Bảng 4, phụ lục B",
+  "ACG 2017 – Evaluation of Abnormal Liver Chemistries – TL-0231 – khuyến cáo 3, 4, 11, 19; mục DILI, bệnh sử, alkaline phosphatase",
+  "ERC 2025 – First Aid – TL-0143 – nhận diện đột quỵ (FAST, BE-FAST)"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 25/12/2026. Trẻ 9 tuổi: nghề là học sinh; phần dịch tễ không đề cập đường lây qua quan hệ tình dục.",
+  "Phòng khám không xét nghiệm, không siêu âm, không que thử (khóa xn, sieu_am, tham_do); hướng đúng là chuyển tuyến huyện trong ngày, không cấp cứu.",
+  "Sổ mâu thuẫn: theo TH-1338 (thuốc hỗ trợ gan; tỉ lệ tái phát), TH-1333 (tỉ lệ tối cấp), TH-1329 (paracetamol khi tăng men gan). Không có mâu thuẫn mới.",
+  "Không có trong tài liệu đã tải: tiêu chuẩn nhập viện riêng của viêm gan A ở trẻ, số ngày nghỉ học theo quy định, liều paracetamol riêng cho trẻ viêm gan cấp, mốc tái khám."
+ ]
+}
