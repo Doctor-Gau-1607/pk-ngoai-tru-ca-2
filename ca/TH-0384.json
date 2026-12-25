@@ -1,0 +1,593 @@
+{
+ "ma_ca": "TH-0384",
+ "phien_ban_kho": "0.3",
+ "benh": "TH_gerd_khong_dien_hinh_tuc_nguc_khi_cui",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Trào ngược dạ dày thực quản (GERD)",
+  "chan_doan_phai_loai_tru": [
+   "Bệnh mạch vành",
+   "Loét thực quản"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Nông dân",
+  "yeu_to_khoi_phat": "Sau ăn thức ăn đường phố",
+  "thuoc_dang_dung": "Corticoid tự mua",
+  "ly_do_that_su_den_kham": "Không yên tâm với chẩn đoán trước"
+ },
+ "benh_nhan": {
+  "ten": "Lư Văn Kiệm",
+  "tuoi": 67,
+  "gioi": "Nam",
+  "nghe": "Nông dân (làm lúa và rẫy rau)",
+  "can_nang": 63,
+  "chieu_cao": 162,
+  "xung_ho": "Bác sĩ gọi ông là \"chú\". Ông xưng \"tôi\", gọi bác sĩ là \"bác sĩ\".",
+  "tinh_cach": "Chất phác, nói thẳng, hay so đo chi phí. Quen chịu đựng, ít khi đi khám. Đã nghi ngờ lời \"thiếu máu cơ tim\" nhưng ngại nói ra vì sợ phụ lòng người khám trước.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: mỗi lần bác sĩ nhắc tới xét nghiệm, chú hỏi ngay \"cái đó hết bao nhiêu, không làm có sao không\". Chỉ chịu khi nghe rõ xét nghiệm đó giúp quyết định được gì.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c68e63",
+   "toc": "#8a857e",
+   "kieuToc": "ngan",
+   "ao": "#7a8b6f",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 2,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Tức giữa ngực sau bữa tối, đang uống thuốc tim hai tuần không đỡ",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am",
+   "ct",
+   "noi_soi"
+  ],
+  "loi_bao": "Tối thứ Sáu, kỹ thuật viên đã về: phòng khám không chạy được xét nghiệm máu, không X-quang, không siêu âm, không CT, không nội soi. Còn dùng được: ống nghe, huyết áp kế, SpO₂, máy điện tim (điều dưỡng đo được), máy đường huyết mao mạch. Nội soi làm ở bệnh viện huyện ngày làm việc."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Tối thứ Sáu, 19 giờ 45. Ông Lư Văn Kiệm, 67 tuổi, nông dân trồng lúa và rau, đạp xe tới phòng khám sau bữa cơm vì tức giữa ngực. Ông đưa toa của một phòng mạch ghi \"thiếu máu cơ tim\". Sinh hiệu: HA 134/82 mmHg, mạch 76 l/p, nhiệt độ 36,6 °C, nhịp thở 17 l/p, SpO₂ 97%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "cap_cuu": "Gọi xe cấp cứu, ngậm thuốc, chuyển chú Kiệm ngay trong đêm là quá mức: chú không đau lúc nghỉ kéo dài quá 20 phút, cơn không mới nặng lên, điện tim bình thường (ESC 2023 mục 2.1). Chú tốn tiền xe đúng lúc chưa có tiền lúa, người nhà hoảng, còn câu hỏi thật \"tức vì đâu\" vẫn chưa được trả lời. Nguy hơn, lần sau có cơn thật chú có thể ngại gọi.",
+    "chuyen_tuyen": "Viết giấy chuyển đi tỉnh chụp mạch vành ngay lại lặp đúng lời khuyên chú đã không theo vì tốn kém: nhiều khả năng chú bỏ, tiếp tục uống trimetazidin và methylprednisolon. Cơn chưa theo gắng sức, khả năng bệnh vành thấp theo ESC 2024 (mục 3.2.1); khám tim theo hẹn thì được (QĐ 2248/2023 Bảng 2), chuyển khẩn thì không.",
+    "nhap_vien": "Giữ chú nằm viện theo dõi \"thiếu máu cơ tim\" khi huyết động ổn, điện tim bình thường và cơn gắn với cúi, nằm sau ăn là không cần. Chú mất mùa vụ, tốn chi phí, có thể bị làm thêm nhiều xét nghiệm không đổi được quyết định, trong khi thói quen ăn no rồi nằm và viên corticoid tự mua không ai đụng tới. Niềm tin mình bị tim càng khó gỡ."
+   },
+   "loi_mo": "Bác sĩ coi lại giùm tôi. Người ta nói tôi thiếu máu cơ tim, uống thuốc nửa tháng rồi mà tối nay ăn cơm xong lại tức ngang giữa ngực.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "134/82",
+    "nhiet": "36,6",
+    "nhip_tho": 17,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Tức, nghẹn ở giữa ngực khoảng ba tuần, từng cơn; tối nay ăn cơm xong lại bị. Hai tuần trước đi phòng mạch, được bảo là thiếu máu cơ tim, uống thuốc mà không thấy đỡ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "tinh_chat",
+     "noi_dung": "Tức, nghẹn sau xương ức, như có cục gì chặn, không đau nhói. Không lan vai, tay, hàm; không vã mồ hôi, không khó thở, không choáng. Mỗi cơn chừng 5–10 phút.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tính chất đau ngực"
+    },
+    {
+     "id": "hoan_canh",
+     "noi_dung": "Hay bị lúc cúi lâu nhổ cỏ, bón phân, và lúc ăn cơm tối xong nằm võng. Đứng thẳng người hay ngồi dậy, uống ngụm nước là dịu dần. Đêm có hôm đang ngủ phải ngồi dậy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tăng khi cúi, khi nằm sau ăn"
+    },
+    {
+     "id": "gang_suc",
+     "noi_dung": "Đạp xe ra chợ 4 cây số, vác bao phân, đi bộ lên đê không thấy tức. Nghỉ tay đứng yên mà vẫn đang cúi thì không hết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không theo gắng sức"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Ba tuần nay cơn vẫn kiểu đó, không dài hơn, không dày hơn, không có cơn nào quá mười mấy phút.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có kiểu tiến triển"
+    },
+    {
+     "id": "trao_chua",
+     "noi_dung": "Nhiều lần cúi hay nằm thì có nước chua ứa lên tới miệng, chú gọi là \"đờm chua\". Không thấy nóng rát như người bị đau bao tử nên nghĩ không dính gì tới bao tử.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi cụ thể về ợ chua, nước chua hay thức ăn trào lên miệng, đắng miệng.",
+     "k": 1,
+     "y": "Trào ngược nước chua (triệu chứng điển hình bị gọi khác đi)"
+    },
+    {
+     "id": "ho_khan_tieng",
+     "noi_dung": "Ba tuần nay ho khan về đêm, sáng dậy khàn tiếng, hay phải đằng hắng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng ngoài thực quản"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Nuốt không nghẹn, không đau. Không sụt cân, ăn vẫn được. Không nôn, không nôn ra máu, không đi cầu phân đen.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu báo động tiêu hóa"
+    },
+    {
+     "id": "ho_hap",
+     "noi_dung": "Không sốt, không ho đàm, không ho ra máu, không đổ mồ hôi đêm.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Ba tuần trước, bữa đi cân lúa trên chợ huyện, ăn bánh xèo với ốc len xào dừa ở quán vỉa hè, ăn thiệt no. Đêm đó bị tức ngực lần đầu; sáng hôm sau đi cầu lỏng một lần rồi thôi. Chú từng tưởng bị trúng thực.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát sau bữa ăn đường phố no, nhiều dầu mỡ"
+    },
+    {
+     "id": "sinh_hoat",
+     "noi_dung": "Chiều ở ruộng về, khoảng 7 giờ tối ăn một bữa no rồi nằm võng coi tivi, 9 giờ đi ngủ. Uống trà đậm. Hút thuốc lào hơn 30 năm, bỏ 8 năm nay. Rượu bỏ lâu rồi. Quần làm ruộng hay cột dây lưng chặt cho đỡ đau lưng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thói quen ăn, nằm, hút thuốc, thắt lưng chặt"
+    },
+    {
+     "id": "corticoid",
+     "noi_dung": "Đau lưng từ đợt làm đất, ra quầy thuốc mua \"thuốc khớp\" là methylprednisolon 4 mg, sáng 1 viên, chiều 1 viên, được 12 ngày. Trước đó không uống đợt nào. Vỏ vỉ còn trong túi áo.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi \"đang uống thuốc gì\" thì chỉ đưa toa thuốc tim. Chỉ kể khi bác sĩ hỏi thuốc đau lưng, đau khớp, thuốc tự mua ngoài quầy.",
+     "k": 1,
+     "y": "Corticoid tự mua (liều, thời gian)"
+    },
+    {
+     "id": "thuoc_phong_mach",
+     "noi_dung": "Thuốc phòng mạch cho: trimetazidin phóng thích chậm 35 mg, sáng 1 viên chiều 1 viên, uống đủ hai tuần. Phòng mạch chỉ đo huyết áp, nghe tim, không đo điện tim, dặn thôi làm ruộng và lên thành phố chụp mạch vành.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chẩn đoán và thuốc trước đó"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không uống aspirin, không uống thuốc giảm đau loại khác, không thuốc loãng xương, không kháng sinh trong cả tháng nay.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không NSAID, aspirin, bisphosphonat, kháng sinh"
+    },
+    {
+     "id": "goi_sua",
+     "noi_dung": "Có bữa tức quá, xin bà hàng xóm một gói \"thuốc sữa dạ dày\" uống thì dịu được một lúc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đỡ khi uống thuốc trung hòa acid"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Chưa từng bị tăng huyết áp, tiểu đường, nhồi máu hay tai biến. Chưa đo mỡ máu lần nào, chưa nội soi. Trong nhà không ai bị bệnh tim sớm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử, yếu tố nguy cơ"
+    },
+    {
+     "id": "tien",
+     "noi_dung": "Có thẻ bảo hiểm y tế nhưng lúa mới cân chưa lấy được tiền. Nghe nói chụp mạch vành ở thành phố phải đóng thêm mấy triệu nên chú chưa đi. Muốn biết cái nào cần làm thiệt thì làm, còn lại để sau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không đủ tiền xét nghiệm, cần xếp ưu tiên"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Chú không tin là tim: đạp xe, vác phân chẳng sao mà cúi xuống lại tức. Nhưng nghe chữ \"tim\" thì vợ không cho ra ruộng. Chú muốn có người coi lại cho rõ: có thiệt bị tim không, hay bệnh khác.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chú lo gì nhất, mong gì ở lần khám này, hoặc chú nghĩ sao về chẩn đoán ở phòng mạch.",
+     "k": 1,
+     "y": "Lý do thật: không yên tâm với chẩn đoán trước"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, niêm mạc hồng, không vàng da. Người rắn chắc, 63 kg, cao 162 cm (BMI 24,0). Mặt không tròn, không rạn da, không teo cơ gốc chi.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 1,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran, không rít.",
+     "k": 1,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn tức nhẹ thượng vị, không phản ứng thành bụng, không sờ thấy khối, gan lách không to.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ ở thành sau và vùng sau sụn phễu, không giả mạc trắng, amidan không sưng.",
+     "k": 0
+    },
+    "rang_ham_mat": {
+     "a": "Niêm mạc miệng không mảng trắng. Mặt trong răng cửa hàm trên mòn men nhẹ.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Không sờ thấy hạch cổ, hạch thượng đòn; tuyến giáp không to.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Ấn khớp ức sườn và thành ngực không đau, xoay vai không gây tức ngực. Co cứng nhẹ cơ cạnh sống thắt lưng hai bên, cúi hạn chế vì mỏi; Lasègue âm tính.",
+     "k": 1
+    },
+    "quan_sat_nuot": {
+     "a": "Uống nước và nhai bánh nuốt trơn, không đau, không sặc, không vướng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang đều 76 l/p, trục trung gian, PR và QRS bình thường. Không sóng Q bệnh lý, không chênh ST, không sóng T đảo.",
+     "n": "Ghi điện tim cho mọi người kể đau ngực, trừ khi có nguyên nhân ngoài tim hiển nhiên (ESC 2024 bảng khuyến cáo 1, I-C). Điện tim nghỉ thường vẫn bình thường sau cơn đau thắt ngực, nên không loại trừ bệnh vành (ESC 2024 mục 3.1.2.1). Rẻ, có ngay tối nay."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "7,4 mmol/L (khoảng 1 giờ sau ăn).",
+     "n": "Đang uống methylprednisolon 8 mg/ngày: tầm soát tăng đường do corticoid bằng đường huyết sau ăn hoặc bất kỳ, không chỉ đường đói (ADA 2026 mục 2)."
+    },
+    "noi_soi": {
+     "v": "u",
+     "r": "(Tối nay không nội soi được.)",
+     "n": "Xét nghiệm đổi được quyết định nhiều nhất: đánh giá viêm thực quản, loét, u và lấy mảnh làm test H. pylori (VNAGE 2023 Statement 3, 4). Nam trên 40 tuổi nên được nội soi (VNAGE 2023 Statement 3, viết cho khó tiêu chưa thăm dò; VNAGE 2026 nhắc lại ở bàn luận KC 3); đau ngực đã loại trừ tim thì cần đánh giá khách quan (ACG 2022 chẩn đoán KC 4). Hẹn ở bệnh viện huyện, không cấp cứu."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Hb 142 g/L, bạch cầu 8,1 G/L, tiểu cầu 236 G/L.",
+     "n": "Thiếu máu là dấu báo động (VNAGE 2023 Bảng 2) và có thể gây thiếu máu cục bộ cơ tim (ESC 2024 mục 3.1.2.2). Không có kỹ thuật viên: làm cùng buổi đi nội soi."
+    },
+    "lipid": {
+     "v": "u",
+     "r": "Cholesterol toàn phần 5,4 mmol/L, LDL-C 3,3 mmol/L, HDL-C 1,2 mmol/L, triglycerid 1,9 mmol/L.",
+     "n": "Người nghi hội chứng mạch vành mạn nên có mỡ máu gồm LDL-C (ESC 2024 bảng khuyến cáo 2, I-A). Không đổi xử trí tối nay: để cùng buổi nội soi."
+    },
+    "glu": {
+     "v": "a",
+     "r": "5,6 mmol/L",
+     "n": "Đánh giá đường huyết trong bộ xét nghiệm nền của đau ngực (ESC 2024 bảng khuyến cáo 2); đang dùng corticoid thì đường đói có thể bỏ sót (ADA 2026 mục 2)."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Creatinin 88 µmol/L.",
+     "n": "Thuộc bộ xét nghiệm nền khi nghi bệnh vành mạn (ESC 2024 bảng khuyến cáo 2)."
+    },
+    "trop": {
+     "v": "n",
+     "r": "(Tối nay không làm được.)",
+     "n": "Không có kiểu đau của hội chứng vành cấp: không đau kéo dài > 20 phút lúc nghỉ, không mới nặng, không tăng dần (ESC 2023 mục 2.1). Nếu nghi thật thì không chờ mẫu sáng mai mà chuyển ngay (ESC 2024 bảng khuyến cáo 1)."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "Bóng tim không to, hai trường phổi không thấy tổn thương.",
+     "n": "Ho đêm ở người 67 tuổi từng hút thuốc lâu năm: cần nghĩ nguyên nhân ngoài trào ngược (ACG 2022 ngoài thực quản KC 1). Làm ngày làm việc nếu ho không hết."
+    },
+    "ecg_gang_suc": {
+     "v": "a",
+     "r": "Không làm tại phòng khám.",
+     "n": "Chỉ đặt ra khi đi theo nhánh thăm dò tim không khẩn (xem xử trí)."
+    },
+    "ct_mach_vanh": {
+     "v": "a",
+     "r": "Không làm tại phòng khám.",
+     "n": "Không làm khẩn, không bắt ông tự trả tiền lúc này. Chỉ đặt ra nếu đi nhánh thăm dò tim theo hẹn (QĐ 2248/2023 Bảng 2) hoặc còn triệu chứng gây hạn chế (ESC 2024 mục 3.2.1)."
+    },
+    "echo": {
+     "v": "a",
+     "r": "(Tối nay không làm được.)",
+     "n": "Siêu âm tim lúc nghỉ thuộc đánh giá cơ bản khi nghi bệnh vành mạn (ESC 2024 mục 3.1.2); làm nếu đi nhánh thăm dò tim. Không đổi xử trí tối nay."
+    },
+    "hp_ubt": {
+     "v": "n",
+     "r": "(Tối nay không làm được.)",
+     "n": "Đã hẹn nội soi thì thử H. pylori qua sinh thiết (VNAGE 2023 Statement 3, 4), khỏi trả thêm tiền."
+    },
+    "xq_thuc_quan": {
+     "v": "n",
+     "r": "(Tối nay không làm được.)",
+     "n": "Không dùng chụp barit làm xét nghiệm chẩn đoán trào ngược (ACG 2022 chẩn đoán KC 5)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Trào ngược dạ dày – thực quản biểu hiện không điển hình (tức ngực khi cúi, khi nằm sau ăn; trào nước chua; ho đêm, khàn tiếng), chẩn đoán lâm sàng, chờ nội soi",
+     "ok": 1,
+     "n": "Đau ngực thực quản và trào ngược là triệu chứng điển hình (Lyon 2.0 Bảng 2). Cơn gắn với tư thế và bữa no, không theo gắng sức, dịu khi đứng thẳng, uống nước, uống thuốc trung hòa acid."
+    },
+    {
+     "t": "Bệnh mạch vành (hội chứng vành cấp hoặc hội chứng mạch vành mạn)",
+     "n": "Ít khả năng: không theo gắng sức, ba tuần không đổi, điện tim bình thường; xác suất 8% theo ESC 2024 Hình 4, 22% theo QĐ 2248/2023 Bảng 2. Chưa loại trừ tuyệt đối: đau thắt ngực cũng có thể xuất hiện sau bữa no, về đêm, khi đổi tư thế (QĐ 5332/2020 mục 2.1.1; QĐ 2248/2023)."
+    },
+    {
+     "t": "Loét thực quản",
+     "n": "Ít khả năng: nuốt không đau, không nghẹn, không chảy máu (các dấu báo động theo VNAGE 2026 bàn luận KC 3); không dùng thuốc viên dễ đọng gây loét như doxycyclin (BYT 2015 hướng dẫn sử dụng kháng sinh, nhóm cyclin). Loét do trào ngược ít gặp ở Việt Nam (VNAGE 2026 KC 4). Nội soi mới loại trừ chắc."
+    },
+    {
+     "t": "Loét dạ dày – tá tràng (đang dùng corticoid)",
+     "n": "Không NSAID, không aspirin, không phân đen; ấn tức thượng vị nhẹ. Nội soi sẽ trả lời. NSAID hay aspirin kèm corticoid làm tăng nguy cơ xuất huyết (JSGE 2026 CQ-15)."
+    },
+    {
+     "t": "Đau thành ngực do cơ xương (làm ruộng)",
+     "n": "Ấn thành ngực, khớp ức sườn không đau, vận động vai không gây tức."
+    },
+    {
+     "t": "Viêm phế quản hoặc bệnh phổi gây ho, tức ngực",
+     "n": "Không sốt, không ho đàm, phổi trong. Ho đêm còn thì chụp X-quang ngực."
+    },
+    {
+     "t": "Ngộ độc thức ăn kéo dài",
+     "n": "Chỉ đi lỏng một lần; tức ngực theo tư thế kéo dài ba tuần không giải thích được bằng ngộ độc."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Đo điện tim ngay, đọc và giải thích: tối nay không thấy dấu hiệu hội chứng vành cấp, chưa cần chuyển; không nói \"chắc chắn không phải tim\"",
+     "v": "c",
+     "n": "Đau ngực phải ghi điện tim (ESC 2024 bảng khuyến cáo 1). Đau thắt ngực không ổn định là đau lúc nghỉ > 20 phút, mới nặng hoặc tăng dần (ESC 2023 mục 2.1): ông không có kiểu nào."
+    },
+    {
+     "t": "Điều trị và nội soi, một trong hai cách: (A) Omeprazol 20 mg 1 lần/ngày, 30–60 phút trước ăn sáng, 8 tuần, kèm giấy giới thiệu nội soi không khẩn sau khi ngưng thuốc 2–4 tuần; HOẶC (B) hẹn nội soi ở bệnh viện huyện ngay trong tuần tới khi chưa uống PPI, trong lúc chờ dùng alginat, soi xong bắt đầu omeprazol",
+     "v": "c",
+     "n": "A: triệu chứng điển hình gây phiền đủ để thử thuốc (Lyon 2.0 Bảng 2; ACG 2022 chẩn đoán KC 1: thử 8 tuần); có cả triệu chứng ngoài thực quản và điển hình thì dùng PPI (VNAGE 2026 KC 16). B: đau ngực đã loại trừ tim thì đánh giá khách quan (ACG 2022 chẩn đoán KC 4); nam trên 40 tuổi nội soi (VNAGE 2023 Statement 3; VNAGE 2026 bàn luận KC 3). Nội soi khi chưa dùng PPI cho kết quả tốt hơn (ACG 2022 chẩn đoán KC 3; Lyon 2.0)."
+    },
+    {
+     "t": "Nói rõ thứ tự chi phí: tối nay chỉ cần điện tim và đường huyết mao mạch; việc đáng tiền nhất tiếp theo là nội soi có thử H. pylori (dùng thẻ bảo hiểm y tế), làm mỡ máu, công thức máu cùng buổi; chưa cần chụp mạch vành",
+     "v": "c",
+     "n": "Ông chưa có tiền: giữ xét nghiệm đổi được quyết định, hoãn cái không đổi. Bộ xét nghiệm nền của đau ngực: ESC 2024 bảng khuyến cáo 2; thử H. pylori qua sinh thiết: VNAGE 2023 Statement 3, 4."
+    },
+    {
+     "t": "Ngưng methylprednisolon tự mua (mới 12 ngày, không cần giảm liều); dặn quay lại nếu mệt lả, buồn nôn, chóng mặt khi đứng",
+     "v": "c",
+     "n": "Dùng dưới 3–4 tuần thì ngưng được, không cần giảm dần, bất kể liều (ESE/ES 2024 R 2.1); không có hình ảnh Cushing (R 2.10). Mệt, buồn nôn, tụt huyết áp tư thế là biểu hiện suy thượng thận (Bảng 5)."
+    },
+    {
+     "t": "Đau lưng: paracetamol khi đau, tổng dưới 3 g/ngày; không NSAID, không mua thêm \"thuốc khớp\"",
+     "v": "c",
+     "n": "Người cao tuổi: acetaminophen < 3 g/ngày, tránh NSAID nếu có thể (QĐ 361/2014 Phụ lục NSAID mục 3.3)."
+    },
+    {
+     "t": "Ngưng trimetazidin, giải thích vì sao",
+     "v": "c",
+     "n": "Trimetazidin chỉ được cân nhắc dùng thêm khi hội chứng mạch vành mạn chưa kiểm soát được bằng chẹn beta hoặc chẹn kênh calci, hoặc trong điều trị ban đầu ở người chọn lọc (ESC 2024 Bảng 4, IIb-B). Ở ông chưa xác lập đau thắt ngực, uống hai tuần không đổi. Trao đổi nhẹ nhàng, không chê đồng nghiệp."
+    },
+    {
+     "t": "Thay đổi thói quen: ăn tối vừa phải, cách giờ nằm ít nhất 2–3 giờ; đầu giường kê cao 20 cm, nằm nghiêng trái; giảm đồ chiên, béo; nới dây lưng; hạn chế cúi gập người ngay sau ăn",
+     "v": "c",
+     "n": "ACG 2022 (tránh ăn 2–3 giờ trước ngủ, kê đầu giường khi có triệu chứng đêm); VNAGE 2026 KC 12 (kê cao 20 cm); San Diego 2025 (giữ thân thẳng sau ăn, nằm nghiêng trái, tránh đồ bó bụng)."
+    },
+    {
+     "t": "Kế hoạch về tim, một trong hai cách: (A) điều trị trào ngược rồi đánh giá lại, chỉ thăm dò khi còn tức ngực, cơn gây hạn chế hoặc chuyển thành theo gắng sức; HOẶC (B) chuyển khám tim mạch theo hẹn để làm thăm dò không xâm lấn",
+     "v": "c",
+     "n": "A: RF-CL 8%, nhóm thấp (> 5–15%), lợi ích thăm dò chưa chắc, làm khi triệu chứng gây hạn chế và cần làm rõ (ESC 2024 mục 3.2.1). B: PTP 22% > 15% thì chọn thăm dò không xâm lấn (QĐ 2248/2023 Bảng 2). Hai cách ước lượng khác nhau."
+    },
+    {
+     "t": "Dặn gọi 115 khi đau ngực quá 15–20 phút không dứt, đau lúc nghỉ tái lại dồn dập, kèm vã mồ hôi, khó thở, ngất; không tự đạp xe đi",
+     "v": "c",
+     "n": "Đau > 15 phút hoặc tái lại trong 1 giờ cần cấp cứu (ESC 2023 mục 3.1.1); > 20 phút cần chuyển, gọi 115, không tự đi xe (QĐ 5332/2020, phần HCMVC không ST chênh)."
+    },
+    {
+     "t": "Dặn dấu hiệu tiêu hóa phải quay lại sớm (nuốt nghẹn, nuốt đau, nôn ra máu, phân đen, sụt cân, nôn kéo dài) và hẹn đọc kết quả nội soi, đánh giá sau 4–8 tuần",
+     "v": "c",
+     "n": "Dấu báo động thì phải nội soi (VNAGE 2026 KC 3; VNAGE 2023 Bảng 2). Mốc 4–8 tuần theo thời gian đợt PPI (VNAGE 2026 KC 13, 15)."
+    },
+    {
+     "t": "Thêm alginat sau các bữa ăn và trước ngủ khi còn cơn",
+     "v": "a",
+     "n": "VNAGE 2026 KC 14; San Diego 2025 (4 lần/ngày, sau ăn và trước ngủ). Lượng mỗi lần theo nhãn chế phẩm, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Trước mắt chỉ đổi lối sống và dùng alginat, còn triệu chứng mới dùng PPI",
+     "v": "a",
+     "n": "VNAGE 2026 KC 14 đi từng bậc như vậy cho thể nhẹ đến vừa. Ở ông đã có triệu chứng ngoài thực quản kèm điển hình, đêm phải ngồi dậy, nên dùng PPI (VNAGE 2026 KC 16) hợp hơn."
+    },
+    {
+     "t": "Uống omeprazol buổi tối thay vì trước ăn sáng",
+     "v": "a",
+     "n": "Uống trước bữa ăn 30–60 phút tốt hơn lúc đi ngủ (ACG 2022 điều trị KC 8)."
+    },
+    {
+     "t": "Hẹn chụp X-quang ngực ngày làm việc nếu ho đêm không hết",
+     "v": "a",
+     "n": "Loại nguyên nhân ngoài trào ngược của triệu chứng ngoài thực quản (ACG 2022 KC 1)."
+    },
+    {
+     "t": "Kê omeprazol 2 lần/ngày hoặc đổi sang thuốc mạnh hơn ngay từ đầu",
+     "v": "a",
+     "n": "ACG 2022 (ngoài thực quản KC 3) cho cân nhắc 2 lần/ngày 8–12 tuần khi có cả triệu chứng ngoài thực quản và điển hình; VNAGE 2026 KC 13, 15 dùng liều chuẩn, chỉ xét tăng liều khi kháng trị (KC 17)."
+    },
+    {
+     "t": "Kê sucralfat thay cho thuốc ức chế acid",
+     "v": "w",
+     "n": "ACG 2022 không khuyến cáo sucralfat cho trào ngược ngoài thai kỳ."
+    },
+    {
+     "t": "Kê kháng sinh cho ho và họng đỏ",
+     "v": "w",
+     "n": "Không sốt, phổi trong, họng không giả mạc: không có bằng chứng nhiễm khuẩn; lại còn phải ngưng kháng sinh đủ 4 tuần mới thử H. pylori được (VNAGE 2023 Statement 6)."
+    },
+    {
+     "t": "Kê aspirin \"phòng nhồi máu\" trong khi chờ",
+     "v": "w",
+     "n": "Chưa có bằng chứng bệnh vành; aspirin cùng corticoid làm tăng nguy cơ xuất huyết tiêu hóa trên (JSGE 2026 CQ-15)."
+    },
+    {
+     "t": "Kê diclofenac hoặc meloxicam cho đau lưng",
+     "v": "h",
+     "n": "NSAID ở người cao tuổi đang dùng corticoid: tăng nguy cơ xuất huyết tiêu hóa trên (JSGE 2026 CQ-15; QĐ 361/2014 Phụ lục NSAID mục 3.3)."
+    },
+    {
+     "t": "Để ông tiếp tục \"thuốc khớp\" methylprednisolon vì đang đỡ đau lưng",
+     "v": "h",
+     "n": "Corticoid tự mua không có chỉ định; kéo quá 3–4 tuần sẽ phải giảm dần vì nguy cơ suy thượng thận (ESE/ES 2024 R 2.1, R 2.2)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Trào ngược dạ dày – thực quản, biểu hiện không điển hình: tức ngực không do tim, trào nước chua, ho đêm, khàn tiếng; chẩn đoán lâm sàng, xác định khi nội soi có viêm thực quản LA B trở lên hoặc đo pH (VNAGE 2026 KC 6)",
+     "Chưa có hội chứng vành cấp; khả năng bệnh vành mạn thấp nhưng chưa bằng không (RF-CL 8%; PTP QĐ 2248 là 22%)",
+     "Không dấu báo động; loét thực quản, loét dạ dày ít khả năng, chờ nội soi",
+     "Đang dùng methylprednisolon 8 mg/ngày tự mua 12 ngày, chưa có hình ảnh Cushing",
+     "Đau thắt lưng do lao động; thừa cân (BMI 24,0 ≥ 23, ngưỡng QĐ 3087/2020); từng hút thuốc lào"
+    ],
+    "phan_tich_chan_doan": [
+     "Cái làm ca này lệch chuẩn: ông không kể nóng rát, chỉ \"tức, nghẹn\", lại bị khi đang làm ruộng nên nghe giống đau thắt ngực gắng sức. Hỏi kỹ thì cơn đến khi CÚI và khi NẰM sau bữa no, không đến khi đạp xe hay vác nặng.",
+     "Lời khai mở khóa là \"đờm chua\": trào nước chua lên miệng, cùng đau ngực thực quản, là triệu chứng điển hình (Lyon 2.0 Bảng 2; VNAGE 2026 KC 1). Ho đêm, khàn tiếng đơn độc thì quan hệ với trào ngược thấp (Lyon 2.0), ở đây đi kèm triệu chứng điển hình.",
+     "Bệnh mạch vành phải xét trước: nam 67 tuổi, từng hút thuốc. Tư thế và bữa ăn KHÔNG đủ để gạt tim, vì đau thắt ngực cũng có thể sau bữa no, về đêm, khi đổi tư thế (QĐ 5332/2020 mục 2.1.1). Dựa trên tổng thể: không theo gắng sức, không tiến triển, điện tim bình thường.",
+     "Xác suất: đau sau xương ức kiểu tức nghẹn = 1 điểm triệu chứng, không tăng khi gắng sức, không dứt nhờ nghỉ hay nitrat; 1 yếu tố nguy cơ (từng hút thuốc). RF-CL nam 60–69 tuổi: 8% (ESC 2024 Hình 4). Bảng PTP của QĐ 2248/2023 cho \"không phải đau thắt ngực\" ở nam 60–69: 22%. ESC 2024 thay bảng cũ vì bảng cũ ước tính quá cao (mục 3.2.1).",
+     "Loét thực quản: không nuốt đau, không nuốt nghẹn, không chảy máu, không thuốc viên gây loét. Đang dùng corticoid và đã trên 40 tuổi thì càng không nên bỏ nội soi (VNAGE 2023 Statement 3; VNAGE 2026 bàn luận KC 3).",
+     "Bữa bánh xèo, ốc xào chỉ là mồi: ăn quá no, nhiều dầu mỡ gắn với triệu chứng trào ngược (VNAGE 2026 KC 12, khảo sát người Việt). Cơn kéo dài ba tuần sau đó nên không phải trúng thực.",
+     "Không yên tâm với chẩn đoán trước: phòng mạch nghĩ tới tim là thận trọng đúng hướng, chỉ thiếu điện tim và hỏi trào ngược. Trả lời ông bằng dữ kiện, không bằng lời trấn an suông."
+    ],
+    "phan_tich_xu_tri": [
+     "Ngoài giờ, không xét nghiệm: quyết định tối nay dựa vào bệnh sử, khám, điện tim. Đủ để cho về vì không có kiểu đau cấp; nếu có nghi ngờ thì phải chuyển, không chờ troponin sáng mai.",
+     "Thuốc hay nội soi trước: cả hai cách đều đúng. A theo Lyon 2.0 và VNAGE 2026 (triệu chứng điển hình đủ để thử PPI; thử PPI đơn thuần không xác định được bệnh, VNAGE KC 2). B theo ACG 2022 KC 4 (đau ngực không nóng rát: đánh giá khách quan) và ngưỡng tuổi nội soi của VNAGE 2023. Ông chưa uống PPI lần nào và bệnh viện huyện gần nên B rất tiện.",
+     "Tim: hai cách vì hai bảng xác suất khác nhau (RF-CL 8% so với PTP 22%). Dù chọn cách nào cũng không chụp khẩn, không bắt ông vay tiền, và phải dặn ngưỡng quay lại.",
+     "Corticoid: 8 mg methylprednisolon tương đương 10 mg prednisolon (ESE/ES 2024 Bảng 1). Mới 12 ngày nên ngưng được ngay; không kê thêm thuốc \"bù\".",
+     "Người cao tuổi dùng PPI theo lịch quá 8 tuần cần lý do rõ như viêm thực quản trợt, đang dùng corticoid (AGS Beers 2023 Bảng 2): hẹn mốc đánh giá để giảm hoặc ngưng.",
+     "Hết đợt thuốc, nếu soi chỉ viêm mức B và đã hết triệu chứng: giảm xuống uống khi có triệu chứng (VNAGE 2026 bàn luận KC 15) hoặc duy trì liều thấp nhất kiểm soát được (ACG 2022 điều trị KC 10); cả hai cách đều đúng.",
+     "Sai lầm hay gặp: kê thêm \"thuốc tim\" cho chắc, cho aspirin, hoặc ngược lại bảo \"bao tử thôi\" rồi không dặn gì về tim."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Omeprazol",
+      "ham_luong": "20 mg",
+      "lieu": "1 viên × 1 lần/ngày (liều chuẩn)",
+      "duong": "Uống",
+      "thoi_diem": "30–60 phút trước ăn sáng; bắt đầu sáng mai (cách A) hoặc ngay sau khi soi (cách B)",
+      "so_ngay": "8 tuần (VNAGE 2026 KC 13; thể không viêm trợt 4–8 tuần, KC 15)",
+      "ghi_chu": "Liều chuẩn: VNAGE 2024 khó tiêu chức năng, Bảng 4. Thời điểm: ACG 2022 điều trị KC 8. Đợt 8 tuần khi chưa nội soi: ACG 2022 chẩn đoán KC 1."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1–2 viên mỗi lần, cách 6–8 giờ; tối đa 5 viên (2,5 g)/ngày để giữ dưới 3 g",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau lưng",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "QĐ 361/2014: người cao tuổi < 3 g/ngày (Phụ lục NSAID mục 3.3); người lớn nói chung không quá 4 g/24 giờ (Phụ lục giảm đau mục 3.1) – chọn mức thận trọng theo tuổi."
+     },
+     {
+      "thuoc": "Alginat (tùy chọn, hoặc dùng trong lúc chờ soi)",
+      "ham_luong": "Theo chế phẩm",
+      "lieu": "Theo nhãn, tối đa 4 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau các bữa ăn và trước ngủ",
+      "so_ngay": "Đến khi hết cơn",
+      "ghi_chu": "VNAGE 2026 KC 14; San Diego 2025. Liều mỗi lần không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Ngưng hẳn methylprednisolon; mang vỉ thuốc theo khi đi khám. Thấy mệt lả, buồn nôn, chóng mặt khi đứng dậy thì tới trạm, bệnh viện ngay, nói mình vừa uống corticoid (ESE/ES 2024 R 2.1, Bảng 5).",
+     "Tạm ngưng trimetazidin; giữ toa để bác sĩ sau xem.",
+     "Ăn tối sớm hơn, bớt no; ăn xong ít nhất 2–3 giờ mới nằm. Kê hai chân đầu giường cao 20 cm, nằm nghiêng trái. Bớt đồ chiên, béo; nới dây lưng quần (ACG 2022; VNAGE 2026 KC 12; San Diego 2025).",
+     "Ra ruộng làm lại được; ngay sau ăn thì hạn chế cúi gập lâu.",
+     "Mang thẻ bảo hiểm và giấy giới thiệu đi nội soi; nếu chọn soi trước thì chưa uống omeprazol. Nhịn ăn theo dặn của nơi soi.",
+     "Gọi 115 nếu đau ngực quá 15–20 phút không dứt, cơn tái lại dồn dập, đau cả khi ngồi nghỉ, kèm vã mồ hôi, khó thở, ngất. Đừng tự đạp xe đi (ESC 2023 mục 3.1.1; QĐ 5332/2020).",
+     "Nuốt nghẹn, nuốt đau, nôn ra máu, đi cầu phân đen, sụt cân: đi khám ngay, không đợi tới hẹn (VNAGE 2023 Bảng 2; VNAGE 2026 bàn luận KC 3).",
+     "Sau 4 tuần còn tức ngực, hoặc thấy tức khi đạp xe, vác nặng: quay lại để thăm dò tim (ESC 2024 mục 3.2.1; mốc 4 tuần theo đợt thuốc 4–8 tuần của VNAGE 2026 KC 15)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Điện tim bình thường, chú Kiệm về nhà với giấy giới thiệu, ngưng methylprednisolon và trimetazidin, ăn tối sớm, kê cao đầu giường, uống alginat khi có cơn. Thứ Ba tuần sau chú đi bệnh viện huyện bằng thẻ bảo hiểm: nội soi khi chưa dùng PPI thấy viêm thực quản trào ngược độ Los Angeles B, không loét thực quản, dạ dày viêm nhẹ không loét, test urease âm tính; công thức máu và đường huyết bình thường, LDL-C 3,3 mmol/L. Với triệu chứng điển hình, viêm thực quản độ B đủ xác định trào ngược. Chú uống omeprazol trước bữa sáng; sau hai tuần hết tức ngực, hết ứa nước chua, ho đêm thưa dần. Tám tuần sau chú cúi nhổ cỏ cả buổi không tức, đạp xe đi chợ như thường, giọng hết khàn, không có biểu hiện suy thượng thận. Bác sĩ cho ngưng thuốc dùng hằng ngày, khi có triệu chứng mới uống, và dặn lại: nếu tức ngực khi gắng sức thì phải thăm dò tim. Chú nói: \"Vậy là tôi biết mình bệnh gì rồi, khỏi phải bỏ ruộng.\"",
+ "nhieu": [
+  "Chẩn đoán \"thiếu máu cơ tim\" và toa trimetazidin của phòng mạch kéo suy nghĩ về tim trước khi hỏi kỹ.",
+  "Cơn tức xuất hiện khi làm ruộng trông như đau thắt ngực gắng sức, thật ra là do cúi gập.",
+  "Người bệnh gọi nước chua trào lên là \"đờm chua\" và phủ nhận đau bao tử vì không nóng rát.",
+  "Bữa bánh xèo, ốc xào vỉa hè và một lần đi lỏng khiến chú nghĩ tới trúng thực.",
+  "Đau lưng và viên \"thuốc khớp\" corticoid tự mua không được khai khi hỏi chung chung.",
+  "Ngoài giờ không có xét nghiệm và người bệnh hỏi giá từng thứ."
+ ],
+ "bai_hoc_bien": [
+  "Cao tuổi: biểu hiện mờ, thêm thuốc tự mua; đau ngực luôn phải xét tim trước.",
+  "Không điển hình: hỏi \"lúc nào bị, lúc nào không\" (cúi, nằm, gắng sức) quan trọng hơn hỏi \"có nóng rát không\".",
+  "Không đủ tiền: xếp xét nghiệm theo khả năng đổi quyết định; điện tim trước, nội soi có bảo hiểm sau, chưa chụp mạch vành.",
+  "Ngoài giờ không kỹ thuật viên: quyết định bằng lâm sàng và điện tim; nghi vành cấp thì chuyển chứ không chờ.",
+  "Ăn đường phố: là mồi khởi phát (no, dầu mỡ) hơn là nhiễm độc.",
+  "Corticoid tự mua: hỏi liều và số ngày để biết ngưng ngay được hay phải giảm dần.",
+  "Không yên tâm với chẩn đoán trước: tìm ra lý do thật rồi trả lời đúng câu hỏi đó, không chê người khám trước."
+ ],
+ "diem_nho": [
+  "Đau ngực thực quản và trào ngược là triệu chứng điển hình của GERD (Lyon 2.0), dù không nóng rát.",
+  "Tư thế, bữa ăn không đủ để loại trừ tim (QĐ 5332/2020): ghi điện tim, ước lượng xác suất, dặn ngưỡng cấp cứu.",
+  "LA độ B trở lên mới xác định trào ngược trên nội soi (Lyon 2.0; VNAGE 2026 KC 6); nội soi trước khi dùng PPI hoặc sau ngưng 2–4 tuần.",
+  "PPI liều chuẩn 30–60 phút trước bữa ăn, có mốc ngưng.",
+  "Corticoid < 3–4 tuần: ngưng được không cần giảm dần (ESE/ES 2024)."
+ ],
+ "nguon": [
+  "VNAGE 2026 – hướng dẫn xử trí trào ngược dạ dày thực quản (Front Med 2026;13:1890726) – TL-0177 – KC 1–6, 12–17",
+  "Lyon Consensus 2.0, Gut 2024 – TL-0206 – Bảng 2",
+  "ACG 2022 GERD – TL-0212 – bảng khuyến cáo chẩn đoán, điều trị, ngoài thực quản",
+  "VNAGE 2023 – H. pylori – TL-0179 – Statement 3, 4, 6; Bảng 2",
+  "VNAGE 2024 – khó tiêu chức năng – TL-0178 – Bảng 4",
+  "San Diego Consensus 2025 (triệu chứng và trào ngược họng – thanh quản) – TL-0552 – mục điều trị",
+  "ESC 2024 hội chứng mạch vành mạn – TL-0304 – mục 3.1.2, 3.2.1, Hình 4, bảng khuyến cáo 1, 2, Bảng 4",
+  "ESC 2023 hội chứng vành cấp – TL-0069 – mục 2.1, 3.1.1",
+  "BYT QĐ 2248/QĐ-BYT 2023 – hội chứng mạch vành mạn – Bảng 2, mục 2.1.1 (kho cũ)",
+  "BYT QĐ 5332/QĐ-BYT 2020 – thực hành chẩn đoán và điều trị bệnh động mạch vành – TL-0032 – mục 2.1.1, phần HCMVC không ST chênh",
+  "BYT QĐ 361/QĐ-BYT 2014 – bệnh cơ xương khớp – TL-0286 – Phụ lục NSAID mục 3.3, Phụ lục giảm đau mục 3.1",
+  "ESE/Endocrine Society 2024 – suy thượng thận do glucocorticoid – TL-0063 – R 2.1, 2.2, 2.10, Bảng 1, 5",
+  "ADA 2026 mục 2 – TL-0674 (đường huyết khi dùng glucocorticoid)",
+  "JSGE 2026 – loét dạ dày tá tràng – TL-0190 – CQ-15",
+  "AGS Beers 2023 – TL-0022 – Bảng 2 (PPI)",
+  "BYT QĐ 708/QĐ-BYT 2015 – hướng dẫn sử dụng kháng sinh – TL-0015 – nhóm cyclin, tác dụng không mong muốn",
+  "BYT QĐ 3087/QĐ-BYT 2020 – tiền đái tháo đường – TL-0283 – mục 3.1 (ngưỡng BMI ≥ 23)",
+  "Không có trong tài liệu đã tải: liều alginat mỗi lần; thời hạn hẹn nội soi không khẩn."
+ ],
+ "phien_ban_ca": "1 (2026-12-25)",
+ "ghi_chu_bien_tap": [
+  "Ngày viết 2026-12-25. Đã đọc: TL-0177 (toàn bài), TL-0212 (bảng khuyến cáo, mục nội soi, PPI, lối sống), TL-0206 (Bảng 2), TL-0179, TL-0178 (Bảng 4), TL-0304 (mục 3.1–3.2, Hình 4, Bảng 4 thuốc chống đau thắt ngực), TL-0069 (mục 2.1, 3.1.1), TL-0032 (mục 2.1.1; bản chữ mã cp1258), QĐ 2248/2023 (Bảng 2), TL-0286, TL-0063, TL-0674, TL-0190 CQ-15, TL-0022, TL-0552.",
+  "Mâu thuẫn đã có trong sổ, ghi cả hai: thử PPI hay thăm dò trước ở đau ngực (TH-0444); thời điểm uống PPI (TH-0295); nội soi theo tuổi (TH-0364, TH-0373); RF-CL hay PTP (MT-0995); paracetamol ở người cao tuổi (TH-0295); duy trì sau viêm thực quản LA B (TH-0456).",
+  "Chọn thiết kế: ông chưa từng dùng PPI nên kết cục đi theo cách nội soi trước; hai cách đều chấm đúng.",
+  "Thiếu tài liệu: liều alginat; tài liệu đã tải không nói riêng tư thế cúi gập khi làm ruộng (lời dặn suy từ khuyến cáo giữ thân thẳng sau ăn)."
+ ]
+}
