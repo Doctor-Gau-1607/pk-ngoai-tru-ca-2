@@ -1,0 +1,637 @@
+{
+ "ma_ca": "TH-1060",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TH_viem_gan_b_man",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Viêm gan B mạn",
+  "chan_doan_phai_loai_tru": [
+   "Xơ gan",
+   "Ung thư gan (HCC)"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Ở xa, khó tái khám",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "nghe_nghiep": "Ngư dân",
+  "yeu_to_khoi_phat": "Tiếp xúc hóa chất",
+  "thuoc_dang_dung": "Vitamin, thực phẩm chức năng",
+  "ly_do_that_su_den_kham": "Muốn được cho thuốc ngủ",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Huỳnh Văn Triều",
+  "tuoi": 31,
+  "gioi": "Nam",
+  "nghe": "Ngư dân đi tàu câu mực khơi",
+  "can_nang": 62,
+  "chieu_cao": 168,
+  "xung_ho": "Bác sĩ gọi 'anh'. Anh xưng 'em', gọi 'bác sĩ'.",
+  "tinh_cach": "Thật thà, nói thẳng, không rành thuật ngữ, ngại làm phiền. Ngủ ít nên hay ngáp, ngồi không yên. Sợ chủ tàu biết bệnh rồi không cho đi.",
+  "kieu_nhieu": "Ở xa, khó tái khám: mỗi chuyến biển khoảng 45 ngày, lên bờ khoảng 7 ngày, nhà cách phòng khám chừng 90 km. Chỉ nói rõ khi được hỏi lịch đi biển, đường đi, cách liên lạc.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#b97f55",
+   "toc": "#1f1b18",
+   "kieuToc": "ngan",
+   "ao": "#3f6072",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Mệt, tức nhẹ dưới sườn phải; lo hóa chất vá hầm tàu làm hại gan trước chuyến biển",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1 – trước chuyến biển",
+   "tiep_don": "Anh Huỳnh Văn Triều, 31 tuổi, đi tàu câu mực. Đến vì mệt, tức nhẹ dưới sườn phải gần một tháng, lo gan bị hại sau đợt vá hầm tàu. Sinh hiệu: HA 122/76 mmHg, mạch 76 l/p, nhiệt 36,7 °C, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Anh không có dấu hiệu nặng: tỉnh, không vàng da, bilirubin 13 µmol/L, INR 1,04, không cổ trướng hay não gan (QĐ 1740/QĐ-BYT 2026 mục 4.1.2a). Nằm viện chỉ để bắt đầu một viên thuốc làm anh tốn tiền, mất ngày đi biển và có thể lỡ chuyến. Việc anh cần là thuốc kháng vi rút và lịch theo dõi, làm ngoại trú được.",
+    "chuyen_tuyen": "Viêm gan B mạn chưa biến chứng được phân cấp điều trị đến cả tuyến ban đầu và cơ bản (QĐ 1740/QĐ-BYT 2026 mục 4.5), mà ở đây đủ HBV DNA, FibroScan, siêu âm. Hẹn lên tuyến trên thì tàu đã đi: anh ra khơi không thuốc với HBV DNA 3,2 × 10^6 IU/mL và gan đã xơ hóa F2. Đường xa là một yếu tố làm người bệnh rời chăm sóc (WHO 2024, phần duy trì chăm sóc)."
+   },
+   "loi_mo": "Bác sĩ ơi, em vá hầm tàu xong tới giờ người cứ mệt, tức tức bên sườn phải. Em sợ hóa chất nó ăn vô gan. Mấy bữa nữa tàu đi rồi, bác sĩ coi giùm em.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "122/76",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám",
+     "noi_dung": "Gần một tháng nay mệt, tức nhẹ dưới sườn phải. Sợ hóa chất vá hầm tàu làm hư gan. Vài ngày nữa tàu đi."
+    },
+    {
+     "id": "trieu_chung",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Đặc điểm triệu chứng",
+     "noi_dung": "Tức âm ỉ, không thành cơn, không liên quan bữa ăn. Mệt, ăn hơi kém, không sụt cân, không sốt, không ngứa, không đau khớp."
+    },
+    {
+     "id": "bao_dong",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu mất bù, nặng",
+     "noi_dung": "Không vàng da, không tiểu sẫm, bụng không to, chân không phù. Không nôn ra máu, không đi cầu phân đen, không lơ mơ, không chảy máu chân răng."
+    },
+    {
+     "id": "hoa_chat",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiếp xúc hóa chất: chất gì, bao lâu, triệu chứng",
+     "noi_dung": "Ba tuần trước chui trong hầm chứa cá vá composite 3 ngày, mùi nhựa hăng, không đeo gì ngoài khăn che mũi. Nhức đầu, buồn nôn 2 ngày rồi hết. Không uống nhầm, không bị hóa chất đổ lên người nhiều."
+    },
+    {
+     "id": "tien_su_hbv",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Đã từng xét nghiệm gì về gan",
+     "dieu_kien_lo": "Khi bác sĩ hỏi cụ thể đã từng khám sức khỏe, thử máu, biết mình có viêm gan B chưa, hoặc hỏi còn giữ giấy tờ gì.",
+     "noi_dung": "14 tháng trước khám sức khỏe để xin đi tàu lớn hơn, giấy ghi HBsAg dương tính, ALT 66. Thấy người khỏe nên không đi khám lại, cũng sợ chủ tàu biết. Chưa uống thuốc kháng vi rút bao giờ."
+    },
+    {
+     "id": "vitamin",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Thuốc, vitamin đang dùng",
+     "noi_dung": "Uống viên sủi vitamin tổng hợp và vitamin B1 mua ở tiệm thuốc đầu bến, mỗi chuyến biển mang theo."
+    },
+    {
+     "id": "tpcn",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Thực phẩm chức năng, thuốc 'mát gan', đồ người khác cho",
+     "dieu_kien_lo": "Khi bác sĩ hỏi cụ thể thuốc bổ gan, giải độc, thực phẩm chức năng, lá cây, đồ người khác cho.",
+     "noi_dung": "Sau đợt vá hầm, người nhà bạn cùng tàu bán cho chai 'viên mát gan – giải độc' nhãn nước ngoài. Đọc trên vỏ thấy có chiết xuất trà xanh và nhiều loại thảo dược. Ngày uống 2 viên, gần 3 tuần nay."
+    },
+    {
+     "id": "gia_dinh",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Gia đình: viêm gan, xơ gan, ung thư gan; vợ con đã xét nghiệm chưa",
+     "noi_dung": "Cha mất vì tai nạn biển, mẹ chưa thử viêm gan bao giờ, một chị gái. Nhà chưa ai biết bị xơ gan hay ung thư gan. Vợ (Thảo, 27 tuổi) chưa xét nghiệm. Con gái 3 tuổi, tiêm đủ theo sổ."
+    },
+    {
+     "id": "nguy_co",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Đường lây",
+     "noi_dung": "Không nhớ mình từng tiêm ngừa viêm gan B. Không tiêm chích, chưa truyền máu. Có xăm một hình nhỏ ở bắp tay năm 19 tuổi. Trên tàu hay dùng chung dao cạo."
+    },
+    {
+     "id": "ruou_thuoc_la",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rượu, thuốc lá, cà phê, nước tăng lực",
+     "noi_dung": "Ở bờ tối nào cũng 4–5 chén nhỏ rượu gạo cho dễ ngủ, ra biển hầu như không. Thuốc lá nửa gói mỗi ngày. Đêm câu uống 3 ly cà phê và 2 lon nước tăng lực."
+    },
+    {
+     "id": "lich_bien",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lịch đi biển, đường đi, liên lạc, có quay lại được không",
+     "noi_dung": "Còn 5 ngày là tàu đi. Mỗi chuyến chừng 45 ngày, về nghỉ chừng 7 ngày. Ngoài khơi không có sóng điện thoại, tàu có máy bộ đàm, vợ nhận tin được. Nhà ở xã ven biển cách đây 90 km, xe đò 2 tiếng. Lên bờ thì đến được."
+    },
+    {
+     "id": "giac_ngu",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Giấc ngủ: giờ giấc, bao lâu, ảnh hưởng",
+     "dieu_kien_lo": "Khi bác sĩ hỏi về giấc ngủ, hoặc hỏi còn điều gì muốn nhờ, hoặc hỏi vì sao uống rượu buổi tối.",
+     "noi_dung": "Trên tàu đêm câu, ngày ngủ; hầm ngủ nóng, ồn, chỉ chợp được 3–4 tiếng. Hai tháng nay, từ lúc ông hàng xóm mất vì ung thư gan, nằm là nghĩ tới tờ giấy viêm gan. Ở nhà cũng thức đến 2–3 giờ sáng, tuần ít nhất 4 đêm. Gác đêm hay gật, có lần suýt trượt chân ở mạn tàu."
+    },
+    {
+     "id": "thuoc_ngu",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Đã uống gì để ngủ; muốn bác sĩ giúp gì",
+     "dieu_kien_lo": "Khi đã hỏi về giấc ngủ, hỏi đã dùng gì để ngủ hoặc mong muốn khi đến khám.",
+     "noi_dung": "Bạn tàu cho nửa viên trắng không tên, uống 2 lần, ngủ li bì, trễ cả ca làm. Thật ra em muốn bác sĩ cho thuốc ngủ đủ cả chuyến biển."
+    },
+    {
+     "id": "tam_ly",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Trầm cảm, tự hại, ngáy/ngưng thở khi ngủ",
+     "noi_dung": "Lo nhiều nhưng vẫn vui chơi với con, không buồn kéo dài, không nghĩ tới chuyện làm hại mình. Vợ nói không ngáy to, không thấy ngưng thở."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "k": 1,
+     "a": "Tỉnh, da rám nắng, không vàng da, không sao mạch, không lòng bàn tay son, không phù. 62 kg, 168 cm, BMI 22,0; vòng eo 78 cm."
+    },
+    "dau_mat_co": {
+     "k": 1,
+     "a": "Củng mạc không vàng. Không hạch cổ, không hạch thượng đòn. Tuyến giáp không to."
+    },
+    "bung": {
+     "k": 1,
+     "a": "Bụng mềm, tức nhẹ khi ấn hạ sườn phải. Gan không to, lách không sờ thấy. Không cổ trướng, không tuần hoàn bàng hệ."
+    },
+    "than_kinh": {
+     "k": 1,
+     "a": "Tỉnh táo, định hướng đúng, không run vẫy, không dấu thần kinh khu trú."
+    },
+    "chi_duoi": {
+     "k": 0,
+     "a": "Không phù hai chân."
+    },
+    "da": {
+     "k": 0,
+     "a": "Da tay khô ráp, chai; không ban, không vết xuất huyết, không viêm da do tiếp xúc."
+    },
+    "tam_than": {
+     "k": 1,
+     "a": "Tiếp xúc tốt, nét lo lắng, hay ngáp. Khí sắc không trầm, tư duy mạch lạc, không ý tưởng tự hại."
+    },
+    "tim": {
+     "k": 0,
+     "a": "Tim đều 76 l/p, không âm thổi.",
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "k": 0,
+     "a": "Rì rào phế nang êm dịu, phổi không ran.",
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "virus_mau": {
+     "v": "e",
+     "r": "HBsAg dương tính · anti-HCV âm tính · anti-HIV âm tính",
+     "ab": 1,
+     "n": "Xác định nhiễm HBV và đồng nhiễm (QĐ 1740/QĐ-BYT 2026 mục 4.1.2)."
+    },
+    "hbv_huyet_thanh": {
+     "v": "e",
+     "r": "HBeAg dương tính · anti-HBe âm tính · anti-HBc IgM âm tính · anti-HBc toàn phần dương tính · HBsAg định lượng 12.600 IU/mL (4,1 log10) · anti-HDV âm tính",
+     "ab": 1,
+     "n": "Phân pha bệnh, loại viêm gan B cấp và đồng nhiễm HDV."
+    },
+    "hbv_dna": {
+     "v": "e",
+     "r": "HBV DNA 3,2 × 10^6 IU/mL (6,5 log10)",
+     "ab": 1,
+     "n": "Cần cho chỉ định điều trị và theo dõi đáp ứng (QĐ 1740/QĐ-BYT 2026 mục 4.2.3a)."
+    },
+    "liver": {
+     "v": "e",
+     "r": "AST 54 U/L · ALT 88 U/L",
+     "ab": 1,
+     "n": "ALT = 2,9 lần ngưỡng 30 U/L ở nam (QĐ 1740/QĐ-BYT 2026; WHO 2024), 2,2 lần ngưỡng 40 U/L (EASL 2025)."
+    },
+    "chuc_nang_gan": {
+     "v": "e",
+     "r": "Bilirubin toàn phần 13 µmol/L · ALP 82 U/L · GGT 38 U/L · Albumin 43 g/L · INR 1,04",
+     "n": "Chức năng gan còn tốt."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Công thức máu bình thường, tiểu cầu 196 G/L",
+     "bang": {
+      "wbc": 6.4,
+      "neu_pct": 55,
+      "neu": 3.52,
+      "lym_pct": 35,
+      "lym": 2.24,
+      "mono_pct": 7,
+      "mono": 0.45,
+      "eos_pct": 2.5,
+      "eos": 0.16,
+      "baso_pct": 0.5,
+      "baso": 0.03,
+      "rbc": 5.0,
+      "hgb": 148,
+      "hct": 0.44,
+      "mcv": 88,
+      "mch": 29.6,
+      "mchc": 336,
+      "rdw": 12.9,
+      "plt": 196
+     },
+     "n": "Tiểu cầu dùng tính APRI, FIB-4."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 5,1 mmol/L · Creatinin 82 µmol/L · eGFR 113 mL/ph/1,73 m² (CKD-EPI 2021)",
+     "bang": {
+      "ure": 5.1,
+      "creat": 82,
+      "egfr": 113
+     },
+     "n": "Đánh giá thận trước khi chọn thuốc (QĐ 1740/QĐ-BYT 2026 mục 4.2.3b)."
+    },
+    "fibroscan": {
+     "v": "e",
+     "r": "Độ cứng gan 7,8 kPa (IQR/trung vị 12%)",
+     "ab": 1,
+     "n": "F2 theo QĐ 1740/QĐ-BYT 2026 Phụ lục 2 (> 7,0 đến 9,5 kPa). ALT dưới 5 lần giới hạn trên nên đo được (QĐ 1740/QĐ-BYT 2026 Bảng 5)."
+    },
+    "abdus": {
+     "v": "e",
+     "r": "Gan không to, nhu mô hơi thô nhẹ, bờ đều, không khối khu trú. Lách 10,5 cm. Tĩnh mạch cửa không giãn. Không dịch ổ bụng.",
+     "n": "Tìm xơ gan, khối u."
+    },
+    "afp": {
+     "v": "e",
+     "r": "AFP 4 ng/mL",
+     "n": "Ngưỡng bình thường thường dùng 20 ng/mL (QĐ 3129/QĐ-BYT 2020 mục 4.3.1)."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Protein âm tính, glucose âm tính, hồng cầu âm tính",
+     "n": "Theo dõi thận khi dùng thuốc (QĐ 1740/QĐ-BYT 2026 Bảng 5)."
+    },
+    "glu": {
+     "v": "u",
+     "r": "Glucose đói 5,1 mmol/L",
+     "bang": {
+      "glu": 5.1
+     },
+     "n": "Bệnh đồng mắc."
+    },
+    "lipid": {
+     "v": "a",
+     "r": "Cholesterol 4,4 · LDL 2,6 · HDL 1,2 · Triglycerid 1,3 mmol/L",
+     "n": "Đánh giá kèm bệnh gan nhiễm mỡ liên quan chuyển hóa."
+    },
+    "phospho_mg": {
+     "v": "a",
+     "r": "Phospho 1,10 mmol/L · Magie 0,85 mmol/L",
+     "n": "Giá trị nền nếu dùng tenofovir."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH 1,6 mIU/L, FT4 bình thường",
+     "n": "Loại cường giáp ở người mất ngủ."
+    },
+    "ma_tuy_nt": {
+     "v": "a",
+     "r": "Âm tính (benzodiazepin, opioid, amphetamin, THC)",
+     "n": "Kết quả âm tính không cho biết viên thuốc không tên là gì."
+    },
+    "huyet_thanh_hav_hev": {
+     "v": "a",
+     "r": "IgM anti-HAV âm tính · IgM anti-HEV âm tính · IgM anti-HBc âm tính",
+     "n": "Loại viêm gan cấp chồng lên."
+    },
+    "dxa": {
+     "v": "a",
+     "r": "Mật độ xương cột sống thắt lưng và cổ xương đùi trong giới hạn bình thường theo tuổi",
+     "n": "QĐ 1740/QĐ-BYT 2026 Bảng 5 ghi đo mật độ xương 48 tuần/lần nếu dùng TDF."
+    },
+    "anti_hbs_hbc": {
+     "v": "n",
+     "r": "Anti-HBs âm tính · anti-HBc toàn phần dương tính",
+     "n": "Không thêm thông tin khi HBsAg đã dương."
+    },
+    "ct_bung": {
+     "v": "n",
+     "r": "Không thấy khối gan.",
+     "n": "Siêu âm không có khối, AFP bình thường: chưa cần CT."
+    },
+    "noi_soi": {
+     "v": "n",
+     "r": "Không giãn tĩnh mạch thực quản.",
+     "n": "Chỉ cần khi nghi xơ gan (QĐ 1740/QĐ-BYT 2026 Bảng 5)."
+    },
+    "hbv_khang_thuoc": {
+     "v": "n",
+     "r": "Không thực hiện cho người chưa từng điều trị.",
+     "n": "Chưa dùng thuốc kháng vi rút."
+    },
+    "psg": {
+     "v": "n",
+     "r": "Không có ngưng thở khi ngủ.",
+     "n": "Không ngáy, không ngưng thở; dùng khi nghi rối loạn giấc ngủ khác hoặc mất ngủ kháng trị (ESRS 2023)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm gan B mạn HBeAg dương thể hoạt động, xơ hóa đáng kể (F2), chưa xơ gan, chưa thấy ung thư gan; có chỉ định thuốc kháng vi rút. Kèm mất ngủ liên quan làm đêm, chất kích thích và lo lắng",
+     "ok": 1,
+     "n": "HBsAg dương ở người lớn, đã dương 14 tháng trước; HBV DNA 3,2 × 10^6 IU/mL, ALT 88, FibroScan 7,8 kPa (QĐ 1740/QĐ-BYT 2026 mục 4.1.1, 4.2.3a)."
+    },
+    {
+     "t": "Xơ gan do HBV",
+     "n": "Loại: APRI 0,69 (không > 1), FibroScan 7,8 kPa (không > 12,5), không dấu mất bù, tiểu cầu, albumin, INR bình thường, siêu âm bờ gan đều (QĐ 1740/QĐ-BYT 2026 mục 4.1.2)."
+    },
+    {
+     "t": "Ung thư biểu mô tế bào gan",
+     "n": "Chưa thấy: siêu âm không khối, AFP 4 ng/mL. Vẫn phải tầm soát định kỳ (QĐ 3129/QĐ-BYT 2020 mục 3.1–3.2)."
+    },
+    {
+     "t": "Viêm gan B cấp",
+     "n": "Loại: HBsAg đã dương 14 tháng trước, anti-HBc IgM âm tính (QĐ 1740/QĐ-BYT 2026 mục 3.1)."
+    },
+    {
+     "t": "Tổn thương gan do hóa chất hoặc thực phẩm chức năng là nguyên nhân chính",
+     "n": "Không đủ giải thích: ALT đã 66 trước khi vá hầm và uống viên 'mát gan', HBV DNA cao. Chưa loại được phần góp thêm của viên 'mát gan' có trà xanh (ACG 2017 mục DILI): ngưng rồi xét nghiệm lại."
+    },
+    {
+     "t": "Nhiễm HBV mạn pha dung nạp miễn dịch, chỉ cần theo dõi",
+     "n": "Loại: pha này có ALT bình thường (dưới 35 U/L ở nam) và HBV DNA > 10^7 IU/mL (AASLD/IDSA 2025); anh có ALT 88, xơ hóa F2."
+    },
+    {
+     "t": "Đồng nhiễm HCV, HDV hoặc HIV",
+     "n": "Loại: anti-HCV, anti-HDV, anti-HIV âm tính."
+    },
+    {
+     "t": "Bệnh gan do rượu hoặc gan nhiễm mỡ chuyển hóa là chính",
+     "n": "Ít khả năng: BMI 22, vòng eo 78 cm, GGT bình thường. Rượu khi ở bờ vẫn phải giảm."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Bắt đầu thuốc kháng vi rút ngay hôm nay: TDF 300 mg/ngày (hoặc entecavir 0,5 mg, hoặc TAF 25 mg)",
+     "v": "c",
+     "n": "HBV DNA > 2000 IU/mL kèm ALT > giới hạn trên; thêm F2 (QĐ 1740/QĐ-BYT 2026 mục 4.2.3a; WHO 2024 Chapter 5). Đơn thuốc nucleos(t)ide đơn trị (QĐ 1740/QĐ-BYT 2026 Bảng 3)."
+    },
+    {
+     "t": "Cấp đủ thuốc cho chuyến biển (tối đa 90 ngày) và hẹn cấp tiếp ngay đợt lên bờ đầu tiên (khoảng ngày 50)",
+     "v": "c",
+     "n": "Viêm gan B mạn được kê tối đa 90 ngày (TT 26/2025/TT-BYT Điều 6 khoản 8b, Phụ lục VII). 90 viên hết khoảng ngày 90, mà chuyến thứ hai tới khoảng ngày 102 mới về."
+    },
+    {
+     "t": "Hỗ trợ tuân thủ trên biển: giờ uống cố định, chuông nhắc, hộp chia thuốc, túi chống ẩm, nhắn tin khi có sóng; dặn không tự ngưng",
+     "v": "c",
+     "n": "Tư vấn tuân thủ và biện pháp hỗ trợ (QĐ 1740/QĐ-BYT 2026 mục 4.2.3b); dụng cụ nhắc, tin nhắn điện thoại, uống ngày 1 lần – biện pháp từ chăm sóc HIV mà WHO 2024 (Chapter 15, Box 15.3) cho là áp dụng được cho viêm gan B."
+    },
+    {
+     "t": "Ngưng viên 'mát gan – giải độc' và viên thuốc ngủ không tên; mang vỏ chai, viên thuốc đến ghi lại",
+     "v": "c",
+     "n": "Hỏi và xem lại thực phẩm chức năng ở người men gan tăng; chiết xuất trà xanh có liên quan độc gan (ACG 2017 KC 11 và mục DILI). Thận trọng thảo dược không rõ nguồn gốc (QĐ 1740/QĐ-BYT 2026 mục 4.2.3b)."
+    },
+    {
+     "t": "Bỏ hoặc hạn chế tối đa rượu; không tự uống paracetamol liều cao hay thuốc lạ; báo nhân viên y tế mình nhiễm HBV",
+     "v": "c",
+     "n": "QĐ 1740/QĐ-BYT 2026 mục 4.2.3b."
+    },
+    {
+     "t": "Hẹn theo đợt lên bờ: đợt về nào cũng ghé lấy thuốc; xét nghiệm ở ngày ~50, ~102, ~154 rồi đợt gần tuần 48",
+     "v": "c",
+     "n": "Năm đầu tái khám và cấp thuốc mỗi 12 tuần; HBV DNA tuần 12, 24, 48 (QĐ 1740/QĐ-BYT 2026 Bảng 5); EASL 2025: DNA và ALT mỗi 3–6 tháng đến khi đạt đáp ứng vi rút. Hai chuyến biển là 104 ngày, quá 90 ngày cấp. Creatinin 'tháng đầu' dời sang ngày ~50 vì anh đang ở khơi."
+    },
+    {
+     "t": "Tầm soát ung thư gan: siêu âm bụng và AFP mỗi 6 tháng, làm vào đợt lên bờ",
+     "v": "c",
+     "n": "Mỗi 6 tháng cho HBV mạn đang hoặc chưa điều trị (QĐ 3129/QĐ-BYT 2020 mục 3; APASL 2026); hoặc siêu âm 12–24 tuần, chỉ dấu 24 tuần (QĐ 1740/QĐ-BYT 2026 Bảng 5). PAGE-B của anh là 14 (nguy cơ trung bình): EASL 2025 Table 11 cũng khuyên tầm soát."
+    },
+    {
+     "t": "Viết giấy tóm tắt bệnh, thuốc, số điện thoại phòng khám; dặn dấu hiệu phải báo bờ và quay về ngay",
+     "v": "c",
+     "n": "Mất bù: cổ trướng, xuất huyết do vỡ giãn tĩnh mạch, bệnh não gan, vàng da (QĐ 1740/QĐ-BYT 2026 mục 4.1.2a)."
+    },
+    {
+     "t": "Xét nghiệm viêm gan B cho vợ, con, mẹ, chị; tiêm vắc xin người chưa nhiễm; bao cao su, không chung dao cạo, bàn chải",
+     "v": "c",
+     "n": "QĐ 1740/QĐ-BYT 2026 mục 4.2.3b."
+    },
+    {
+     "t": "Mất ngủ: hôm nay chưa kê thuốc ngủ mang đi biển, hướng dẫn CBT-I và vệ sinh giấc ngủ hợp giờ làm đêm; HOẶC nếu mất ngủ còn nặng, thuốc ngủ ngắn hạn ≤ 4 tuần kèm CBT-I, không uống trước hay trong ca trực",
+     "v": "c",
+     "n": "ESRS 2023: CBT-I đầu tay; thuốc khi CBT-I chưa đủ, ≤ 4 tuần. AASM 2007: người làm ca đêm có thể dùng thuốc ngủ cho giấc ban ngày. Vệ sinh giấc ngủ theo QĐ 2058/QĐ-BYT 2020 Bài 27."
+    },
+    {
+     "t": "Giải thích: gan bệnh chủ yếu do vi rút B, thuốc kiểm soát được; gỡ nỗi sợ ung thư và chuyện chủ tàu, giữ kín thông tin",
+     "v": "c",
+     "n": "Giải thích mục tiêu, thời gian điều trị trước khi bắt đầu (QĐ 1740/QĐ-BYT 2026 mục 4.2.3b)."
+    },
+    {
+     "t": "Khi vá tàu: mở thông hầm, che chắn mũi miệng, hạn chế hít hơi nhựa",
+     "v": "a",
+     "n": "Lời khuyên bảo hộ chung; độc tính gan của hơi composite không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Cân nhắc tiêm vắc xin viêm gan A",
+     "v": "a",
+     "n": "WHO 2024, phần tư vấn lối sống: cân nhắc tiêm vắc xin HAV."
+    },
+    {
+     "t": "Khuyên bỏ thuốc lá, bớt cà phê, nước tăng lực cuối ca",
+     "v": "a",
+     "n": "Không dùng cà phê, thuốc lá, nhất là buổi tối (QĐ 2058/QĐ-BYT 2020 Bài 27). Hút thuốc liên quan mật độ xương thấp khi dùng TDF (EASL 2025)."
+    },
+    {
+     "t": "Vẫn cho dùng vitamin đang uống nếu muốn, nói rõ không thay thuốc kháng vi rút",
+     "v": "a",
+     "n": "Không có chỉ định vitamin để chữa viêm gan B trong tài liệu đã tải."
+    },
+    {
+     "t": "Hẹn khám giấc ngủ, tâm thần nếu lên bờ vẫn mất ngủ",
+     "v": "a",
+     "n": "Theo dõi đáp ứng sau CBT-I."
+    },
+    {
+     "t": "Chưa dùng thuốc, theo dõi ALT thêm 3–6 tháng rồi quyết",
+     "v": "w",
+     "n": "Đã đủ tiêu chuẩn hôm nay (QĐ 1740/QĐ-BYT 2026 mục 4.2.3a); đi biển càng dễ mất theo dõi."
+    },
+    {
+     "t": "Chỉ kê thuốc bổ gan, silymarin, chờ men gan hạ",
+     "v": "w",
+     "n": "Điều trị nền là thuốc kháng vi rút (QĐ 1740/QĐ-BYT 2026 mục 4.2.2)."
+    },
+    {
+     "t": "Cấp thuốc 30 ngày, hẹn đúng 1 tháng quay lại",
+     "v": "w",
+     "n": "Ngày 30 anh đang ở khơi: chắc chắn đứt thuốc. TT 26/2025 cho kê tối đa 90 ngày."
+    },
+    {
+     "t": "Kê benzodiazepin uống mỗi tối suốt chuyến biển",
+     "v": "w",
+     "n": "ESRS 2023: thuốc ngủ chỉ ngắn hạn ≤ 4 tuần; gây dung nạp, phụ thuộc, giảm tỉnh táo. Anh gác đêm trên mạn tàu."
+    },
+    {
+     "t": "Cho thêm thuốc ngủ thảo dược",
+     "v": "w",
+     "n": "ESRS 2023 không khuyến cáo thảo dược trị mất ngủ; thêm sản phẩm không rõ nguồn gốc ở người viêm gan."
+    },
+    {
+     "t": "Chuyển sinh thiết gan rồi mới điều trị",
+     "v": "w",
+     "n": "Đã đủ tiêu chuẩn bằng phương pháp không xâm lấn (QĐ 1740/QĐ-BYT 2026 mục 4.2.3a)."
+    },
+    {
+     "t": "Dùng lamivudine đơn trị cho rẻ",
+     "v": "w",
+     "n": "EASL 2025: không còn lý do dùng lamivudine hàng đầu vì dễ kháng."
+    },
+    {
+     "t": "Cho uống thuốc theo đợt: men gan bình thường thì ngưng",
+     "v": "h",
+     "n": "Ngưng sai lúc có nguy cơ bùng phát, mất bù, ung thư gan (QĐ 1740/QĐ-BYT 2026 mục 4.2.5)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nhiễm HBV mạn (HBsAg dương, đã biết từ 14 tháng trước)",
+     "HBeAg dương, HBV DNA 3,2 × 10^6 IU/mL, ALT 88 U/L: thể hoạt động",
+     "Xơ hóa đáng kể F2 (FibroScan 7,8 kPa; APRI 0,69), chưa xơ gan",
+     "Chưa thấy ung thư gan (siêu âm, AFP); không đồng nhiễm HCV, HDV, HIV",
+     "Đang dùng thực phẩm chức năng không rõ nguồn gốc có thể hại gan",
+     "Mất ngủ 2 tháng liên quan làm đêm, cà phê, thuốc lá, rượu và lo lắng; ý muốn thật khi đến khám là xin thuốc ngủ"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: triệu chứng và dấu mất bù → đã từng xét nghiệm gì → mọi thứ đang uống (kể cả đồ 'mát gan', thuốc bạn cho) → rượu → gia đình → lịch đi biển → giấc ngủ. Câu 'còn muốn nhờ gì nữa không' mở ra lý do thật.",
+     "Nhiễm HBV mạn: người lớn HBsAg dương là đủ (QĐ 1740/QĐ-BYT 2026 mục 4.1.1). Sinh năm 1995, trước khi tiêm vắc xin cho trẻ dưới 1 tuổi toàn quốc từ 2003: thuộc nhóm nên xét nghiệm (QĐ 1740/QĐ-BYT 2026, mục II).",
+     "Không phải viêm gan B cấp: viêm gan cấp có anti-HBc IgM dương (QĐ 1740/QĐ-BYT 2026 mục 3.1), ở anh âm tính và HBsAg đã dương 14 tháng trước.",
+     "Mức hoạt động: ALT 88 vượt mọi ngưỡng đang dùng: 30 U/L (QĐ 1740/QĐ-BYT 2026; WHO 2024), 35 U/L (AASLD/IDSA 2025), 40 U/L (EASL 2025; APASL 2026). Không phải pha dung nạp miễn dịch.",
+     "Xơ hóa: APRI = (54/40) × 100 / 196 = 0,69, > 0,5 là xơ hóa đáng kể (QĐ 1740/QĐ-BYT 2026 mục 4.1.2b, Phụ lục 2). FIB-4 = 31 × 54 / (196 × √88) = 0,91, dưới mốc 1,3 của APASL 2026: hai chỉ số lệch nhau. EASL 2025 lưu ý APRI, FIB-4 kém chính xác ở HBV mạn, nên dựa vào FibroScan.",
+     "FibroScan 7,8 kPa: F2 theo QĐ 1740/QĐ-BYT 2026 (7,0–9,5 kPa); trên mốc > 7 kPa và dưới mốc > 8 kPa (xơ hóa tiến triển) của EASL 2025; trên mốc 7,7 kPa của APASL 2026.",
+     "Loại xơ gan: APRI không > 1, độ cứng gan không > 12,5 kPa (QĐ 1740/QĐ-BYT 2026 mục 4.1.2b), tiểu cầu 196, albumin 43, INR 1,04, siêu âm bờ đều, lách 10,5 cm.",
+     "Loại ung thư gan hiện tại: siêu âm không khối, AFP 4 ng/mL. Một lần âm tính không thay được tầm soát định kỳ.",
+     "Hóa chất và viên 'mát gan': ALT đã 66 từ trước nên HBV là nguyên nhân chính. Phải hỏi riêng thực phẩm chức năng vì người bệnh thường không coi là thuốc (ACG 2017 KC 11); trà xanh cô đặc nằm trong nhóm liên quan độc gan. Không loại được phần góp thêm: ngưng và đo lại.",
+     "Giấc ngủ: ≥ 3 đêm/tuần kéo dài ≥ 1 tháng, ảnh hưởng ban ngày (ICD-10 trong QĐ 2058/QĐ-BYT 2020 Bài 27), nhưng chưa đủ 3 tháng để gọi là mất ngủ mạn theo ESRS 2023. Còn làm đêm, cà phê, thuốc lá, rượu: chưa thể gọi là mất ngủ không thực tổn đơn thuần. Đã hỏi trầm cảm, tự hại, ngáy/ngưng thở."
+    ],
+    "phan_tich_xu_tri": [
+     "Điều trị ngay vì mọi nguồn cùng hướng: QĐ 1740/QĐ-BYT 2026 mục 4.2.3a và WHO 2024 (F2; hoặc DNA > 2000 và ALT > ngưỡng); EASL 2025 (ALT > 40 và DNA ≥ 2000); APASL 2026 (DNA phát hiện được và ALT ≥ 40); AASLD/IDSA 2025 xếp HBeAg dương, ALT ≥ 2 lần ngưỡng, DNA > 20.000 vào pha hoạt động.",
+     "Chọn thuốc: TDF, TAF, ETV đều ưu tiên (QĐ 1740/QĐ-BYT 2026 Phụ lục 5). eGFR 113, không bệnh thận, không nguy cơ loãng xương rõ: TDF hợp lý. TDF tránh khi eGFR < 50, loãng xương hoặc có yếu tố nguy cơ thận cao như tăng huyết áp, đái tháo đường, thuốc độc thận, tuổi cao, dưới 50 kg (QĐ 1740/QĐ-BYT 2026 Bảng 3); khi đó chọn ETV hoặc TAF. Hút thuốc là một yếu tố dự báo mật độ xương thấp ở nghiên cứu về TDF mà EASL 2025 dẫn: theo dõi xương, khuyên bỏ thuốc.",
+     "Peg-IFN-α: APASL 2026 cho phép là hàng đầu nếu không chống chỉ định; QĐ 1740/QĐ-BYT 2026 chỉ dùng trường hợp đặc biệt. Với anh không khả thi: tiêm hằng tuần, theo dõi máu, tuyến giáp, creatinin dày, gây mệt và rối loạn tâm thần (QĐ 1740/QĐ-BYT 2026 Bảng 3, Bảng 5), không làm được ngoài khơi.",
+     "Lịch biển quyết định đơn thuốc: hôm nay ngày 0, tàu đi ngày 5, về khoảng ngày 50, đi lại ngày 57, về khoảng ngày 102. Kê tối đa 90 ngày (TT 26/2025) nên phải cấp tiếp ở ngày 50, khi còn khoảng 40 viên. Quy định bảo hiểm về cấp sớm: không có trong tài liệu đã tải.",
+     "Theo dõi làm được: đợt lên bờ nào cũng lấy thuốc (hai chuyến 104 ngày, quá 90 ngày cấp). Ngày ~50 (tuân thủ, tác dụng phụ, creatinin, nước tiểu, ALT, giấc ngủ, cấp thuốc); ngày ~102 (HBV DNA thay mốc tuần 12, ALT, công thức máu, creatinin); ngày ~154 (HBV DNA, ALT, siêu âm và AFP); đợt gần tuần 48 (HBV DNA, HBeAg/anti-HBe, FibroScan/APRI, mật độ xương nếu dùng TDF; kèm siêu âm, AFP trước khi quá 6 tháng) (QĐ 1740/QĐ-BYT 2026 Bảng 5). Sau khi đạt đáp ứng, EASL 2025 cho giãn DNA và ALT 6–12 tháng.",
+     "Ung thư gan: PAGE-B = 2 (30–39 tuổi) + 6 (nam) + 6 (tiểu cầu 100–199) = 14, nguy cơ trung bình (EASL 2025 Table 13): nhóm này EASL 2025 (Table 11) và APASL 2026 (PAGE-B ≥ 10) khuyên tầm soát. mPAGE-B = 3 + 2 + 3 + 0 = 8 thì ở mức thấp. QĐ 3129/QĐ-BYT 2020 tầm soát mọi người nhiễm HBV mạn.",
+     "WHO 2024 Chapter 18 khuyến cáo thường quy cho nhóm hẹp hơn: xơ gan, gia đình có ung thư gan, hoặc > 40 tuổi có HBV DNA > 20.000 (tuổi thấp hơn tùy tần suất vùng). Anh chưa thuộc nhóm này; bối cảnh Việt Nam áp dụng văn bản Bộ Y tế. Khoảng cách: 6 tháng, hoặc siêu âm 12–24 tuần theo Bộ Y tế Bảng 5.",
+     "Thời gian điều trị dài, có thể suốt đời (QĐ 1740/QĐ-BYT 2026 mục 4.2.2). HBeAg dương chỉ cân nhắc ngưng sau chuyển đổi huyết thanh HBeAg, DNA âm và củng cố thêm 12 tháng (QĐ 1740/QĐ-BYT 2026 mục 4.2.5; EASL 2025); APASL 2026: ít nhất 1 năm sau mất HBeAg.",
+     "Xin thuốc ngủ: không gạt đi, cũng không kê đủ cả chuyến. ESRS 2023: CBT-I trước, thuốc ≤ 4 tuần; chuyến biển 45 ngày dài hơn mốc này và anh phải tỉnh khi gác. AASM 2007 cho phép thuốc ngủ ở người làm ca đêm: nếu dùng thì ngắn hạn, cho giấc không kề ca trực, kèm CBT-I. Vệ sinh giấc ngủ đơn thuần ít hiệu quả (ESRS 2023), nên đưa thành kế hoạch cụ thể và hẹn đánh giá lại.",
+     "Không cần nhập viện hay chuyển tuyến: không dấu mất bù, chức năng gan tốt, phòng khám đủ xét nghiệm; điều trị viêm gan B được phân cấp đến tuyến ban đầu và cơ bản (QĐ 1740/QĐ-BYT 2026 mục 4.5)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Tenofovir disoproxil fumarat (TDF)",
+      "ham_luong": "300 mg",
+      "lieu": "1 viên × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Cùng bữa ăn, một giờ cố định mỗi ngày, ví dụ bữa ăn sau ca câu",
+      "so_ngay": "90 ngày (90 viên); cấp tiếp ở đợt lên bờ khoảng ngày 50; điều trị lâu dài",
+      "ghi_chu": "Liều 300 mg/ngày, tác dụng phụ: thận, hội chứng Fanconi, loãng xương, nhiễm toan lactic (QĐ 1740/QĐ-BYT 2026 Bảng 3). eGFR 113, HIV âm. Số ngày tối đa: TT 26/2025/TT-BYT. Thay thế: entecavir 0,5 mg/ngày hoặc TAF 25 mg/ngày (Bảng 3). Uống cùng bữa ăn; nếu đổi sang entecavir thì uống lúc đói (EASL 2025). Cách xử trí khi quên liều: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Uống 1 viên mỗi ngày cùng bữa ăn, đúng giờ, kể cả khi thấy khỏe. Đặt chuông, chia hộp theo tuần, bỏ túi kín tránh nước, mang dư vài viên dự phòng trong túi riêng.",
+     "Không tự ngưng thuốc. Ngưng có thể làm viêm gan bùng lên, gan mất bù (QĐ 1740/QĐ-BYT 2026 mục 4.2.5), rất nguy hiểm khi đang ở khơi.",
+     "Báo thuyền trưởng gọi bộ đàm về bờ và vào bờ khám ngay nếu: vàng mắt, vàng da, tiểu sẫm, nôn nhiều không ăn được, bụng to, phù chân, nôn ra máu, đi cầu phân đen, lơ mơ hoặc nói lẫn.",
+     "Bỏ viên 'mát gan' và thuốc không tên. Muốn uống thêm gì thì hỏi trước. Không uống paracetamol quá liều ghi trên toa; khám ở đâu cũng nói mình bị viêm gan B.",
+     "Bỏ rượu, ít nhất hạn chế tối đa. Rượu không phải thuốc ngủ: nó làm giấc ngủ đứt đoạn.",
+     "Ngủ: chỉ nằm khi buồn ngủ; dậy đúng một giờ; che tối, nút tai ở hầm ngủ; không cà phê, nước tăng lực, thuốc lá trong nửa sau ca đêm; tập thở chậm, thả lỏng trước khi nằm. Nằm mãi không ngủ thì dậy, ngồi chỗ yên rồi nằm lại. Ghi giờ ngủ để lần sau xem. Buồn ngủ khi gác thì báo bạn tàu, không ra mạn một mình.",
+     "Hẹn: ngày lên bờ đầu tiên (khoảng 7 tuần nữa) đến ngay đầu kỳ nghỉ, mang vỏ thuốc và số viên còn lại; sau đó đợt về nào cũng ghé lấy thuốc, xét nghiệm theo giấy hẹn. Siêu âm gan và AFP ít nhất 6 tháng/lần (QĐ 3129/QĐ-BYT 2020).",
+     "Trước khi tàu đi: đưa vợ, con đến xét nghiệm viêm gan B (mẹ, chị cũng vậy). Dùng bao cao su đến khi vợ được xác nhận có miễn dịch; không chung dao cạo, bàn chải.",
+     "Vá hầm lần sau: mở thông hầm, che mũi miệng, ra ngoài hít thở giữa chừng."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Diễn tiến minh họa: anh uống TDF đều, bỏ viên 'mát gan', bớt rượu. Tuần 15 ALT 34 U/L, HBV DNA khoảng 420 IU/mL, creatinin không đổi. Gần tuần 48 HBV DNA dưới ngưỡng phát hiện, ALT 24, FibroScan 6,2 kPa, HBeAg còn dương nên tiếp tục thuốc; siêu âm và AFP bình thường. Vợ âm tính và được tiêm vắc xin. Giấc ngủ khá lên sau khi bỏ rượu tối và giữ giờ ngủ, không cần thuốc ngủ.",
+ "nhieu": [
+  "Hơi composite: nhức đầu, buồn nôn 2 ngày rồi hết. Dễ kéo bác sĩ sang 'ngộ độc hóa chất' trong khi ALT đã tăng từ 14 tháng trước.",
+  "Tức hạ sườn phải và mệt là triệu chứng không đặc hiệu, không cho biết mức bệnh.",
+  "Vitamin tổng hợp, B1 được kể ra dễ dàng; chai 'mát gan' chỉ lộ khi hỏi riêng."
+ ],
+ "bai_hoc_bien": [
+  "Ở xa, đi biển: hỏi lịch chuyến trước khi kê đơn; đếm viên thuốc theo ngày về bờ, không theo tháng.",
+  "Ngư dân làm đêm, ngủ hầm nóng ồn: mất ngủ là vấn đề an toàn lao động, không chỉ là phiền toái.",
+  "Tiếp xúc hóa chất là cái cớ đến khám; vẫn phải tìm bệnh gan nền.",
+  "Thực phẩm chức năng 'mát gan' có thể hại gan: hỏi tên, xem vỏ, cho ngưng.",
+  "Lý do thật (xin thuốc ngủ) chỉ ra khi được hỏi về giấc ngủ: trả lời bằng kế hoạch, không bằng lời từ chối suông."
+ ],
+ "diem_nho": [
+  "HBV DNA > 2000 IU/mL và ALT > ngưỡng, hoặc F2: đủ chỉ định thuốc kháng vi rút (QĐ 1740/QĐ-BYT 2026 mục 4.2.3a).",
+  "APRI > 0,5 hoặc FibroScan > 7 kPa: xơ hóa đáng kể; APRI > 1 hoặc > 12,5 kPa: xơ gan (QĐ 1740/QĐ-BYT 2026 mục 4.1.2b).",
+  "TDF 300 mg/ngày; tránh khi eGFR < 50 hoặc loãng xương (QĐ 1740/QĐ-BYT 2026 Bảng 3).",
+  "Viêm gan B mạn được kê đơn tối đa 90 ngày (TT 26/2025).",
+  "Tầm soát ung thư gan mỗi 6 tháng ngay cả khi đang uống thuốc (QĐ 3129/QĐ-BYT 2020)."
+ ],
+ "nguon": [
+  "QĐ 1740/QĐ-BYT 2026 – Hướng dẫn chẩn đoán, điều trị viêm gan vi rút B (TL-0164): mục II (xét nghiệm chẩn đoán), 3.1, 4.1.1, 4.1.2, 4.2.2, 4.2.3, 4.2.5, 4.5, Bảng 3, Bảng 5, Phụ lục 2, 5",
+  "WHO 2024 – Guidelines for chronic hepatitis B (TL-0180): Chapter 5, Chapter 18, phần tư vấn lối sống, Chapter 15 (tuân thủ, duy trì chăm sóc)",
+  "EASL 2025 – HBV Clinical Practice Guidelines (TL-0197): Table 6, Table 11, Table 13, mục theo dõi, an toàn thuốc, ngưng thuốc, cách uống thuốc",
+  "APASL 2026 – chronic hepatitis B (TL-0185): đánh giá xơ hóa, điều trị, ngưng thuốc, tầm soát HCC",
+  "AASLD/IDSA 2025 – treatment of chronic hepatitis B (TL-0194): Core Concepts",
+  "QĐ 3129/QĐ-BYT 2020 – ung thư biểu mô tế bào gan (TL-0169): mục 3, 4.3.1",
+  "ACG 2017 – abnormal liver chemistries (TL-0231): KC 11, mục DILI",
+  "ESRS 2023 – European Insomnia Guideline (TL-0464)",
+  "QĐ 2058/QĐ-BYT 2020 – rối loạn tâm thần thường gặp (TL-0443): Bài 27",
+  "TT 26/2025/TT-BYT – kê đơn thuốc ngoại trú (TL-0004): Điều 6 khoản 8, Phụ lục VII",
+  "Nguồn bổ sung tự tìm: AASM 2007, Morgenthaler TI và cs., Practice parameters for circadian rhythm sleep disorders, Sleep 30(11):1445 – https://doi.org/10.1093/sleep/30.11.1445"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 25/12/2026. Đã đọc: TL-0164, TL-0180, TL-0197, TL-0185, TL-0194, TL-0169, TL-0231, TL-0464, TL-0443, TL-0004 (các mục ghi ở 'nguon').",
+  "Không có trong tài liệu đã tải: hướng dẫn riêng về tổn thương gan do thuốc; độc tính gan của hơi nhựa composite; xử trí quên liều TDF; quy định bảo hiểm cấp thuốc sớm; lịch theo dõi riêng cho người đi biển.",
+  "Thiết kế của ca (không phải khuyến cáo): các mốc ngày 50, 102, 154 theo lịch chuyến biển; dời creatinin tháng đầu sang ngày 50; lời khuyên bảo hộ khi vá hầm và một số mẹo ngủ trên tàu (che tối, nút tai); diễn tiến ở 'ket_cuc'."
+ ]
+}
