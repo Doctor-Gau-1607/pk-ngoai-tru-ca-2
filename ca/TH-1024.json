@@ -1,0 +1,558 @@
+{
+ "ma_ca": "TH-1024",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "TH_viem_gan_b_man",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Viêm gan B mạn",
+  "chan_doan_phai_loai_tru": [
+   "Xơ gan",
+   "Ung thư gan (HCC)"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Đáp án là chuyển tuyến",
+  "co_co_do": "Có",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Thân nhân trả lời thay",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "nghe_nghiep": "Chủ quán ăn",
+  "yeu_to_khoi_phat": "Sau quan hệ tình dục",
+  "thuoc_dang_dung": "Paracetamol liều cao kéo dài",
+  "ly_do_that_su_den_kham": "Sợ lây bệnh cho người thân",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời"
+ },
+ "benh_nhan": {
+  "ten": "Châu Quốc Vinh",
+  "tuoi": 34,
+  "gioi": "Nam",
+  "nghe": "Chủ quán ốc – lẩu",
+  "can_nang": 68,
+  "chieu_cao": 168,
+  "xung_ho": "Bác sĩ gọi 'anh Vinh'. Anh xưng 'tui', gọi 'bác sĩ'. Chị Oanh (vợ) xưng 'em', gọi chồng là 'ảnh'.",
+  "tinh_cach": "Xởi lởi kiểu chủ quán, hay cười cho qua, ngại mang tiếng bệnh; trước mặt vợ thì nói ít, liếc vợ trước khi trả lời; khi ngồi riêng thì nói nhỏ, lo thật. Chị Oanh đảm đang, nói nhanh, quen lo hết mọi việc và trả lời thay chồng, giữ sổ sách quán.",
+  "kieu_nhieu": "Thân nhân trả lời thay: chị Oanh đỡ lời gần như mọi câu và giải thích theo ý mình (thức khuya, nhậu với khách, cảm chưa dứt, 'mấy viên Panadol'). Còn vợ trong phòng thì anh gật theo và chối chuyện riêng. Chỉ khi bác sĩ mời chị ra ngoài (hoặc nhờ điều dưỡng đưa chị đi làm giấy) và hứa giữ kín, anh mới kể tờ giấy hiến máu, đêm đám cưới và nỗi sợ lây. Thuốc chỉ ra đủ khi hỏi số viên, số lần, thuốc cảm, từ bao giờ.",
+  "nguoi_nha": "Vợ, chị Huỳnh Thị Kiều Oanh, 31 tuổi, phụ quán và thu tiền. Biết anh mệt, ăn kém, tiểu sẫm, mắt vàng, uống Panadol; KHÔNG biết giấy HBsAg 8 năm trước, chuyện đêm đám cưới, liều paracetamol thật và nỗi sợ lây. Khi được mời ra ngoài thì đi, chỉ vào lại khi bác sĩ gọi.",
+  "ten_nguoi_nha": "Chị Oanh (vợ)",
+  "ngoai_hinh": {
+   "da": "#d3a15f",
+   "toc": "#17120e",
+   "kieuToc": "ngan",
+   "ao": "#3f5a4c",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#e3b48f",
+    "toc": "#1d1410",
+    "kieuToc": "buoc",
+    "ao": "#c96f5a",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Mệt, ăn không ngon hơn một tuần; vợ đưa đi khám",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám chỉ làm xét nghiệm cơ bản: công thức máu, AST/ALT, ure – creatinin, điện giải, đường huyết, nước tiểu, test nhanh HBsAg/anti-HCV/anti-HIV. Không làm được bilirubin máu, albumin, PT/INR, HBV DNA, huyết thanh học viêm gan, AFP, định lượng paracetamol; không có siêu âm, X-quang, FibroScan, CT, nội soi. Bệnh viện đa khoa tỉnh có khoa Truyền nhiễm cách 25 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt khám",
+   "tiep_don": "Anh Châu Quốc Vinh, 34 tuổi, chủ quán ốc – lẩu, vợ đi cùng. Đến vì mệt, ăn không ngon hơn một tuần. Sinh hiệu: HA 118/74 mmHg, mạch 86 l/p, nhiệt 37,4 °C, nhịp thở 17 l/p, SpO₂ 98%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Anh về mở quán, uống tiếp thuốc cảm và paracetamol, không ai theo dõi đông máu hay tri giác. Đợt bùng phát viêm gan B mạn không được cho thuốc kháng vi rút ngay có thể dẫn tới mất bù và tử vong (QĐ 1740 mục 4.2.6i); ngộ độc paracetamol không dùng NAC có thể thành suy gan (QĐ 3610/2015). Khi người nhà thấy anh lẫn lộn thì thời điểm can thiệp tốt đã qua.",
+    "theo_doi": "Giữ anh nằm lại phòng khám vài giờ rồi tính tiếp chỉ làm mất thời gian: ở đây không đo được INR, bilirubin, HBV DNA, không theo dõi được đông máu lặp lại, không có siêu âm. Sinh hiệu ổn trong vài giờ không nói gì về chức năng gan; diễn tiến xấu của viêm gan tính bằng ngày và cần xét nghiệm đông máu lặp lại (QĐ 3610/2015, theo dõi mỗi 8–12 giờ khi nặng).",
+    "nhap_vien": "Cho nằm giường nội trú tại chỗ hoặc ở nơi không đo được đông máu, HBV DNA, không liên hệ được ghép gan chỉ tạo cảm giác an tâm giả. Truyền dịch và nghỉ ngơi không chặn được vi rút đang bùng phát; trường hợp nặng, phức tạp phải lên cấp chuyên sâu (QĐ 1740 mục 4.5).",
+    "cap_cuu": "Đi gấp thì không sai hướng, nhưng anh đang tỉnh, huyết động ổn, chưa có bệnh não gan hay xuất huyết nặng: chuyển trong ngày có người đi cùng, có giấy chuyển và báo trước là đủ. Gọi cấp cứu 115 dành cho khi xuất hiện lú lẫn, xuất huyết nặng (dấu diễn biến nặng cần theo dõi, QĐ 1740 mục 3.4.1) hoặc huyết động không ổn."
+   },
+   "loi_mo": "Chào bác sĩ. Hơn tuần nay tui mệt, ăn không vô. Thôi để bà xã tui nói cho, bả rành hơn tui.",
+   "sinh_hieu": {
+    "mach": 86,
+    "ha": "118/74",
+    "nhiet": "37,4",
+    "nhip_tho": 17,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hơn một tuần nay mệt, ăn không vô, đứng bếp ngửi mùi dầu mỡ là buồn nôn, tức âm ỉ dưới sườn phải. Vợ đỡ lời: 'Chắc ảnh thức khuya, nhậu với khách nên mệt, uống thuốc cảm mà chưa dứt'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, thời gian triệu chứng"
+    },
+    {
+     "id": "vang",
+     "noi_dung": "Năm ngày nay nước tiểu sẫm như nước trà đậm, ba ngày nay tròng trắng mắt vàng (vợ bảo 'chắc thiếu ngủ'). Không ngứa, phân vẫn vàng, không đau quặn bụng, không rét run.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vàng mắt, tiểu sẫm (cờ đỏ)"
+    },
+    {
+     "id": "chay_mau",
+     "noi_dung": "Hai hôm nay chải răng thấy rịn máu lâu cầm hơn mọi khi, cẳng tay phải có mảng bầm mà không nhớ đụng vào đâu (vợ nói 'bưng nồi lẩu va đó'). Không nôn ra máu, không đi cầu phân đen.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chảy máu chân răng, bầm da: nghi rối loạn đông máu (cờ đỏ)"
+    },
+    {
+     "id": "nao_gan_am",
+     "noi_dung": "Đầu óc tỉnh, đêm ngủ được, ngày không gà gật lạ, tối qua tính tiền ở quầy vẫn đúng; vợ không thấy nói lẫn hay tay run. Bụng không to, chân không phù.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa có bệnh não gan, chưa có dấu mất bù"
+    },
+    {
+     "id": "paracetamol",
+     "noi_dung": "Đau vai gáy, đau lưng, nhức đầu vì đứng bếp và thức khuya: ba tháng nay uống paracetamol 500 mg, mỗi lần 2 viên, ngày 3 lần. Sáu ngày nay ê ẩm, tưởng bị cảm nên uống 2 viên × 4 lần, thêm thuốc cảm cũng chứa paracetamol 500 mg, mỗi lần 1 viên, ngày 4 lần: cộng lại khoảng 6 g mỗi ngày. Liều gần nhất lúc 6 giờ sáng nay.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Vợ trả lời 'ảnh uống có mấy viên Panadol à' và anh gật theo. Chỉ ra đủ liều khi bác sĩ hỏi chính anh: thuốc gì, hàm lượng, mỗi lần mấy viên, ngày mấy lần, từ bao giờ, có uống thêm thuốc cảm không.",
+     "k": 1,
+     "y": "Paracetamol liều cao kéo dài (khoảng 6 g/ngày trong 6 ngày)"
+    },
+    {
+     "id": "ruou",
+     "noi_dung": "Đóng quán hay ngồi với khách 2–3 lon bia, mỗi tuần 3–4 tối, không uống rượu đế. Bốn ngày nay không uống vì ngửi bia là ngán. Vợ nói: 'Ảnh nhậu với khách suốt đó bác sĩ'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lượng rượu bia thật (không phù hợp bệnh gan do rượu nặng)",
+     "nhieu": 1
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không thuốc nam, thuốc bổ gan, kháng sinh hay thuốc tiêm. Không dị ứng thuốc, chưa biết bệnh nền nào. Không truyền máu, không tiêm chích, không xăm.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "hbsag_cu",
+     "noi_dung": "Tám năm trước đi hiến máu ở phường, sau đó nhận giấy mời: HBsAg dương tính, đề nghị đi khám. Lúc đó sắp cưới nên anh giấu, không đi, không nói với ai. Ảnh chụp tờ giấy còn trong điện thoại.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi vợ đã ra ngoài (hoặc bác sĩ hỏi riêng) và hỏi anh từng xét nghiệm viêm gan, hiến máu, khám sức khỏe được báo gì không. Có vợ trong phòng thì chỉ đáp 'chắc chưa thử bao giờ'.",
+     "k": 1,
+     "y": "HBsAg dương từ 8 năm trước: nhiễm mạn, không phải cấp"
+    },
+    {
+     "id": "quan_he",
+     "noi_dung": "Khoảng 7 tuần trước đi dự đám cưới bạn ở tỉnh khác, say rượu, có quan hệ tình dục không dùng bao cao su với một người không phải vợ. Từ khi mệt, anh đinh ninh mình vừa mắc bệnh từ lần đó. Sau đó không có vết loét hay tiết dịch.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi đã được hỏi riêng (vợ không có mặt), bác sĩ hỏi kín đáo, không phán xét về quan hệ tình dục, bạn tình khác, lần không dùng bao cao su. Có vợ trong phòng thì chối.",
+     "k": 1,
+     "y": "Phơi nhiễm qua đường tình dục 7 tuần trước"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Điều anh sợ nhất là đã lây cho vợ và con gái. Mười hôm nay viện cớ mệt ra võng ngủ riêng, không dám hôn con, lén để riêng chén đũa của mình; sợ khách biết thì quán mất khách.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi hỏi riêng anh lo nhất điều gì, vì sao đi khám, ở nhà có gì thay đổi.",
+     "k": 1,
+     "y": "Lý do thật: sợ lây bệnh cho người thân"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Cậu ruột (em trai mẹ) mất vì ung thư gan lúc 49 tuổi. Mẹ anh có lần được bảo 'máu có siêu vi gan', không theo dõi gì. Ba mất vì tai nạn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử gia đình ung thư gan, gợi ý lây từ mẹ"
+    },
+    {
+     "id": "vo_con",
+     "noi_dung": "Vợ 31 tuổi, lúc mang thai 4 năm trước xét nghiệm HBsAg âm tính, không nhớ đã tiêm ngừa viêm gan B chưa. Con gái 4 tuổi tiêm đủ theo sổ, có mũi ngay sau sinh. Mười ngày nay hai vợ chồng không quan hệ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tình trạng miễn dịch của vợ con"
+    },
+    {
+     "id": "cong_viec",
+     "noi_dung": "Hai vợ chồng mở quán ốc – lẩu từ 15 giờ đến 1 giờ sáng, anh đứng bếp chính, thuê một phụ bếp. Nghỉ một tuần là hụt tiền mặt bằng nên anh muốn xin thuốc về.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "di_lai",
+     "noi_dung": "Bệnh viện đa khoa tỉnh có khoa Truyền nhiễm cách 25 km; anh có thẻ bảo hiểm y tế hộ gia đình, anh vợ có xe chở đi ngay trong ngày được.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Cao 168 cm, nặng 68 kg. Tỉnh, tiếp xúc được, vẻ mệt. Da và củng mạc mắt vàng rõ. Niêm mạc hồng. Không phù.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng. Gan mấp mé dưới bờ sườn phải 2 cm, mật độ mềm, bờ đều, ấn tức. Lách không sờ thấy. Gõ không đục vùng thấp (không báng). Không sờ thấy khối. Nghiệm pháp Murphy âm tính.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng thời gian, nơi chốn; trừ nhẩm 100 − 7 liên tiếp đúng; nói rõ; không run vẫy (asterixis); không dấu thần kinh khu trú.",
+     "k": 1
+    },
+    "da": {
+     "a": "Da vàng. Một mảng bầm khoảng 3 × 4 cm ở cẳng tay phải. Không sao mạch, không lòng bàn tay son, không ban, không vết gãi.",
+     "k": 0,
+     "hien": "Da ngả vàng; mảng tím khoảng 3 × 4 cm ở cẳng tay phải."
+    },
+    "tim": {
+     "a": "Tim đều 86 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 86 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "nuoc_tieu_mau": {
+     "a": "Nước tiểu trong, màu nâu sẫm như nước trà đậm.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng không đỏ, không giả mạc; tai mũi bình thường.",
+     "k": 0
+    },
+    "duong_vat_nieu_dao": {
+     "a": "Không loét, không sẩn, không tiết dịch niệu đạo.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "BC 5,4 G/L · Hb 148 g/L · TC 212 G/L",
+     "bang": {
+      "wbc": 5.4,
+      "neu_pct": 49,
+      "neu": 2.6,
+      "lym_pct": 40,
+      "lym": 2.2,
+      "mono_pct": 8,
+      "eos_pct": 2,
+      "baso_pct": 1,
+      "rbc": 4.9,
+      "hgb": 148,
+      "hct": 0.44,
+      "mcv": 90,
+      "plt": 212
+     },
+     "n": "Tiểu cầu cần cho APRI và để tìm dấu xơ gan, theo dõi công thức máu khi đánh giá nhiễm HBV (QĐ 1740/2026 mục 4.1.2b, Phụ lục 2). Tiểu cầu bình thường: chảy máu chân răng không phải do giảm tiểu cầu."
+    },
+    "liver": {
+     "v": "e",
+     "r": "AST 780 U/L · ALT 1.240 U/L (ULN nam của ALT: 30 U/L)",
+     "ab": 1,
+     "n": "ALT khoảng 41 lần ULN 30 U/L (QĐ 1740 mục 4.1.2b), vượt xa mốc > 5 lần ULN của đợt bùng phát (mục 4.2.6i); EASL 2025 và APASL 2026 dùng ULN 40 U/L, vẫn hơn 30 lần. ALT hoặc AST > 1.000 cũng là mức viêm gan nhiễm độc do paracetamol (QĐ 3610/2015, Ngộ độc paracetamol mục 3.2)."
+    },
+    "test_nhanh_virus": {
+     "v": "e",
+     "r": "HBsAg dương tính. Anti-HCV âm tính. Anti-HIV âm tính.",
+     "ab": 1,
+     "n": "HBsAg dương ở người lớn là nhiễm HBV mạn (QĐ 1740 mục 4.1.1); phải tìm đồng nhiễm HCV, HIV (mục 4.1.2c). Âm tính lúc này chưa phải kết luận cuối cho phơi nhiễm mới 7 tuần: để nơi chuyên khoa quyết định xét nghiệm lại (mốc xét nghiệm lại không có trong tài liệu đã tải)."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 4,6 mmol/L · Creatinin 84 µmol/L · eGFR > 90 mL/ph/1,73m²",
+     "n": "Đánh giá chức năng thận trước khi chọn thuốc kháng vi rút (QĐ 1740 mục 4.2.3b); paracetamol liều cao cũng có thể gây tổn thương thận (QĐ 3610/2015, Ngộ độc paracetamol mục 1)."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Bilirubin (+++), urobilinogen tăng, protein âm tính, hồng cầu âm tính.",
+     "bang": {
+      "u_bil": "3+",
+      "u_ubg": "tăng",
+      "u_pro": "âm tính",
+      "u_ery": "âm tính",
+      "u_leu": "âm tính",
+      "u_nit": "âm tính",
+      "u_glu": "âm tính"
+     },
+     "n": "Bilirubin niệu là bằng chứng khách quan của tăng bilirubin khi phòng khám không đo được bilirubin máu; tổng phân tích nước tiểu còn giúp tìm viêm cầu thận do HBV (QĐ 1740 mục 4.3.1)."
+    },
+    "glu": {
+     "v": "a",
+     "r": "4,6 mmol/L",
+     "n": "Người ăn kém; không đổi quyết định chuyển."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 137 · K 3,8 · Cl 101 mmol/L"
+    },
+    "chuc_nang_gan": {
+     "v": "u",
+     "r": "(Phòng khám không làm được bilirubin máu, albumin, PT/INR; làm ở tuyến chuyển.)",
+     "n": "Bilirubin, albumin, INR cần để đánh giá chức năng gan và Child-Pugh (QĐ 1740 mục 4.1.2b, Phụ lục 2). Không có ở đây là một lý do chuyển ngay."
+    },
+    "inr": {
+     "v": "u",
+     "r": "(Phòng khám không làm được PT/INR.)",
+     "n": "INR > 1,5 là mốc suy giảm tổng hợp: cần thuốc kháng vi rút ngay và chuyển trung tâm ghép gan (EASL 2025, mục viêm gan B cấp nặng; tạm dùng cho ca này). Đã có chảy máu chân răng thì không được chờ."
+    },
+    "abdus": {
+     "v": "e",
+     "r": "(Phòng khám không có máy siêu âm.)",
+     "n": "Siêu âm bụng tìm dấu xơ gan, khối u gan, giãn đường mật (QĐ 1740 mục 4.1.2b; QĐ 3129/2020 mục 3.2): làm ở tuyến chuyển."
+    },
+    "fibroscan": {
+     "v": "a",
+     "r": "(Phòng khám không có FibroScan.)",
+     "n": "Đang bùng phát thì độ cứng gan cao giả (WHO 2024 Chapter 4); chỉ đánh giá xơ hóa khi ALT dưới 5 lần ULN (QĐ 1740 Bảng 5)."
+    },
+    "hbv_dna": {
+     "v": "u",
+     "r": "(Phòng khám không làm được HBV DNA.)",
+     "n": "Lấy mẫu HBV DNA ở tuyến chuyển trước liều thuốc đầu nhưng không trì hoãn thuốc vì chờ kết quả (QĐ 1740 mục 4.1.2b, 4.2.6i)."
+    },
+    "hbv_huyet_thanh": {
+     "v": "u",
+     "r": "(Phòng khám không làm được HBeAg, anti-HBe, anti-HBc IgM, anti-HDV.)",
+     "n": "Anti-HBc IgM, HBeAg/anti-HBe, anti-HDV giúp phân biệt viêm gan B cấp, phân giai đoạn và tìm đồng nhiễm D (QĐ 1740 mục 3.1, 4.1.2b, 4.2.6c)."
+    },
+    "huyet_thanh_hav_hev": {
+     "v": "u",
+     "r": "(Phòng khám không làm được.)",
+     "n": "Loại viêm gan cấp do vi rút khác chồng lên nền HBV (QĐ 1740 mục 3.2)."
+    },
+    "paracetamol_mau": {
+     "v": "u",
+     "r": "(Phòng khám không định lượng được paracetamol máu.)",
+     "n": "Ngộ độc do dùng lặp lại nhiều lần không áp dụng đồ thị Rumack-Matthew; dựa vào lượng đã uống, ALT/AST và nồng độ paracetamol (QĐ 3610/2015, Ngộ độc paracetamol, trường hợp đặc biệt 3)."
+    },
+    "afp": {
+     "v": "a",
+     "r": "(Phòng khám không làm được AFP.)",
+     "n": "AFP có thể tăng khi viêm gan đang hoạt động (QĐ 3129/2020 mục 4.3.1): làm ở tuyến chuyển cùng siêu âm, đọc lại khi ALT lắng."
+    },
+    "giang_mai": {
+     "v": "a",
+     "r": "(Phòng khám không làm được; gửi ở tuyến chuyển hoặc lần sau.)",
+     "n": "Nên tầm soát bệnh lây qua đường tình dục khi đã ổn; không làm chậm việc chuyển."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm gan B mạn đợt bùng phát (HBsAg dương từ 8 năm trước, ALT > 5 lần ULN), vàng da, nghi suy giảm chức năng tổng hợp; nghi tổn thương gan phối hợp do paracetamol liều cao; chưa có bệnh não gan, chưa thấy dấu xơ gan",
+     "ok": 1,
+     "n": "HBsAg dương trên giấy hiến máu 8 năm trước và test nhanh hôm nay: nhiễm HBV mạn (QĐ 1740 mục 4.1.1). ALT 1.240 U/L vượt 5 lần ULN (mục 4.2.6i). Vàng da, chảy máu chân răng, bầm da là dấu nặng; paracetamol khoảng 6 g/ngày là nguyên nhân phối hợp phải xử trí ngay."
+    },
+    {
+     "t": "Viêm gan B cấp do lần quan hệ 7 tuần trước",
+     "n": "Đúng cửa sổ ủ bệnh 4–24 tuần (QĐ 1740 mục 3.1) nên dễ nhầm, nhưng HBsAg đã dương từ 8 năm trước thì đây không phải nhiễm mới. Anti-HBc IgM làm ở tuyến chuyển."
+    },
+    {
+     "t": "Viêm gan do paracetamol đơn thuần",
+     "n": "Liều đạt ngưỡng nguy cơ (QĐ 3610/2015, trường hợp đặc biệt 3) nên phải xử trí, nhưng không giải thích HBsAg dương; QĐ 1740 mục 4.2.6i yêu cầu xét nguyên nhân do thuốc trước khi gọi là bùng phát đơn thuần. Hai nguyên nhân có thể cùng tồn tại."
+    },
+    {
+     "t": "Xơ gan",
+     "n": "Khám không có gan chắc, lách to, sao mạch, lòng bàn tay son, phù, báng (QĐ 1740 mục 4.1.2a); tiểu cầu 212 G/L. APRI 9,2 KHÔNG dùng được: đang bùng phát thì APRI nhiều khả năng cao giả (WHO 2024 Chapter 4). Chưa loại trừ hẳn: cần siêu âm, đo đàn hồi gan khi ALT lắng."
+    },
+    {
+     "t": "Ung thư biểu mô tế bào gan (HCC)",
+     "n": "Không sụt cân, không sờ thấy khối, nhưng khám không loại trừ được; nhiễm HBV mạn, nam, cậu ruột mất vì ung thư gan là nguy cơ cao. Cần siêu âm kèm AFP ở tuyến chuyển (QĐ 3129/2020 mục 3.1, 3.2; QĐ 1740 Phụ lục 5)."
+    },
+    {
+     "t": "Bệnh gan do rượu",
+     "n": "Uống 2–3 lon bia, 3–4 tối/tuần; ALT cao hơn AST và lên tới hơn 1.000 U/L không hợp; rượu không giải thích HBsAg dương."
+    },
+    {
+     "t": "Viêm gan vi rút khác chồng lên (A, C, D, E) hoặc nhiễm mới HIV sau phơi nhiễm",
+     "n": "Anti-HCV, anti-HIV nhanh âm; chưa loại được A, E, D và nhiễm quá mới (QĐ 1740 mục 3.2, 4.1.2c, 4.2.6c): làm ở tuyến chuyển."
+    },
+    {
+     "t": "Tắc mật (sỏi ống mật chủ)",
+     "n": "Không đau quặn, không rét run, phân vàng, Murphy âm; kiểu tổn thương tế bào gan. Siêu âm ở tuyến chuyển."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển ngay trong ngày lên bệnh viện đa khoa tỉnh (khoa Truyền nhiễm/Gan mật, liên hệ được trung tâm ghép gan khi cần), có người đi cùng, không tự lái xe",
+     "v": "c",
+     "n": "Cấp ban đầu và cơ bản quản lý người bệnh ổn định; trường hợp nặng hoặc phức tạp chuyển cấp chuyên sâu (QĐ 1740 mục 4.5). Vàng da, nghi rối loạn đông máu, ALT > 1.000, paracetamol quá liều, không đo được bilirubin/INR/HBV DNA. Suy giảm tổng hợp ở viêm gan B thì chuyển trung tâm ghép gan (EASL 2025, mục viêm gan B cấp nặng; tạm dùng)."
+    },
+    {
+     "t": "Ngưng ngay paracetamol và mọi thuốc cảm có paracetamol; không thay bằng thuốc giảm đau khác khi chưa được bác sĩ cho phép; mang theo vỉ thuốc",
+     "v": "c",
+     "n": "Thận trọng thuốc độc gan như acetaminophen (QĐ 1740 mục 4.2.3b). Uống trên 4 g/ngày ở người có yếu tố nguy cơ (bệnh gan) là nguy cơ ngộ độc (QĐ 3610/2015, Ngộ độc paracetamol, trường hợp đặc biệt 3)."
+    },
+    {
+     "t": "Dùng N-acetylcystein sớm: cho liều đầu ngay tại phòng khám nếu có thuốc và xử trí được phản vệ, không có thì ghi đề nghị tuyến trên dùng ngay; không chờ định lượng paracetamol",
+     "v": "c",
+     "n": "Có dùng acetaminophen và có tổn thương gan ở bất kỳ mức độ nào là chỉ định NAC; ngộ độc do dùng kéo dài thì dùng ngay rồi mới định lượng (QĐ 3610/2015, Ngộ độc paracetamol mục 4.3, 4.3.2)."
+    },
+    {
+     "t": "Thuốc kháng vi rút (tenofovir TDF/TAF hoặc entecavir) bắt đầu ngay trong ngày: tại tuyến chuyển sau khi lấy mẫu HBV DNA, hoặc liều đầu tại phòng khám nếu có sẵn thuốc và không làm chậm chuyển",
+     "v": "c",
+     "n": "Đợt bùng phát viêm gan B mạn: điều trị thuốc kháng vi rút ngay (QĐ 1740 mục 4.2.6i), thuốc ưu tiên TDF, TAF hoặc ETV (Bảng 3). Suy giảm tổng hợp: dùng NA lập tức (EASL 2025, mục viêm gan B cấp nặng)."
+    },
+    {
+     "t": "Viết giấy chuyển và gọi báo trước nơi nhận: giấy HBsAg 8 năm trước, AST/ALT, công thức máu, test nhanh, liều và giờ uống paracetamol, thuốc đã cho, chảy máu chân răng, tiền sử gia đình; chuyện riêng ghi tối thiểu, đúng mức cần cho y khoa",
+     "v": "c",
+     "n": "Tuyến trên cần thời gian nhiễm, tiền sử điều trị và gia đình (QĐ 1740 mục 4.2.3b); giờ uống và liều paracetamol quyết định cách dùng NAC (QĐ 3610/2015, mục 3.1)."
+    },
+    {
+     "t": "Dặn anh và người đi cùng dấu hiệu phải gọi cấp cứu trên đường hoặc khi chờ: ngủ gà, lú lẫn, nói lẫn, run tay, nôn ra máu, phân đen, chảy máu không cầm, bụng to nhanh",
+     "v": "c",
+     "n": "Bệnh não gan, rối loạn đông máu là dấu diễn biến nặng, có thể thành tối cấp (QĐ 1740 mục 3.1, 3.3.2, 3.4.1)."
+    },
+    {
+     "t": "Nói riêng với anh: giữ kín chuyện riêng, giải thích đây là viêm gan B đã có từ lâu chứ không phải vừa mắc đêm đó; giúp anh tự nói với vợ về viêm gan B",
+     "v": "c",
+     "n": "Giải thích tình trạng và đường lây, khuyến nghị xét nghiệm cho bạn tình là phần tư vấn bắt buộc (QĐ 1740 mục 4.2.3b). Chuyện đêm đám cưới thuộc về anh, không kể thay."
+    },
+    {
+     "t": "Phòng lây: vợ xét nghiệm HBsAg, anti-HBs, anti-HBc và tiêm vắc xin nếu chưa có miễn dịch; kiểm tra anti-HBs cho con; dùng bao cao su tới khi vợ có miễn dịch; không dùng chung dao cạo, bàn chải",
+     "v": "c",
+     "n": "QĐ 1740 mục 4.2.3b: xét nghiệm người thân, tiêm vắc xin cho người chưa nhiễm, bao cao su, không chung vật dụng dính máu; người HBsAg âm nên làm anti-HBc, anti-HBs (mục II). Chị âm HBsAg từ 4 năm trước vẫn chưa biết anti-HBs."
+    },
+    {
+     "t": "Nghỉ bán, nghỉ ngơi, không uống rượu bia, ăn ít béo",
+     "v": "a",
+     "n": "Nghỉ ngơi, giảm béo, kiêng rượu bia khi viêm gan có triệu chứng (QĐ 1740 mục 3.3.1); tránh rượu bia là tư vấn cho người nhiễm HBV (mục 4.2.3b)."
+    },
+    {
+     "t": "Cho về, ngưng paracetamol, hẹn thử lại men gan sau 1–2 tuần (coi là ngộ độc thuốc hoặc viêm gan cấp tự khỏi)",
+     "v": "h",
+     "n": "Bỏ lỡ đợt bùng phát HBV mạn cần thuốc ngay (QĐ 1740 mục 4.2.6i) và ngộ độc paracetamol cần NAC (QĐ 3610/2015); có thể thành suy gan."
+    },
+    {
+     "t": "Chẩn đoán viêm gan B cấp sau quan hệ tình dục, điều trị triệu chứng tại nhà",
+     "v": "h",
+     "n": "Sai chẩn đoán (HBsAg dương từ 8 năm trước). Ngay cả viêm gan B cấp, khi suy giảm tổng hợp cũng cần thuốc và chuyển trung tâm ghép (EASL 2025)."
+    },
+    {
+     "t": "Kê tiếp paracetamol hoặc thuốc cảm có paracetamol để giảm đau, hạ sốt",
+     "v": "h",
+     "n": "Đang tổn thương gan và đã quá liều (QĐ 3610/2015; QĐ 1740 mục 4.2.3b)."
+    },
+    {
+     "t": "Giảm đau vai gáy bằng NSAID (diclofenac, ibuprofen…)",
+     "v": "w",
+     "n": "Người có bệnh gan nên tránh NSAID nếu có thể (QĐ 361/2014, Phụ lục NSAID, nhóm nguy cơ cao), nhất là khi đang chảy máu chân răng."
+    },
+    {
+     "t": "Truyền dịch 'giải độc gan', thuốc bổ gan hoặc corticoid rồi theo dõi",
+     "v": "w",
+     "n": "Không phải điều trị của bùng phát HBV (QĐ 1740 mục 4.2.6i là thuốc kháng vi rút); corticoid có nguy cơ tái hoạt HBV (QĐ 1740 Phụ lục 3); nuôi tĩnh mạch chỉ khi nôn nhiều, không ăn được (mục 3.3.1)."
+    },
+    {
+     "t": "Kể cho chị vợ chuyện quan hệ ngoài hôn nhân khi anh chưa đồng ý",
+     "v": "w",
+     "n": "Lộ chuyện riêng làm mất lòng tin và anh có thể bỏ điều trị. Vợ được bảo vệ bằng xét nghiệm, tiêm vắc xin, bao cao su mà không cần bác sĩ kể thay."
+    },
+    {
+     "t": "Bảo anh ăn riêng chén đũa, không được hôn con, bỏ nghề nấu ăn vì sợ lây",
+     "v": "w",
+     "n": "HBV lây qua máu, tình dục, mẹ sang con (QĐ 1740 mục I); không lây qua dùng chung đồ ăn, ôm, ho, thức ăn hay nước (CDC, Hepatitis B Basics)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Bệnh chính: viêm gan B mạn (HBsAg dương từ 8 năm trước) đang đợt bùng phát: ALT 1.240 U/L, khoảng 41 lần ULN 30 U/L",
+     "Mức độ: nặng – vàng da, chảy máu chân răng, bầm da (nghi suy giảm tổng hợp, chưa đo được INR); chưa có bệnh não gan",
+     "Nguyên nhân phối hợp: paracetamol khoảng 6 g/ngày (88 mg/kg/ngày) trong 6 ngày, trên nền 3 g/ngày suốt 3 tháng",
+     "Giai đoạn xơ hóa: chưa đánh giá được; khám chưa thấy dấu xơ gan; APRI không dùng được lúc này",
+     "Nguy cơ ung thư gan cao (nhiễm HBV mạn, nam, cậu ruột mất vì ung thư gan): cần siêu âm và AFP",
+     "Vấn đề đi kèm: phơi nhiễm tình dục 7 tuần trước; vợ chưa rõ miễn dịch; anh sợ lây cho vợ con"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: than phiền và thời gian → vàng da, tiểu sẫm, chảy máu, lú lẫn, bụng to → thuốc (tên, hàm lượng, số viên, số lần, từ bao giờ) → rượu bia → mời người nhà ra ngoài → xét nghiệm viêm gan cũ, hiến máu → quan hệ tình dục (hỏi kín, không phán xét) → gia đình → nỗi sợ. Người nhà trả lời thay thì mọi câu quan trọng phải hỏi lại chính người bệnh.",
+     "Cái bẫy có ba lời giải thích sẵn: 'mệt vì thức khuya, nhậu với khách' (vợ), 'cảm uống thuốc chưa dứt', và 'vừa mắc viêm gan sau đêm đó' (chính anh). Lời nào cũng đưa tới cho về. Chỉ một tờ giấy 8 năm trước và vài câu hỏi về chảy máu làm đổi hẳn hướng đi.",
+     "Cấp hay mạn: thời gian 4–24 tuần sau phơi nhiễm phù hợp viêm gan B cấp (QĐ 1740 mục 3.1), nhưng người lớn đã HBsAg dương từ trước là nhiễm HBV mạn (mục 4.1.1); phân biệt cấp với đợt bùng phát là yêu cầu của mục 3.2.",
+     "Đợt bùng phát: ALT tăng đột ngột trên 5 lần ULN, không do nguyên nhân khác như rượu, thuốc (QĐ 1740 mục 4.2.6i). Ở đây thuốc (paracetamol) chưa loại được, nên là ca phức tạp: phải xử trí cả hai cùng lúc, không chờ tách bạch.",
+     "Xơ gan: APRI = 780 × 100 / (40 × 212) = 9,2, vượt mốc > 1 (QĐ 1740 Phụ lục 2), nhưng đang bùng phát thì con số này nhiều khả năng cao giả (WHO 2024 Chapter 4). Đừng ghi 'xơ gan' vào giấy chỉ vì con số này; đánh giá lại khi ALT dưới 5 lần ULN (QĐ 1740 Bảng 5).",
+     "HCC: khám bụng bình thường không loại trừ. Nhiễm HBV mạn đã đủ để anh vào nhóm nguy cơ cao phải tầm soát (QĐ 3129/2020 mục 3.1); tiền sử gia đình ung thư gan còn là lý do điều trị kể cả khi không có đợt này (QĐ 1740 mục 4.2.3a, kèm HBV DNA trên ngưỡng phát hiện).",
+     "Paracetamol: ngộ độc không chỉ do uống một lần để tự tử. Uống ≥ 6 g trong ≥ 48 giờ, hoặc > 4 g/ngày ở người có yếu tố nguy cơ, với AST/ALT > 50 U/L là nguy cơ cao cần NAC ngay (QĐ 3610/2015, Ngộ độc paracetamol, trường hợp đặc biệt 3). Liều nền 3 g/ngày cũng đã không dưới mốc < 3 g/ngày cho người có bệnh gan (QĐ 361/2014, Phụ lục NSAID) dù chưa quá 4 g."
+    ],
+    "phan_tich_xu_tri": [
+     "Đáp án là CHUYỂN TUYẾN trong ngày. Tiêu chí: trường hợp nặng hoặc phức tạp (QĐ 1740 mục 4.5); nghi suy giảm tổng hợp cần thuốc ngay và trung tâm ghép gan (EASL 2025, mục viêm gan B cấp nặng, tạm dùng); paracetamol quá liều cần NAC và theo dõi đông máu (QĐ 3610/2015). Không có ngưỡng chuyển viện viết riêng cho bùng phát HBV mạn trong tài liệu đã tải.",
+     "Mốc nặng tạm dùng từ viêm gan B cấp: ≥ 2 trong 3 gồm bệnh não gan, bilirubin toàn phần > 51 µmol/L, INR > 1,5 (QĐ 1740 mục 3.3.2). Phòng khám không đo được hai trong ba, nên không thể khẳng định anh chưa nặng.",
+     "Trước khi chuyển: kiểm tra tri giác và sinh hiệu lần cuối; ngưng paracetamol; NAC nếu có; gọi báo nơi nhận; giấy chuyển theo tình huống – bối cảnh – đánh giá – đề nghị (đề nghị: INR, bilirubin, albumin, NAC, HBV DNA, anti-HDV, siêu âm, AFP, thuốc kháng vi rút ngay, theo dõi não gan). Đừng để việc làm thêm ở phòng khám kéo dài giờ đi.",
+     "Thuốc kháng vi rút: QĐ 1740 mục 4.2.6i nói 'ngay'; TDF, TAF, ETV đều là thuốc ưu tiên (Bảng 3). Lấy mẫu HBV DNA trước liều đầu là tốt nhưng không chờ kết quả. Nên nói trước đây là điều trị lâu dài, có thể suốt đời, không tự ngưng (mục 4.2.2, 4.2.5a).",
+     "Nhiễu 'thân nhân trả lời thay': cảm ơn chị, mời chị ra quầy làm giấy chuyển cùng điều dưỡng, rồi hỏi riêng anh. Khi chị quay lại, chỉ nói điều anh đã đồng ý; phần cần nói chung: bệnh gan nặng, phải đi ngay, chị cần xét nghiệm viêm gan B.",
+     "Vợ con: xét nghiệm trước, rồi tiêm vắc xin nếu chưa miễn dịch (QĐ 1740 mục 4.2.3b). HBIG kèm vắc xin theo mục 5.3 chỉ dành cho người vừa phơi nhiễm (trong 24 giờ) mà HBsAg âm, anti-HBs < 10, anti-HBc âm; mười ngày nay vợ chồng không quan hệ nên hôm nay chưa tiêm HBIG.",
+     "Lý do thật: sợ lây cho vợ con. Trả lời thẳng: HBV không lây qua bát đũa, thức ăn, ôm con (CDC, Hepatitis B Basics); lây qua máu và tình dục, chặn được bằng vắc xin, bao cao su, đồ cá nhân riêng (QĐ 1740 mục 4.2.3b). Anh cũng nên nhắn người bạn tình đêm đó đi xét nghiệm."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "N-acetylcystein (nếu phòng khám có; không có thì đề nghị tuyến trên dùng ngay)",
+      "ham_luong": "ống/lọ truyền hoặc gói uống theo thuốc sẵn có",
+      "lieu": "Uống: liều đầu 140 mg/kg ≈ 9,5 g, sau đó 70 mg/kg ≈ 4,8 g mỗi 4 giờ × 17 liều; hoặc truyền: 150 mg/kg ≈ 10,2 g/200 mL glucose 5% trong 30 phút, rồi 50 mg/kg ≈ 3,4 g trong 4 giờ, 100 mg/kg ≈ 6,8 g trong 16 giờ",
+      "duong": "Uống (dung dịch ≤ 5%) hoặc truyền tĩnh mạch",
+      "thoi_diem": "Liều đầu ngay, trước khi lên xe nếu không làm chậm chuyển; các liều sau do tuyến trên",
+      "so_ngay": "Phác đồ uống 72 giờ hoặc truyền 20 giờ; kéo dài theo ALT, INR",
+      "ghi_chu": "QĐ 3610/2015, Ngộ độc paracetamol mục 4.3 (hai đường có hiệu quả ngang nhau). Theo dõi phản vệ, nôn. Tính theo cân 68 kg."
+     },
+     {
+      "thuoc": "Tenofovir disoproxil fumarat (hoặc tenofovir alafenamid, hoặc entecavir)",
+      "ham_luong": "TDF 300 mg; TAF 25 mg; ETV 0,5 mg",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Bắt đầu ngay trong ngày, sau khi lấy mẫu HBV DNA",
+      "so_ngay": "Lâu dài, có thể suốt đời; không tự ngưng",
+      "ghi_chu": "QĐ 1740 mục 4.2.6i, Bảng 3, mục 4.2.5a. ETV 0,5 mg vì chưa từng dùng lamivudin, chưa xơ gan mất bù. TDF cần theo dõi chức năng thận."
+     }
+    ],
+    "dan_do": [
+     "Đi bệnh viện tỉnh ngay hôm nay, không về quán trước; anh vợ hoặc người nhà chở, mang giấy chuyển, ảnh giấy HBsAg, vỉ thuốc và thẻ bảo hiểm y tế.",
+     "Không uống thêm viên paracetamol hay thuốc cảm nào; đau thì báo bác sĩ (QĐ 1740 mục 4.2.3b).",
+     "Ngủ gà, nói lẫn, run tay, nôn ra máu, phân đen, chảy máu không cầm: gọi 115 hoặc vào cấp cứu gần nhất (QĐ 1740 mục 3.4.1).",
+     "Không rượu bia, không thuốc nam, thuốc bổ gan không rõ nguồn gốc (QĐ 1740 mục 4.2.3b).",
+     "Không cần ăn riêng, không cần tránh con; không chung dao cạo, bàn chải; dùng bao cao su tới khi vợ có miễn dịch (QĐ 1740 mục 4.2.3b; CDC).",
+     "Sau khi ra viện: tái khám, uống thuốc đều; xét nghiệm men gan, HBV DNA theo lịch; siêu âm và AFP tầm soát ung thư gan mỗi 6 tháng (QĐ 3129/2020 mục 3.2) hoặc tối thiểu mỗi 24 tuần (QĐ 1740 Phụ lục 5)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Anh Vinh lên bệnh viện tỉnh ngay trưa hôm đó, chị Oanh đi cùng. Tại đó bilirubin toàn phần 118 µmol/L, INR 1,7, tỉnh táo; HBsAg dương, anti-HBc IgM âm, anti-HDV âm, HBV DNA 2,6 × 10^6 IU/mL; siêu âm không thấy xơ gan hay khối. Anh được truyền N-acetylcystein, uống tenofovir ngay và nằm theo dõi có hội chẩn trung tâm ghép gan. INR cao nhất 1,9 ở ngày thứ ba rồi giảm dần, không có bệnh não gan; ra viện sau 16 ngày, ba tháng sau ALT về bình thường. Anh tự nói với vợ về viêm gan B; chị HBsAg âm, chưa có kháng thể nên tiêm vắc xin, bé Na có anti-HBs bảo vệ. Chuyển đúng ngày đầu giữ cho anh lá gan của mình.",
+ "nhieu": [
+  "Vợ trả lời thay và đưa sẵn lời giải thích lành tính: thức khuya, nhậu với khách, cảm chưa dứt, 'mấy viên Panadol'.",
+  "Chính anh neo vào đêm đám cưới: nghĩ mình vừa mắc, nên bác sĩ cũng dễ nghĩ viêm gan B cấp tự khỏi.",
+  "Người trẻ, sinh hiệu gần như bình thường, vàng da không được kể ở lời mở đầu: dễ cho thuốc bổ gan rồi hẹn lại.",
+  "Bia với khách làm lạc hướng sang bệnh gan do rượu.",
+  "APRI 9,2 dễ đẩy tới chẩn đoán xơ gan vội vàng."
+ ],
+ "bai_hoc_bien": [
+  "Bẫy 'đáp án là chuyển tuyến': phòng khám thiếu đúng những xét nghiệm quyết định mức nặng (bilirubin, INR, HBV DNA). Không đo được thì không được mặc định là nhẹ.",
+  "Lệch lạc neo: một lời giải thích sẵn (thuốc, rượu, đêm đám cưới) khiến ngừng tìm. Hỏi 'đã từng thử máu gan chưa, từng hiến máu chưa' ở mọi người men gan tăng.",
+  "Thân nhân trả lời thay: tách riêng người bệnh trước khi hỏi về tình dục, xét nghiệm cũ, thuốc; chỉ chia sẻ điều người bệnh đồng ý.",
+  "Paracetamol 'thuốc lành' dùng kéo dài và chồng thuốc cảm là ngộ độc thật; hỏi số viên, không hỏi 'có uống nhiều không'.",
+  "Lý do thật (sợ lây cho vợ con) nếu không được giải đáp sẽ khiến người bệnh giấu tiếp và bỏ điều trị."
+ ],
+ "diem_nho": [
+  "Người lớn HBsAg dương = nhiễm HBV mạn (QĐ 1740 mục 4.1.1); ALT tăng đột ngột > 3 lần mức ban đầu hoặc > 5 lần ULN, không do rượu, thuốc = đợt bùng phát, cho thuốc kháng vi rút ngay (mục 4.2.6i).",
+  "Vàng da + dấu chảy máu ở người viêm gan: đo INR; không đo được thì chuyển ngay.",
+  "Đang bùng phát: đàn hồi gan cao giả, APRI nhiều khả năng cũng vậy (WHO 2024 Chapter 4).",
+  "Paracetamol ≥ 6 g trong ≥ 48 giờ, hoặc > 4 g/ngày có yếu tố nguy cơ, kèm men gan tăng: NAC ngay (QĐ 3610/2015).",
+  "Chuyển tuyến xơ gan mất bù, nghi kháng thuốc, và mọi trường hợp nặng hoặc phức tạp (QĐ 1740 mục 4.5)."
+ ],
+ "nguon": [
+  "BYT 2026 – QĐ 1740/QĐ-BYT, Hướng dẫn chẩn đoán và điều trị viêm gan vi rút B (TL-0164): mục I, II, 3.1–3.4, 4.1.1–4.1.2, 4.2.2, 4.2.3a–b, 4.2.5a, 4.2.6c, 4.2.6i, 4.3.1, 4.5, 5.3; Bảng 3, 5; Phụ lục 2, 3, 5",
+  "BYT 2015 – QĐ 3610, Hướng dẫn chẩn đoán và xử trí ngộ độc (TL-0035), bài Ngộ độc paracetamol: mục 1, 2, 3, 4.3, trường hợp đặc biệt 3, theo dõi",
+  "EASL 2025 – Clinical Practice Guidelines on hepatitis B virus infection (TL-0197): mục điều trị viêm gan B cấp nặng",
+  "APASL 2026 – hướng dẫn viêm gan B mạn (TL-0185): khuyến cáo điều trị (mốc ULN ALT ≥ 40 IU/L); EASL 2025 dùng mốc > 40 U/L",
+  "WHO 2024 – Guidelines for chronic hepatitis B (TL-0180): Chapter 4 (hạn chế của APRI, đàn hồi gan khi bùng phát)",
+  "BYT 2020 – QĐ 3129, ung thư biểu mô tế bào gan (TL-0169): mục 3.1, 3.2, 4.3.1",
+  "BYT 2014 – QĐ 361, bệnh cơ xương khớp (TL-0286): Phụ lục thuốc chống viêm không steroid, nhóm nguy cơ cao",
+  "Nguồn bổ sung tự tìm: CDC, Hepatitis B Basics (đường không lây) https://cdc.gov/hepatitis-b/about/index.html"
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-25: viết bản 1. Đã đọc TL-0164 mục 3, 4.1–4.3, 4.5, 5.3, Bảng 3, 5, Phụ lục 2, 3, 5; TL-0035 (ngộ độc paracetamol); TL-0197 mục viêm gan B cấp nặng; TL-0180 Chapter 4; TL-0169 mục 4.3.1; TL-0286 Phụ lục NSAID.",
+  "Sổ mâu thuẫn: theo mục TH-1078 (không có tiêu chí chuyển tuyến riêng cho bùng phát HBV mạn: dùng tạm tiêu chí viêm gan B cấp nặng; khởi thuốc ngay, lấy mẫu HBV DNA trước liều đầu; AFP hoãn đọc khi viêm gan hoạt động).",
+  "Thiếu trong tài liệu đã tải: ngưỡng chuyển viện riêng cho đợt bùng phát HBV mạn; mốc xét nghiệm lại HCV, HIV sau phơi nhiễm tình dục; khả năng có N-acetylcystein ở tuyến ban đầu."
+ ]
+}
