@@ -1,0 +1,977 @@
+{
+ "ma_ca": "TH-0738",
+ "phien_ban_kho": "0.3",
+ "benh": "TH_ngo_doc_thuc_pham",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Ngộ độc thực phẩm",
+  "chan_doan_phai_loai_tru": [
+   "Tả",
+   "Viêm ruột thừa",
+   "Nhiễm khuẩn huyết"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Ở xa, khó tái khám",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "nghe_nghiep": "Ngư dân",
+  "yeu_to_khoi_phat": "Tiếp xúc hóa chất",
+  "thuoc_dang_dung": "Vitamin, thực phẩm chức năng",
+  "ly_do_that_su_den_kham": "Muốn được cho thuốc ngủ",
+  "loai_ket_cuc": "Tái phát"
+ },
+ "benh_nhan": {
+  "ten": "Huỳnh Văn Hậu",
+  "tuoi": 29,
+  "gioi": "Nam",
+  "nghe": "Ngư dân đi lưới, kiêm chà hầm cá trên tàu",
+  "can_nang": 62,
+  "chieu_cao": 168,
+  "xung_ho": "Bác sĩ gọi là 'anh'. Anh xưng 'em', gọi 'bác sĩ'.",
+  "tinh_cach": "Thẳng, xuề xòa, nói nhanh, hay chen chuyện tàu bè. Nóng ruột vì sắp đi biển. Tin \"uống đồ bổ cho khỏe\", ít đi khám.",
+  "kieu_nhieu": "Ở xa, khó tái khám: nhà ở cù lao, qua đò và đi xe hơn một tiếng rưỡi; năm ngày nữa tàu đi ba tuần. Chỉ nói rõ khi hỏi đường đi, lịch tàu.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#b57a52",
+   "toc": "#221b18",
+   "kieuToc": "ngan",
+   "ao": "#3d6e8c",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Nôn, đi ngoài lỏng, đau quặn bụng từ khuya; nghĩ mình trúng thuốc tẩy",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Anh Huỳnh Văn Hậu, 29 tuổi, ngư dân, đến lúc 9 giờ sáng vì nôn, đi ngoài phân lỏng và đau quặn bụng từ khuya. Sinh hiệu: HA 112/72 mmHg, mạch 96 l/p, nhiệt độ 37,4 °C, nhịp thở 18 l/p, SpO₂ 98%. Cân nặng 62 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Anh Hậu tỉnh, uống từng ngụm vẫn giữ được, mạch và huyết áp còn ổn: mất nước ở mức này bù bằng oresol, truyền dịch dành cho người mất nước từ độ II trở lên mà không uống được (QĐ 5642/2015, Tiêu chảy do vi khuẩn mục 4.2.3a; IDSA 2017 KC 39, 41). Nằm viện làm anh tốn tiền, lỡ đò về cù lao và lỡ việc sửa soạn tàu, mà không nhanh khỏi hơn việc bù dịch đúng.",
+    "chuyen_tuyen": "Gửi anh lên tuyến trên để \"giải độc thuốc tẩy\" là đi sai hướng: anh không uống, không nuốt javel, cay mắt rát họng đã hết sau nửa giờ, không có dấu hô hấp hay thần kinh (CDC, tờ thông tin clo; QĐ 3610/2015 Bảng 1.1). Trên đường đi anh không được bù dịch đều, mẫu phân và phần ghẹ thừa dễ bị bỏ qua, còn người cùng tàu đang đau bụng thì chưa ai biết để khám."
+   },
+   "loi_mo": "Bác sĩ ơi, em ói với đi cầu từ hồi bốn giờ sáng, bụng quặn từng hồi. Hôm qua em chà hầm cá bằng thuốc tẩy, chắc em trúng hóa chất rồi.",
+   "sinh_hieu": {
+    "mach": 96,
+    "ha": "112/72",
+    "nhiet": "37,4",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Từ khoảng 4 giờ sáng nôn 3 lần, đi ngoài phân lỏng 5 lần, đau quặn bụng, hơi ớn lạnh, người mệt, không muốn ăn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "phan",
+     "noi_dung": "Phân toàn nước, màu vàng, không nhầy, không máu, không đục như nước vo gạo, mỗi lần không nhiều. Trước khi đi thì quặn bụng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tính chất phân"
+    },
+    {
+     "id": "hoa_chat",
+     "noi_dung": "Sáng hôm qua khoảng 9 giờ chà hầm cá với thằng Út bằng nước javel pha đặc, hầm đậy gần kín, chừng 40 phút. Cay mắt, rát họng, ho vài tiếng; lên boong hít gió nửa tiếng là hết. Không uống, không nuốt, không bị đổ lên người nhiều. Không đụng thuốc trừ sâu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phơi nhiễm hóa chất: loại, đường, thời gian, triệu chứng tức thì"
+    },
+    {
+     "id": "bua_an",
+     "noi_dung": "Sáng hôm qua tàu vào bến, rửa ghẹ và mực bằng nước ngay bến rồi hấp. Để trong thau đậy rổ trên boong cả ngày nắng, 6 giờ chiều ăn lại, không hâm. Không ăn cá nóc, cá lạ, nấm hay đồ đóng hộp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bữa ăn nghi ngờ"
+    },
+    {
+     "id": "nguoi_cung_an",
+     "noi_dung": "Tàu có 4 người ở bến. Chú Sáu và thằng Tí cũng ăn ghẹ, sáng nay đau bụng, đi lỏng; hai người này không chà hầm. Thằng Út chà hầm chung với em nhưng dị ứng ghẹ nên không ăn, hôm nay khỏe re. Anh tài công ăn cơm cá kho mang từ nhà, cũng khỏe.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Người cùng ăn, người cùng tiếp xúc hóa chất"
+    },
+    {
+     "id": "than_kinh_am",
+     "noi_dung": "Không tê môi, tê lưỡi, không yếu tay chân, không nói đớ, không nhìn đôi. Không vã mồ hôi, chảy dãi, không khó thở. Ăn xong không nóng bừng mặt, không nổi mẩn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc độc tố hải sản và hóa chất"
+    },
+    {
+     "id": "dau_bung",
+     "noi_dung": "Đau quặn quanh rốn từng cơn, đi ngoài xong dịu bớt. Không dồn xuống bụng dưới bên phải, đi lại hay ho không đau tăng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm đau (ruột thừa)"
+    },
+    {
+     "id": "mat_nuoc",
+     "noi_dung": "Khát, miệng khô, từ sáng đi tiểu một lần, nước vàng sậm. Đứng dậy nhanh hơi xây xẩm. Uống từng ngụm nhỏ thì giữ được, lần nôn cuối cách đây hơn một giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mất nước và khả năng uống"
+    },
+    {
+     "id": "tpcn",
+     "noi_dung": "Ngày uống 2–3 viên sủi vitamin C 1000 mg cho \"mát người\" (sáng nay uống 2 viên cho đỡ mệt), 2 viên magie (vỏ ghi magie oxide) chống chuột rút khi kéo lưới, tối uống viên \"ngủ ngon\" mua trên mạng, vỏ ghi melatonin và thảo dược. Cho là đồ bổ, không phải thuốc.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung \"đang uống thuốc gì\" thì trả lời không. Chỉ kể khi hỏi cụ thể vitamin, viên sủi, thực phẩm chức năng, thuốc bổ, đồ mua trên mạng.",
+     "k": 1,
+     "y": "Vitamin, thực phẩm chức năng đang dùng"
+    },
+    {
+     "id": "thuoc_di_ung",
+     "noi_dung": "Chưa uống kháng sinh, thuốc cầm tiêu chảy hay thuốc nam gì cho đợt này. Không dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đã tự dùng, dị ứng"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Khỏe mạnh, chưa mổ bụng, không bệnh gan, tim, đái tháo đường, không dùng corticoid.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cơ địa"
+    },
+    {
+     "id": "ruou",
+     "noi_dung": "Vào bờ thì nhậu vài lon, hôm qua không nhậu. Hút khoảng 5 điếu mỗi ngày.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "o_xa",
+     "noi_dung": "Nhà ở cù lao, qua đò rồi đi xe hơn một tiếng rưỡi, đò chuyến cuối 4 giờ chiều. Năm ngày nữa tàu ra khơi chuyến ba tuần, ngoài đó không có y tế, sóng điện thoại chập chờn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ở xa, khó tái khám"
+    },
+    {
+     "id": "giac_ngu",
+     "noi_dung": "Mấy tháng nay đi lưới đêm, ngày ngủ chập chờn; về bờ nằm tới 2–3 giờ sáng chưa ngủ được. Có lần xin bạn một viên thuốc ngủ không rõ tên, ngủ li bì. Muốn bác sĩ cho một vỉ mang ra biển.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi còn cần gì thêm, hỏi giấc ngủ, hoặc hỏi mong muốn khi đến khám.",
+     "k": 1,
+     "y": "Động cơ thật: muốn được cho thuốc ngủ"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, mệt. Môi, lưỡi hơi khô, khát ít, mắt không trũng, véo da mất nhanh. Tay chân ấm. Không tím, không vàng da, không vã mồ hôi.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 112/72 mmHg, mạch 96 l/p; đứng 1 phút 108/70 mmHg, mạch 104 l/p, không choáng.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, ấn đau nhẹ quanh rốn, nhu động ruột tăng. Hố chậu phải không đau, ấn điểm McBurney không đau, không phản ứng dội, không đề kháng; ho, nhón gót không đau tăng. Gan lách không to.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Phổi trong, không ran rít, không ran ẩm: không có dấu tổn thương đường thở do hơi clo.",
+     "k": 1,
+     "hien": "Lồng ngực di động đều, không co kéo, nhịp thở 18 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 96 l/p, T1, T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 96 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "hong_tai_mui": {
+     "a": "Môi, niêm mạc miệng, họng không loét, không bỏng, không phù nề.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Kết mạc không đỏ, đồng tử hai bên 3 mm, phản xạ ánh sáng tốt, không chảy nước mắt.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng, không yếu liệt, không rối loạn cảm giác, không giật bó cơ, đi lại vững.",
+     "k": 1
+    },
+    "da": {
+     "a": "Da sạm nắng, không ban, không mày đay, không đỏ bừng; bàn tay hơi khô sau chà hầm, không có vết bỏng hóa chất.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cay_phan": {
+     "v": "e",
+     "r": "Đã lấy mẫu phân trước mọi kháng sinh, gửi phòng vi sinh, ghi rõ nghi Vibrio và đề nghị tìm cả phẩy khuẩn tả; kết quả sau 48 giờ.",
+     "n": "Bắt buộc: ba người cùng ăn cùng mắc và có ăn hải sản. Lấy mẫu phân khi nghi bùng phát (ACG 2016 KC 1; IDSA 2017 KC 11, 16; QĐ 39/2006/QĐ-BYT về mẫu bệnh phẩm); tìm Vibrio khi ăn hải sản có vỏ sống hoặc nấu chưa kỹ, tiếp xúc nước lợ, mặn trong 3 ngày (IDSA 2017 KC 10b)."
+    },
+    "soi_phan": {
+     "v": "u",
+     "r": "Không thấy hồng cầu; bạch cầu 0–2/vi trường; không thấy ký sinh trùng; không thấy phẩy khuẩn di động.",
+     "n": "Có kết quả ngay, giúp quyết định kháng sinh (QĐ 5642/2015 mục 3.3, 4.2.1). IDSA 2017 KC 20 không dùng bạch cầu trong phân để xác định tác nhân: không thay được cấy."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "BC 9,4 G/L · Neutrophil 72% · Hb 152 g/L · Hct 0,45 · TC 262 G/L",
+     "bang": {
+      "wbc": 9.4,
+      "neu_pct": 72.0,
+      "neu": 6.77,
+      "lym_pct": 20.0,
+      "lym": 1.88,
+      "mono_pct": 6.0,
+      "mono": 0.56,
+      "eos_pct": 1.5,
+      "eos": 0.14,
+      "baso_pct": 0.5,
+      "baso": 0.05,
+      "rbc": 5.1,
+      "hgb": 152,
+      "hct": 0.45,
+      "mcv": 88.2,
+      "mch": 29.8,
+      "mchc": 338,
+      "rdw": 12.8,
+      "plt": 262
+     },
+     "n": "Hữu ích: bạch cầu dùng cho quyết định kháng sinh (QĐ 5642/2015 mục 4.2.1) và điểm Alvarado. Bình thường."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 137 · K 3,6 · Cl 100 mmol/L",
+     "bang": {
+      "na": 137,
+      "k": 3.6,
+      "cl": 100
+     }
+    },
+    "creat": {
+     "v": "a",
+     "r": "Ure 6,0 mmol/L · Creatinin 92 µmol/L · eGFR 100",
+     "bang": {
+      "ure": 6.0,
+      "creat": 92,
+      "egfr": 100
+     },
+     "n": "Mốc nền để so nếu mất nước tiếp diễn."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "5,4 mmol/L"
+    },
+    "crp": {
+     "v": "a",
+     "ab": 1,
+     "r": "18 mg/L",
+     "bang": {
+      "crp": 18
+     }
+    },
+    "ua": {
+     "v": "a",
+     "ab": 1,
+     "r": "Tỷ trọng 1,030, ceton (+), bạch cầu, nitrit, hồng cầu âm tính.",
+     "bang": {
+      "u_sg": 1.03,
+      "u_ph": 5.5,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Âm tính",
+      "u_glu": "Âm tính",
+      "u_ket": "(+)",
+      "u_bil": "Âm tính",
+      "u_ubg": "Bình thường",
+      "u_ery": "Âm tính"
+     }
+    },
+    "abdus": {
+     "v": "n",
+     "r": "Quai ruột ứ dịch, tăng nhu động; không thấy ruột thừa to, không dịch ổ bụng.",
+     "n": "Không cần: bụng mềm, hố chậu phải không đau, Alvarado 3 điểm."
+    },
+    "ct_bung": {
+     "v": "n",
+     "n": "Không có chỉ định: không nghi bụng ngoại khoa; thêm tia xạ và chi phí."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "Phổi hai bên sáng, không tổn thương.",
+     "n": "Ho rát do hơi javel đã hết, phổi trong, SpO₂ 98%."
+    },
+    "cay": {
+     "v": "n",
+     "n": "Chưa có biểu hiện toàn thân của nhiễm khuẩn huyết (IDSA 2017 KC 9)."
+    },
+    "pche": {
+     "v": "n",
+     "r": "Cholinesterase huyết tương trong giới hạn bình thường.",
+     "n": "Không tiếp xúc thuốc trừ sâu, không có hội chứng cholinergic (QĐ 3610/2015 Bảng 1.1)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Ngộ độc thực phẩm cấp (tiêu chảy, nôn do hải sản nấu chín để nguội cả ngày, nghi Vibrio parahaemolyticus), mất nước độ 1; 3 người cùng ăn cùng mắc",
+     "ok": 1,
+     "n": "Khởi phát khoảng 10 giờ sau bữa ghẹ, mực; người ăn thì mắc, người chỉ chà hầm thì không."
+    },
+    {
+     "t": "Ngộ độc hóa chất (nước javel, hơi clo)",
+     "n": "Chỉ kích ứng mắt, họng thoáng qua lúc chà hầm; không uống; không có dấu hô hấp, thần kinh, cholinergic; người chà hầm cùng không bệnh."
+    },
+    {
+     "t": "Tả",
+     "n": "Phân vàng, không như nước vo gạo, lượng không lớn, có đau quặn; tả điển hình tiêu chảy 20–50 lần/ngày, không sốt, không đau quặn (QĐ 5642/2015 mục 3.2). Ở vùng biển vẫn phải cấy phân."
+    },
+    {
+     "t": "Viêm ruột thừa",
+     "n": "Đau quanh rốn từng cơn, không chuyển, hố chậu phải không đau; Alvarado 3/10."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết",
+     "n": "Tỉnh, HA 112/72, nhịp thở 18, qSOFA 0, NEWS2 1, bạch cầu bình thường."
+    },
+    {
+     "t": "Ngộ độc histamin hoặc độc tố thần kinh của hải sản",
+     "n": "Không nóng bừng, mày đay, tê môi lưỡi hay yếu cơ."
+    },
+    {
+     "t": "Tiêu chảy do vitamin C liều cao và magie",
+     "n": "Có thể góp phần làm lỏng phân, nhưng không giải thích được cơn cấp tính và hai người khác cùng mắc."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Bù dịch đường uống bằng oresol (ORS áp lực thẩm thấu thấp): bắt đầu uống từng ngụm ngay tại phòng khám, sau đó uống bù theo mỗi lần đi ngoài, nôn",
+     "v": "c",
+     "n": "IDSA 2017 KC 39, 43, Bảng 7 (2–4 lít khi mất nước nhẹ–vừa); QĐ 5642/2015 mục 4.2.3a (độ I, uống được: oresol)."
+    },
+    {
+     "t": "Chưa dùng kháng sinh ở lượt này; hẹn đánh giá lại khi có kết quả cấy",
+     "v": "c",
+     "n": "Tiêu chảy nước, chưa sốt, không nhầy máu, bạch cầu bình thường: không có tiêu chí của QĐ 5642/2015 mục 4.2.1; IDSA 2017 KC 36 và ACG 2016 KC 9–10 không dùng kháng sinh kinh nghiệm."
+    },
+    {
+     "t": "Ngưng viên sủi vitamin C, viên magie và viên \"ngủ ngon\" trong đợt bệnh",
+     "v": "c",
+     "n": "Vitamin C liều cao có thể gây tiêu chảy; magie oxide làm tăng số lần đi ngoài và mềm phân ở người táo bón (BDA 2025, mục Vitamin C; mục Magnesium Oxide KC 14). AASM 2017 KC 12 không khuyên dùng melatonin cho mất ngủ."
+    },
+    {
+     "t": "Báo vụ ngộ độc thực phẩm (3 người cùng ăn) cho trạm y tế/cơ quan y tế địa phương ngay; dặn giữ phần thức ăn thừa để lấy mẫu, nhắn chú Sáu và Tí đến khám",
+     "v": "c",
+     "n": "Vụ ngộ độc thực phẩm là từ 2 người trở lên cùng ăn một loại thực phẩm; mọi nhân viên y tế, kể cả phòng khám, phải khai báo (QĐ 39/2006/QĐ-BYT Điều 3, Điều 5). IDSA 2017 KC 11, 16."
+    },
+    {
+     "t": "Giải thích vì sao không phải trúng thuốc tẩy và dặn an toàn khi dùng javel: pha đúng hướng dẫn trên chai, mở hầm thông gió, ho, khó thở, đau ngực thì đi cấp cứu",
+     "v": "c",
+     "n": "Hít lượng lớn clo có thể khó thở ngay, lượng ít có thể muộn hơn (CDC, tờ thông tin clo)."
+    },
+    {
+     "t": "Hỏi kỹ giấc ngủ; hôm nay chưa kê thuốc ngủ, hướng dẫn vệ sinh giấc ngủ và hẹn đánh giá riêng (CBT-I là đầu tay); thuốc ngủ ngắn hạn tối đa 4 tuần chỉ cân nhắc sau đó, cùng quyết định",
+     "v": "c",
+     "n": "QĐ 2058/2020 Bài 27 mục 4.3 (vệ sinh giấc ngủ; hạn chế lạm dụng thuốc giải lo âu gây nghiện, mục 4.1); ESRS 2023 (CBT-I đầu tay; BZ, nhóm Z tối đa 4 tuần)."
+    },
+    {
+     "t": "Cho ăn lại sớm: cháo, súp, chia nhỏ; không nhịn ăn",
+     "v": "c",
+     "n": "IDSA 2017 KC 45; QĐ 4178/2007 mục III.2c."
+    },
+    {
+     "t": "Hẹn tái khám sau 48 giờ (có kết quả cấy, trước ngày tàu đi); dặn dấu hiệu phải quay lại ngay và số điện thoại phòng khám",
+     "v": "c",
+     "n": "Mốc 48 giờ là lựa chọn theo thời gian trả kết quả cấy và lịch tàu, không lấy từ hướng dẫn."
+    },
+    {
+     "t": "Không tự uống thuốc cầm tiêu chảy",
+     "v": "a",
+     "n": "QĐ 5642/2015 mục 4.2.3b: không lạm dụng loperamid."
+    },
+    {
+     "t": "Hoặc loperamid ngắn hạn: 4 mg rồi 2 mg sau mỗi lần phân lỏng, tối đa 8 mg/ngày, không quá 48 giờ, ngưng khi sốt hoặc phân nhầy máu",
+     "v": "a",
+     "n": "ACG 2016 Hình 1 và phần loperamid; IDSA 2017 KC 47 (tránh khi nghi tiêu chảy viêm hoặc có sốt)."
+    },
+    {
+     "t": "Men vi sinh",
+     "v": "a",
+     "n": "IDSA 2017 KC 49 cho phép; ACG 2016 KC 6 không khuyến cáo ở người lớn."
+    },
+    {
+     "t": "Diosmectit (smecta)",
+     "v": "a",
+     "n": "QĐ 5642/2015 mục 4.2.3b; liều người lớn không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kê kháng sinh ngay cho chắc ăn vì sắp đi biển",
+     "v": "w",
+     "n": "ACG 2016 KC 10: không khuyến khích kháng sinh cho tiêu chảy cộng đồng; thêm tác dụng phụ, kháng thuốc."
+    },
+    {
+     "t": "Truyền dịch ngay cho mau khỏe",
+     "v": "w",
+     "n": "Đang uống được, mất nước độ 1: đường uống là đủ (QĐ 5642/2015 mục 4.2.3a; IDSA 2017 KC 41)."
+    },
+    {
+     "t": "Uống nước ngọt, nước tăng lực, viên sủi thay oresol",
+     "v": "w",
+     "n": "IDSA 2017 Bảng 7, chú thích: nước ngọt đóng chai, Gatorade không dùng để bù dịch."
+    },
+    {
+     "t": "Gây nôn, cho than hoạt vì nghĩ ngộ độc thuốc tẩy",
+     "v": "w",
+     "n": "Không nuốt hóa chất; gây nôn, than hoạt là biện pháp cho chất độc đã uống, ăn phải, và không gây nôn khi ngộ độc axít, kiềm mạnh (QĐ 3610/2015, phần hạn chế hấp thu)."
+    },
+    {
+     "t": "Kê sẵn thuốc ngủ (diazepam, zolpidem) mang ra biển",
+     "v": "w",
+     "n": "ESRS 2023 mục 4.2.1: lệ thuộc, lú lẫn ban đêm, té ngã, giảm tỉnh táo hôm sau; người kéo lưới đêm trên mép tàu càng nguy hiểm."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Ngộ độc thực phẩm cấp sau ăn ghẹ, mực để nguội cả ngày (nghi Vibrio parahaemolyticus, chờ cấy phân)",
+     "Mất nước độ 1",
+     "Vụ ngộ độc thực phẩm: 3 người cùng ăn cùng mắc",
+     "Đã loại: ngộ độc hóa chất, tả (chờ cấy), viêm ruột thừa, nhiễm khuẩn huyết",
+     "Vitamin C liều cao, magie: có thể góp phần; ngưng cùng viên ngủ ngon trong đợt bệnh",
+     "Vấn đề giấc ngủ do đi biển đêm, muốn được cho thuốc ngủ: đánh giá riêng"
+    ],
+    "phan_tich_chan_doan": [
+     "Trình tự: hỏi nôn, phân, đau bụng; hỏi phơi nhiễm hóa chất; hỏi bữa ăn 24 giờ và người cùng ăn; hỏi thuốc, vitamin, TPCN; rồi khám mất nước, bụng, hô hấp, thần kinh.",
+     "Manh mối quyết định là so hai nhóm: ba người ăn ghẹ đều mắc (có người không chà hầm); Út chà hầm nhưng không ăn thì khỏe. Nguồn bệnh là thức ăn, không phải javel. QĐ 3610/2015 nhắc phần lớn chẩn đoán nguyên nhân ngộ độc là nhờ hỏi bệnh, hỏi nhiều lần, hỏi cả người nhà.",
+     "Thời gian khớp: Vibrio parahaemolyticus thường khởi phát trong 24 giờ (4–96 giờ) sau ăn (CDC); Salmonella khoảng 12–14 giờ (QĐ 4178/2007 mục II.2a); độc tố tụ cầu 1–6 giờ (QĐ 5642/2015 mục 3.2).",
+     "Ngộ độc hóa chất: clo gây rát mắt, mũi, họng, khó thở (CDC). Anh chỉ hít hơi, không nuốt, kích ứng đã hết; tiêu chảy đến sau bữa ăn và gặp cả ở người không chà hầm. Không co đồng tử, tăng tiết, giật cơ: không có hội chứng cholinergic (QĐ 3610/2015 Bảng 1.1).",
+     "Tả (QĐ 4178/2007 mục II.1): tiêu chảy rất nhiều, phân trắng đục như nước vo gạo, thường không sốt, ít đau bụng. Anh không giống, nhưng ăn hải sản ở vùng biển nên cấy phân.",
+     "Viêm ruột thừa: Alvarado gồm đau di chuyển 1, chán ăn 1, buồn nôn/nôn 1, ấn đau hố chậu phải 2, dội 1, nhiệt ≥ 37,3 °C 1, BC ≥ 10 G/L 2, neutrophil > 75% 1 (AAFP 2008). Anh được 3 (nôn, chán ăn, nhiệt); dưới 5 đủ nhạy để loại trừ (WSES 2020, KC 1.2.1 và bàn luận).",
+     "Nhiễm khuẩn huyết: tỉnh, HA tâm thu 112, thở 18 (qSOFA 0 – Sepsis-3 2016). SSC 2026 không dùng qSOFA một mình; NEWS2 = 1 (mạch 91–110), nguy cơ thấp (NICE NG253 mục 1.6.2).",
+     "Mất nước độ 1: khát ít, mạch dưới 100, huyết áp bình thường, tiểu ít, da bình thường (QĐ 5642/2015 mục 3.1, bảng mức mất nước)."
+    ],
+    "phan_tich_xu_tri": [
+     "Trọng tâm là bù dịch uống, ăn sớm, theo dõi. Chưa cần kháng sinh vì phần lớn tự khỏi và chưa có tiêu chí nào.",
+     "Đây là vụ ngộ độc: lấy mẫu phân, giữ thức ăn thừa, khai báo, gọi người cùng ăn (QĐ 39/2006/QĐ-BYT Điều 5; ACG 2016 KC 1; IDSA 2017 KC 11).",
+     "Phải hỏi riêng thực phẩm chức năng: anh không coi đó là thuốc. Ngưng vitamin C liều cao và magie trong đợt tiêu chảy.",
+     "Xin thuốc ngủ: không kê vội. Ghi nhận, giải thích nguy cơ khi đi biển, hẹn đánh giá giấc ngủ; giữ lòng tin để anh quay lại.",
+     "Ở xa, sắp đi biển: hẹn đúng ngày có kết quả cấy, ghi giấy dấu hiệu nặng và số điện thoại, phát đủ oresol."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oresol (ORS áp lực thẩm thấu thấp)",
+      "ham_luong": "Gói bột, pha đúng lượng nước ghi trên gói",
+      "lieu": "Uống bù 2–4 lít trong đợt đầu, từng ngụm nhỏ; sau đó uống thêm theo lượng mất, khoảng tới 2 lít/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Ngay tại phòng khám và ở nhà",
+      "so_ngay": "Đến khi hết nôn, hết tiêu chảy",
+      "ghi_chu": "IDSA 2017 KC 39, 43, Bảng 7. Hết gói: pha 8 thìa cà phê đường, 1 thìa cà phê muối trong 1 lít nước (QĐ 4178/2007 mục III.2a)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên mỗi lần, cách ít nhất 6 giờ; không quá 4 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau đầu, sốt",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "QĐ 361/2014, Phụ lục thuốc giảm đau mục 3.1 (500–1.000 mg/lần, cách 6–8 giờ, không quá 4 g/24 giờ)."
+     }
+    ],
+    "dan_do": [
+     "Uống oresol từng ngụm; nôn thì nghỉ một lát rồi uống lại chậm hơn. Ăn cháo, súp khi ăn được.",
+     "Không ăn phần ghẹ, mực còn lại; cất riêng cho y tế lấy mẫu. Nhắn chú Sáu, Tí đến khám.",
+     "Ngưng viên sủi, magie, viên ngủ ngon. Không tự mua kháng sinh, thuốc cầm, thuốc ngủ.",
+     "Rửa tay bằng xà phòng sau đi ngoài, trước khi nấu ăn; đang tiêu chảy thì không nấu cho cả tàu, không xuống nước bơi, lặn (IDSA 2017 KC 52, 56).",
+     "Quay lại ngay hoặc đến trạm y tế trên cù lao nếu: nôn không giữ được nước, gần như không đi tiểu, choáng, ngất, sốt cao, phân có máu hay nhầy, đau bụng dưới bên phải, tê môi, yếu tay chân, khó thở (dấu mất nước nặng, xâm nhập: QĐ 5642/2015 mục 3.1, 3.2, 5).",
+     "Tái khám đúng hẹn hai ngày nữa; mang theo vỏ các viên đang uống."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · tái khám sau 2 ngày",
+   "tiep_don": "Anh Hậu quay lại đúng hẹn, sau 2 ngày. Sinh hiệu: HA 112/70 mmHg, mạch 102 l/p, nhiệt độ 38,4 °C, nhịp thở 19 l/p, SpO₂ 98%. Cân nặng 60,5 kg.",
+   "ket_luan": "theo_doi",
+   "neu_sai": {
+    "ve_hen": "Cho anh Hậu về ngay với thêm vài gói oresol khi đang sốt, đứng dậy là choáng và mấy ngày nay uống chưa đủ: đêm nặng lên thì cù lao hết đò. Tiêu chảy kéo theo mất nước có thể dẫn tới sốc giảm thể tích, hạ kali, suy thận cấp (QĐ 5642/2015, Tiêu chảy do vi khuẩn mục 5). Cần giữ lại vài giờ, chắc anh uống được, tiểu được, mạch xuống rồi mới cho về.",
+    "nhap_vien": "Nhập viện ngay là quá tay: anh còn tỉnh, uống được từng ngụm, huyết áp giữ, NEWS2 2 điểm (nhóm nguy cơ thấp, NICE NG253 mục 1.6.2) và phòng khám đủ phương tiện theo dõi vài giờ. Mất nước nhẹ–vừa bù oresol trước; truyền kéo dài dành cho mất nước nặng, sốc, rối loạn ý thức hoặc bù uống thất bại (IDSA 2017 KC 39, 41). Nếu sau vài giờ không đạt thì lúc đó mới nâng bậc.",
+    "chuyen_tuyen": "Chuyển tuyến lúc này không thêm được gì: phòng khám có đủ xét nghiệm, siêu âm, dịch truyền và thuốc. Anh mất nửa ngày đi đường khi đang thiếu nước, không được bù liên tục (IDSA 2017 KC 39: bù uống là đầu tay), và sẽ khó quay lại nơi đã nắm bệnh sử của anh trước ngày tàu đi."
+   },
+   "loi_mo": "Em chưa đỡ bác sĩ ơi. Đêm qua sốt, đi cầu hoài, đứng lên là xây xẩm. Ba bữa nữa tàu đi rồi, bác sĩ cho em thuốc gì cầm liền giùm.",
+   "sinh_hieu": {
+    "mach": 102,
+    "ha": "112/70",
+    "nhiet": "38,4",
+    "nhip_tho": 19,
+    "spo2": 98,
+    "canh_bao": [
+     "mach",
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "khong_do",
+     "noi_dung": "Vẫn đi lỏng khoảng 6 lần trong 24 giờ, quặn bụng, mệt, chán ăn, buồn nôn. Đêm qua mượn cặp nhiệt đo 38,5 °C.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đỡ sau 48 giờ"
+    },
+    {
+     "id": "phan2",
+     "noi_dung": "Phân lỏng, từ tối qua có ít nhầy, không thấy máu, không đen, không đục như nước vo gạo, không mót rặn nhiều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến phân"
+    },
+    {
+     "id": "uong",
+     "noi_dung": "Oresol mỗi ngày chỉ được chừng 1 lít vì lợm giọng, đi đò về nhà càng uống ít. Tối qua nôn 1 lần. Từ sáng tiểu một lần, ít, sậm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lượng dịch thực uống, nước tiểu"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Đã ngưng viên sủi, magie, viên ngủ ngon. Không tự mua kháng sinh hay thuốc cầm. Bỏ hết đồ ăn cũ, chỉ ăn cháo nấu trong ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ, nguồn phơi nhiễm lại"
+    },
+    {
+     "id": "dau2",
+     "noi_dung": "Đau quặn lan quanh rốn và bụng bên trái từng cơn, đi xong dịu. Không đau cố định bụng dưới bên phải, đi lại không đau tăng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc lại ruột thừa"
+    },
+    {
+     "id": "o_khac",
+     "noi_dung": "Không ho, không khó thở, không tiểu buốt, không cứng cổ, không nổi ban.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "ban_chai",
+     "noi_dung": "Chú Sáu và Tí đã gần hết, Út vẫn khỏe. Trạm y tế đã xuống tàu hỏi và lấy phần thức ăn còn lại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến của vụ ngộ độc"
+    },
+    {
+     "id": "o_xa2",
+     "noi_dung": "Đò chuyến cuối 4 giờ chiều; cần thì ở lại nhà người cô ở thị trấn một đêm được. Ba ngày nữa tàu đi, ngoài khơi ba tuần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khả năng theo dõi, liên lạc"
+    },
+    {
+     "id": "ngu2",
+     "noi_dung": "Hai đêm nay gần như không ngủ vì đi cầu và lo lỡ chuyến. Muốn xin thuốc ngủ \"đánh một giấc cho lại sức\".",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi ngủ nghỉ ra sao hoặc còn cần gì thêm.",
+     "k": 1,
+     "y": "Xin thuốc ngủ lần nữa"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, mệt. Môi khô, lưỡi bẩn, khát vừa, mắt hơi trũng, véo da mất hơi chậm. Chi ấm, không nổi vân tím, không ban xuất huyết. Cân 60,5 kg (hôm đầu 62 kg).",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 112/70 mmHg, mạch 102 l/p; đứng 1 phút 100/66 mmHg, mạch 118 l/p, hơi choáng.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, đau nhẹ lan tỏa quanh rốn và hố chậu trái; hố chậu phải không đau trội, không phản ứng dội, không đề kháng, dấu Rovsing âm tính; nhu động tăng.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Nhịp tim nhanh đều 102 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 102 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Nhịp nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Phổi trong, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực di động đều, nhịp thở 19 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng, không yếu liệt, không cổ cứng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cay_phan": {
+     "v": "e",
+     "ab": 1,
+     "r": "Mẫu lấy 2 ngày trước: mọc Vibrio parahaemolyticus. Không phân lập được Vibrio cholerae, Salmonella, Shigella. Kháng sinh đồ: nhạy ciprofloxacin, azithromycin, doxycyclin, ceftriaxon.",
+     "n": "Bắt buộc đọc: xác nhận tác nhân, loại tả, chọn kháng sinh theo nguyên nhân (IDSA 2017 KC 38; ACG 2016 Hình 1)."
+    },
+    "ctm": {
+     "v": "e",
+     "ab": 1,
+     "r": "BC 11,6 G/L · Neutrophil 78% · Hb 160 g/L · Hct 0,47 · TC 248 G/L",
+     "bang": {
+      "wbc": 11.6,
+      "neu_pct": 78.0,
+      "neu": 9.05,
+      "lym_pct": 14.0,
+      "lym": 1.62,
+      "mono_pct": 7.0,
+      "mono": 0.81,
+      "eos_pct": 0.5,
+      "eos": 0.06,
+      "baso_pct": 0.5,
+      "baso": 0.06,
+      "rbc": 5.35,
+      "hgb": 160,
+      "hct": 0.47,
+      "mcv": 87.9,
+      "mch": 29.9,
+      "mchc": 340,
+      "rdw": 12.9,
+      "plt": 248
+     },
+     "n": "Bạch cầu, neutrophil tăng, máu cô đặc hơn lần trước."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 136 · K 3,3 · Cl 99 mmol/L",
+     "bang": {
+      "na": 136,
+      "k": 3.3,
+      "cl": 99
+     },
+     "ab": 1,
+     "n": "Hạ kali nhẹ, biến chứng của mất dịch qua ruột (QĐ 5642/2015 mục 5); cần biết trước khi dùng azithromycin."
+    },
+    "creat": {
+     "v": "e",
+     "ab": 1,
+     "r": "Ure 7,8 mmol/L · Creatinin 112 µmol/L · eGFR 79",
+     "bang": {
+      "ure": 7.8,
+      "creat": 112,
+      "egfr": 79
+     },
+     "n": "Creatinin tăng so với 92: giảm thể tích, theo dõi (QĐ 5642/2015 mục 5)."
+    },
+    "soi_phan": {
+     "v": "u",
+     "r": "Bạch cầu 15–20/vi trường, hồng cầu rải rác; không thấy phẩy khuẩn di động kiểu tả.",
+     "ab": 1,
+     "n": "Nay có tính chất viêm (QĐ 5642/2015 mục 4.2.1)."
+    },
+    "crp": {
+     "v": "u",
+     "r": "52 mg/L",
+     "bang": {
+      "crp": 52
+     },
+     "ab": 1
+    },
+    "cay": {
+     "v": "u",
+     "r": "Đã cấy máu 2 mẫu trước liều kháng sinh đầu; kết quả sau 5 ngày.",
+     "n": "Người có biểu hiện toàn thân của nhiễm khuẩn nên cấy máu (IDSA 2017 KC 9; QĐ 5642/2015, Nhiễm khuẩn huyết mục 2.3: cấy ít nhất 2 mẫu)."
+    },
+    "ecg": {
+     "v": "u",
+     "ab": 1,
+     "r": "Nhịp xoang nhanh 102 l/p, QTc 425 ms, không sóng U, không rối loạn nhịp.",
+     "n": "Kali thấp chưa chỉnh là yếu tố nguy cơ kéo dài QT khi dùng azithromycin (nhãn thuốc DailyMed mục 5.4)."
+    },
+    "abdus": {
+     "v": "u",
+     "r": "Không thấy ruột thừa to hay dịch quanh manh tràng; quai ruột ứ dịch, tăng nhu động; vài hạch mạc treo nhỏ; gan, thận bình thường.",
+     "n": "Alvarado nay 6 điểm (nôn, chán ăn, nhiệt, BC, neutrophil) do nhiễm khuẩn ruột, không còn dưới 5 nên chưa loại được bằng điểm số (WSES 2020 KC 1.2.1); người nguy cơ trung gian nên làm hình ảnh (KC 1.8)."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "5,1 mmol/L"
+    },
+    "ua": {
+     "v": "a",
+     "ab": 1,
+     "r": "Tỷ trọng 1,030, ceton (+), còn lại âm tính.",
+     "bang": {
+      "u_sg": 1.03,
+      "u_ph": 5.5,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Âm tính",
+      "u_glu": "Âm tính",
+      "u_ket": "(+)",
+      "u_bil": "Âm tính",
+      "u_ubg": "Bình thường",
+      "u_ery": "Âm tính"
+     }
+    },
+    "cdiff": {
+     "v": "n",
+     "r": "Âm tính.",
+     "n": "Không dùng kháng sinh trước đó, không liên quan cơ sở y tế (IDSA 2017 KC 18)."
+    },
+    "ct_bung": {
+     "v": "n",
+     "n": "Siêu âm và khám lặp đủ; không có dấu ngoại khoa."
+    },
+    "noi_soi_dt": {
+     "v": "n",
+     "n": "Bệnh mới 3 ngày, đã có tác nhân."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Ngộ độc thực phẩm do Vibrio parahaemolyticus (cấy phân), chưa đỡ sau 48 giờ, nay sốt và phân có nhầy; mất nước nhẹ–vừa, hạ kali nhẹ",
+     "ok": 1,
+     "n": "Cùng một bệnh, đã xác định tác nhân; không đỡ vì thể có viêm và bù dịch chưa đủ."
+    },
+    {
+     "t": "Tả",
+     "n": "Cấy phân không có V. cholerae; phân không như nước vo gạo, có sốt."
+    },
+    {
+     "t": "Viêm ruột thừa",
+     "n": "Đau không cố định hố chậu phải, không dội, siêu âm không thấy ruột thừa viêm; Alvarado 6 do nhiễm khuẩn ruột, cần khám lại."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết",
+     "n": "Tỉnh, HA 112/70, thở 19, NEWS2 2; chưa có rối loạn cơ quan rõ. Không đỡ là lý do đánh giá cao hơn điểm số (NICE NG253 mục 1.6.4): cấy máu, theo dõi, tính lại."
+    },
+    {
+     "t": "Ngộ độc hóa chất",
+     "n": "Tác nhân vi sinh đã rõ, không dấu hô hấp, thần kinh."
+    },
+    {
+     "t": "Nhiễm Clostridioides difficile",
+     "n": "Chưa dùng kháng sinh trước đó."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giữ lại theo dõi tại phòng khám 4–6 giờ: uống oresol từng ngụm; nếu không uống đủ hoặc còn choáng thì truyền Ringer lactat; theo dõi mạch, huyết áp, nước tiểu, nhiệt độ",
+     "v": "c",
+     "n": "IDSA 2017 KC 39, 41 (uống là đầu tay, truyền khi bù uống thất bại); QĐ 5642/2015 mục 4.2.3a (từ độ II, không uống được: tĩnh mạch, ưu tiên Ringer lactat). Thời gian 4–6 giờ chọn theo lịch đò."
+    },
+    {
+     "t": "Quyết định kháng sinh theo kết quả cấy: một thuốc uống (azithromycin 500 mg/ngày hoặc ciprofloxacin 500 mg × 2 lần/ngày, 3 đến 5 ngày), hoặc chưa dùng, bù dịch và khám lại trong 24 giờ",
+     "v": "c",
+     "n": "Có dùng: ACG 2016 Bảng 4 (3 ngày; người sốt dùng đủ 3 ngày) hoặc QĐ 5642/2015 mục 4.2.2a (Vibrio: ciprofloxacin, thay thế azithromycin, 5 ngày). Chưa dùng: IDSA 2017 Bảng 6 (Vibrio không phải tả thể không xâm lấn thường không cần; nếu dùng thì một thuốc). Người sốt, chưa đỡ, sắp đi xa thì cách có thuốc dễ theo hơn."
+    },
+    {
+     "t": "Bù kali bằng oresol và thức ăn (chuối, nước dừa, cháo), xét nghiệm lại kali nếu còn tiêu chảy hoặc trước khi dùng thêm thuốc kéo dài QT",
+     "v": "a",
+     "n": "Oresol có KCl (QĐ 4178/2007 mục III.2a); hạ kali là biến chứng (QĐ 5642/2015 mục 5)."
+    },
+    {
+     "t": "Khám lại bụng và tính lại NEWS2 trước khi cho về; đau khu trú hố chậu phải, tụt huyết áp, lơ mơ hoặc không uống được thì chuyển viện",
+     "v": "c",
+     "n": "NICE NG253 mục 1.6.4, 1.6.5 (đánh giá lại định kỳ); WSES 2020 Nhận định 1.9 (nguy cơ trung gian: theo dõi và làm hình ảnh)."
+    },
+    {
+     "t": "Không cho thuốc cầm tiêu chảy",
+     "v": "c",
+     "n": "IDSA 2017 KC 47: tránh ở tiêu chảy có sốt hoặc nghi tiêu chảy viêm."
+    },
+    {
+     "t": "Khuyên hoãn chuyến biển đến khi hết sốt, ăn uống được, đi ngoài đỡ; hẹn gọi điện hoặc khám lại sau 48 giờ, trước giờ tàu đi",
+     "v": "c",
+     "n": "Ngoài khơi không có y tế. Mốc này là lựa chọn theo hoàn cảnh, không lấy từ hướng dẫn."
+    },
+    {
+     "t": "Dặn an toàn thực phẩm cho cả tàu: ăn ngay sau nấu, không để quá 2 giờ ở nhiệt độ thường, có đá lạnh, tách đồ sống và chín, dùng nước sạch để rửa và nấu",
+     "v": "c",
+     "n": "WHO, Five keys to safer food; QĐ 5642/2015 mục 6; IDSA 2017 KC 54."
+    },
+    {
+     "t": "Bổ sung kết quả cấy cho cơ quan y tế đang xử lý vụ ngộ độc; dặn chú Sáu, Tí báo lại nếu chưa khỏi",
+     "v": "a",
+     "n": "QĐ 39/2006/QĐ-BYT Điều 5; IDSA 2017 KC 16."
+    },
+    {
+     "t": "Vẫn chưa kê thuốc ngủ; hẹn đánh giá giấc ngủ khi vào bờ",
+     "v": "c",
+     "n": "ESRS 2023: CBT-I đầu tay; đang mất nước, choáng khi đứng, thêm thuốc an thần dễ ngã."
+    },
+    {
+     "t": "Men vi sinh, diosmectit",
+     "v": "a",
+     "n": "IDSA 2017 KC 49 so ACG 2016 KC 6; QĐ 5642/2015 mục 4.2.3b."
+    },
+    {
+     "t": "Cho loperamid liều cao để kịp ra khơi",
+     "v": "w",
+     "n": "Đang sốt, phân nhầy (IDSA 2017 KC 47)."
+    },
+    {
+     "t": "Tiêm ceftriaxon phối hợp metronidazol \"cho mạnh\"",
+     "v": "w",
+     "n": "Đã có tác nhân nhạy thuốc uống; thể đường ruột dùng một thuốc nếu điều trị (IDSA 2017 Bảng 6)."
+    },
+    {
+     "t": "Cho về ngay với toa thuốc, không theo dõi",
+     "v": "w",
+     "n": "Sốt, mạch tăng khi đứng, uống chưa đủ, nhà xa."
+    },
+    {
+     "t": "Kê thuốc ngủ để anh ngủ bù đêm nay",
+     "v": "w",
+     "n": "ESRS 2023 mục 4.2.1: té ngã, lú lẫn, giảm tỉnh táo; đang choáng tư thế."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Ngộ độc thực phẩm do Vibrio parahaemolyticus, không đỡ sau 48 giờ, có sốt và phân nhầy",
+     "Mất nước nhẹ–vừa (giữa độ 1 và độ 2 của QĐ 5642/2015: mạch trên 100, khát vừa, da khô, huyết áp còn bình thường), hạ kali nhẹ (3,3), creatinin tăng so với mốc nền",
+     "Đã loại: tả, viêm ruột thừa; chưa có bằng chứng nhiễm khuẩn huyết (chờ cấy máu)",
+     "Vụ ngộ độc đã khai báo; vấn đề giấc ngủ hẹn đánh giá sau"
+    ],
+    "phan_tich_chan_doan": [
+     "Không đỡ thì hỏi lần lượt. Sai chẩn đoán? Cấy phân ra V. parahaemolyticus, người cùng ăn khỏi dần: vẫn đúng.",
+     "Không tuân thủ hay còn phơi nhiễm? Đã ngưng viên bổ, bỏ đồ cũ; nhưng oresol chỉ khoảng 1 lít/ngày: thiếu so với lượng mất.",
+     "Biến chứng? Mất 1,5 kg, mạch 102 lên 118 khi đứng, K 3,3, creatinin 92 lên 112 (QĐ 5642/2015 mục 5). Ruột thừa: Alvarado 6 nhưng khám không khu trú, siêu âm không viêm.",
+     "Nhiễm khuẩn huyết: NEWS2 2 (mạch 1, nhiệt 1). NICE NG253 mục 1.6.4: không cải thiện thì coi nguy cơ cao hơn điểm số; vì vậy cấy máu và giữ lại theo dõi.",
+     "Đề kháng? Kháng sinh đồ còn nhạy. Bệnh do V. parahaemolyticus thường kéo dài 1–7 ngày, đa số không cần điều trị đặc hiệu (CDC, trang Vibrio parahaemolyticus); đợt này có sốt, chưa đỡ nên cân nhắc kháng sinh."
+    ],
+    "phan_tich_xu_tri": [
+     "Bù dịch là việc đầu tiên, có người theo dõi; chỉ cho về khi mạch giảm, hết choáng, tiểu được, uống được. Không đạt thì truyền tiếp hoặc chuyển viện.",
+     "Kháng sinh có hai cách đều có nguồn: cho một thuốc (QĐ 5642/2015 mục 4.2.1, 4.2.2a: có sốt, phân nhầy; ACG 2016 Hình 1: sốt thì xét nghiệm rồi dùng theo tác nhân) hoặc chưa cho (IDSA 2017 Bảng 6: thể không xâm lấn thường không cần). Khác nhau vì QĐ 5642 xếp chung Vibrio với vi khuẩn xâm nhập, IDSA tách theo tác nhân. Đơn dưới đây theo cách có thuốc; nếu chưa cho thì phải khám lại trong 24 giờ.",
+     "Chọn azithromycin: ít ngày, không vướng cảnh báo viêm gân của fluoroquinolon ở người kéo lưới. Ciprofloxacin cũng đúng; nếu chọn thì không uống cùng magie.",
+     "Nói thật về chuyến biển và dặn cả tàu cách giữ thức ăn: chưa sửa chỗ này thì bệnh dễ quay lại.",
+     "Không chiều theo hai đề nghị: thuốc cầm và thuốc ngủ. Giải thích lý do ngắn gọn."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oresol (ORS áp lực thẩm thấu thấp)",
+      "ham_luong": "Gói bột, pha đúng lượng nước ghi trên gói",
+      "lieu": "Bù 2–4 lít, từng ngụm; sau đó uống theo lượng mất, khoảng tới 2 lít/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Ngay khi theo dõi tại phòng khám, tiếp ở nhà",
+      "so_ngay": "Đến khi hết tiêu chảy",
+      "ghi_chu": "IDSA 2017 KC 39, 43, Bảng 7. Không uống được thì truyền Ringer lactat (QĐ 5642/2015 mục 4.2.3a); lượng, tốc độ cho người lớn chưa sốc không có trong tài liệu đã tải, chỉnh theo đáp ứng."
+     },
+     {
+      "thuoc": "Azithromycin",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Liều đầu sau khi đã cấy máu, xem ECG và bắt đầu bù kali",
+      "so_ngay": "3 ngày (hoặc 5 ngày)",
+      "ghi_chu": "3 ngày (ACG 2016 Bảng 4) hoặc 5 ngày (QĐ 5642/2015 mục 4.2.2a). Cách khác: ciprofloxacin 500 mg × 2/ngày, 3 ngày (ACG 2016) hoặc 5 ngày (QĐ 5642), uống 2 giờ trước hoặc 6 giờ sau magie, chú ý viêm, đứt gân (nhãn DailyMed)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên mỗi lần, cách 6–8 giờ; không quá 4 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt, đau đầu",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "QĐ 361/2014, Phụ lục thuốc giảm đau mục 3.1."
+     }
+    ],
+    "dan_do": [
+     "Uống đủ số ngày kháng sinh đã kê dù đỡ sớm; uống oresol đến khi phân thành khuôn.",
+     "Ăn cháo, cơm mềm, chuối; tạm chưa dùng lại viên sủi, magie.",
+     "Hết sốt, ăn uống được, đi ngoài đỡ rồi mới ra khơi; mang theo oresol và giấy tóm tắt bệnh.",
+     "Đi cấp cứu ngay nếu lơ mơ, ngất, không tiểu, nôn liên tục, phân máu, đau cố định bụng dưới bên phải, hồi hộp, tim đập loạn.",
+     "Trên tàu: nấu xong ăn ngay, đồ còn lại ướp đá; không để quá 2 giờ ở nhiệt độ thường; thớt, thau đồ sống tách đồ chín; rửa tay; không rửa hải sản bằng nước bến (WHO, Five keys).",
+     "Gọi hoặc ghé lại trước ngày tàu đi; hẹn khám giấc ngủ khi tàu về."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Sau bù dịch 5 giờ anh hết choáng, tiểu được, mạch 88, được về ở nhà người cô; hết sốt sau một ngày, phân thành khuôn sau ba ngày; cấy máu âm tính. Anh đi biển trễ hai ngày. Khoảng năm tuần sau, khi vào bờ, anh lại đau bụng, đi lỏng sau bữa mực hấp để nguội trên boong (hầm đá hỏng, cả tàu vẫn quen ăn lại đồ để từ sáng); hai bạn chài cũng bị. Trạm y tế xã bù oresol, ba người khỏi sau hai ngày và lập biên bản. Lần này chủ tàu sửa hầm đá, mua thêm thùng giữ lạnh, quy định không ăn lại đồ để quá hai giờ. Anh Hậu hẹn khám giấc ngủ sau chuyến kế.",
+ "nhieu": [
+  "Nước javel chà hầm: phơi nhiễm thật, làm anh tin mình trúng độc, nhưng người cùng chà không ăn ghẹ thì không bệnh.",
+  "Vitamin C liều cao, magie: góp phần làm lỏng phân, không giải thích được sốt và cả nhóm cùng mắc.",
+  "Ngư dân vùng biển, ăn hải sản: phải nghĩ tả, rồi loại bằng bệnh cảnh và cấy phân.",
+  "Alvarado tăng lên 6 ở lượt 2 vì sốt và bạch cầu do nhiễm khuẩn ruột, không phải vì ruột thừa.",
+  "Lời xin \"thuốc cầm liền\" và thuốc ngủ do áp lực chuyến biển."
+ ],
+ "bai_hoc_bien": [
+  "Phơi nhiễm hóa chất: hỏi chất gì, đường vào, lượng, triệu chứng tức thì, người cùng tiếp xúc; đặt cạnh người cùng ăn.",
+  "Không đỡ: rà chẩn đoán, lượng dịch thực uống, phơi nhiễm lại, biến chứng, kháng thuốc trước khi đổi thuốc.",
+  "Ở xa: hẹn trùng ngày có kết quả, lấy mẫu ngay lần đầu, dặn bằng giấy, ngưỡng giữ lại theo dõi thấp hơn.",
+  "Vitamin, TPCN phải hỏi bằng đúng chữ người bệnh dùng.",
+  "Xin thuốc ngủ: không kê vội, không lờ đi; hẹn đánh giá.",
+  "Tái phát: chữa một người không sửa được cách giữ thức ăn của cả tàu."
+ ],
+ "diem_nho": [
+  "Từ 2 người cùng ăn cùng mắc là một vụ ngộ độc thực phẩm: khai báo, lấy mẫu (QĐ 39/2006/QĐ-BYT Điều 3, 5).",
+  "Mất nước độ I uống được: oresol; từ độ II không uống được: truyền (QĐ 5642/2015 mục 4.2.3a).",
+  "Tiêu chảy nước không sốt: không kháng sinh kinh nghiệm (IDSA 2017 KC 36).",
+  "Ăn hải sản, tiếp xúc nước mặn: yêu cầu cấy tìm Vibrio (IDSA 2017 KC 10b).",
+  "Sốt hoặc phân nhầy máu: không loperamid (IDSA 2017 KC 47).",
+  "Alvarado cao lên do nhiễm khuẩn ruột vẫn phải khám lại và làm hình ảnh, không bỏ qua."
+ ],
+ "nguon": [
+  "BYT QĐ 5642/QĐ-BYT 2015 – truyền nhiễm – TL-0038 – Tiêu chảy do vi khuẩn mục 3, 4, 5, 6; Nhiễm khuẩn huyết mục 2",
+  "BYT QĐ 4178/QĐ-BYT 2007 – bệnh tả – TL-0176 – mục II, III.2",
+  "BYT QĐ 3610/QĐ-BYT 2015 – ngộ độc – TL-0035 – Nguyên tắc chẩn đoán, xử trí ngộ độc cấp, Bảng 1.1",
+  "IDSA 2017 tiêu chảy nhiễm trùng – TL-0230 – KC 9–56, Bảng 6, 7",
+  "ACG 2016 tiêu chảy cấp người lớn – TL-0233 – KC 1, 6, 9, 10, Hình 1, Bảng 4",
+  "WSES 2020 viêm ruột thừa – TL-0263 – KC 1.2.1, 1.8",
+  "Sepsis-3 2016 – TL-0101 – qSOFA; SSC 2026 – TL-0049 – sàng lọc; NICE NG253 – TL-0057 – mục 1.6",
+  "BYT QĐ 361/QĐ-BYT 2014 – cơ xương khớp – TL-0286 – Phụ lục thuốc giảm đau mục 3.1",
+  "BYT QĐ 2058/QĐ-BYT 2020 – tâm thần – TL-0443 – Bài 27; ESRS 2023 – TL-0464 – mục 4.2.1; AASM 2017 – TL-0482 – KC 12",
+  "BDA 2025 dinh dưỡng trong táo bón mạn (vitamin C, magie oxide) – kho tltk-10000-ca",
+  "Nguồn bổ sung tự tìm: BYT QĐ 39/2006/QĐ-BYT quy chế điều tra ngộ độc thực phẩm (Điều 3, 5), đọc trên hethongphapluat.com – https://hethongphapluat.com/quyet-dinh-39-2006-qd-byt-ban-hanh-quy-che-dieu-tra-ngo-doc-thuc-pham-do-bo-truong-bo-y-te-ban-hanh.html (luatminhkhue.vn ghi còn hiệu lực)",
+  "Nguồn bổ sung tự tìm: CDC Vibrio parahaemolyticus – https://www.cdc.gov/vibrio/investigations/vibriop-09-13/signs-symptoms.html",
+  "Nguồn bổ sung tự tìm: CDC Chlorine – https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/chlorine.html",
+  "Nguồn bổ sung tự tìm: AAFP 2008, bảng điểm Alvarado – https://www.aafp.org/pubs/afp/issues/2008/0315/p828.html",
+  "Nguồn bổ sung tự tìm: thang NEWS2 (bản in trên GMC) – https://www.gmc-uk.org/cdn/documents/news-chart-october-2023_pdf-103746040.pdf và https://gloshospitals.nhs.uk/media/documents/NEWS_2_CHART.pdf ; đối chiếu điểm từng dải: https://pmc.ncbi.nlm.nih.gov/articles/PMC4890514/table/Tab1",
+  "Nguồn bổ sung tự tìm: WHO Five keys to safer food – https://www.afro.who.int/sites/default/files/2017-06/fan_5keys_en%20%282%29.pdf",
+  "Nguồn bổ sung tự tìm: nhãn thuốc DailyMed azithromycin – https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ebe30e0-271d-79a0-e063-6394a90abcf2 ; ciprofloxacin – https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b996e81b-36ec-4ad7-a7c4-bc6700a06648"
+ ],
+ "phien_ban_ca": "1 – viết 25/12/2026",
+ "ghi_chu_bien_tap": [
+  "Viết 25/12/2026. Đã đọc TL-0038, TL-0176, TL-0035 (nguyên tắc), TL-0230, TL-0233, TL-0263, TL-0101, TL-0049, TL-0057, TL-0286, TL-0443, TL-0464, TL-0482, BDA 2025.",
+  "Kháng sinh cho Vibrio không phải tả đã xác định: QĐ 5642/2015 và IDSA 2017 khác nhau, ca gộp hai cách vào một mục c.",
+  "Không có trong tài liệu đã tải: thời gian nghỉ đi biển sau tiêu chảy, lượng và tốc độ truyền cho người lớn mất nước chưa sốc, liều diosmectit người lớn, rối loạn giấc ngủ do làm ca đêm. Mốc theo dõi 4–6 giờ, hẹn 48 giờ là lựa chọn theo hoàn cảnh.",
+  "Cần mục siêu âm bụng có khảo sát ruột thừa (mục 'abdus' hiện ghi gan, thận, thượng thận)."
+ ]
+}
