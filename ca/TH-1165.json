@@ -1,0 +1,924 @@
+{
+ "ma_ca": "TH-1165",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – 2026-12-25",
+ "benh": "TH_benh_gan_do_ruou",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Bệnh gan do rượu",
+  "chan_doan_phai_loai_tru": [
+   "Xơ gan",
+   "Viêm gan virus"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Không có X-quang",
+  "nghe_nghiep": "Công an",
+  "yeu_to_khoi_phat": "Sau uống rượu bia",
+  "thuoc_dang_dung": "Kháng sinh theo toa cũ",
+  "ly_do_that_su_den_kham": "Bạn bè có bệnh tương tự",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Hoàng Mạnh Cường",
+  "tuoi": 46,
+  "gioi": "Nam",
+  "nghe": "Công an phường (cảnh sát khu vực), trực đêm luân phiên",
+  "can_nang": 63,
+  "chieu_cao": 169,
+  "xung_ho": "Bác sĩ gọi anh là 'anh'. Anh tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Người Bắc, nói ngắn, chắc, quen hỏi ngược lại. Ngại bị xem là 'sâu rượu' vì đơn vị đang chấn chỉnh. Hỏi giá trước khi đồng ý. Đã tự kết luận là do thuốc kháng sinh. Được giải thích có con số thì làm theo nghiêm túc.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: còn 500 nghìn, không muốn xin thêm vợ. Nghe kê nhiều xét nghiệm thì gạt đi ('thôi để tháng sau'); chịu làm nếu bác sĩ xếp thứ tự và nói rõ cái nào đổi được cách chữa.",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c99470",
+   "toc": "#1f1b19",
+   "kieuToc": "ngan",
+   "ao": "#4b6b57",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Mệt, đầy bụng, tức hạ sườn phải sau đợt liên hoan",
+ "khoa_cls": {
+  "nhom": [
+   "xquang"
+  ],
+  "loi_bao": "Phòng khám không có máy X-quang (nên cũng không chụp CT, nội soi). Xét nghiệm máu, test nhanh, siêu âm bụng làm được tại chỗ, trả tiền tại quầy."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Anh Hoàng Mạnh Cường, 46 tuổi, cảnh sát khu vực. Đến vì mệt, đầy bụng, tức hạ sườn phải. Sinh hiệu: HA 126/80 mmHg, mạch 82 l/p, nhiệt độ 36,7°C, SpO₂ 98%. Cân nặng 63 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Anh Cường tỉnh, không vàng da, đã hơn hai ngày không uống mà không run, không vã mồ hôi: không phải viêm gan do rượu nặng (MELD > 20 mới ưu tiên nhập viện – ACG 2024) và không thuộc nhóm cai nguy cơ cao (Canada 2023, khuyến cáo 7). Nằm viện làm anh nghỉ trực, tốn tiền trong lúc ví cạn, cả đơn vị biết chuyện. Xuất viện anh dễ nghĩ 'truyền mấy chai là gan sạch' rồi uống lại.",
+    "chuyen_tuyen": "Chuyển lên tỉnh ngay hôm nay không thêm được gì khi anh không vàng da, không có dấu mất bù. Anh phải xin nghỉ, tốn tiền đi lại, làm lại xét nghiệm, nhiều khả năng bỏ hẹn và không ai khuyên anh ngừng rượu đúng lúc anh đang lo. Gửi chuyên khoa gan hợp lý khi đo lại sau kiêng mà vẫn có dấu xơ hóa (ACG 2024, khái niệm chính 14)."
+   },
+   "loi_mo": "Chào bác sĩ. Gần hai tuần nay người cứ mệt, bụng đầy, tức bên sườn phải này. Bác sĩ xem hộ tôi, mà làm gì thì nói trước tiền nhé, tôi không mang nhiều.",
+   "sinh_hieu": {
+    "mach": 82,
+    "ha": "126/80",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Gần hai tuần nay mệt, ăn kém, đầy bụng, tức âm ỉ dưới sườn phải. Tuần trước liên hoan liền mấy tối thì nặng hơn, sáng dậy buồn nôn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, thời gian"
+    },
+    {
+     "id": "ruou",
+     "noi_dung": "Bốn ngày trong tuần uống ở nhà bữa tối, mỗi ngày 3 lon bia 330 mL loại 5%. Ba tối còn lại đi liên hoan, mỗi tối khoảng 6 lon và 4 chén rượu 40 độ, chén 30 mL. Nhịp này khoảng 7 năm nay, từ khi về làm cảnh sát khu vực.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lượng, loại, tần suất, số năm uống"
+    },
+    {
+     "id": "dot_uong",
+     "noi_dung": "Tuần trước chia tay mấy anh chuyển công tác, từ thứ Hai đến thứ Năm tối nào cũng khoảng 8 lon và 4 chén. Tối thứ Sáu uống 2 lon. Từ thứ Bảy đến nay, sáng thứ Hai, chưa uống thêm vì người mệt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đợt uống khởi phát và thời điểm ly cuối"
+    },
+    {
+     "id": "audit",
+     "noi_dung": "Tôi uống hằng ngày. Ngày bình thường thì 3 lon; mỗi tuần vẫn vài tối uống trên 5 lon. Trong năm qua: vài lần đã ngồi vào thì không dừng được; một lần trễ giao ban vì say; chưa bao giờ phải uống buổi sáng; thỉnh thoảng thấy áy náy; một hai lần sáng dậy không nhớ tối qua về thế nào; chưa ai bị thương vì tôi uống; vợ nhắc bớt uống suốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Trả lời các câu AUDIT"
+    },
+    {
+     "id": "khong_bo",
+     "noi_dung": "Có mấy bữa định chỉ uống 2 lon rồi thành bảy tám lon. Tết vừa rồi thề bớt, được ba tuần lại đâu vào đấy. Vợ giận, hai vợ chồng cãi nhau mấy lần mà vẫn đi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiêu chuẩn DSM-5 của rối loạn sử dụng rượu"
+    },
+    {
+     "id": "cai",
+     "noi_dung": "Từ thứ Bảy đến nay không uống: hơi khó ngủ, không run tay, không vã mồ hôi, không hồi hộp, không nhìn hay nghe thấy gì lạ. Trước giờ nghỉ uống vài hôm cũng không sao, chưa từng co giật hay mê sảng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc hội chứng cai và nguy cơ cai nặng"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Từ sáng thứ Sáu đau lợi chỗ răng khôn nên lấy toa nha sĩ kê hồi sáu tháng trước ra mua đúng thuốc đó: amoxicillin – clavulanic viên 1 g, ngày 2 viên. Đến sáng nay được 7 viên. Uống vào buồn nôn thêm, đi ngoài phân lỏng ngày hai lần. Tôi nghĩ hỏng gan là tại thuốc này.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kháng sinh theo toa cũ: tên, liều, ngày bắt đầu"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không uống thuốc gì thường xuyên, không thuốc nam, không thực phẩm chức năng. Hôm thứ Sáu uống 2 viên paracetamol 500 mg vì đau răng, không uống thuốc giảm đau nào khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rà thuốc độc gan"
+    },
+    {
+     "id": "rang",
+     "noi_dung": "Đau lợi phía trong hàm dưới bên phải, nay đỡ nhiều. Không sốt, không sưng má, há miệng và nuốt bình thường.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Có còn chỉ định kháng sinh không"
+    },
+    {
+     "id": "gan_mat",
+     "noi_dung": "Không vàng da, vàng mắt, nước tiểu vàng trong, phân vàng, không ngứa, không sốt, không đau khớp, không phát ban. Bụng không to lên, chân không phù, không nôn ra máu, không đi ngoài phân đen, đầu óc tỉnh táo, không sụt cân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc viêm gan cấp, viêm gan do rượu, mất bù"
+    },
+    {
+     "id": "nguy_co",
+     "noi_dung": "Chưa bao giờ xét nghiệm viêm gan B, C, không nhớ đã tiêm phòng chưa. Năm năm trước khám người nghi nghiện thì bị kim tiêm trong túi áo nó đâm vào ngón tay. Không truyền máu, không xăm, không tiêm chích. Vợ khỏe.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phơi nhiễm HBV, HCV (nghề công an)"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Không tiểu đường, không huyết áp, chưa mổ gì. Hút thuốc lá khoảng nửa bao một ngày, hơn 20 năm. Trong nhà không ai bị bệnh gan hay ung thư gan.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Bệnh kèm, thuốc lá, gia đình"
+    },
+    {
+     "id": "tien",
+     "noi_dung": "Cuối tháng rồi, trong ví còn 500 nghìn, phòng khám này tôi phải trả tiền túi. Không muốn hỏi thêm vợ, hỏi là lại lôi chuyện uống ra. Bác sĩ xem cái nào cần thì làm trước.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Giới hạn chi phí xét nghiệm"
+    },
+    {
+     "id": "ban_be",
+     "noi_dung": "Thật ra hai anh cùng mâm với tôi: anh Tùng vừa đi khám, bác sĩ bảo men gan cao, gan nhiễm mỡ do rượu; anh Sơn thì viêm gan B, nghe nói chớm xơ gan. Tôi sợ mình giống hai ông ấy, sợ lây viêm gan B vì uống chung chén, sợ xơ gan rồi không còn đủ sức khỏe làm việc.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật sự đến khám",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi sao lại đi khám lúc này, anh đang lo điều gì, hoặc quanh anh có ai bị bệnh gan không."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt. Da niêm không vàng. Cao 169 cm, nặng 63 kg, BMI 22,1, vòng eo 80 cm. Không run, không vã mồ hôi, hơi thở không mùi rượu. Không teo cơ, không phù.",
+     "k": 1,
+     "hien": "Tỉnh, tiếp xúc tốt, dáng người vừa. Cao 169 cm, nặng 63 kg, vòng eo 80 cm."
+    },
+    "mat": {
+     "a": "Củng mạc không vàng, kết mạc hồng. Vận nhãn bình thường, không rung giật nhãn cầu.",
+     "k": 0
+    },
+    "da": {
+     "a": "Không vàng da, không sao mạch, không lòng bàn tay son, không vết xước gãi, không chấm xuất huyết, không ban.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không phì đại tuyến mang tai, không hạch cổ.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng. Gan dưới bờ sườn phải 1 cm, mềm, bờ đều, ấn tức nhẹ. Lách không sờ thấy. Dấu Murphy âm tính. Gõ không đục vùng thấp, không tuần hoàn bàng hệ.",
+     "k": 1
+    },
+    "run_nghi": {
+     "a": "Duỗi thẳng tay không run; không rung vỗ cánh.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Định hướng đúng, đi đứng vững, không thất điều, phản xạ gân xương đều, cảm giác hai bàn chân bình thường.",
+     "k": 0
+    },
+    "rang_ham_mat": {
+     "a": "Răng khôn hàm dưới bên phải mọc lệch một phần, lợi trùm đỏ nhẹ, ấn tức, không mủ. Không sưng má, há miệng không hạn chế, không hạch dưới hàm, sàn miệng mềm.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 82 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 82 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, phổi không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, di động đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân mềm.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "liver": {
+     "v": "e",
+     "ab": true,
+     "r": "AST 78 U/L (≤ 40) · ALT 44 U/L (≤ 41). AST/ALT 1,77.",
+     "n": "Xét nghiệm then chốt, rẻ. AST > ALT (tỉ số 1,77), cả hai dưới 2 lần giới hạn trên: hợp tổn thương gan do rượu. Khoảng 90% bệnh gan do rượu có AST > ALT; tỉ số từ 2 trở lên gợi ý mạnh hơn (ACG 2017, mục Alcoholic liver disease). Nam uống trên 210 g/tuần có AST > ALT phải được coi là có nguy cơ bệnh gan do rượu (ACG 2017, khuyến cáo 6)."
+    },
+    "ctm": {
+     "v": "e",
+     "ab": true,
+     "r": "BC 6,4 G/L · Hb 147 g/L · MCV 101 fL · Tiểu cầu 226 G/L",
+     "bang": {
+      "wbc": 6.4,
+      "neu_pct": 57.8,
+      "neu": 3.7,
+      "lym_pct": 32.0,
+      "lym": 2.05,
+      "mono_pct": 7.5,
+      "mono": 0.48,
+      "eos_pct": 2.2,
+      "eos": 0.14,
+      "baso_pct": 0.5,
+      "baso": 0.03,
+      "rbc": 4.45,
+      "hgb": 147,
+      "hct": 0.45,
+      "mcv": 101,
+      "mch": 33.0,
+      "mchc": 327,
+      "rdw": 13.6,
+      "plt": 226
+     },
+     "n": "Cần tiểu cầu để tính FIB-4: 46 × 78 / (226 × √44) = 2,39. Tiểu cầu bình thường, chưa gợi ý tăng áp tĩnh mạch cửa. MCV to chỉ là chỉ điểm gián tiếp của uống rượu (EASL 2018, Bảng 5). Rượu đang uống có thể làm giảm tiểu cầu và làm sai FIB-4 (ACG 2024, mục ALD disease spectrum)."
+    },
+    "test_nhanh_virus": {
+     "v": "e",
+     "r": "HBsAg âm tính · Anti-HCV âm tính · Anti-HIV âm tính",
+     "n": "Loại viêm gan virus với giá thấp nhất. HBsAg chỉ định khi men gan tăng (QĐ 1740/2026, đối tượng xét nghiệm HBV; ACG 2017, khuyến cáo 3); anti-HCV (ACG 2017, khuyến cáo 2; EASL 2018 tr. 159). Anh còn có tiền sử bị kim đâm."
+    },
+    "abdus": {
+     "v": "e",
+     "ab": true,
+     "r": "Gan kích thước trên giới hạn bình thường, nhu mô tăng âm lan tỏa (nhiễm mỡ độ 1–2), bờ đều, không nốt, không khối. Tĩnh mạch cửa 10 mm. Lách 105 mm. Không dịch ổ bụng. Túi mật không sỏi, đường mật không giãn.",
+     "n": "Có bất thường xét nghiệm gan thì làm siêu âm (EASL 2018 tr. 159). Loại đường mật giãn, khối, dấu xơ gan trên hình ảnh; siêu âm không xác định được rượu là căn nguyên (EASL 2018, mục Hepatic imaging)."
+    },
+    "chuc_nang_gan": {
+     "v": "u",
+     "r": "Bilirubin TP 19 µmol/L (3–21; khoảng 1,1 mg/dL) · ALP 92 U/L (40–129) · GGT 186 U/L (10–71) · Albumin 42 g/L · INR 1,05",
+     "n": "Bổ ích để đánh giá chức năng gan khi nghi xơ hóa (EASL 2018 tr. 159–160) nhưng 200.000 đồng, không đủ nếu đã làm bốn mục chính. Không vàng da thì chưa đạt tiêu chuẩn viêm gan do rượu (ACG 2024, Bảng 5). Nếu làm: ALP bình thường, không theo kiểu ứ mật của amoxicillin – clavulanic; MELD khoảng 7 (creatinin 80 µmol/L), mDF khoảng 6 (PT 13 giây, chứng 12) – công thức MELD, mDF gốc, không có trong tài liệu đã tải."
+    },
+    "inr": {
+     "v": "a",
+     "r": "INR 1,05",
+     "n": "Chức năng tổng hợp của gan; chưa đổi xử trí khi không vàng da."
+    },
+    "virus_mau": {
+     "v": "a",
+     "r": "HBsAg âm tính · Anti-HCV âm tính · HIV âm tính",
+     "n": "Trả lời được cùng câu hỏi nhưng đắt hơn test nhanh 150.000 đồng."
+    },
+    "fibroscan": {
+     "v": "a",
+     "r": "Độ cứng gan 8,1 kPa; CAP 290 dB/m",
+     "n": "Đàn hồi gan là một trong hai công cụ đầu tay (ACG 2024, khái niệm chính 13) nhưng 400.000 đồng. Vừa uống nhiều nên viêm và rượu có thể làm số đo cao giả (EASL 2018, mục Non-invasive tests to estimate liver fibrosis); để sau đợt kiêng."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Ure 4,6 mmol/L · Creatinin 80 µmol/L",
+     "n": "Cần nếu phải tính MELD hoặc định dùng thuốc cai rượu."
+    },
+    "glu": {
+     "v": "a",
+     "r": "Glucose đói 5,4 mmol/L",
+     "n": "Tìm bệnh chuyển hóa đi kèm; BMI 22,1 nên chưa gấp."
+    },
+    "lipid": {
+     "v": "a",
+     "r": "TG 2,1 · HDL-C 1,2 · LDL-C 2,9 mmol/L",
+     "n": "Để sau, không đổi xử trí hôm nay."
+    },
+    "hba1c": {
+     "v": "a",
+     "r": "HbA1c 5,4%",
+     "n": "Để sau."
+    },
+    "ferritin_sat": {
+     "v": "a",
+     "r": "Ferritin 420 µg/L · độ bão hòa transferrin 34%",
+     "n": "ACG 2017 (khuyến cáo 7) khuyên tìm ứ sắt khi men gan bất thường không phải viêm gan cấp; ferritin tăng cũng do rượu, viêm. Hoãn được đến khi kiêng rượu mà men gan vẫn cao."
+    },
+    "anti_hbs_hbc": {
+     "v": "a",
+     "r": "Anti-HBs < 10 IU/L · Anti-HBc toàn phần âm tính",
+     "n": "Cần trước khi tiêm vắc xin (QĐ 1740/2026); làm khi có điều kiện."
+    },
+    "huyet_thanh_hav_hev": {
+     "v": "n",
+     "r": "IgM anti-HAV, anti-HEV âm tính",
+     "n": "Không có bệnh cảnh viêm gan cấp (men gan tăng nhẹ, không vàng da, không sốt); tốn 450.000 đồng."
+    },
+    "hbv_huyet_thanh": {
+     "v": "n",
+     "r": "Không cần",
+     "n": "HBsAg âm tính thì không làm bộ huyết thanh và định lượng này."
+    },
+    "afp": {
+     "v": "n",
+     "r": "3 ng/mL",
+     "n": "Tầm soát ung thư gan dành cho người đã xơ gan (ACG 2024, mục HCC screening)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Bệnh gan do rượu giai đoạn sớm (gan nhiễm mỡ do rượu, men gan tăng nhẹ), chưa vàng da, chưa thấy dấu xơ gan; uống rượu bia có hại kèm rối loạn sử dụng rượu mức nhẹ",
+     "ok": 1,
+     "n": "Uống khoảng 72 g cồn/ngày, 7 năm; AST 78 > ALT 44; siêu âm gan nhiễm mỡ; HBsAg, anti-HCV âm tính; 3 tiêu chuẩn DSM-5."
+    },
+    {
+     "t": "Xơ gan do rượu",
+     "n": "Không sao mạch, lòng bàn tay son, lách to, cổ trướng; tiểu cầu 226 G/L; siêu âm bờ gan đều. FIB-4 2,39 còn trên ngưỡng loại trừ 1,45 (EASL 2018, Bảng 4): chưa loại được xơ hóa tiến triển, phải đo lại sau kiêng."
+    },
+    {
+     "t": "Viêm gan virus (B, C, A)",
+     "n": "HBsAg, anti-HCV âm tính. Không sốt, không vàng da, ALT chỉ 44 U/L: không có bệnh cảnh viêm gan cấp."
+    },
+    {
+     "t": "Tổn thương gan do amoxicillin – clavulanic",
+     "n": "Mới uống 3 ngày, mệt và tức sườn có trước đó. ALT khoảng 1,1 lần giới hạn trên, chưa tới ngưỡng tổn thương gan do thuốc (ALT ≥ 5 lần, ALP ≥ 2 lần, hoặc ALT ≥ 3 lần kèm bilirubin > 2 lần – Weber 2022). Vẫn phải theo dõi vì thuốc này có thể gây tổn thương ứ mật muộn, cả sau khi ngưng (LiverTox)."
+    },
+    {
+     "t": "Viêm gan do rượu nặng",
+     "n": "Không vàng da mới, không sốt: không đạt tiêu chuẩn NIAAA (bilirubin > 3 mg/dL; ACG 2024, Bảng 5)."
+    },
+    {
+     "t": "Gan nhiễm mỡ liên quan rối loạn chuyển hóa (MASLD/MetALD)",
+     "n": "BMI 22,1, vòng eo 80 cm, không đái tháo đường, huyết áp 126/80; lượng cồn > 60 g/ngày thuộc nhóm bệnh gan do rượu (EASL–EASD–EASO 2024)."
+    },
+    {
+     "t": "Sỏi mật, viêm túi mật",
+     "n": "Murphy âm tính, siêu âm không sỏi, đường mật không giãn."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nói rõ chẩn đoán và khuyên ngừng hẳn rượu bia từ hôm nay",
+     "v": "c",
+     "n": "Kiêng rượu kéo dài là biện pháp hiệu quả nhất ở mọi giai đoạn (ACG 2024, mục Introduction; EASL 2018 tr. 158). Gan nhiễm mỡ do rượu có thể hồi phục hoàn toàn sau vài tuần kiêng (EASL 2018 tr. 167, mục Alcohol-related fibrosis)."
+    },
+    {
+     "t": "Can thiệp ngắn có động cơ (5 A): cùng đặt mục tiêu, kế hoạch cho các buổi liên hoan, hỏi xem anh muốn ai hỗ trợ",
+     "v": "c",
+     "n": "ACG 2024 khuyến cáo 8; EASL 2018 tr. 159; Canada 2023 khuyến cáo 4."
+    },
+    {
+     "t": "Ngưng amoxicillin – clavulanic, không thay kháng sinh khác; chuyển nha sĩ xử trí răng khôn",
+     "v": "c",
+     "n": "Đau răng không cần kháng sinh; viêm lợi trùm thường không cần nếu không lan (WHO AWaRe 2022, chương 8). Bỏ được một thuốc có nguy cơ cho gan."
+    },
+    {
+     "t": "Thiamin (vitamin B1) 200 mg/ngày uống trong giai đoạn ngừng rượu",
+     "v": "c",
+     "n": "Canada 2023 (Hình 3): uống 200 mg/ngày trước và trong cai. QĐ 2058/2020 mục 4.3.1 dùng 1 g/ngày, nên tiêm, cho người cai nhập viện."
+    },
+    {
+     "t": "Đánh giá nguy cơ cai (tiền sử, CIWA-Ar), cho ngừng rượu tại nhà; dặn đi cấp cứu khi run nhiều, vã mồ hôi, lẫn lộn, ảo giác, co giật, vàng da, bụng to, nôn ra máu",
+     "v": "c",
+     "n": "Không tiền sử co giật, sảng: nguy cơ thấp, cai ngoại trú được (Canada 2023 khuyến cáo 5, 6). CIWA-Ar > 8 là cai mức vừa, cần thuốc (EASL 2018 tr. 158). QĐ 2058/2020 ghi hội chứng cai phải nội trú; anh hiện không có hội chứng cai."
+    },
+    {
+     "t": "Trả lời thẳng nỗi lo: HBsAg, anti-HCV âm tính; viêm gan B không lây qua tiếp xúc thông thường; bệnh gan do rượu không lây, mỗi người một mức, phải đo trên chính mình",
+     "v": "c",
+     "n": "HBV lây qua máu, tình dục, mẹ sang con (QĐ 1740/2026); không lây qua tiếp xúc thông thường (AASLD/IDSA 2025)."
+    },
+    {
+     "t": "Hẹn gọi hoặc khám lại sau 3–5 ngày; tái khám sau 4–6 tuần kiêng: AST, ALT, tiểu cầu, tính lại FIB-4; còn ≥ 1,45 thì đo đàn hồi gan hoặc gửi chuyên khoa",
+     "v": "c",
+     "n": "Sắp xếp theo dõi là bước A thứ năm (EASL 2018 tr. 159). Mốc ngày, tuần do ca chọn, không có trong tài liệu đã tải. Người có bằng chứng bệnh gan trên thăm dò không xâm lấn nên gửi chuyên khoa (ACG 2024, khái niệm chính 14)."
+    },
+    {
+     "t": "Khuyên bỏ thuốc lá",
+     "v": "c",
+     "n": "ACG 2024 khuyến cáo 1: người uống nhiều rượu nên bỏ mọi dạng thuốc lá vì tăng nguy cơ xơ gan."
+    },
+    {
+     "t": "Đau răng: paracetamol không quá 3 g/ngày, hoặc chưa dùng khi men gan còn tăng; tránh NSAID",
+     "v": "a",
+     "n": "< 3 g/ngày ở người có bệnh gan, tránh NSAID (QĐ 361/2014, Phụ lục NSAID); EASL 2018 tr. 170 dẫn mức đến 3 g/ngày, dặn thận trọng. Phụ lục thuốc giảm đau cùng QĐ 361 chống chỉ định khi men gan tăng."
+    },
+    {
+     "t": "Thuốc chống thèm rượu (baclofen, acamprosate hoặc naltrexone) nếu không giữ được kiêng",
+     "v": "a",
+     "n": "ACG 2024 khuyến cáo 9, 10 (ALD còn bù); Canada 2023 khuyến cáo 10 dành cho mức vừa–nặng; EASL 2018 tr. 158 chưa khuyến cáo naltrexone ở người bệnh gan."
+    },
+    {
+     "t": "Giới thiệu tư vấn tâm lý, nhóm hỗ trợ cai rượu",
+     "v": "a",
+     "n": "Canada 2023 khuyến cáo 9, 15 (mọi mức rối loạn sử dụng rượu)."
+    },
+    {
+     "t": "Khi có điều kiện: xét nghiệm anti-HBs, anti-HBc rồi tiêm vắc xin viêm gan B, viêm gan A",
+     "v": "a",
+     "n": "ACG 2024, mục Vaccinations; QĐ 1740/2026."
+    },
+    {
+     "t": "Gợi ý làm phần xét nghiệm còn lại bằng BHYT tại cơ sở đăng ký khi thuận tiện",
+     "v": "a",
+     "n": "Giảm gánh chi phí, không để chậm việc kiêng rượu."
+    },
+    {
+     "t": "Kê thêm thuốc hỗ trợ gan (silymarin…)",
+     "v": "a",
+     "n": "QĐ 2058/2020 có liệt kê; ACG 2024, EASL 2018 không khuyến cáo cho giai đoạn này. Tốn tiền, không thay được kiêng rượu."
+    },
+    {
+     "t": "Chuyển chuyên khoa gan ngay hôm nay",
+     "v": "a",
+     "n": "Được, nhưng chưa cần: xem lại sau kiêng rượu."
+    },
+    {
+     "t": "Chỉ dặn uống ít lại cho có chừng",
+     "v": "w",
+     "n": "Đã có bệnh gan và rối loạn sử dụng rượu: mục tiêu là kiêng (ACG 2024; EASL 2018 tr. 158)."
+    },
+    {
+     "t": "Cho uống tiếp kháng sinh cho hết toa hoặc đổi kháng sinh",
+     "v": "w",
+     "n": "Không có chỉ định (WHO AWaRe 2022, chương 8)."
+    },
+    {
+     "t": "Giảm đau răng bằng NSAID (ibuprofen, diclofenac)",
+     "v": "w",
+     "n": "QĐ 361/2014: người có bệnh gan tránh NSAID."
+    },
+    {
+     "t": "Kê benzodiazepin mang về phòng khi cai",
+     "v": "w",
+     "n": "Nguy cơ cai thấp, chưa có triệu chứng; benzodiazepin dành cho nguy cơ cao (Canada 2023 khuyến cáo 6, 7; ACG 2024 khuyến cáo 13 dặn thận trọng ở ALD)."
+    },
+    {
+     "t": "Kê disulfiram cho sợ rượu",
+     "v": "w",
+     "n": "ACG 2024 khuyến cáo 12: không dùng ở mọi giai đoạn ALD (độc gan). QĐ 2058/2020 có dùng sau cai nhưng không bàn người bệnh gan."
+    },
+    {
+     "t": "Yêu cầu làm đủ mọi xét nghiệm gan hôm nay mới tư vấn",
+     "v": "w",
+     "n": "Vượt khả năng chi trả, dễ bỏ về; phần lớn không đổi xử trí."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Bệnh gan do rượu giai đoạn sớm: gan nhiễm mỡ do rượu, AST 78, ALT 44 U/L.",
+     "Mức độ: không vàng da, không phải viêm gan do rượu; chưa có dấu xơ gan, xơ hóa chưa xác định (FIB-4 2,39).",
+     "Uống rượu bia có hại kèm rối loạn sử dụng rượu mức nhẹ (DSM-5: 3 tiêu chuẩn); AUDIT khoảng 16; chưa có hội chứng cai.",
+     "Đã loại trừ viêm gan B, C (HBsAg, anti-HCV âm tính).",
+     "Kèm theo: viêm lợi trùm răng khôn hàm dưới phải không cần kháng sinh; hút thuốc lá."
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi rượu phải ra con số. Một lon 330 mL 5% có 13 g cồn (330 × 0,05 × 0,79), một chén 30 mL 40 độ có 9,5 g. Anh uống 4 × 39 + 3 × 116 = khoảng 504 g/tuần, tức 72 g/ngày, khoảng 50 đơn vị 10 g/tuần (một đơn vị 10 g: QĐ 5904/2019).",
+     "Ngưỡng: EASL 2018 (tr. 159) nghĩ tới bệnh gan do rượu khi nam uống đều > 30 g/ngày kèm bất thường gan; ACG 2024 coi có hại khi ≥ 3 ly/ngày hoặc ≥ 21 ly/tuần (ly Mỹ 14 g); ACG 2017 dùng > 210 g/tuần. Khác nhau do chuẩn ly và mục đích; anh vượt cả ba.",
+     "AUDIT: câu 1 = 4, câu 2 = 1 (ngày thường 3 lon, khoảng 4 đơn vị), câu 3 = 3, câu 4–10 = 1, 1, 0, 1, 1, 0, 4. AUDIT-C 8, AUDIT 16: nhóm nguy cơ cao (AUDIT ≥ 16 hoặc AUDIT-C ≥ 8, Canada 2023). Tính câu 2 theo ngày uống nhiều thì điểm còn cao hơn.",
+     "Sàng lọc đủ rồi chẩn đoán bằng tiêu chuẩn DSM-5 (ít nhất 2 trong 11 trong 12 tháng; 2–3 là nhẹ – EASL 2018, Bảng 2): uống nhiều hơn dự định, muốn bớt mà không được, vẫn uống dù vợ chồng cãi nhau.",
+     "Kiểu men gan: AST > ALT, tỉ số 1,77, AST không tới 300. Khoảng 90% bệnh gan do rượu có AST > ALT (ACG 2017); tỉ số này không đặc hiệu (EASL 2018 tr. 162), nên vẫn phải loại nguyên nhân khác.",
+     "Kháng sinh: thuốc đến sau triệu chứng, men gan không đạt ngưỡng tổn thương do thuốc (Weber 2022). Nhưng amoxicillin – clavulanic thường gây tổn thương kiểu ứ mật, khởi phát vài ngày đến 8 tuần, có khi sau khi ngưng tới 6 tuần (LiverTox): tái khám phải hỏi lại vàng da, ngứa.",
+     "Xơ gan: lâm sàng, tiểu cầu, siêu âm chưa thấy. FIB-4 2,39 lớn hơn 1,45 nên chưa được nói 'không xơ hóa'. FIB-4 nhạy 80–90% nhưng đặc hiệu chỉ 60–70% cho xơ hóa F3–4 (ACG 2024); đang uống thì AST và tiểu cầu làm số này khó tin. Đo lại sau kiêng.",
+     "Viêm gan do rượu: chỉ nghĩ khi vàng da mới xuất hiện ở người uống nhiều, bilirubin > 3 mg/dL, AST 50–400, AST/ALT > 1,5 (ACG 2024, Bảng 5). Anh không vàng da. Nếu có, tính MELD (> 20 là nặng, nhập viện – ACG 2024; EASL 2018 dùng mDF ≥ 32)."
+    ],
+    "phan_tich_xu_tri": [
+     "Nơi điều trị: ngoại trú. Không vàng da, không mất bù, không cai.",
+     "Xếp ưu tiên trong 500.000 đồng: AST/ALT 50 + công thức máu 50 + test nhanh HBsAg, anti-HCV 100 + siêu âm 150 = 350.000 đồng. Bộ chức năng gan (200.000) không còn đủ; nếu khám thấy vàng da thì nó đứng trước siêu âm.",
+     "Để lại được: FibroScan (đo sau kiêng), ferritin, huyết thanh HAV/HEV, AFP, CT. GGT không thêm nhiều khi người bệnh đã khai rõ lượng uống (ACG 2024: dấu ấn rượu không thêm giá trị ở người đã khai uống nhiều).",
+     "Điều trị chính là kiêng rượu, không phải thuốc. Rối loạn sử dụng rượu mức nhẹ: bắt đầu bằng can thiệp ngắn; thuốc chống thèm để dành.",
+     "Ngừng kháng sinh vì không có chỉ định, không phải vì đã chứng minh thuốc làm hại gan."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Thiamin (vitamin B1)",
+      "ham_luong": "viên 100 mg",
+      "lieu": "200 mg/ngày (2 viên)",
+      "duong": "uống",
+      "thoi_diem": "buổi sáng",
+      "so_ngay": "14 ngày (thời gian cụ thể không có trong tài liệu đã tải)",
+      "ghi_chu": "Uống trong giai đoạn ngừng rượu (Canada 2023, Hình 3). Cai nội trú: 1 g/ngày, nên tiêm (QĐ 2058/2020 mục 4.3.1)."
+     },
+     {
+      "thuoc": "Paracetamol (chỉ khi đau răng)",
+      "ham_luong": "viên 500 mg",
+      "lieu": "500 mg/lần, cách ít nhất 6 giờ, không quá 3 g/24 giờ; hoặc chưa dùng khi men gan còn tăng",
+      "duong": "uống",
+      "thoi_diem": "khi đau",
+      "so_ngay": "vài ngày, đến khi nha sĩ xử trí",
+      "ghi_chu": "< 3 g/ngày ở bệnh gan (QĐ 361/2014, Phụ lục NSAID; EASL 2018 tr. 170, số liệu ở người xơ gan do rượu còn uống) hoặc chống chỉ định khi men gan tăng (QĐ 361/2014, Phụ lục thuốc giảm đau 3.1); cách thứ hai thận trọng hơn. Không mua thêm thuốc cảm có paracetamol."
+     }
+    ],
+    "dan_do": [
+     "Không uống rượu bia từ hôm nay, kể cả một lon. Đi liên hoan thì cầm nước, nói trước với anh em là đang điều trị gan.",
+     "Bỏ hết số kháng sinh còn lại; không tự lấy toa cũ mua thuốc.",
+     "Đi nha sĩ trong tuần. Sưng má, sốt, khó há miệng hay khó nuốt thì đi ngay (WHO AWaRe 2022, chương 8).",
+     "Đến cấp cứu ngay nếu: run nhiều, vã mồ hôi, hoảng hốt, lẫn lộn, nhìn thấy vật lạ, co giật.",
+     "Đến khám ngay nếu: vàng mắt, vàng da, nước tiểu sẫm, ngứa, sốt, bụng to, phù chân, nôn ra máu, đi ngoài phân đen.",
+     "Gọi lại sau 3–5 ngày; tái khám sau 4–6 tuần, mang theo phiếu xét nghiệm hôm nay (mốc hẹn do ca chọn; theo dõi là một bước của can thiệp ngắn – EASL 2018 tr. 159)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 (tái khám sau 5 tuần)",
+   "tiep_don": "Anh Hoàng Mạnh Cường tái khám theo hẹn sau 5 tuần. Lần trước: bệnh gan do rượu giai đoạn sớm, được dặn ngừng rượu, ngừng kháng sinh, uống vitamin B1, đi nha sĩ; hôm gọi lại ngày thứ tư không có dấu cai. Sinh hiệu: HA 122/78 mmHg, mạch 72 l/p, nhiệt độ 36,6°C, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Anh đã hết triệu chứng, men gan bình thường: nằm viện không có việc gì để làm. Anh tốn tiền, nghỉ trực và thấy mình 'vẫn bệnh nặng dù đã kiêng', dễ nản.",
+    "chuyen_tuyen": "Chuyển tuyến lúc này chỉ lặp lại xét nghiệm: FIB-4 đã dưới ngưỡng 1,45 (EASL 2018, Bảng 4). Anh tốn một ngày và tiền đi lại, còn câu hỏi quan trọng nhất là có uống lại không thì dễ bị bỏ qua."
+   },
+   "loi_mo": "Chào bác sĩ, tôi đến đúng hẹn. Người khỏe lại rồi. Bác sĩ xem gan tôi ổn chưa, lần này tôi có lương rồi nhưng cũng cần gì làm nấy thôi.",
+   "sinh_hieu": {
+    "mach": 72,
+    "ha": "122/78",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "do",
+     "noi_dung": "Khỏe hẳn rồi bác sĩ. Ăn ngon lại, hết đầy bụng, hết tức sườn, hết buồn nôn, ngủ được. Đi trực không còn oải.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Hết triệu chứng"
+    },
+    {
+     "id": "ruou2",
+     "noi_dung": "Năm tuần nay không uống giọt nào. Có hai buổi liên hoan, tôi cầm nước ngọt, bảo đang trị gan. Cũng thèm, nhất là tối thứ Sáu, nhưng vợ pha sẵn nước chanh, rồi cũng qua.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mức tuân thủ kiêng rượu và tình huống nguy cơ"
+    },
+    {
+     "id": "cai2",
+     "noi_dung": "Tuần đầu khó ngủ ba bốn đêm, không run, không vã mồ hôi. Vitamin B1 uống đủ hai tuần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cai rượu và tuân thủ thiamin"
+    },
+    {
+     "id": "ks2",
+     "noi_dung": "Bỏ kháng sinh từ hôm khám. Năm tuần nay không vàng mắt, không ngứa, nước tiểu không sẫm, phân bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Theo dõi tổn thương gan muộn do amoxicillin – clavulanic"
+    },
+    {
+     "id": "rang2",
+     "noi_dung": "Đi nha rồi, họ nhổ răng khôn, không cho kháng sinh. Đau thì uống đúng 2 viên paracetamol, giờ hết.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Răng và thuốc giảm đau"
+    },
+    {
+     "id": "thuoc2",
+     "noi_dung": "Không uống thuốc bổ gan hay thuốc nam gì.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Rà thuốc mới"
+    },
+    {
+     "id": "hoi_uong",
+     "noi_dung": "Men gan mà về bình thường thì cuối tuần tôi làm vài lon được chứ? Anh Tùng vẫn uống đấy, men gan vẫn cao. Anh em cứ rủ, ngồi nhìn cũng ngại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ý định uống lại"
+    },
+    {
+     "id": "vac_xin",
+     "noi_dung": "Hôm trước bác sĩ nói tiêm phòng viêm gan B. Lương về rồi, tôi muốn làm luôn nếu cần, nhưng đừng bắt làm lại cả đống.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nhu cầu tiêm phòng, chi phí"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, sắc mặt tốt, da niêm không vàng. Nặng 63,5 kg, vòng eo 80 cm. Không run, hơi thở không mùi rượu.",
+     "k": 1,
+     "hien": "Tỉnh, tươi tỉnh. Nặng 63,5 kg, vòng eo 80 cm."
+    },
+    "bung": {
+     "a": "Bụng mềm, gan không sờ thấy dưới bờ sườn, không điểm đau, lách không to, không cổ trướng.",
+     "k": 1
+    },
+    "da": {
+     "a": "Không vàng da, không vết gãi, không sao mạch, không lòng bàn tay son.",
+     "k": 1
+    },
+    "run_nghi": {
+     "a": "Không run, không rung vỗ cánh.",
+     "k": 0
+    },
+    "rang_ham_mat": {
+     "a": "Ổ nhổ răng khôn hàm dưới phải đã liền, lợi không đỏ.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 72 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 72 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Phổi trong, rì rào phế nang êm dịu.",
+     "k": 0,
+     "hien": "Lồng ngực di động đều, gõ trong.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "liver": {
+     "v": "e",
+     "r": "AST 31 U/L (≤ 40) · ALT 29 U/L (≤ 41)",
+     "n": "Xác nhận men gan về bình thường sau kiêng. Không cần lặp dày khi đã bình thường."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "BC 6,0 G/L · Hb 148 g/L · MCV 99 fL · Tiểu cầu 238 G/L",
+     "bang": {
+      "wbc": 6.0,
+      "neu_pct": 55.0,
+      "neu": 3.3,
+      "lym_pct": 35.0,
+      "lym": 2.1,
+      "mono_pct": 7.0,
+      "mono": 0.42,
+      "eos_pct": 2.5,
+      "eos": 0.15,
+      "baso_pct": 0.5,
+      "baso": 0.03,
+      "rbc": 4.55,
+      "hgb": 148,
+      "hct": 0.45,
+      "mcv": 99,
+      "mch": 32.5,
+      "mchc": 329,
+      "rdw": 13.4,
+      "plt": 238
+     },
+     "n": "Tiểu cầu để tính lại FIB-4: 46 × 31 / (238 × √29) = 1,11, dưới 1,45 (EASL 2018, Bảng 4): ít khả năng xơ gan. MCV đang giảm dần."
+    },
+    "chuc_nang_gan": {
+     "v": "u",
+     "r": "Bilirubin TP 12 µmol/L · ALP 84 U/L · GGT 88 U/L · Albumin 43 g/L · INR 1,0",
+     "n": "ALP, bilirubin bình thường sau hơn 5 tuần ngưng kháng sinh. GGT còn cao nhẹ, theo dõi khi tái khám định kỳ."
+    },
+    "anti_hbs_hbc": {
+     "v": "u",
+     "r": "Anti-HBs < 10 IU/L · Anti-HBc toàn phần âm tính",
+     "n": "HBsAg âm tính thì làm anti-HBs, anti-HBc để tư vấn phòng bệnh (QĐ 1740/2026). Kết quả: chưa có miễn dịch, nên tiêm."
+    },
+    "fibroscan": {
+     "v": "a",
+     "r": "Độ cứng gan 5,4 kPa; CAP 240 dB/m",
+     "n": "Khi có điều kiện: đo độ cứng gan sau kiêng đáng tin hơn (EASL 2018 tr. 161). Mức 12,1 kPa là ngưỡng gợi ý xơ hóa tiến triển (ACG 2024); anh thấp hơn nhiều."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Gan không to, nhu mô còn tăng âm nhẹ, bờ đều; lách, đường mật bình thường.",
+     "n": "Không đổi xử trí khi đã hết triệu chứng và men gan bình thường."
+    },
+    "lipid": {
+     "v": "a",
+     "r": "TG 1,5 · HDL-C 1,3 · LDL-C 2,9 mmol/L",
+     "n": "Tầm soát chung, không bắt buộc hôm nay."
+    },
+    "glu": {
+     "v": "a",
+     "r": "5,2 mmol/L",
+     "n": "Không bắt buộc."
+    },
+    "test_nhanh_virus": {
+     "v": "n",
+     "r": "HBsAg, anti-HCV âm tính",
+     "n": "Đã âm tính 5 tuần trước, không có phơi nhiễm mới."
+    },
+    "virus_mau": {
+     "v": "n",
+     "r": "HBsAg, anti-HCV, HIV âm tính",
+     "n": "Lặp lại không cần thiết."
+    },
+    "ferritin_sat": {
+     "v": "n",
+     "r": "Ferritin 230 µg/L",
+     "n": "Men gan đã bình thường, không cần tìm thêm nguyên nhân."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Bệnh gan do rượu giai đoạn sớm đã hồi phục về triệu chứng và men gan sau 5 tuần kiêng; ít khả năng xơ hóa tiến triển; rối loạn sử dụng rượu mức nhẹ đang kiêng",
+     "ok": 1,
+     "n": "Hết triệu chứng, AST 31, ALT 29, FIB-4 1,11."
+    },
+    {
+     "t": "Khỏi hẳn, uống lại điều độ được",
+     "n": "Gan hồi phục nhờ kiêng; rối loạn sử dụng rượu vẫn còn nguy cơ tái phát."
+    },
+    {
+     "t": "Xơ gan",
+     "n": "FIB-4 1,11 < 1,45, tiểu cầu 238, không dấu thực thể."
+    },
+    {
+     "t": "Viêm gan virus mạn",
+     "n": "HBsAg, anti-HCV âm tính; men gan về bình thường khi ngừng rượu."
+    },
+    {
+     "t": "Tổn thương gan muộn do amoxicillin – clavulanic",
+     "n": "Đã 5 tuần, không vàng da, không ngứa, men gan bình thường."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Báo kết quả: gan đã hồi phục, ít khả năng xơ hóa tiến triển; ghi nhận việc anh đã làm được",
+     "v": "c",
+     "n": "FIB-4 1,11. Can thiệp ngắn thành công phần lớn nhờ phản hồi khách quan cho người bệnh (EASL 2018 tr. 159)."
+    },
+    {
+     "t": "Khuyên tiếp tục kiêng hoàn toàn, không uống lại 'vài lon cuối tuần'",
+     "v": "c",
+     "n": "Kiêng rượu kéo dài cải thiện kết cục ở mọi giai đoạn (ACG 2024; EASL 2018 tr. 158). Anh đã có rối loạn sử dụng rượu."
+    },
+    {
+     "t": "Lập kế hoạch phòng uống lại: tình huống liên hoan, người hỗ trợ, gọi lại khi thèm nhiều hoặc lỡ uống; hỏi AUDIT-C mỗi lần khám",
+     "v": "c",
+     "n": "Sàng lọc rượu ở mọi lần khám (ACG 2024, khái niệm chính 10); bước 'sắp xếp theo dõi' của 5 A."
+    },
+    {
+     "t": "Ngừng thiamin: đã qua giai đoạn cai, ăn uống trở lại bình thường",
+     "v": "c",
+     "n": "Canada 2023 (Hình 3) dùng thiamin trước và trong cai; không có mốc ngưng cụ thể."
+    },
+    {
+     "t": "Hẹn khám lại sau 3 tháng, sau đó mỗi năm tính FIB-4; sớm hơn nếu uống lại hoặc có triệu chứng",
+     "v": "c",
+     "n": "Người nguy cơ thấp còn uống nên sàng lọc lại hằng năm (ACG 2024); mốc 3 tháng do ca chọn, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Xét nghiệm anti-HBs, anti-HBc và tiêm vắc xin viêm gan B nếu chưa có miễn dịch; tư vấn tiêm viêm gan A",
+     "v": "c",
+     "n": "Người bệnh gan mạn nên tiêm HAV, HBV (ACG 2024, mục Vaccinations); QĐ 1740/2026. Nghề công an có thể phơi nhiễm máu."
+    },
+    {
+     "t": "Tiếp tục hỗ trợ bỏ thuốc lá",
+     "v": "c",
+     "n": "ACG 2024, khuyến cáo 1."
+    },
+    {
+     "t": "Giới thiệu nhóm hỗ trợ, tư vấn tâm lý",
+     "v": "a",
+     "n": "Canada 2023 khuyến cáo 9, 15."
+    },
+    {
+     "t": "Thuốc chống thèm rượu nếu thèm nhiều hoặc đã uống lại",
+     "v": "a",
+     "n": "ACG 2024 khuyến cáo 9, 10; EASL 2018 tr. 158 chưa khuyến cáo naltrexone ở người bệnh gan."
+    },
+    {
+     "t": "Đo độ đàn hồi gan khi có điều kiện",
+     "v": "a",
+     "n": "ACG 2024, khái niệm chính 13."
+    },
+    {
+     "t": "Cho uống lại điều độ vì men gan đã bình thường",
+     "v": "w",
+     "n": "Trái mục tiêu kiêng (ACG 2024; EASL 2018 tr. 158), dễ tái phát."
+    },
+    {
+     "t": "Làm lại toàn bộ huyết thanh virus và chuyển chụp CT cho chắc",
+     "v": "w",
+     "n": "Không đổi xử trí, tốn tiền, CT thêm tia xạ."
+    },
+    {
+     "t": "Kê disulfiram để giữ cai",
+     "v": "w",
+     "n": "ACG 2024, khuyến cáo 12: không dùng ở ALD."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Bệnh gan do rượu giai đoạn sớm, hồi phục lâm sàng và men gan sau 5 tuần kiêng.",
+     "Ít khả năng xơ gan, xơ hóa tiến triển (FIB-4 1,11).",
+     "Rối loạn sử dụng rượu mức nhẹ, mới kiêng, còn nguy cơ uống lại.",
+     "Chưa có miễn dịch viêm gan B; hút thuốc lá."
+    ],
+    "phan_tich_chan_doan": [
+     "Tiêu chí 'đỡ hoàn toàn' trong ca: hết triệu chứng, AST và ALT bình thường, không còn sờ thấy gan, không uống lại. Siêu âm còn mỡ nhẹ không làm đổi xử trí.",
+     "FIB-4 từ 2,39 xuống 1,11 chủ yếu do AST giảm. Vì vậy FIB-4 đo lúc đang uống không dùng để gắn nhãn xơ hóa. Người xơ hóa tiến triển vẫn có thể men gan bình thường (EASL 2018 tr. 159), nên theo dõi tiếp.",
+     "Diễn tiến hợp bệnh gan do rượu: bỏ rượu thì gan nhiễm mỡ hồi phục sau vài tuần (EASL 2018 tr. 167, mục Alcohol-related fibrosis). Nếu men gan vẫn cao dù đã kiêng thì mới tìm nguyên nhân khác: sắt, tự miễn (ACG 2017, khuyến cáo 7, 8)."
+    ],
+    "phan_tich_xu_tri": [
+     "Gan hồi phục không có nghĩa là rối loạn sử dụng rượu đã hết: trả lời câu 'uống lại được không' bằng 'không', kèm kế hoạch cụ thể cho bàn liên hoan.",
+     "Kiểm tra lại có chọn lọc: AST/ALT và công thức máu đủ để tính FIB-4; không lặp virus, không CT.",
+     "Thiamin ngừng được; không cần thuốc bổ gan.",
+     "Lương đã về: dùng cho việc có lợi lâu dài là tiêm vắc xin, bỏ thuốc."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Vắc xin viêm gan B (khi anti-HBs < 10 IU/L và anti-HBc âm tính)",
+      "ham_luong": "theo chế phẩm người lớn",
+      "lieu": "đủ 3 mũi",
+      "duong": "theo tờ hướng dẫn của vắc xin",
+      "thoi_diem": "mũi 1 sau khi có kết quả; các mũi sau theo lịch của chế phẩm",
+      "so_ngay": "3 mũi",
+      "ghi_chu": "QĐ 1740/2026 (tiêm đủ 3 mũi, nêu ở phần dự phòng sau phơi nhiễm); ACG 2024, mục Vaccinations. Liều, đường tiêm, lịch cụ thể không có trong tài liệu đã tải: theo tờ hướng dẫn của vắc xin."
+     }
+    ],
+    "dan_do": [
+     "Không uống lại rượu bia. Lỡ uống thì gọi lại sớm, đừng giấu vì ngại.",
+     "Nói trước với vợ và một người bạn trong đơn vị để đỡ mời ép.",
+     "Đến ngay nếu vàng mắt, nước tiểu sẫm, bụng to, phù chân, nôn ra máu, phân đen; hoặc run, vã mồ hôi, lẫn lộn sau khi uống lại rồi ngưng.",
+     "Tái khám sau 3 tháng, sau đó ít nhất mỗi năm một lần: men gan, công thức máu, tính FIB-4 (sàng lọc lại hằng năm – ACG 2024; mốc 3 tháng do ca chọn).",
+     "Rủ anh Tùng đi khám lại; anh Sơn cần theo dõi viêm gan B ở chuyên khoa."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Anh Cường không uống lại, bảo với anh em là 'bác sĩ cấm'. Anh làm xét nghiệm miễn dịch và tiêm đủ 3 mũi vắc xin viêm gan B, giảm thuốc lá còn vài điếu. Khám lại sau 3 tháng men gan bình thường, không triệu chứng. Anh còn kéo anh Tùng đi khám lại. Bản thân anh ổn định, khỏi về lâm sàng.",
+ "nhieu": [
+  "Kháng sinh theo toa cũ: anh tin chắc 'hỏng gan tại thuốc'. Thuốc làm thêm buồn nôn, phân lỏng nhưng không giải thích được gần hai tuần triệu chứng và kiểu men gan.",
+  "Hai người bạn cùng mâm: một gan nhiễm mỡ do rượu, một viêm gan B. Nỗi sợ lây qua chén rượu là lý do thật; phải trả lời bằng kết quả và đường lây.",
+  "Không đủ tiền: dễ rơi vào hai cực là bỏ hết xét nghiệm hoặc ép làm đủ. Phải xếp theo câu hỏi nào đổi quyết định."
+ ],
+ "bai_hoc_bien": [
+  "Ca điển hình: giá trị ở sự chặt chẽ – lượng cồn ra con số, AUDIT, DSM-5, hỏi cai, rồi mới gọi tên bệnh gan do rượu sau khi loại virus và thuốc.",
+  "Ngân sách 500.000 đồng: AST/ALT, công thức máu (cho FIB-4), HBsAg + anti-HCV, siêu âm; phần còn lại có mốc làm sau.",
+  "Không có X-quang: không ảnh hưởng quyết định; siêu âm tại chỗ là đủ cho bước đầu.",
+  "FIB-4 lúc đang uống có thể cao giả; đo lại sau kiêng trước khi kết luận về xơ hóa.",
+  "Đỡ hoàn toàn: biết khi nào ngừng thuốc, xét nghiệm lại cái gì, và không cho 'uống lại điều độ'.",
+  "Bạn bè bệnh tương tự: hỏi 'sao đi khám lúc này' để lấy lý do thật."
+ ],
+ "diem_nho": [
+  "1 lon bia 330 mL 5% ≈ 13 g cồn; 1 đơn vị = 10 g (QĐ 5904/2019).",
+  "FIB-4 = tuổi × AST / (tiểu cầu × √ALT). Bệnh gan do rượu: < 1,45 ít khả năng xơ gan (EASL 2018, Bảng 4).",
+  "Viêm gan do rượu (NIAAA): vàng da mới, bilirubin > 3 mg/dL, AST 50–400, AST/ALT > 1,5; MELD > 20 là nặng (ACG 2024).",
+  "Amoxicillin – clavulanic có thể gây ứ mật muộn, kể cả sau khi ngưng (LiverTox).",
+  "Disulfiram không dùng ở bệnh gan do rượu (ACG 2024, khuyến cáo 12)."
+ ],
+ "nguon": [
+  "ACG Clinical Guideline: Alcohol-Associated Liver Disease 2024 (TL-0202) – Bảng 1 khuyến cáo 1, 7–10, 12, 13; khái niệm chính 10, 13, 14, 20; Bảng 5; mục ALD disease spectrum, Vaccinations, HCC screening",
+  "EASL Clinical Practice Guidelines: Management of alcohol-related liver disease 2018 (TL-0228) – Bảng 2–5, tr. 157–162, 170; mục Natural history",
+  "ACG Clinical Guideline: Evaluation of Abnormal Liver Chemistries 2017 (TL-0231) – khuyến cáo 2, 3, 6, 7, 8; mục Alcoholic liver disease; Hình 2",
+  "Canadian Clinical Practice Guideline: High-Risk Drinking and Alcohol Use Disorder 2023 (TL-0579) – khuyến cáo 4–7, 9, 10, 15; Hộp 1; Hình 3",
+  "BYT QĐ 2058/QĐ-BYT 2020 – một số rối loạn tâm thần thường gặp (TL-0443) – rối loạn do rượu, mục 4.3.1",
+  "BYT QĐ 1740/QĐ-BYT 2026 – viêm gan vi rút B (TL-0164)",
+  "BYT QĐ 361/QĐ-BYT 2014 – bệnh cơ xương khớp (TL-0286) – phụ lục thuốc giảm đau, chống viêm không steroid",
+  "BYT QĐ 5904/QĐ-BYT 2019 – bệnh không lây nhiễm tại trạm y tế xã (TL-0284) – đơn vị cồn",
+  "WHO AWaRe antibiotic book 2022 (TL-0018) – chương 8",
+  "EASL–EASD–EASO 2024 MASLD – định nghĩa MASLD, MetALD, ALD",
+  "AASLD/IDSA 2025 – điều trị viêm gan B mạn (TL-0194) – đường lây",
+  "Nguồn bổ sung tự tìm: LiverTox, Amoxicillin-Clavulanate – https://www.ncbi.nlm.nih.gov/books/NBK548517/",
+  "Nguồn bổ sung tự tìm: Weber S. 2022, Challenges and Future of Drug-Induced Liver Injury Research – https://pmc.ncbi.nlm.nih.gov/articles/PMC9181520"
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-25 (bản 1): viết mới. Đã đọc TL-0202, TL-0228, TL-0231, TL-0579, TL-0443, TL-0164, TL-0286, TL-0284, TL-0018, TL-0194, EASL–EASD–EASO 2024; bổ sung tự tìm LiverTox và Weber 2022.",
+  "Thiếu trong tài liệu đã tải: công thức MELD, mDF, FIB-4; thời gian dùng thiamin; mốc tái khám theo tuần; các mục PAWSS; lịch tiêm vắc xin.",
+  "Mâu thuẫn áp dụng theo sổ: thiamin, naltrexone, disulfiram, paracetamol ở bệnh gan, silymarin, MELD/mDF."
+ ]
+}
