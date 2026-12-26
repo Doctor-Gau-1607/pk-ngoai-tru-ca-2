@@ -1,7 +1,7 @@
 {
  "ma_ca": "TH-1286",
  "phien_ban_kho": "0.3",
- "phien_ban_ca": 1,
+ "phien_ban_ca": 2,
  "benh": "TH_nhiem_giun_san_duong_ruot",
  "so_cai": {
   "chuyen_khoa": "Tiêu hóa - gan mật",
@@ -21,7 +21,7 @@
   "co_co_do": "Không",
   "so_luot_kham": 1,
   "nghe_nghiep": "Trẻ nhũ nhi",
-  "yeu_to_khoi_phat": "Sau uống rượu bia",
+  "yeu_to_khoi_phat": "Sau bữa tiệc ở nhà, bé được cho nếm món lạ (chè đậu xanh nấu chín)",
   "thuoc_dang_dung": "Kháng sinh theo toa cũ",
   "ly_do_that_su_den_kham": "Bạn bè có bệnh tương tự"
  },
@@ -127,8 +127,8 @@
      "y": "Đường lây qua đất và phân người"
     },
     {
-     "id": "bia",
-     "noi_dung": "Hơn một tuần trước nhà làm tiệc tất niên nhậu bia. Một ông chú chấm đầu đũa vào ly cho bé nếm 'cho vui', vài giọt. Tối đó bé ngủ và bú bình thường, không li bì, không nôn. Cả nhà bảo 'bụng nó nhiễm bia', nhưng chị nhớ bé đã ăn kém, đi nhão từ trước bữa tiệc.",
+     "id": "mon_la",
+     "noi_dung": "Hơn một tuần trước nhà làm tiệc tất niên. Một người cô đút cho bé nếm vài muỗng chè đậu xanh nước cốt dừa nấu chín, món bé chưa ăn bao giờ. Tối đó bé ngủ và bú bình thường, không nôn, không nổi mề đay. Cả nhà bảo 'lạ bụng tại chè', nhưng chị nhớ bé đã ăn kém, đi nhão từ trước bữa tiệc.",
      "che_do": "khi_hoi",
      "k": 1,
      "y": "Yếu tố khởi phát gia đình nghi ngờ; mốc thời gian cho thấy không phải nguyên nhân"
@@ -316,8 +316,8 @@
      "n": "Loại trừ: không sốt, không máu, không toé nước; soi phân không hồng cầu, bạch cầu (QĐ 3312/2015, Tiêu chảy cấp mục 3)."
     },
     {
-     "t": "Rối loạn tiêu hóa hoặc ngộ độc do nếm bia",
-     "n": "Loại trừ: triệu chứng có trước bữa tiệc; sau khi nếm vài giọt bé ngủ, bú bình thường, không li bì, không nôn."
+     "t": "Rối loạn tiêu hóa do nếm món lạ ở bữa tiệc (chè đậu xanh)",
+     "n": "Loại trừ: triệu chứng có trước bữa tiệc; sau khi nếm bé ngủ, bú bình thường, không nôn, không mề đay."
     },
     {
      "t": "Biến chứng giun đũa: tắc ruột, giun chui ống mật",
@@ -353,11 +353,6 @@
      "t": "Hướng dẫn cắt đường lây: rửa tay xà phòng cho mẹ và bé, cắt móng tay, lót chiếu không để bé bốc đất, rau nấu chín, ngừng tưới rau bằng phân người",
      "v": "c",
      "n": "Rửa tay, cắt móng, không ngồi lê trên đất, ăn chín uống sôi, không dùng phân tươi bón cây (QĐ 6437/2018 mục VI.1–2; QĐ 3312/2015, Nhiễm ký sinh trùng đường ruột mục 4)."
-    },
-    {
-     "t": "Khuyên gia đình không cho trẻ nếm rượu, bia",
-     "v": "c",
-     "n": "Luật Phòng, chống tác hại của rượu, bia 2019 (44/2019/QH14) Điều 5 cấm người chưa đủ 18 tuổi uống rượu bia, cấm xúi giục và cung cấp cho người chưa đủ 18 tuổi (khoản 1–3, nguồn bổ sung tự tìm). Nói nhẹ nhàng, không quy lỗi cho người nhà."
     },
     {
      "t": "Dặn đưa bé khám lại ngay nếu nôn nhiều, nôn xanh hoặc nôn ra giun, bụng chướng cứng, khóc thét từng cơn, không xì hơi đi ngoài, sốt, phân máu, li bì",
@@ -409,7 +404,7 @@
     "thanh_phan_chan_doan": [
      "Nhiễm giun đũa đường ruột (trứng giun đũa trên soi phân), nhũ nhi 9 tháng, chưa biến chứng",
      "Không thiếu máu (Hb 112 g/L): loại thiếu máu thiếu sắt",
-     "Không phải hội chứng ruột kích thích; không phải do nếm bia",
+     "Không phải hội chứng ruột kích thích; không phải do món lạ ở bữa tiệc",
      "Không mất nước, phân chưa đủ tiêu chuẩn tiêu chảy",
      "Đang tự dùng cefixim theo toa cũ; mẹ định cho uống mebendazol không hợp tuổi"
     ],
@@ -418,7 +413,7 @@
      "Khám: trước hết tìm dấu mất nước và bụng ngoại khoa (tắc ruột, giun chui ống mật – biến chứng nêu ở QĐ 3312/2015 mục 3.1a), sau đó cân đo, MUAC 14 cm (không dưới 125 mm, không phù: không gợi ý suy dinh dưỡng cấp – BYT 2016, QĐ 4487, mục II).",
      "Xét nghiệm khi mẹ ít tiền: soi phân trước (quyết định chẩn đoán, loại giun và số ngày thuốc), công thức máu (loại thiếu máu). Băng keo hậu môn tùy chọn. Không ferritin, siêu âm, cấy phân: kết quả không đổi quyết định hôm nay.",
      "Vì sao là giun đũa: nguồn lây rõ, ăn kém, đầy bụng, phân nhão, bạch cầu ưa acid tăng (gợi ý) và trứng giun đũa (quyết định) (QĐ 3312/2015 mục 3.1a). Không ho, không ran, chưa có biểu hiện phổi kiểu Loeffler.",
-     "Dừng lại kiểm tra chẩn đoán: dữ kiện nào chưa giải thích? Cefixim ba ngày không làm phân đỡ, và kháng sinh còn có thể gây tiêu chảy (QĐ 3312/2015, Tiêu chảy cấp mục 2.1); bia nếm vài giọt đến sau khi bệnh đã bắt đầu. Nếu sau tẩy giun vẫn ăn kém, không lên cân thì tìm nguyên nhân khác, không gán tiếp cho giun.",
+     "Dừng lại kiểm tra chẩn đoán: dữ kiện nào chưa giải thích? Cefixim ba ngày không làm phân đỡ, và kháng sinh còn có thể gây tiêu chảy (QĐ 3312/2015, Tiêu chảy cấp mục 2.1); món chè nếm ở bữa tiệc đến sau khi bệnh đã bắt đầu. Nếu sau tẩy giun vẫn ăn kém, không lên cân thì tìm nguyên nhân khác, không gán tiếp cho giun.",
      "IBS không đặt ra: bé mới ba tuần triệu chứng, tiêu chuẩn IBS của Rome V (viết cho người lớn) đòi đau hoặc khó chịu bụng ít nhất 3 ngày/tháng trong 3 tháng (Rome V 2026, phần cập nhật IBS); bé chưa tự mô tả được đau và đã có nguyên nhân thực thể."
     ],
     "phan_tich_xu_tri": [
@@ -450,11 +445,10 @@
      }
     ],
     "dan_do": [
-     "Trong phân cu Lộc có trứng giun đũa nên mới ăn kém, đầy bụng; không phải tại bia, cũng không phải chị chăm dở. Bé nhà chị Ngân lớn tuổi hơn nên uống được thuốc khác.",
+     "Trong phân cu Lộc có trứng giun đũa nên mới ăn kém, đầy bụng; không phải tại chè ở bữa tiệc, cũng không phải chị chăm dở. Bé nhà chị Ngân lớn tuổi hơn nên uống được thuốc khác.",
      "Thuốc giun hôm nay uống một lần. Viên thuốc giun mua ở hiệu thuốc đừng cho bé uống; thuốc đó không dùng cho trẻ dưới 12 tháng (QĐ 6437/2018 mục II.1b).",
      "Ngừng cefixim, đừng cất thuốc thừa để dùng lại; lần sau con bệnh thì hỏi trước khi cho uống (QĐ 3312/2015, Tiêu chảy cấp mục 4.2: không dùng kháng sinh cho mọi trường hợp).",
      "Rửa tay bằng xà phòng cho mẹ và bé trước khi ăn, sau khi chơi; cắt móng tay; trải chiếu cho bé chơi; rửa đồ chơi rơi đất; rau nấu chín; bàn với bà nội không tưới rau bằng phân ở hố xí cũ (QĐ 6437/2018 mục VI).",
-     "Đừng cho bé nếm bia rượu dù chỉ một chút, kể cả khi người lớn đùa (Luật Phòng, chống tác hại của rượu, bia 2019, Điều 5).",
      "Tiếp tục bú mẹ, ăn dặm đủ bữa, mỗi bữa ít cũng được, cho ăn thêm bữa nhỏ.",
      "Đưa bé đi ngay nếu nôn nhiều hoặc nôn xanh, nôn ra giun, bụng căng cứng, khóc thét từng cơn, không đi ngoài không xì hơi, sốt, phân máu, li bì. Nếu thấy giun theo phân thì chụp ảnh đem theo.",
      "Hẹn 2–3 tuần nữa quay lại cân bé, hỏi ăn ngủ (mốc do phòng khám chọn). Từ 12 tháng đưa bé vào đợt tẩy giun định kỳ (QĐ 3312/2015 mục 4; QĐ 6437/2018 mục II.2)."
@@ -462,9 +456,9 @@
    }
   }
  ],
- "ket_cuc": "Cu Lộc uống 6 ml thuốc pha tại phòng khám, không nôn. Chị Thắm đưa lại viên mebendazol và hai gói cefixim cho điều dưỡng Linh. Ba tuần sau tái khám: bé ăn đủ ba bữa, phân thành khuôn, đêm ngủ yên, cân 8,8 kg; soi phân lại không còn trứng giun. Chị kể con chị Ngân hồi 10 tháng từng được cho uống nửa viên mebendazol mua ở hiệu thuốc 'mà có sao đâu'. Cả chuyện đó, ba ngày cefixim thừa lẫn chấm bia của cu Lộc đều êm xuôi là may, không chứng minh cách làm ấy an toàn: mebendazol không dùng cho trẻ dưới 12 tháng (QĐ 6437/2018 mục II.1b), và kháng sinh không trị được giun. Bác sĩ ghi ba việc này vào hồ sơ để lần sau hỏi lại. Diễn biến sau khám là hư cấu của ca.",
+ "ket_cuc": "Cu Lộc uống 6 ml thuốc pha tại phòng khám, không nôn. Chị Thắm đưa lại viên mebendazol và hai gói cefixim cho điều dưỡng Linh. Ba tuần sau tái khám: bé ăn đủ ba bữa, phân thành khuôn, đêm ngủ yên, cân 8,8 kg; soi phân lại không còn trứng giun. Chị kể con chị Ngân hồi 10 tháng từng được cho uống nửa viên mebendazol mua ở hiệu thuốc 'mà có sao đâu'. Cả chuyện đó lẫn ba ngày cefixim thừa của cu Lộc đều êm xuôi là may, không chứng minh cách làm ấy an toàn: mebendazol không dùng cho trẻ dưới 12 tháng (QĐ 6437/2018 mục II.1b), và kháng sinh không trị được giun. Bác sĩ ghi hai việc này vào hồ sơ để lần sau hỏi lại. Diễn biến sau khám là hư cấu của ca.",
  "nhieu": [
-  "Bữa tiệc nhậu và chấm bia: gia đình gán mọi triệu chứng cho bia; mốc thời gian (bé đã bệnh trước tiệc) và không có biểu hiện cấp sau nếm cho thấy không phải. Vẫn cần khuyên không cho trẻ nếm rượu bia.",
+  "Bữa tiệc và món chè lạ: gia đình gán mọi triệu chứng cho món bé mới nếm; mốc thời gian (bé đã bệnh trước tiệc) và việc không có biểu hiện cấp sau nếm cho thấy không phải.",
   "'Giống hệt con nhà bạn' và viên thuốc giun mua sẵn: cùng triệu chứng không có nghĩa cùng loại giun, càng không cùng thuốc khi khác tuổi.",
   "Phân nhão và quấy đêm dễ bị gán cho ăn dặm, mọc răng hoặc 'rối loạn tiêu hóa' rồi cho men; soi phân mới trả lời."
  ],
@@ -472,7 +466,7 @@
   "Nhũ nhi 9 tháng: thuốc giun chọn theo tuổi trước, theo cân nặng sau. Dưới 12 tháng dùng pyrantel pamoat 11 mg/kg (QĐ 3312/2015 mục 3.1a), không dùng albendazol, mebendazol (QĐ 6437/2018 mục II.1b).",
   "Không đủ tiền xét nghiệm: xếp thứ tự theo việc kết quả có đổi quyết định không; soi phân và công thức máu trước, ferritin và siêu âm chỉ khi có lý do.",
   "Không có X-quang: không cần cho giun đũa chưa biến chứng; bụng ngoại khoa thì chuyển tuyến chứ không chờ phim.",
-  "Yếu tố khởi phát là bữa nhậu: đặt lên trục thời gian mới biết nó đến sau bệnh.",
+  "Yếu tố khởi phát gia đình nêu là món lạ ở bữa tiệc: đặt lên trục thời gian mới biết nó đến sau bệnh.",
   "Kháng sinh theo toa cũ: hỏi riêng 'thuốc còn thừa', xin xem giỏ thuốc; ngừng và giải thích.",
   "Bạn bè có con bệnh tương tự: hỏi 'chị nghĩ con bị gì, đã định cho uống gì' trước khi mẹ về tự làm.",
   "Kết cục tốt của việc tự cho uống không hợp thức hóa cách làm đó (near miss)."
@@ -492,14 +486,14 @@
   "WHO 2024, Guideline on management of pneumonia and diarrhoea in children up to 10 years – TL-0245 – khuyến cáo 1a.",
   "Rome V 2026, Disorders of Gut–Brain Interaction and the Rome V Process – TL-0252 – phần cập nhật tiêu chuẩn IBS.",
   "BYT 2016 – QĐ 4487/QĐ-BYT, suy dinh dưỡng cấp tính trẻ 0–72 tháng – TL-0240 – mục II.",
-  "Nguồn bổ sung tự tìm: AHFS DI Essentials (ASHP), Pyrantel Pamoate, mục Pediatric Use và Adverse Effects, bản sửa 01/8/2009 – https://www.drugs.com/monograph/pyrantel.html",
-  "Nguồn bổ sung tự tìm: Luật Phòng, chống tác hại của rượu, bia số 44/2019/QH14, Điều 5 – https://hethongphapluat.com/luat-phong-chong-tac-hai-cua-ruou-bia-2019/dieu-5"
+  "Nguồn bổ sung tự tìm: AHFS DI Essentials (ASHP), Pyrantel Pamoate, mục Pediatric Use và Adverse Effects, bản sửa 01/8/2009 – https://www.drugs.com/monograph/pyrantel.html"
  ],
  "ghi_chu_bien_tap": [
   "Viết 2026-12-25 (bản 1). Giun đũa ở nhũ nhi nam 9 tháng, 1 lượt, ve_hen.",
-  "Đã đọc: TL-0037 (Nhiễm ký sinh trùng đường ruột mục 1–4; Tiêu chảy cấp mục 1–4; Thiếu máu thiếu sắt), TL-0173 (toàn văn), TL-0248 (khuyến cáo, định nghĩa, mục an toàn), TL-0244 (Bảng 2, 3), TL-0245 (khuyến cáo 1a), TL-0252 (phần IBS), TL-0240 (mục II). Web: AHFS pyrantel, Luật 44/2019/QH14 Điều 5, CDC soil-transmitted helminths (đối chiếu, không dẫn).",
+  "Đã đọc: TL-0037 (Nhiễm ký sinh trùng đường ruột mục 1–4; Tiêu chảy cấp mục 1–4; Thiếu máu thiếu sắt), TL-0173 (toàn văn), TL-0248 (khuyến cáo, định nghĩa, mục an toàn), TL-0244 (Bảng 2, 3), TL-0245 (khuyến cáo 1a), TL-0252 (phần IBS), TL-0240 (mục II). Web: AHFS pyrantel, CDC soil-transmitted helminths (đối chiếu, không dẫn).",
   "Áp dụng sổ mâu thuẫn: TH-1307 (dưới 12 tháng dùng pyrantel; ngưỡng Hb 105 g/L); NH-0934 (mẹ cho bú và thuốc giun; tần suất tẩy giun định kỳ).",
   "Không có trong tài liệu đã tải: tiêu chuẩn IBS riêng cho nhũ nhi; thời điểm uống pyrantel so với bữa ăn; mốc tái khám và soi phân kiểm tra; tiêu chuẩn nhập viện/chuyển tuyến giun đũa chưa biến chứng; danh sách dấu hiệu báo động cho phụ huynh; tương tác pyrantel–cefixim.",
-  "Thiết kế: dùng viên mebendazol mua sẵn để bẫy sự hiểu 'giống nhau thì uống chung'; cefixim còn 2 gói để 'ngừng' có ý nghĩa; không dùng bảng công thức máu vì tham chiếu trên phiếu là của người lớn; MUAC 14 cm và cân nhích 0,1 kg một tháng cho thấy chưa suy dinh dưỡng cấp nhưng cần theo dõi."
+  "Thiết kế: dùng viên mebendazol mua sẵn để bẫy sự hiểu 'giống nhau thì uống chung'; cefixim còn 2 gói để 'ngừng' có ý nghĩa; không dùng bảng công thức máu vì tham chiếu trên phiếu là của người lớn; MUAC 14 cm và cân nhích 0,1 kg một tháng cho thấy chưa suy dinh dưỡng cấp nhưng cần theo dõi.",
+  "26/12/2026: sửa yếu tố khởi phát cho hợp tuổi (bé 9 tháng): đổi thành nếm chè đậu xanh ở bữa tiệc tại nhà; bỏ lời khuyên và nguồn luật đi kèm chuyện cũ (một mục xử trí, một lời dặn, một nguồn); kết cục còn hai việc may mắn. Chẩn đoán, thuốc, liều không đổi."
  ]
 }
