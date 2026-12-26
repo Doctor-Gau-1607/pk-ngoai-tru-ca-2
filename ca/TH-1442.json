@@ -1,0 +1,592 @@
+{
+ "ma_ca": "TH-1442",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết mới (2026-12-26)",
+ "benh": "TH_nuot_nghen_danh_gia",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Nuốt nghẹn / khó nuốt (đánh giá)",
+  "chan_doan_phai_loai_tru": [
+   "Ung thư thực quản",
+   "Co thắt tâm vị"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Sợ hãi quá mức",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Nông dân",
+  "yeu_to_khoi_phat": "Khiêng vật nặng (vác bao lúa mùa gặt)",
+  "thuoc_dang_dung": "Thuốc xịt hen đang dùng",
+  "ly_do_that_su_den_kham": "Muốn được kê kháng sinh"
+ },
+ "benh_nhan": {
+  "ten": "Lâm Văn Tới",
+  "tuoi": 78,
+  "gioi": "Nam",
+  "nghe": "Nông dân, vẫn tự làm mấy công ruộng lúa",
+  "can_nang": 52,
+  "chieu_cao": 162,
+  "xung_ho": "Bác sĩ gọi ông là 'bác'. Ông tự xưng 'tui', gọi bác sĩ là 'bác sĩ'. Gọi con gái là 'con Thắm'.",
+  "tinh_cach": "Ruột để ngoài da, nói to, nói dồn. Cả đời ít đi khám, tin thuốc trụ sinh và 'vô nước biển'. Nghe đến nội soi thì rụt lại, nhưng được giải thích rõ từng bước thì chịu.",
+  "kieu_nhieu": "Sợ hãi quá mức: tay run, vừa kể vừa hỏi dồn 'có phải ung thư không bác sĩ', sợ đêm nay nghẹn mà chết, đòi vô nước biển và đòi trụ sinh mạnh. Trấn an suông ('không sao đâu') làm ông càng nghi bác sĩ giấu. Ông dịu lại khi bác sĩ hỏi ông sợ điều gì, nói rõ đã thấy gì, còn gì phải kiểm tra và khi nào kiểm tra.",
+  "nguoi_nha": "Con gái út, chị Thắm, 45 tuổi, buôn bán ở chợ, chở ông đến. Bình tĩnh, hay đỡ lời; cầm theo túi thuốc và cuốn sổ khám sức khỏe của ông. Chị trả lời khi được hỏi về sổ khám, chuyện đi lại và những gì chị thấy ở nhà (nguoi_noi = nguoi_nha).",
+  "ten_nguoi_nha": "Con gái (chị Thắm)",
+  "ngoai_hinh": {
+   "da": "#b4845c",
+   "toc": "#e2dfd8",
+   "kieuToc": "hoi",
+   "ao": "#5f5348",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 4,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#cb9d79",
+    "toc": "#221c18",
+    "kieuToc": "bui",
+    "ao": "#6f8b76",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Nuốt cơm bị nghẹn cả tuần, rất sợ",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am",
+   "ct",
+   "noi_soi"
+  ],
+  "loi_bao": "Tối thứ Bảy, phòng khám không có kỹ thuật viên: không làm được xét nghiệm máu, X-quang, siêu âm, CT và nội soi (mẫu máu gửi đi cũng phải nhiều giờ mới có kết quả). Máy điện tim, máy thử đường huyết, lưu lượng đỉnh kế và test nhanh tại giường vẫn dùng được. Nội soi dạ dày – thực quản làm được ở bệnh viện khu vực, cách 18 km, từ sáng thứ Hai."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Ông Lâm Văn Tới, 78 tuổi, nông dân, con gái chở đến lúc 20 giờ tối thứ Bảy vì nuốt nghẹn. Ông đang rất hoảng. Sinh hiệu: mạch 88 l/p, HA 138/82 mmHg, nhiệt độ 36,7 °C, nhịp thở 20, SpO₂ 95%. Cân nặng 52 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Giữ ông Tới nằm viện ngay tối thứ Bảy là quá tay: ông còn uống được nước, ăn được cháo, không chảy máu, không sặc, sinh hiệu ổn, cân không sụt. Thuốc kháng nấm uống được ở nhà và nội soi cần làm là nội soi sớm, không phải cấp cứu (ACG 2022, phần Nội soi tiêu hóa trên). Vào viện lúc này ông càng tin mình bệnh sắp chết, mất ngủ ở chỗ lạ, con gái bỏ buổi chợ để nuôi.",
+    "chuyen_tuyen": "Bảo chị Thắm chở ông đi 18 km ngay trong đêm để soi cấp cứu là không cần: không kẹt thức ăn, không tắc hoàn toàn, không xuất huyết. Nuốt nghẹn cần nội soi sớm nhất có thể chứ không phải ngay lập tức (ACG 2022). Ông rất có thể phải chờ đến giờ làm việc, tốn kém, hoảng thêm, và liều thuốc đầu tiên bị lùi lại.",
+    "theo_doi": "Cho ông nằm lại phòng khám, vô nước biển theo ý ông: ông không mất nước, qua đêm cũng không có thêm thông tin vì phòng khám không soi, không xét nghiệm được. Truyền dịch khiến ông nghĩ đó là thuốc chữa, dễ bỏ buổi soi khi thấy khỏe. Việc cần làm tối nay là uống liều kháng nấm đầu, sửa cách xịt và hẹn soi."
+   },
+   "loi_mo": "Bác sĩ ơi, coi giùm tui, cả tuần nay cơm nuốt không xuống. Tui ăn vô là nó chặn ngang ngực. Có phải tui bị cái bệnh đó không bác sĩ?",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "138/82",
+    "nhiet": "36,7",
+    "nhip_tho": 20,
+    "spo2": 95,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Cả tuần nay nuốt cơm bị nghẹn. Sợ lắm, ăn không dám ăn, đêm nằm cứ nghĩ bậy.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "vi_tri_loai",
+     "noi_dung": "Nghẹn ở giữa ngực, sau xương ức, không phải ngay cổ. Cơm khô, thịt, khoai là vướng; cháo, canh, nước vẫn xuống được. Nuốt canh nóng hay đồ chua thì rát trong ngực, nhưng đau không bao nhiêu, cái chính là vướng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vị trí, thức ăn đặc hay lỏng, đau khi nuốt"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Bắt đầu khoảng 7 ngày trước, mấy ngày đầu thấy rát, rồi cơm vướng. Từ đó tới nay vậy đó, không bữa nào nặng hẳn lên. Trước giờ ăn uống không hề bị.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thời gian, diễn tiến (mới, khởi phát nhanh, không tăng dần rõ)"
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "Mấy bữa nay ăn cháo với canh, bỏ thịt cá, ăn lâu gấp đôi, phải húp nước đẩy. Chưa lần nào thức ăn kẹt cứng phải móc ra, chưa sặc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mức độ nghẹn (hỏi bằng việc làm)"
+    },
+    {
+     "id": "bao_dong_am",
+     "noi_dung": "Đầu tháng đi khám sức khỏe người già cân 52 kg, giờ vẫn 52. Không nôn, không ói ra máu, đi cầu không đen. Không trớ cơm cũ lên miệng, đêm không ho sặc. Không sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nặng: sụt cân, chảy máu, trớ, hít sặc"
+    },
+    {
+     "id": "mieng_hong",
+     "noi_dung": "Mấy hôm nay miệng lạt, rát trên nóc họng chỗ đeo hàm giả, tiếng hơi khàn. Tưởng tại nói nhiều ngoài ruộng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng miệng – họng, khàn tiếng"
+    },
+    {
+     "id": "khieng_lua",
+     "noi_dung": "Hai tuần nay vô mùa gặt, thằng con trai đi làm xa, tui tự vác lúa, bao bốn chục ký. Vác là khò khè, mệt đứt hơi, ngồi nghỉ một lát thì đỡ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố khởi phát: vác nặng, khó thở tăng"
+    },
+    {
+     "id": "thuoc_xit",
+     "noi_dung": "Hen hơn hai chục năm, đang xịt cái bình màu tím bác sĩ cho. Ngoài cái đó không uống thuốc gì thường xuyên, không uống thuốc khớp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng"
+    },
+    {
+     "id": "cach_xit",
+     "noi_dung": "Đơn ghi sáng một nhát, tối một nhát. Hai tuần nay mệt là tui xịt thêm, ngày sáu bảy tám nhát. Xịt thẳng vô miệng, không có cái bầu, xịt xong không súc miệng. Cái bình xanh cắt cơn hết từ tháng trước, chưa mua lại.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi ngày xịt mấy nhát, xịt ra sao, có súc miệng không, còn thuốc cắt cơn không, hoặc bảo ông xịt thử.",
+     "k": 1,
+     "y": "Tự tăng liều ICS/LABA, không buồng đệm, không súc miệng, hết thuốc cắt cơn"
+    },
+    {
+     "id": "trao_nguoc",
+     "noi_dung": "Lâu lâu cúi xuống vác bao ngay sau ăn thì ợ chua một chút. Không nóng rát thường xuyên, nằm ngủ không sao.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Triệu chứng trào ngược"
+    },
+    {
+     "id": "nguy_co",
+     "noi_dung": "Hút thuốc rê chừng bốn chục năm, bỏ mười năm nay. Chiều uống một hai ly rượu đế, đám giỗ thì hơn. Thích uống trà nóng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố nguy cơ ung thư thực quản"
+    },
+    {
+     "id": "than_kinh_am",
+     "noi_dung": "Không méo miệng, không yếu tay chân, nói năng như cũ. Uống nước không sặc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ rối loạn nuốt do thần kinh"
+    },
+    {
+     "id": "tim_am",
+     "noi_dung": "Không đau ngực khi vác, không hồi hộp, nằm ngủ một gối, chân không phù.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Triệu chứng tim"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Chưa nội soi bao giờ. Không tiểu đường, không đột quỵ, không nằm viện vì hen năm nay. Không dị ứng thuốc. Mấy tháng nay không uống trụ sinh, không uống thuốc viên nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử, kháng sinh gần đây, dị ứng"
+    },
+    {
+     "id": "so_kham",
+     "noi_dung": "Chị Thắm đưa sổ khám đầu tháng: creatinin 74 µmol/L, đường huyết đói 5,4 mmol/L. Sổ hen ghi lưu lượng đỉnh tốt nhất 340 L/phút.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kết quả cũ: chức năng thận, đường huyết, PEF tốt nhất"
+    },
+    {
+     "id": "noi_so",
+     "noi_dung": "Ông Tư cùng ấp cũng nuốt nghẹn, đi khám ra ung thư thực quản, mấy tháng sau mất. Tui già rồi, chắc cũng bị y vậy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Điều ông sợ nhất: ung thư"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Tui nghĩ viêm họng nặng ăn lan xuống. Năm ngoái ho, uống trụ sinh mấy bữa là khỏi. Tối nay tui đi khám là để xin trụ sinh loại mạnh; con Thắm không chịu mua ngoài tiệm, biểu phải có bác sĩ kê.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói rõ khi bác sĩ hỏi ông nghĩ mình bị gì, ông mong bác sĩ làm gì, hoặc đã uống hay định mua thuốc gì.",
+     "k": 1,
+     "y": "Động cơ thật: muốn được kê kháng sinh"
+    },
+    {
+     "id": "di_lai",
+     "noi_dung": "Chị Thắm: sáng thứ Hai tui nghỉ chợ, chở ba đi bệnh viện khu vực soi được. Tối nay và mai ba ở nhà có tui.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khả năng đi nội soi, người theo dõi ở nhà"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, lo lắng, tay run nhẹ khi nói. Thể trạng gầy vừa, 52 kg, cao 162 cm (BMI 19,8). Niêm mạc hồng, không vàng da, không phù, không dấu mất nước. Giọng hơi khàn.",
+     "k": 1
+    },
+    "rang_ham_mat": {
+     "a": "Đeo hàm giả tháo lắp hàm trên, nền hàm đóng cặn. Tháo ra: vòm cứng đỏ, nhiều mảng trắng ngà, lau gạc bong được để lại nền đỏ; vài mảng ở mặt trong má và lưỡi.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Vòm mềm và hai trụ trước có đốm giả mạc trắng trên nền đỏ, cạo nhẹ bong được. Amidan không to, không mủ. Thành sau họng không khối, không phù nề.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Cổ không khối, tuyến giáp không to. Không sờ thấy hạch cổ, không hạch thượng đòn hai bên.",
+     "k": 1
+    },
+    "quan_sat_nuot": {
+     "a": "Uống từng ngụm nước nuốt được, không ho sặc, giọng không ướt. Miếng bánh mì mềm: ông nhăn mặt, chỉ giữa xương ức nói 'vướng chỗ này', uống thêm nước thì trôi sau vài giây.",
+     "k": 1
+    },
+    "ky_thuat_hit": {
+     "a": "Làm mẫu với bình salmeterol/fluticason: không lắc, không buồng đệm, bấm xong mới hít, bấm hai nhát liền nhau, không nín thở, không súc miệng.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Rì rào phế nang nghe rõ hai bên, ran rít nhỏ rải rác cuối thì thở ra khi bảo thở mạnh, không ran nổ. Nói được cả câu, không co kéo cơ hô hấp phụ.",
+     "k": 1,
+     "hien": "Lồng ngực hơi căng phồng, gõ trong hai bên, nhịp thở 20, không co kéo.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-RIT-01",
+       "chu": "Ran rít."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-RAN-RIT-01",
+       "chu": "Ran rít."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 88 l/p, T1 T2 rõ, không âm thổi, không T3. Tĩnh mạch cổ không nổi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 88 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, không khối, gan lách không to.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, nói rõ. Mặt cân đối, lưỡi ra giữa, vòm họng nâng đối xứng khi nói 'a'. Sức cơ bốn chi bình thường.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "noi_soi": {
+     "v": "e",
+     "r": "Ngoài giờ không có nội soi; làm ở bệnh viện khu vực từ sáng thứ Hai.",
+     "n": "Xét nghiệm quyết định: người 78 tuổi nuốt nghẹn mới phải nội soi, sinh thiết vùng nghi ngờ, dù đã nghĩ tới nấm (ACG 2022 GERD, khuyến cáo 6; ESMO 2022, khuyến cáo chẩn đoán [III, A]; VNAGE 2026, khuyến cáo 3). Tối nay không làm được: đặt lịch sáng thứ Hai."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "6,8 mmol/L (ăn cháo cách 2 giờ)",
+     "n": "Đái tháo đường là yếu tố nguy cơ nhiễm Candida (QĐ 4416/2023, Nhiễm Candida mục 1.2). Kết quả này và đường đói 5,4 trong sổ không gợi ý đái tháo đường."
+    },
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang 86 l/p, QTc 420 ms, không ST chênh, không sóng Q, không dày thất.",
+     "n": "Người già khó thở khi gắng sức có thể do suy tim trái hay thiếu máu cục bộ mà bị gán cho hen (QĐ 1851/2020, mục 2.6.4). Điện tim cũng làm mốc trước khi dùng thuốc nhóm azol ở người 78 tuổi."
+    },
+    "pef": {
+     "v": "u",
+     "r": "PEF 300 L/phút (tốt nhất của ông 340, tức 88%)",
+     "n": "Trên 50% trị số tốt nhất, SpO₂ 95%, nói cả câu: không có dấu hiệu đợt cấp nặng (QĐ 1851/2020, Bảng 9)."
+    },
+    "test_nhanh_virus": {
+     "v": "a",
+     "r": "Anti-HIV âm tính. HBsAg âm tính. Anti-HCV âm tính.",
+     "n": "Candida thực quản gặp ở người nhiễm HIV, đái tháo đường, ung thư, dùng corticoid, kháng sinh, mang răng giả (IDSA 2016, mục XVII). Ở ông đã có corticoid hít và răng giả; làm thêm cần được ông đồng ý, không bắt buộc tối nay."
+    },
+    "ctm": {
+     "n": "Không làm được tối nay và không đổi quyết định: niêm mạc hồng, không chảy máu. Nơi nội soi có thể làm sáng thứ Hai."
+    },
+    "creat": {
+     "n": "Cần biết chức năng thận để chỉnh liều fluconazol, nhưng đã có kết quả đầu tháng trong sổ (74 µmol/L): hỏi sổ khám thay vì chờ mẫu máu."
+    },
+    "cxr": {
+     "n": "Không có X-quang. Không sốt, phổi không ran nổ: không cần cho quyết định tối nay."
+    },
+    "xq_thuc_quan": {
+     "n": "Không có X-quang. Chụp barium không thay được nội soi; dùng bổ trợ khi nghi co thắt tâm vị (ACG 2020 co thắt tâm vị, mục chẩn đoán)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nuốt nghẹn thực quản mới một tuần ở người 78 tuổi, nghĩ nhiều do viêm thực quản nấm Candida (kèm nấm miệng – họng) liên quan xịt corticoid liều cao không đúng cách; cần nội soi để xác nhận và loại trừ ung thư thực quản, co thắt tâm vị",
+     "ok": 1,
+     "n": "Vướng sau xương ức với thức ăn đặc, hơi rát khi nuốt, khàn tiếng; giả mạc trắng ở vòm miệng dưới hàm giả và vòm mềm; hai tuần nay xịt corticoid gấp 3–4 lần đơn, không buồng đệm, không súc miệng."
+    },
+    {
+     "t": "Hen phế quản không được kiểm soát khi làm nặng; dùng thuốc hít sai (xịt salmeterol/fluticason để cắt cơn, hết salbutamol), không phải đợt cấp",
+     "ok": 1,
+     "n": "Khò khè, khó thở khi vác lúa hai tuần, cần thuốc nhiều lần mỗi ngày, hạn chế việc làm (QĐ 1851/2020, Bảng 3). Khó thở chỉ khi gắng sức; lúc nghỉ SpO₂ 95%, PEF 88% trị số tốt nhất."
+    },
+    {
+     "t": "Ung thư thực quản",
+     "n": "Chưa loại trừ được khi chưa nội soi: nam, 78 tuổi, hút thuốc lâu năm, uống rượu, thích đồ nóng. Ít nghĩ hơn vì mới 7 ngày, không tăng dần, không sụt cân, không hạch; ung thư thường nuốt nghẹn tăng dần qua nhiều tháng (QĐ 1514/2020, Ung thư thực quản mục 2.1)."
+    },
+    {
+     "t": "Co thắt tâm vị (achalasia)",
+     "n": "Thường nghẹn cả đặc lẫn lỏng, có trớ thức ăn, đau ngực, có thể sụt cân (ACG 2020, đoạn mở đầu). Ông uống nước được, không trớ, mới một tuần. Vẫn phải nội soi để loại trừ u gây giả co thắt tâm vị."
+    },
+    {
+     "t": "Viêm họng – amidan do vi khuẩn (điều ông nghĩ)",
+     "n": "Không sốt, amidan không to, không mủ; vướng ở giữa ngực chứ không ở họng. Kháng sinh chỉ dùng cho viêm họng đã xác nhận do liên cầu (ACP 2016, lời khuyên giá trị cao 2)."
+    },
+    {
+     "t": "Viêm hoặc hẹp thực quản do trào ngược",
+     "n": "Ợ chua chỉ thỉnh thoảng khi cúi vác sau ăn, không giải thích được giả mạc ở miệng. Nội soi sẽ trả lời."
+    },
+    {
+     "t": "Rối loạn nuốt hầu họng do đột quỵ hoặc bệnh thần kinh – cơ",
+     "n": "Vướng sau xương ức, uống nước không sặc, mặt, lưỡi, vòm họng, sức cơ bình thường."
+    },
+    {
+     "t": "Khó thở do suy tim hoặc bệnh tim thiếu máu cục bộ",
+     "n": "Không đau ngực, không phù, không T3, điện tim không bất thường; khó thở đi cùng khò khè ở người hen lâu năm. Cần theo dõi lại khi đã hết mùa vác."
+    },
+    {
+     "t": "Bệnh phổi tắc nghẽn mạn tính hoặc chồng lấp hen – COPD",
+     "n": "Hút thuốc rê chừng 40 năm nên chưa loại được (QĐ 1851/2020, mục 2.4, 2.6.5). Không ho khạc đờm kéo dài, khó thở chỉ khi vác, hen đã được chẩn đoán hơn 20 năm. Đo hô hấp ký khi đã ổn; không quyết được trong tối nay."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Kháng nấm toàn thân ngay tối nay: fluconazol uống 100–200 mg/ngày trong 1–2 tuần (BYT) hoặc 200–400 mg (3–6 mg/kg)/ngày trong 14–21 ngày (IDSA)",
+     "v": "c",
+     "n": "QĐ 4235/2012, bài nấm phổi mục 5.4 (nấm thực quản do Candida kèm theo); IDSA 2016 mục XVII: luôn cần thuốc toàn thân, được điều trị thử trước khi nội soi. Hai nguồn khác nhau do năm và phạm vi văn bản; 200 mg × 14 ngày nằm trong cả hai. Thận: độ thanh thải ước 53 mL/phút, trên 50 nên không giảm liều (công thức: QĐ 2131/2026, Phụ lục 10; ngưỡng: IDSA 2016)."
+    },
+    {
+     "t": "Đặt lịch và viết giấy nội soi thực quản – dạ dày sáng thứ Hai ở bệnh viện khu vực, đi dù đã đỡ; chải hoặc sinh thiết tổn thương",
+     "v": "c",
+     "n": "Nuốt nghẹn mới phải nội soi (ACG 2022 GERD, khuyến cáo 6; ESMO 2022 [III, A]; VNAGE 2026, khuyến cáo 3). Có nuốt nghẹn thì nội soi sớm nhất có thể (ACG 2022, phần Nội soi tiêu hóa trên). Giấy chuyển ghi rõ đang uống fluconazol từ tối nay."
+    },
+    {
+     "t": "Sửa cách dùng thuốc hen: về đúng đơn salmeterol/fluticason 1 nhát × 2 lần/ngày, qua buồng đệm, súc miệng rồi nhổ sau mỗi lần; không dùng bình này để cắt cơn; cho ông làm lại trước mặt",
+     "v": "c",
+     "n": "Liều cao và kỹ thuật sai làm tăng tác dụng phụ tại chỗ; buồng đệm và súc miệng giảm nấm miệng (GINA 2026, tr. 46, 60, 117). Phối hợp ICS – LABA không phải formoterol không được dùng cắt cơn (GINA 2026, tr. 75). Hen chưa kiểm soát thì sửa kỹ thuật, tuân thủ trước khi tính tăng bậc (QĐ 1851/2020, mục 3.2.4, 3.3.1)."
+    },
+    {
+     "t": "Kê lại salbutamol xịt 100 mcg để cắt cơn (qua buồng đệm); dặn khó thở không giảm sau khi xịt, nói không nên câu thì đi cấp cứu",
+     "v": "c",
+     "n": "ICS/LABA hằng ngày kèm SABA khi cần là lựa chọn được chấp nhận (QĐ 1851/2020, Bảng 5; GINA 2026, tr. 74, nhóm Track 2). Xịt 2 nhát mỗi 4–6 giờ khi cần, cần hơn 12 nhát trong 24 giờ thì đi khám (GINA 2026, Box 9-2, tr. 174). Chuyển viện ngay khi có dấu hiệu đợt cấp nặng (QĐ 1851/2020, mục 4.4)."
+    },
+    {
+     "t": "Tháo hàm giả khi ngủ, cọ rửa và ngâm sát khuẩn hằng ngày trong suốt đợt điều trị",
+     "v": "c",
+     "n": "Nấm liên quan răng giả cần sát khuẩn hàm giả cùng với thuốc kháng nấm (IDSA 2016, khuyến cáo 130)."
+    },
+    {
+     "t": "Không kê kháng sinh; giải thích đây là nấm chứ không phải vi khuẩn, kháng sinh làm nấm dễ nặng thêm; dặn không tự mua",
+     "v": "c",
+     "n": "Kháng sinh phổ rộng là yếu tố nguy cơ nhiễm Candida (QĐ 4416/2023, mục 1.2). Không kê kháng sinh thường quy cho hen nặng lên nếu không do nhiễm khuẩn (GINA 2026, tr. 170; QĐ 1851/2020, mục 4.4)."
+    },
+    {
+     "t": "Trấn an có cấu trúc: hỏi ông sợ nhất điều gì, nói rõ khám thấy gì, khả năng nhiều nhất là gì, điều gì chưa biết và khi nào sẽ biết; để ông nhắc lại kế hoạch",
+     "v": "c",
+     "n": "Trả lời đúng nỗi sợ (ông Tư cùng ấp) giúp ông chịu đi nội soi. Không hứa 'chắc chắn không phải ung thư' khi chưa soi."
+    },
+    {
+     "t": "Dặn dấu hiệu quay lại ngay (không nuốt được nước, ói ra máu, đi cầu đen, sặc, khó thở, đau ngực) và tái khám sau 5–7 ngày mang theo kết quả nội soi",
+     "v": "c",
+     "n": "Đa số người viêm thực quản do Candida đỡ hoặc hết triệu chứng trong 7 ngày; không đỡ phải xem lại chẩn đoán (IDSA 2016, mục XVII). Sụt cân, chảy máu, hít sặc hay nôn tái diễn là lý do nội soi (ESMO 2022)."
+    },
+    {
+     "t": "Thêm nystatin hỗn dịch bôi tại chỗ cho mảng ở miệng – họng",
+     "v": "a",
+     "n": "Nystatin 400.000–600.000 đơn vị × 4 lần/ngày × 7–14 ngày là điều trị tại chỗ tưa miệng người lớn (QĐ 4416/2023, mục 3.2.2). Fluconazol toàn thân đã bao phủ miệng nên không bắt buộc."
+    },
+    {
+     "t": "Ăn mềm, chia nhiều bữa, uống đủ nước; nhờ người vác lúa trong vài tuần này",
+     "v": "a",
+     "n": "Giữ dinh dưỡng cho người già đang ăn ít và bớt gắng sức gây khó thở."
+    },
+    {
+     "t": "Ở lần tái khám, nếu đã xịt đúng mà còn khó thở: cân nhắc đổi sang ICS–formoterol vừa duy trì vừa cắt cơn, hoặc tăng bậc",
+     "v": "a",
+     "n": "GINA 2026 ưu tiên ICS–formoterol làm thuốc cắt cơn (Track 1, tr. 73–75); QĐ 1851/2020 Bảng 5 cũng nêu lựa chọn này. Khi hen trở nặng, bản kế hoạch hành động cho phép tăng liều ICS/salmeterol (QĐ 1851/2020, mục 4.3; GINA 2026, Box 9-2); ở ông, sửa cách xịt trước vì liều cao đã sinh nấm. Đồng thời hẹn đo hô hấp ký vì ông từng hút thuốc lâu năm (QĐ 1851/2020, mục 2.6.5)."
+    },
+    {
+     "t": "Uống fluconazol trước, hẹn nội soi sau 5–7 ngày (vẫn soi dù đã đỡ)",
+     "v": "a",
+     "n": "IDSA 2016 coi điều trị thử trước nội soi là hợp lý khi nghĩ Candida thực quản (mục XVII), nên cách này chấp nhận được nếu vẫn chắc chắn soi. Với ông 78 tuổi, hút thuốc, uống rượu, nuốt nghẹn mới, soi sớm nhất có thể ngay sáng thứ Hai tốt hơn (ACG 2022, phần Nội soi tiêu hóa trên; ESMO 2022 [III, A])."
+    },
+    {
+     "t": "Kê thêm PPI liều chuẩn trong lúc chờ nội soi",
+     "v": "a",
+     "n": "Trào ngược không phải giải thích chính; tài liệu đã tải không nói có cần PPI trong lúc chờ nội soi vì nuốt nghẹn."
+    },
+    {
+     "t": "Đỡ nghẹn là được, không cần nội soi",
+     "v": "w",
+     "n": "Đỡ sau thuốc nấm không loại trừ được tổn thương khác nằm cùng. Nuốt nghẹn mới phải nội soi (ACG 2022, khuyến cáo 6; ESMO 2022 [III, A])."
+    },
+    {
+     "t": "Chỉ cho rơ, súc nystatin, không dùng thuốc kháng nấm toàn thân",
+     "v": "w",
+     "n": "Candida thực quản luôn cần thuốc kháng nấm toàn thân (IDSA 2016, khuyến cáo 131)."
+    },
+    {
+     "t": "Kê amoxicillin hoặc cephalosporin vì 'viêm họng' như ông xin",
+     "v": "w",
+     "n": "Không có viêm họng liên cầu được xác nhận (ACP 2016); kháng sinh là yếu tố nguy cơ Candida (QĐ 4416/2023, mục 1.2)."
+    },
+    {
+     "t": "Kê clarithromycin hoặc erythromycin",
+     "v": "h",
+     "n": "Macrolid cùng fluconazol làm tăng nguy cơ kéo dài QT, xoắn đỉnh, nên tránh (QĐ 2147/2026, Phụ lục 3 mục 7). Hai thuốc này còn bị chống chỉ định phối hợp với salmeterol (QĐ 2131/2026, Phụ lục 11 mục 34) và làm tăng tác dụng phụ của ICS (GINA 2026, tr. 46)."
+    },
+    {
+     "t": "Dùng itraconazol hoặc voriconazol thay fluconazol ngay từ đầu",
+     "v": "h",
+     "n": "Cả hai là thuốc ức chế CYP3A4 mạnh, chống chỉ định phối hợp với salmeterol ông đang xịt (QĐ 2131/2026, Phụ lục 11 mục 34)."
+    },
+    {
+     "t": "Ngưng hẳn thuốc xịt hen vì 'thuốc gây nấm'",
+     "v": "h",
+     "n": "Bỏ thuốc kiểm soát có corticoid làm tăng nguy cơ đợt cấp (GINA 2026, tr. 73). Việc cần làm là xịt đúng liều, đúng cách."
+    },
+    {
+     "t": "Cho uống prednisolon vài ngày cho hết khò khè",
+     "v": "w",
+     "n": "Không phải đợt cấp: khó thở chỉ khi vác, PEF 88%, SpO₂ 95%. Bản kế hoạch hen chỉ thêm corticoid uống khi PEF dưới 60% hoặc không đáp ứng sau 48 giờ (QĐ 1851/2020, mục 4.3); corticoid toàn thân thêm tác dụng phụ (GINA 2026, tr. 46) khi đang nhiễm nấm."
+    },
+    {
+     "t": "Vô nước biển, thuốc bổ cho ông yên tâm",
+     "v": "w",
+     "n": "Ông uống được, không mất nước; truyền dịch không chữa nguyên nhân và không giải quyết nỗi sợ."
+    },
+    {
+     "t": "Nhập viện hoặc chuyển cấp cứu ngay trong đêm",
+     "v": "w",
+     "n": "Nuốt được nước, không chảy máu, không sặc, sinh hiệu ổn: nội soi sớm chứ không phải nội soi cấp cứu (ACG 2022, phần Nội soi tiêu hóa trên)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nuốt nghẹn thực quản mới một tuần, chủ yếu với thức ăn đặc, ở người 78 tuổi: phải tìm nguyên nhân bằng nội soi.",
+     "Nghĩ nhiều: viêm thực quản do nấm Candida, kèm nấm miệng – họng dưới hàm giả.",
+     "Yếu tố thuận lợi: corticoid hít liều cao tự tăng, không buồng đệm, không súc miệng; răng giả; tuổi cao.",
+     "Hen không được kiểm soát khi vác nặng; dùng salmeterol/fluticason để cắt cơn; hết salbutamol; không phải đợt cấp.",
+     "Chưa loại trừ ung thư thực quản và co thắt tâm vị; chưa có dấu hiệu nặng.",
+     "Không phải viêm họng do vi khuẩn: không kê kháng sinh."
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: vướng ở đâu, với đặc hay lỏng → từ bao giờ, có tăng dần không → ăn uống đổi ra sao → sụt cân, chảy máu, trớ, sặc → miệng họng, giọng → thuốc đang dùng và cách dùng → việc làm gần đây → nguy cơ (thuốc lá, rượu, đồ nóng) → điều ông sợ và điều ông muốn. Ông nói dồn và sợ, nên hỏi từng câu ngắn, mỗi câu một ý.",
+     "Khám: sinh hiệu, cân nặng → miệng (tháo hàm giả) và họng → cổ, hạch → phổi, tim → bụng, thần kinh → cho nuốt thử và xịt thử. Hai việc quyết định ở ca này là tháo hàm giả và bảo ông xịt thuốc cho xem.",
+     "Cận lâm sàng: tối nay chỉ có điện tim, đường huyết mao mạch, lưu lượng đỉnh. Nội soi là xét nghiệm quyết định nhưng phải chờ đến thứ Hai, nên hướng xử trí được quyết định trước khi có kết quả.",
+     "Vì sao ca này không điển hình: ông than 'nghẹn' nhiều hơn 'đau'; không sốt, không hóa trị, không có bệnh suy giảm miễn dịch đã biết; nhìn miệng khi còn đeo hàm giả dễ thấy bình thường; bản thân ông lái câu chuyện sang 'viêm họng' rồi sang 'ung thư'. Cái giúp nghĩ tới: thuốc hít có corticoid đang bị dùng quá liều, khàn tiếng, rát miệng.",
+     "Không có tưa miệng cũng không loại trừ được Candida thực quản (IDSA 2016, mục XVII). Ngược lại, người suy giảm miễn dịch có tưa miệng kèm nuốt khó hoặc nuốt đau thì thường là Candida thực quản; ông không thuộc nhóm đó rõ ràng nên càng cần nội soi xác nhận.",
+     "Ung thư thực quản: yếu tố nguy cơ chính là rượu bia, thuốc lá, ăn uống nóng (QĐ 1514/2020, mục 1) và ông có cả ba. Nuốt nghẹn do u thường tăng dần qua 3–4 tháng, gầy sút gặp trên 90% (mục 2.1). Bệnh cảnh của ông mới một tuần, cân không đổi: ít khả năng nhưng chưa loại trừ.",
+     "Co thắt tâm vị: nghẹn cả đặc lẫn lỏng, trớ, đau ngực (ACG 2020). Người nghi co thắt tâm vị luôn phải nội soi để loại trừ u gây giả co thắt tâm vị; người già sụt cân nhanh càng phải nghĩ tới.",
+     "Hen: vác nặng làm khó thở, ông lấy bình kiểm soát làm bình cắt cơn, thành ra liều corticoid tăng gấp 3–4 lần: 6–8 nhát 25/250 là 1500–2000 mcg fluticason mỗi ngày, vượt cả khoảng liều cao (trên 500 đến 1000 mcg) của QĐ 1851/2020, Bảng 6. Salmeterol cũng tăng theo tỷ lệ đó, nên hỏi hồi hộp, run tay và ghi điện tim. Ở người già, khó thở khi gắng sức còn phải nghĩ tới tim (QĐ 1851/2020, mục 2.6.4).",
+     "Lưu ý khi áp dụng cho người 78 tuổi: tài liệu đã tải không có khuyến cáo riêng cho người từ 75 tuổi về nuốt nghẹn hay Candida thực quản. Liều phải chỉnh theo thận, thuốc đang dùng và khả năng tự dùng thuốc ở nhà."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng xử trí: cho về, uống thuốc ngay, nội soi sáng thứ Hai, tái khám sau 5–7 ngày. Không cần cấp cứu vì nuốt được nước, sinh hiệu ổn, không chảy máu, không sặc, có con gái ở nhà; nội soi sớm chứ không khẩn (ACG 2022, phần Nội soi tiêu hóa trên).",
+     "Fluconazol: BYT ghi 100–200 mg/ngày × 1–2 tuần cho nấm thực quản kèm theo (QĐ 4235/2012, mục 5.4); IDSA ghi 200–400 mg (3–6 mg/kg)/ngày × 14–21 ngày (IDSA 2016, khuyến cáo 132). Với 52 kg, 3–6 mg/kg là khoảng 156–312 mg. Đơn 200 mg × 14 ngày đáp ứng cả hai.",
+     "Chỉnh liều: fluconazol thải gần như hoàn toàn qua thận, giảm liều khi độ thanh thải dưới 50 mL/phút (IDSA 2016). Ước theo Cockcroft-Gault: (140 − 78) × 52 / (0,815 × 74) ≈ 53 mL/phút (QĐ 2131/2026, Phụ lục 10). Sát ngưỡng: nếu lần sau chức năng thận kém hơn thì phải tính lại.",
+     "Tương tác: mọi thuốc azol đều ức chế cytochrome P450 ở mức độ nào đó (IDSA 2016), nên rà lại mọi thuốc đang dùng. Fluconazol không nằm trong danh sách ức chế CYP3A4 mạnh chống chỉ định với salmeterol (QĐ 2131/2026, Phụ lục 11 mục 34); itraconazol, voriconazol, clarithromycin, erythromycin thì có. Vẫn trở về đúng liều 2 nhát/ngày và dặn báo nếu hồi hộp, run, ngất.",
+     "Hen: trả về đúng liều, thêm buồng đệm, súc miệng, kê salbutamol. GINA 2026 ưu tiên ICS–formoterol vừa duy trì vừa cắt cơn; QĐ 1851/2020 chấp nhận cả ICS/LABA kèm SABA khi cần. Đổi phác đồ để lần tái khám, khi nấm đã ổn.",
+     "Trấn an: \"Bác thấy trong miệng bác có nấm, nhiều khả năng nấm xuống tới thực quản nên nuốt vướng. Cái này chữa được. Còn chuyện ung thư thì phải soi mới dám nói, nên thứ Hai bác đi soi.\" Sau đó để ông nói lại: uống gì, xịt sao, đi đâu, khi nào quay lại.",
+     "Từ chối kháng sinh bằng lý do ông hiểu được: thuốc trụ sinh diệt vi khuẩn, không diệt nấm, còn làm nấm dễ mọc thêm (QĐ 4416/2023, mục 1.2). Đơn đã có thuốc trị đúng thủ phạm."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Fluconazol",
+      "ham_luong": "Viên 50 mg (4 viên) hoặc viên 200 mg",
+      "lieu": "200 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Liều đầu ngay tối nay, sau đó cùng một giờ mỗi ngày",
+      "so_ngay": "14 ngày",
+      "ghi_chu": "Cả hai cách đều đúng: 100–200 mg/ngày × 1–2 tuần (QĐ 4235/2012, mục 5.4) hoặc 200–400 mg/ngày × 14–21 ngày (IDSA 2016, khuyến cáo 132). Độ thanh thải ≈ 53 mL/phút: không giảm liều (IDSA 2016)."
+     },
+     {
+      "thuoc": "Salmeterol/fluticason propionat (đang dùng)",
+      "ham_luong": "25/250 mcg mỗi nhát",
+      "lieu": "1 nhát × 2 lần/ngày, không tự xịt thêm",
+      "duong": "Hít qua buồng đệm",
+      "thoi_diem": "Sáng và tối; súc miệng rồi nhổ sau mỗi lần",
+      "so_ngay": "Dùng tiếp; xem lại khi tái khám",
+      "ghi_chu": "Giữ, không ngưng. Buồng đệm và súc miệng giảm nấm miệng (GINA 2026, tr. 60, 117). Không dùng để cắt cơn (GINA 2026, tr. 75)."
+     },
+     {
+      "thuoc": "Salbutamol",
+      "ham_luong": "100 mcg mỗi nhát",
+      "lieu": "2 nhát mỗi 4–6 giờ khi cần",
+      "duong": "Hít qua buồng đệm",
+      "thoi_diem": "Khi khò khè, khó thở",
+      "so_ngay": "Khi cần; đếm số lần dùng, báo khi tái khám",
+      "ghi_chu": "SABA khi cần kèm ICS/LABA hằng ngày (QĐ 1851/2020, Bảng 5). Liều và ngưỡng đi khám khi cần hơn 12 nhát/24 giờ: GINA 2026, Box 9-2, tr. 174."
+     }
+    ],
+    "dan_do": [
+     "Uống fluconazol mỗi ngày một lần, đủ 14 ngày dù nuốt đã êm (QĐ 4235/2012, mục 5.4; IDSA 2016).",
+     "Xịt thuốc tím sáng một nhát, tối một nhát, qua buồng đệm, xong súc miệng rồi nhổ. Mệt thì xịt bình cắt cơn 2 nhát, không xịt thêm thuốc tím. Phải xịt cắt cơn hơn 12 nhát trong một ngày đêm thì đi khám ngay (GINA 2026, Box 9-2).",
+     "Tối tháo hàm giả, cọ sạch, ngâm sát khuẩn (IDSA 2016, khuyến cáo 130).",
+     "Sáng thứ Hai đi soi ở bệnh viện khu vực, mang giấy giới thiệu, sổ khám, túi thuốc. Nhịn ăn theo lời dặn của nơi soi.",
+     "Ăn mềm, thái nhỏ, nhai kỹ, chia nhiều bữa, uống đủ nước. Nhờ người vác lúa giúp.",
+     "Đi cấp cứu ngay nếu không nuốt được nước hay nước miếng, thức ăn kẹt không trôi, sặc ho, ói ra máu, đi cầu đen, đau ngực, khó thở xịt không đỡ.",
+     "Hồi hộp, run tay nhiều, choáng hay ngất khi đang uống thuốc: đến khám lại ngay. Không tự mua trụ sinh, thuốc ngoài tiệm.",
+     "Tái khám sau 5–7 ngày: mang kết quả soi, buồng đệm và hai bình xịt để xịt thử (hẹn theo mốc đáp ứng 7 ngày, IDSA 2016)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ông uống liều fluconazol đầu ngay tại phòng khám và tập xịt qua buồng đệm hai lần trước khi về. Sáng thứ Hai, chị Thắm chở đi soi: thực quản đoạn giữa và dưới có nhiều mảng giả mạc trắng, chải tìm thấy nấm Candida; không u, không loét, không hẹp, không giãn hay ứ đọng thức ăn, tâm vị mở tốt. Đến ngày thứ 4 ông ăn được cơm nhão, ngày thứ 7 ăn cơm bình thường, miệng hết mảng trắng. Ông uống đủ 14 ngày. Tái khám, ông xịt đúng cách, khó thở bớt hẳn khi con trai về phụ vác lúa; bác sĩ bàn tiếp việc đổi phác đồ hen. Ông nói với con: \"Vậy là hổng phải cái bệnh của ông Tư.\"",
+ "nhieu": [
+  "Sợ hãi quá mức: ông đòi nước biển, trụ sinh, hỏi dồn về ung thư. Dễ khiến bác sĩ chuyển đi cho xong hoặc trấn an suông. Cả hai đều không đúng.",
+  "Ông tự chẩn đoán 'viêm họng ăn lan xuống' và xin kháng sinh, trong khi chỗ vướng ở giữa ngực và bệnh là nấm.",
+  "Vác lúa và khò khè kéo sự chú ý về hen hoặc tim; đó là mắt xích dẫn tới xịt quá liều chứ không phải nguyên nhân trực tiếp của nghẹn.",
+  "Ợ chua khi cúi vác sau ăn gợi trào ngược, nhưng không giải thích được giả mạc ở miệng.",
+  "Tiền sử hút thuốc, uống rượu và chuyện ông Tư làm ung thư có vẻ hợp; bệnh mới một tuần, không sụt cân, nhưng vẫn phải soi."
+ ],
+ "bai_hoc_bien": [
+  "Người rất cao tuổi: ở ca này ông than 'nghẹn' nhiều hơn 'đau' và không sốt. Tính liều theo thận; dùng kết quả cũ trong sổ khám khi ngoài giờ không xét nghiệm được.",
+  "Không điển hình: Candida thực quản ở người không suy giảm miễn dịch rõ ràng. Tháo hàm giả mới thấy manh mối.",
+  "Sợ hãi quá mức: trấn an theo bước (hỏi nỗi sợ, nói điều đã thấy, điều chưa biết, kế hoạch, cho nhắc lại), không xét nghiệm hay truyền dịch để chiều lòng.",
+  "Ngoài giờ không kỹ thuật viên: quyết định điều trị trước khi có nội soi, nhưng nội soi phải được đặt lịch cụ thể.",
+  "Nghề nông, khiêng vật nặng: mùa gặt làm hen xấu đi, người bệnh tự tăng thuốc; hỏi việc làm trong vài tuần qua.",
+  "Thuốc xịt hen: hỏi số nhát thật và bảo làm lại, đừng chỉ hỏi 'có xịt đều không'.",
+  "Muốn được kê kháng sinh: tìm ra mong đợi này rồi giải thích vì sao không, kèm thuốc đúng bệnh.",
+  "Kết cục khỏi nhờ quy trình: khám miệng kỹ, điều trị sớm, vẫn soi để loại trừ."
+ ],
+ "diem_nho": [
+  "Nuốt nghẹn mới → nội soi, kể cả khi đã nghĩ ra nguyên nhân (ACG 2022, khuyến cáo 6; ESMO 2022).",
+  "Candida thực quản luôn cần thuốc toàn thân; được điều trị thử trước nội soi (IDSA 2016, khuyến cáo 131).",
+  "Fluconazol: 100–200 mg × 1–2 tuần (QĐ 4235/2012) hoặc 200–400 mg × 14–21 ngày (IDSA 2016); giảm liều khi độ thanh thải dưới 50 mL/phút.",
+  "Người dùng ICS: buồng đệm, súc miệng; ICS–salmeterol không phải thuốc cắt cơn (GINA 2026).",
+  "Đang fluconazol thì tránh macrolid (QĐ 2147/2026, Phụ lục 3).",
+  "Khám miệng người già phải tháo hàm giả."
+ ],
+ "nguon": [
+  "IDSA 2016 – hướng dẫn điều trị nhiễm Candida (Pappas và cs., Clin Infect Dis 2016;62:e1-50) – mục XVII (khuyến cáo 131–132), khuyến cáo 130, phần fluconazol – nguồn bổ sung tự tìm: https://pmc.ncbi.nlm.nih.gov/articles/PMC4725385/",
+  "BYT QĐ 4235/2012 – bệnh hô hấp, bài nấm phổi mục 5.4 (TL-0131)",
+  "BYT QĐ 4416/2023 – bệnh da liễu, Nhiễm Candida mục 1.2, 2.1, 3.2.2 (TL-0397)",
+  "BYT QĐ 1851/2020 – hen phế quản người lớn: mục 2.4, 2.6.4, 2.6.5, Bảng 3, Bảng 5, Bảng 6, mục 3.2.4, 3.3.1, 4.3, 4.4, Bảng 9 (TL-0127)",
+  "GINA 2026 – tr. 46, 60, 73–75, 117, 170; Box 9-2, tr. 174 (TL-0137)",
+  "BYT QĐ 1514/2020 – Ung thư thực quản mục 1, 2.1 (TL-0168)",
+  "ACG 2022 GERD – khuyến cáo chẩn đoán 6, phần Nội soi tiêu hóa trên (TL-0212)",
+  "ESMO 2022 ung thư thực quản – khuyến cáo chẩn đoán (TL-0216)",
+  "VNAGE 2026 GERD – khuyến cáo 3 (TL-0177)",
+  "ACG 2020 co thắt tâm vị – đoạn mở đầu, chẩn đoán (TL-0224)",
+  "ACP 2016 kháng sinh trong nhiễm khuẩn hô hấp cấp người lớn – lời khuyên giá trị cao 2 (TL-0156)",
+  "BYT QĐ 2147/2026 – viêm phổi cộng đồng, Phụ lục 3 mục 7: macrolid – fluconazol (TL-0121)",
+  "BYT QĐ 2131/2026 – COPD, Phụ lục 10: công thức Cockcroft-Gault; Phụ lục 11 mục 34: salmeterol và thuốc ức chế CYP3A4 mạnh (TL-0120)",
+  "Không có trong tài liệu đã tải: khuyến cáo riêng cho người từ 75 tuổi; mức độ tương tác cụ thể của fluconazol với salmeterol/fluticason; thời gian nhịn ăn trước nội soi; PPI trong lúc chờ nội soi."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-26. Tài liệu đã đọc: TL-0131 (mục 5.4), TL-0397 (Nhiễm Candida), TL-0127 (2.6.4, 2.7.2, 3.2–3.3, 4.2–4.4), TL-0137 (ICS, Track 1/2, đợt cấp), TL-0168 bản chữ trong tltk-10000-ca (Ung thư thực quản), TL-0212, TL-0216, TL-0177, TL-0224, TL-0156, TL-0121 (Phụ lục 3), TL-0120 (Phụ lục 10, 11), IDSA 2016 qua web (web_idsa2016.txt).",
+  "Thiếu tài liệu: phụ lục ECMM-ISHAM-ASM 2025 về Candida thực quản không có trong kho."
+ ]
+}
