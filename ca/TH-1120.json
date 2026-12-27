@@ -1,0 +1,699 @@
+{
+ "ma_ca": "TH-1120",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TH_gan_nhiem_mo_khong_do_ruou_nafld",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Gan nhiễm mỡ không do rượu (NAFLD)",
+  "chan_doan_phai_loai_tru": [
+   "Viêm gan virus",
+   "Viêm gan do rượu"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Hai chẩn đoán cùng lúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Đòi kháng sinh",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "loai_ket_cuc": "Tái phát",
+  "nghe_nghiep": "Nông dân đã nghỉ hưu",
+  "yeu_to_khoi_phat": "Sau ăn thức ăn đường phố",
+  "thuoc_dang_dung": "Corticoid tự mua",
+  "ly_do_that_su_den_kham": "Sợ nhồi máu cơ tim"
+ },
+ "benh_nhan": {
+  "ten": "Trần Văn Kỳ",
+  "tuoi": 77,
+  "gioi": "Nam",
+  "nghe": "Nông dân đã nghỉ hưu",
+  "can_nang": 66,
+  "chieu_cao": 162,
+  "xung_ho": "Bác sĩ gọi ông là 'bác'. Ông xưng 'tôi', gọi bác sĩ là 'bác sĩ'. Con gái gọi ông là 'ba'.",
+  "tinh_cach": "Nói chậm, giọng miền Tây, hay kể vòng vo. Tin trụ sinh là thuốc 'mạnh', uống vô là cầm. Coi mấy viên mua ở tiệm thuốc là 'thuốc khớp', không phải thuốc chữa bệnh nên không tự kể. Trong bụng đang sợ nhưng ngại nói trước mặt con.",
+  "kieu_nhieu": "Đòi kháng sinh: ông và con gái liên tục xin 'trụ sinh loại mạnh cho mau cầm', nhắc lại lần trước đi cầu uống trụ sinh là hết. Ông chịu nghe khi bác sĩ giải thích rõ khi nào mới cần kháng sinh và dặn cụ thể lúc nào phải quay lại.",
+  "nguoi_nha": "Con gái tên Nhanh, 49 tuổi, bán tạp hóa, chở ông bằng xe máy. Sốt ruột, muốn có thuốc rồi về, hùa theo ông xin trụ sinh. Không biết ông uống 'thuốc khớp' mỗi ngày và cũng không biết ông đang sợ bệnh tim.",
+  "ten_nguoi_nha": "Chị Nhanh (con gái)",
+  "ngoai_hinh": {
+   "da": "#d29a74",
+   "toc": "#c9c5bf",
+   "kieuToc": "hoi",
+   "ao": "#6f7f8c",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 4,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#dda883",
+    "toc": "#2a1d16",
+    "kieuToc": "buoc",
+    "ao": "#a8566a",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Đau bụng, ói, đi cầu lỏng từ chiều tối, xin thuốc trụ sinh",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Ngoài giờ, không có kỹ thuật viên: không làm được xét nghiệm máu, phân, X-quang, siêu âm. Tối nay chỉ làm được điện tim, đường huyết mao mạch và que thử tại giường. Kỹ thuật viên đến lúc 7 giờ sáng mai."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Ông Trần Văn Kỳ, 77 tuổi, nông dân đã nghỉ hưu, được con gái chở đến lúc 21 giờ vì đau bụng, ói, đi cầu lỏng từ chiều tối. Tiền sử tăng huyết áp. Sinh hiệu: HA 132/78 mmHg, mạch 88 l/p, nhiệt độ 37,2 °C, nhịp thở 18 l/p, SpO₂ 97%. Ngoài giờ, phòng khám còn bác sĩ và điều dưỡng.",
+   "ket_luan": "theo_doi",
+   "neu_sai": {
+    "ve_hen": "Bác sĩ đưa toa rồi cho ông Kỳ về ngay, chưa hỏi ra 'thuốc khớp'. Về nhà ông bỏ viên prednisolon vì nghĩ nó làm đau bụng, trong lúc còn đang ói và tiêu chảy: đây là đúng hoàn cảnh phải nghĩ tới cơn suy thượng thận cấp, có thể tụt huyết áp, ngã quỵ (ESE/ES 2024, R 3.2 và phần cơn suy thượng thận). Nỗi lo nhồi máu cũng chưa ai gỡ, điện tim chưa được ghi lại (ESC 2023, mục 3.2).",
+    "nhap_vien": "Cho ông nhập viện ngay khi mạch, huyết áp ổn, đã uống được và điện tim bình thường là quá tay. Người không giữ được dịch hoặc huyết động không ổn mới cần truyền dịch (IDSA 2017, KC 41; ESE/ES 2024, Bảng 8). Ông 77 tuổi phải nằm chỗ lạ giữa đêm, con gái bỏ buổi bán, thêm chi phí, mà ông vẫn chưa được hiểu vì sao không được tự ngưng viên thuốc.",
+    "chuyen_tuyen": "Chuyển ông đi bệnh viện tỉnh tối nay chỉ để chụp chiếu, siêu âm gan là chưa cần: gan nhiễm mỡ không cần làm trong đêm và FIB-4 không dùng lúc đang bệnh cấp (AASLD 2023, chú thích Hình 2). Đi đường xa lúc đang đi cầu, khát nước làm ông mệt thêm. Cả nhà dễ nghĩ ông bệnh nặng rồi vẫn về tay không kế hoạch cho 'thuốc khớp'.",
+    "cap_cuu": "Gọi xe cấp cứu vì ông sợ tim là không đúng mức với dữ kiện hiện có: không đau ngực, không khó thở, không vã mồ hôi, huyết động ổn, điện tim không đổi. Cấp cứu dành cho đau nghi hội chứng vành cấp, sốc hay cơn suy thượng thận (QĐ 2187/2019; ESE/ES 2024, R 3.2). Ông càng tin mình bị tim, tốn tiền xe và chiếm chỗ cấp cứu."
+   },
+   "loi_mo": "Bác sĩ ơi, tôi ăn trúng đồ ngoài đường, đau bụng, ói rồi đi cầu hoài. Cho tôi ít trụ sinh loại mạnh cho nó cầm, già rồi để lâu mệt lắm.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "132/78",
+    "nhiet": "37,2",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đau bụng, ói, đi cầu lỏng từ chiều tối. Muốn được cho trụ sinh loại mạnh.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "bua_an",
+     "noi_dung": "Khoảng 4 giờ chiều ăn ổ bánh mì pa-tê, chả lụa ở xe đẩy đầu chợ. Chừng 3 tiếng sau thì đau bụng, buồn ói rồi ói.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thức ăn nghi ngờ và thời gian ủ bệnh"
+    },
+    {
+     "id": "nguoi_cung_an",
+     "noi_dung": "Ông bạn đi chợ cùng ăn một loại bánh đó, con ổng nói tối nay cũng đau bụng, ói. Bà nhà ở nhà ăn cơm thì không sao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố dịch tễ: cùng ăn, cùng bị"
+    },
+    {
+     "id": "non_uong",
+     "noi_dung": "Ói 2 lần, ra đồ ăn rồi ra nước, không có máu; lần cuối khoảng 8 giờ tối. Từ đó uống từng ngụm nước được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Còn uống được hay không: quyết định đường bù dịch và đường dùng corticoid"
+    },
+    {
+     "id": "di_cau",
+     "noi_dung": "Đi cầu 3 lần, lỏng như nước, không máu, không nhầy, không mót rặn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiêu chảy cấp phân nước, không kiểu lỵ"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Không sốt, không lạnh run.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không sốt: giảm khả năng nhiễm khuẩn xâm nhập"
+    },
+    {
+     "id": "dau_bung",
+     "noi_dung": "Đau quặn quanh rốn từng cơn, đi cầu xong thì đỡ. Bụng đầy hơi, ợ hoài. Không đau dồn một chỗ, không lan ra sau lưng.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Đặc điểm đau bụng"
+    },
+    {
+     "id": "khat_tieu",
+     "noi_dung": "Khát, miệng khô, từ tối đi tiểu có một lần, nước vàng đậm. Đứng dậy không xây xẩm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mức độ mất nước"
+    },
+    {
+     "id": "nguc",
+     "noi_dung": "Không đau ngực, không khó thở, không vã mồ hôi lạnh, không ngất. Chỉ thấy tức đầy từ bụng đẩy lên, ợ ra được thì nhẹ. Mấy bữa nay đi bộ ra chợ không đau ngực, không mệt hơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rà triệu chứng tim mạch ở người 77 tuổi"
+    },
+    {
+     "id": "thuoc_ha_ap",
+     "noi_dung": "Uống amlodipin 5 mg mỗi sáng, lãnh ở trạm y tế, sáng nay có uống.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Thuốc đang dùng được kê toa"
+    },
+    {
+     "id": "thuoc_khop",
+     "noi_dung": "Uống 'thuốc khớp' mua ở tiệm thuốc ngoài chợ, không toa: viên nhỏ, sáng 1 viên, chừng 5 tháng nay, sáng nay còn uống. Móc túi áo đưa ra vỉ thuốc ghi 'Prednisolon 5 mg'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi cụ thể thuốc đau khớp, thuốc tự mua ở tiệm không toa, thuốc nam không nhãn, hoặc đề nghị đưa vỉ thuốc đang uống. Hỏi chung 'có bệnh gì, uống thuốc gì' thì ông chỉ kể thuốc huyết áp.",
+     "k": 1,
+     "y": "Corticoid tự mua"
+    },
+    {
+     "id": "y_dinh_bo_thuoc",
+     "noi_dung": "Nghĩ viên 'thuốc khớp' làm cồn cào đau bụng nên tính từ sáng mai bỏ luôn, khỏi uống.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Sau khi đã nói ra vỉ thuốc: hỏi ông định uống tiếp hay ngưng, hoặc hỏi có bao giờ quên hay bỏ thuốc này chưa.",
+     "k": 1,
+     "y": "Nguy cơ ngưng corticoid đột ngột đúng lúc đang ói, tiêu chảy"
+    },
+    {
+     "id": "thay_doi_co_the",
+     "noi_dung": "Từ hồi uống 'thuốc khớp' thì ăn ngon, lên chừng 4 kg, mặt tròn ra, bụng to, da tay đụng nhẹ cũng bầm, ngồi chồm hổm đứng dậy phải vịn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu cường corticoid ngoại sinh"
+    },
+    {
+     "id": "giay_kham",
+     "noi_dung": "Đưa giấy khám sức khỏe người cao tuổi cách đây 6 tuần: AST 42 U/L, ALT 49 U/L, tiểu cầu 200 G/L, triglycerid 2,3 mmol/L, HDL 0,95 mmol/L, đường huyết đói 5,9 mmol/L, siêu âm gan nhiễm mỡ độ 2. Không có xét nghiệm viêm gan.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Số liệu gan nền trước đợt bệnh cấp, đủ tính FIB-4"
+    },
+    {
+     "id": "giay_cu",
+     "noi_dung": "Trong túi còn tờ khám 14 tháng trước, hồi chưa uống 'thuốc khớp': siêu âm gan nhiễm mỡ độ 1, đường huyết đói 6,1 mmol/L. Hồi đó chỉ uống thuốc huyết áp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Gan nhiễm mỡ có từ trước khi dùng corticoid"
+    },
+    {
+     "id": "ruou",
+     "noi_dung": "Chiều nào cũng làm 1 ly nhỏ rượu thuốc, chừng 30 ml, rượu cỡ 40 độ. Đám giỗ thêm vài ly, lâu lâu mới có. Chưa bao giờ say xỉn triền miên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lượng cồn khoảng 9,5 g/ngày"
+    },
+    {
+     "id": "viem_gan",
+     "noi_dung": "Chưa từng xét nghiệm viêm gan, không nhớ có chích ngừa. Chưa bao giờ vàng da, vàng mắt. Không biết trong nhà có ai bị viêm gan.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa loại viêm gan virus"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Tối nay chưa uống thuốc gì trị tiêu chảy. Năm ngoái đi cầu, ra tiệm mua mấy viên trụ sinh uống hai ngày là hết, không nhớ tên. Chưa dị ứng thuốc nào.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Niềm tin về kháng sinh, tiền sử dị ứng"
+    },
+    {
+     "id": "so_tim",
+     "noi_dung": "Ông Sáu cạnh nhà, bằng tuổi, hồi đầu năm cũng tưởng trúng thực, than tức bụng, sáng ra thì mất, người ta nói bị nhồi máu cơ tim. Ông sợ mình y vậy nên mới bắt con chở đi trong đêm.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi điều ông lo nhất là gì, hoặc vì sao phải đi khám ngay tối nay mà không chờ sáng, hỏi riêng và để ông nói thong thả.",
+     "k": 1,
+     "y": "Lý do thật đến khám: sợ nhồi máu cơ tim"
+    },
+    {
+     "id": "khop_goi",
+     "noi_dung": "Đau hai gối nhiều năm, đau khi đi lại, lên xuống bậc; chưa chụp phim, chưa khám khớp. Uống 'thuốc khớp' thì đỡ hẳn nên mua hoài.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Gốc của việc tự mua corticoid"
+    },
+    {
+     "id": "nha_o",
+     "noi_dung": "Nhà cách phòng khám chừng 4 km. Chị Nhanh ngủ lại nhà ba được đêm nay, sáng mai chở ông đến sớm.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Điều kiện để theo dõi tại nhà an toàn"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, môi hơi khô. Không vàng da, không vàng mắt. Mặt tròn, đỏ; có ụ mỡ sau gáy; da cẳng tay mỏng, vài mảng bầm tím; bụng to (vòng eo 94 cm), tay chân gầy. Cao 162 cm, nặng 66 kg (BMI 25,1).",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm: HA 132/78 mmHg, mạch 88 l/p. Đứng 1 phút: 122/74 mmHg, mạch 96 l/p. Đứng 3 phút: 124/76 mmHg, mạch 94 l/p. Không choáng váng.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng to mềm, tức nhẹ quanh rốn, không đề kháng, không phản ứng dội. Ấn hạ sườn phải không ngưng thở. Gan mấp mé dưới bờ sườn phải chừng 2 cm, bờ tù, mềm; lách không sờ thấy; không báng bụng. Nhu động ruột tăng.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 88 l/p, T1 T2 rõ, không âm thổi, không T3, tĩnh mạch cổ không nổi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 88 l/p. Tĩnh mạch cổ không nổi.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Phổi trong, rì rào phế nang êm, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, không co kéo, thở 18 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Không phù, mạch mu chân rõ hai bên, không loét.",
+     "k": 0
+    },
+    "da": {
+     "a": "Da cẳng tay, cẳng chân mỏng, vài mảng bầm không rõ va chạm. Không ban, không mụn nước, không vàng da.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Mặt tròn, đỏ; niêm mạc miệng hơi khô, không nấm miệng; củng mạc không vàng.",
+     "k": 0
+    },
+    "suc_co": {
+     "a": "Cơ gốc chi yếu nhẹ 4+/5 hai bên, ngồi xổm đứng dậy phải vịn; cơ ngọn chi bình thường.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Hai gối lạo xạo khi gấp duỗi, không sưng, không nóng đỏ, không tràn dịch; đi được.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 88 l/p, trục trung gian, PR 160 ms, QRS 90 ms, QTc 430 ms. Không ST chênh, không T đảo, không sóng Q bệnh lý. Bản ghi lại sau 60 phút không đổi.",
+     "n": "77 tuổi, tức đầy từ bụng lên: khó chịu thượng vị là triệu chứng tương đương đau ngực (ESC 2023, mục 3.1.1), ghi điện tim ngay, trong 10 phút, và ghi lại khi cần (ESC 2023, mục 3.2). Phải chuyển cấp cứu nếu ST chênh lên mới ở ≥ 2 chuyển đạo liên tiếp (V2–V3 ≥ 2 mm ở nam ≥ 40 tuổi; chuyển đạo khác ≥ 1 mm) (ESC 2023, mục 3.2.1), hoặc có ST chênh xuống, T bất thường (ESC 2023, mục 3.2.2). Điện tim bình thường chưa loại được: hơn một phần ba ca hội chứng vành cấp không ST chênh có điện tim bình thường (ESC 2023, mục 3.2.2)."
+    },
+    "glu_mm": {
+     "v": "e",
+     "r": "9,4 mmol/L (ăn bánh mì lúc 16 giờ, sau đó chỉ uống nước)",
+     "n": "Đang dùng corticoid kéo dài: theo dõi đường huyết sau ăn hoặc bất kỳ, không chỉ đường đói (ADA 2026, KC 2.18). Đang ói, lại dùng corticoid: cũng để không bỏ sót hạ đường huyết của suy thượng thận (ESE/ES 2024, Bảng 5 và phần cơn suy thượng thận)."
+    },
+    "test_nhanh_virus": {
+     "v": "e",
+     "r": "HBsAg: âm tính. Anti-HCV: âm tính. (Không làm anti-HIV.)",
+     "n": "ALT tăng kèm gan nhiễm mỡ phải loại viêm gan B, C: HBsAg và anti-HCV (ACG 2017, KC 2, 3). Phòng khám làm được ngay tại giường dù không có kỹ thuật viên xét nghiệm."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Tỷ trọng 1,025; ketone 1+; glucose, bạch cầu, nitrit, máu, protein âm tính; urobilinogen bình thường, bilirubin âm tính.",
+     "n": "Hỗ trợ đánh giá mất nước, không thay được thăm khám."
+    },
+    "trop": {
+     "v": "u",
+     "r": "(Tối nay không làm được. Làm lúc 7 giờ sáng mai: trong giới hạn bình thường.)",
+     "thay_the": "ecg",
+     "n": "Chẩn đoán hội chứng vành cấp dựa trên bệnh sử, sinh hiệu, khám, điện tim và troponin siêu nhạy (ESC 2023, Bảng khuyến cáo 1). Tối nay thiếu troponin nên phải nói rõ là chưa loại hoàn toàn; chỉ cần có đau ngực, khó thở, vã mồ hôi hay điện tim đổi là chuyển ngay, không chờ sáng."
+    },
+    "virus_mau": {
+     "v": "u",
+     "r": "(Làm sáng mai nếu cần: HBsAg âm tính, anti-HCV âm tính.)",
+     "thay_the": "test_nhanh_virus",
+     "n": "Tối nay dùng test nhanh tại giường; dương tính mới cần làm thêm, ví dụ HCV RNA (ACG 2017, KC 2)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "(Sáng mai: bạch cầu 10,8 G/L, trung tính 76%, Hb 142 g/L, tiểu cầu 205 G/L.)",
+     "n": "Không có kỹ thuật viên; không chờ kết quả để xử trí tối nay."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "(Sáng mai: Na 137, K 3,8, Cl 102 mmol/L.)",
+     "n": "Người già tiêu chảy, đang dùng corticoid: kiểm natri khi có kỹ thuật viên; hạ natri có thể đi kèm cơn suy thượng thận (ESE/ES 2024, phần cơn suy thượng thận)."
+    },
+    "creat": {
+     "v": "u",
+     "r": "(Sáng mai: creatinin 96 µmol/L, eGFR khoảng 70 mL/phút/1,73 m².)",
+     "n": "Đánh giá thận sau mất nước ở người 77 tuổi, làm sáng mai."
+    },
+    "liver": {
+     "v": "u",
+     "r": "(Sáng mai: AST 40 U/L, ALT 47 U/L.)",
+     "n": "Lặp lại men gan để xác nhận bất thường (ACG 2017, KC 1). Không tính FIB-4 bằng số máu lấy lúc đang bệnh cấp (AASLD 2023, chú thích Hình 2)."
+    },
+    "ferritin_sat": {
+     "v": "a",
+     "r": "(Sáng mai, không gấp: ferritin và độ bão hòa transferrin trong giới hạn bình thường.)",
+     "n": "Sàng lọc ứ sắt khi men gan bất thường (ACG 2017, KC 7)."
+    },
+    "lipid": {
+     "v": "a",
+     "r": "(Đã có kết quả 6 tuần trước.)",
+     "n": "Không cần làm trong đêm."
+    },
+    "hba1c": {
+     "v": "a",
+     "r": "(Chưa làm được tối nay.)",
+     "n": "Đường đói 5,9–6,1 mmol/L là mức tiền đái tháo đường (EASL-EASD-EASO 2024, Bảng 3); làm khi đã khỏi bệnh cấp."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "(Không làm được tối nay. Đã có siêu âm 6 tuần trước.)",
+     "n": "Bụng mềm, Murphy âm: không có lý do gọi siêu âm trong đêm."
+    },
+    "fibroscan": {
+     "v": "a",
+     "r": "(Không làm tại phòng khám; hẹn sau khi khỏi bệnh cấp.)",
+     "n": "Bước hai khi FIB-4 ở vùng chưa xác định (EASL-EASD-EASO 2024, Hình 2)."
+    },
+    "cortisol_sang": {
+     "v": "a",
+     "r": "(Chưa đo lúc này.)",
+     "n": "Chỉ đo để xét ngưng thuốc, lấy 8–9 giờ sáng, cách liều cuối ít nhất 24 giờ (ESE/ES 2024, mục R 2.7). Không được giữ thuốc lại để đo trong lúc đang bệnh cấp."
+    },
+    "cay_phan": {
+     "v": "a",
+     "r": "(Không làm được tối nay.)",
+     "n": "Cần nếu sốt, phân có máu, không đỡ hoặc nghi có vụ ngộ độc nhiều người (ACG 2016, KC 1, 2)."
+    },
+    "noi_soi": {
+     "v": "n",
+     "n": "Không có dấu xuất huyết tiêu hóa hay dấu báo động."
+    },
+    "ct_bung": {
+     "v": "n",
+     "n": "Bụng mềm, có lời giải rõ cho triệu chứng; không chụp."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Hai bệnh cùng lúc: (1) viêm dạ dày – ruột cấp nghi do độc tố trong thức ăn đường phố, mất nước nhẹ; (2) gan nhiễm mỡ liên quan rối loạn chuyển hóa (MASLD, trước gọi là gan nhiễm mỡ không do rượu), FIB-4 2,31 – vùng chưa xác định ở người trên 65 tuổi, corticoid làm nặng thêm. Kèm: đang dùng prednisolon tự mua chừng 5 tháng, có dấu Cushing, nguy cơ suy thượng thận.",
+     "ok": 1,
+     "n": "Bánh mì pa-tê, 3 giờ sau ói và tiêu chảy phân nước, không sốt, người ăn cùng cũng bị (QĐ 5642/2015, mục 3.2 – độc tố tụ cầu). Gan nhiễm mỡ có từ 14 tháng trước, có đủ tiêu chí chuyển hóa (EASL-EASD-EASO 2024, Bảng 3), rượu khoảng 9,5 g/ngày."
+    },
+    {
+     "t": "Chỉ là viêm dạ dày – ruột cấp do thức ăn",
+     "n": "Đóng chẩn đoán sớm: không giải thích được gan nhiễm mỡ 14 tháng nay, ALT 49 và những thay đổi cơ thể do thuốc; bỏ sót nguy cơ suy thượng thận."
+    },
+    {
+     "t": "Đau bụng, đầy bụng do gan nhiễm mỡ",
+     "n": "Gan nhiễm mỡ thường không triệu chứng hoặc triệu chứng mơ hồ (AASLD 2023, phần đánh giá tại tuyến cơ sở); không giải thích ói, tiêu chảy cấp sau bữa ăn mà người cùng ăn cũng bị."
+    },
+    {
+     "t": "Viêm gan virus (B, C hoặc cấp do ăn uống)",
+     "n": "Không vàng da, không sốt, ALT chỉ tăng nhẹ từ trước; test nhanh HBsAg, anti-HCV âm tính. Viêm gan A, E chỉ cần tìm khi có bệnh cảnh viêm gan cấp (ACG 2017, KC 4)."
+    },
+    {
+     "t": "Viêm gan do rượu / bệnh gan do rượu",
+     "n": "Khoảng 9,5 g cồn/ngày, không vàng da, AST/ALT 0,86. Không đạt tiêu chí viêm gan do rượu (vàng da mới, uống trên 50 g/ngày ít nhất 6 tháng, bilirubin > 3 mg/dL, AST/ALT > 1,5) (ACG 2024, Bảng 5). Dưới ngưỡng rượu đáng kể của nam là 30 g/ngày (AASLD 2023, định nghĩa NAFLD)."
+    },
+    {
+     "t": "Nhồi máu cơ tim / hội chứng vành cấp biểu hiện ở thượng vị",
+     "n": "Phải nghĩ tới ở người 77 tuổi nhưng hiện ít khả năng: không đau ngực, không khó thở, điện tim không đổi, có lời giải tiêu hóa rõ. Chưa loại hoàn toàn vì chưa có troponin."
+    },
+    {
+     "t": "Cơn suy thượng thận cấp",
+     "n": "Người đang dùng corticoid mà ói, tiêu chảy thì phải xét tới (ESE/ES 2024, R 3.2). Lúc này huyết áp giữ được khi đứng, tỉnh, đã hết ói nên chưa phải cơn; vẫn phải tăng liều và theo dõi."
+    },
+    {
+     "t": "Tiêu chảy xâm nhập do vi khuẩn (lỵ, Salmonella…)",
+     "n": "Chưa có sốt, phân nhầy máu; kiểu khởi phát rất sớm, nôn nổi trội hợp độc tố hơn (QĐ 5642/2015, mục 3.1, 3.2). Theo dõi, xuất hiện sốt hay máu thì xét lại."
+    },
+    {
+     "t": "Viêm túi mật cấp",
+     "n": "Không đau khu trú hạ sườn phải, Murphy âm, không sốt."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Theo dõi tại phòng khám 1–2 giờ: mạch, huyết áp nằm – đứng, số lần ói và đi cầu, thử uống; ghi lại điện tim sau khoảng 1 giờ; ổn mới cho về cùng con gái",
+     "v": "c",
+     "n": "Người 77 tuổi, đang dùng corticoid, có nỗi lo về tim: điện tim ghi lại khi cần (ESC 2023, mục 3.2); uống thuốc chỉ đủ khi huyết động ổn và không ói, tiêu chảy kéo dài (ESE/ES 2024, R 3.1A, 3.1B). Thời gian 1–2 giờ là chọn của ca này, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Bù nước – điện giải bằng dung dịch ORS uống từng ngụm, ăn lại món mềm khi đỡ ói",
+     "v": "c",
+     "n": "Mất nước độ 1 còn uống được: bù đường uống bằng ORESOL (QĐ 5642/2015, mục 4.2.3a). ORS áp lực thẩm thấu giảm là lựa chọn đầu tay (IDSA 2017, KC 39); người già tiêu chảy nặng nên dùng dung dịch điện giải cân bằng (ACG 2016, KC 5)."
+    },
+    {
+     "t": "Không cho ngưng prednisolon; tăng liều trong đợt bệnh: uống thêm 5 mg tối nay (tổng 10 mg/ngày, 2–5 ngày đến khi khỏe) HOẶC tiêm bắp hydrocortison 100 mg nếu còn ói, tiêu chảy kéo dài hay không giữ được thuốc",
+     "v": "c",
+     "n": "Đang hoặc mới dùng corticoid mà bị stress phải được bù liều (ESE/ES 2024, R 3.1). Stress nhẹ, huyết động ổn: đường uống, prednisolon dưới 10 mg thì tăng lên 10 mg/ngày chia 1–2 lần (R 3.1A; Bảng 8). Ói hoặc tiêu chảy kéo dài: đường tiêm, 100 mg hydrocortison tiêm bắp, lặp lại sau 6 giờ nếu cần (R 3.1B; Bảng 8). Ông mới ói 2 lần, đã ngưng ói nên cả hai cách đều chấp nhận."
+    },
+    {
+     "t": "Lập sẵn phương án cơn suy thượng thận: ói lại, không uống được, tụt huyết áp, lơ mơ hoặc mệt lả thì tiêm ngay hydrocortison 100 mg, truyền NaCl 0,9% và chuyển cấp cứu",
+     "v": "c",
+     "n": "Đang dùng corticoid mà huyết động không ổn, ói hoặc tiêu chảy: xét cơn suy thượng thận bất kể liều; nghi cơn thì tiêm corticoid đường ngoài tiêu hóa và bù dịch (ESE/ES 2024, R 3.2). Không chờ xét nghiệm: 100 mg hydrocortison tĩnh mạch hoặc tiêm bắp rồi bù nhanh NaCl 0,9% (ESE/ES 2024, phần cơn suy thượng thận)."
+    },
+    {
+     "t": "Kháng sinh: quyết theo tiêu chuẩn chứ không theo lời xin – chưa dùng, giải thích và hẹn xét lại HOẶC cân nhắc dùng azithromycin 0,5 g/ngày × 5 ngày vì tuổi cao, đang dùng corticoid",
+     "v": "c",
+     "n": "Hai cách đều có nguồn. Chưa dùng: tiêu chảy cấp phân nước, không đi nước ngoài gần đây thì không khuyến cáo kháng sinh kinh nghiệm (IDSA 2017, KC 36; ACG 2016, KC 9, 10; WHO AWaRe 2022, chương 14). Cân nhắc dùng: khi chưa có vi sinh, người già thuộc nhóm phải cân nhắc (QĐ 5642/2015, mục 4.2.1); IDSA cũng chừa ngoại lệ cho người suy giảm miễn dịch. Nếu dùng: azithromycin là thuốc thay thế (QĐ 5642/2015, mục 4.2.2a), tránh quinolon ở người già dùng corticoid (Hướng dẫn sử dụng kháng sinh BYT 2015, nhóm quinolon)."
+    },
+    {
+     "t": "Gỡ nỗi lo tim: nói rõ hiện chưa thấy dấu hiệu nhồi máu nhưng chưa loại hết; đau ngực hay thượng vị quá 15 phút hoặc tái lại trong 1 giờ, khó thở, vã mồ hôi, ngất thì gọi 115, không tự chạy xe đi",
+     "v": "c",
+     "n": "Dấu báo động đau kéo dài > 15 phút hoặc tái phát trong 1 giờ (ESC 2023, mục 3.1.1). Nghi hội chứng vành cấp: gọi cấp cứu 115, không khuyến cáo người bệnh tự đi xe đến viện (QĐ 2187/2019, phần xử trí trước khi nhập viện)."
+    },
+    {
+     "t": "Loại viêm gan virus bằng HBsAg và anti-HCV (test nhanh tại giường tối nay hoặc máu sáng mai); ghi rõ lượng rượu đang uống",
+     "v": "c",
+     "n": "HBsAg cho viêm gan B, anti-HCV cho viêm gan C (ACG 2017, KC 2, 3). Lượng, kiểu và tiền sử uống rượu phải được ghi ở mọi người gan nhiễm mỡ (EASL-EASD-EASO 2024, khuyến cáo về rượu)."
+    },
+    {
+     "t": "Hẹn 7 giờ sáng mai khi có kỹ thuật viên: khám lại; công thức máu, ure – creatinin, điện giải, đường huyết, troponin, AST, ALT, tiểu cầu, ferritin và độ bão hòa transferrin; sốt, phân máu hoặc không đỡ thì cấy phân, cấy máu",
+     "v": "c",
+     "n": "Lặp lại men gan trước khi đánh giá tiếp (ACG 2017, KC 1, 7). Cấy máu cho người nhiễm trùng huyết, suy giảm miễn dịch hoặc nghi sốt thương hàn (IDSA 2017, KC 9); xét nghiệm phân khi nặng, có máu hoặc kéo dài quá 7 ngày (ACG 2016, KC 2)."
+    },
+    {
+     "t": "Lập kế hoạch bỏ 'thuốc khớp' an toàn: không tự ngưng; khi khỏe giảm dần có theo dõi, hoặc đo cortisol 8 giờ sáng trước khi ngưng; theo dõi đường sau ăn; ghi giấy mang theo người là đang dùng corticoid",
+     "v": "c",
+     "n": "Đang ở liều sinh lý (prednisolon 4–6 mg), muốn ngưng thì giảm dần kèm theo dõi hoặc thử cortisol sáng (ESE/ES 2024, R 2.6, 2.7). Có dấu Cushing thì coi như đã bị suy thượng thận do corticoid (R 2.10). Người bệnh phải được dạy và có thông tin về thuốc (R 1.2, 1.3). Đường huyết: ADA 2026, KC 2.18."
+    },
+    {
+     "t": "Gan nhiễm mỡ: sau khi khỏi bệnh cấp, đo đàn hồi gan (VCTE hoặc xét nghiệm ELF) HOẶC thay đổi lối sống 1 năm rồi tính lại FIB-4",
+     "v": "c",
+     "n": "FIB-4 2,31 (77 tuổi, AST 42, ALT 49, tiểu cầu 200): trên ngưỡng thấp 2,0 của người > 65 tuổi, dưới 2,67. EASL-EASD-EASO 2024 (mục FIB-4, Hình 2) cho hai cách; AASLD 2023 (Hình 2) làm đánh giá bước hai bằng VCTE/ELF hoặc chuyển chuyên khoa."
+    },
+    {
+     "t": "Lối sống theo sức: giảm cân từ từ chừng 2–3,3 kg, ăn đủ đạm, đi bộ và tập cơ chân, bỏ rượu thuốc, bớt đồ ngọt và đồ chế biến sẵn",
+     "v": "c",
+     "n": "Giảm ≥ 5% cân nặng (EASL-EASD-EASO 2024) hoặc 3–5% (AASLD 2023) để giảm mỡ gan. Vận động mức vừa trên 150 phút/tuần nếu làm được, ăn đủ đạm khi yếu cơ, tránh rượu (EASL-EASD-EASO 2024); tập còn chống yếu cơ (AASLD 2023)."
+    },
+    {
+     "t": "Đau gối: không dùng corticoid toàn thân hay NSAID; chườm ấm, tập khớp, hẹn khám khớp; cần giảm đau thì paracetamol ≤ 2 g/ngày ngắn ngày HOẶC chờ men gan lặp lại rồi mới dùng",
+     "v": "c",
+     "n": "Thoái hóa khớp gối: corticosteroid không có chỉ định đường toàn thân; chườm nóng, vật lý trị liệu; paracetamol 1–2 g/ngày (QĐ 361/2014, Thoái hóa khớp gối mục 4.2). Cùng tài liệu, phụ lục thuốc giảm đau 3.1: chống chỉ định paracetamol khi đang tăng men gan – vì hai chỗ khác nhau nên ghi cả hai cách. NSAID dùng cùng corticoid tăng nguy cơ xuất huyết tiêu hóa (JSGE 2026)."
+    },
+    {
+     "t": "Men vi sinh trong đợt tiêu chảy",
+     "v": "a",
+     "n": "ACG 2016 (KC 6) không khuyến cáo ở người lớn; IDSA 2017 (KC 49) có mức yếu cho người miễn dịch bình thường. Dùng hay không đều được."
+    },
+    {
+     "t": "Thuốc hỗ trợ: smecta, hoặc loperamid ngắn hạn khi phân không máu và không sốt",
+     "v": "a",
+     "n": "QĐ 5642/2015 (mục 4.2.3b): dùng được smecta, không lạm dụng loperamid. Loperamid có thể dùng ở người lớn miễn dịch bình thường tiêu chảy phân nước, tránh khi sốt hay tiêu chảy viêm (IDSA 2017, KC 47)."
+    },
+    {
+     "t": "Kê silymarin 'bổ gan'",
+     "v": "a",
+     "n": "Không phải phần bắt buộc của xử trí gan nhiễm mỡ; không thay được giảm cân, vận động."
+    },
+    {
+     "t": "Bàn về nguy cơ tim mạch, mỡ máu và statin ở lần tái khám",
+     "v": "a",
+     "n": "Statin an toàn ở người gan nhiễm mỡ (AASLD 2023, mục statin)."
+    },
+    {
+     "t": "Hỏi tên xe bánh mì, báo trạm y tế vì có người khác cũng bị; dặn ăn chín uống chín, rửa tay",
+     "v": "a",
+     "n": "Xét nghiệm phân dành cho người nguy cơ lây cao hoặc khi có vụ dịch (ACG 2016, KC 1); phòng bệnh: an toàn thực phẩm (QĐ 5642/2015, mục 6)."
+    },
+    {
+     "t": "Chuyển tuyến trên tối nay để làm troponin và xét nghiệm máu dù đã ổn",
+     "v": "a",
+     "n": "Chấp nhận được nếu bác sĩ còn nghi hội chứng vành cấp; với dữ kiện hiện tại (không triệu chứng ngực, điện tim hai lần không đổi) chưa bắt buộc."
+    },
+    {
+     "t": "Bảo ông ngưng ngay 'thuốc khớp' từ tối nay vì thuốc làm đau bụng, hại gan",
+     "v": "h",
+     "n": "Ngưng đột ngột sau nhiều tháng corticoid đúng lúc đang ói, tiêu chảy có thể gây cơn suy thượng thận đe dọa tính mạng (ESE/ES 2024, R 3.1, 3.2 và phần cơn suy thượng thận)."
+    },
+    {
+     "t": "Kê kháng sinh cho ông vui lòng mà không xét tiêu chuẩn, hoặc bảo con gái ra tiệm mua thêm",
+     "v": "w",
+     "n": "Phần lớn tiêu chảy cấp không cần kháng sinh (WHO AWaRe 2022, chương 14); dùng theo đòi hỏi còn củng cố thói quen tự mua thuốc."
+    },
+    {
+     "t": "Kê ciprofloxacin hoặc levofloxacin",
+     "v": "w",
+     "n": "Quinolon: viêm, đứt gân tăng ở người cao tuổi hoặc dùng cùng corticosteroid (Hướng dẫn sử dụng kháng sinh BYT 2015); còn gây rối loạn đường huyết, mê sảng (WHO AWaRe 2022, chú thích Bảng 14.6)."
+    },
+    {
+     "t": "Cho thuốc giảm đau kháng viêm (NSAID) để thay 'thuốc khớp'",
+     "v": "w",
+     "n": "NSAID dùng cùng corticoid tăng nguy cơ xuất huyết tiêu hóa trên (JSGE 2026); người già, gan nhiễm mỡ, đang mất nước."
+    },
+    {
+     "t": "Cho uống aspirin vì ông sợ nhồi máu",
+     "v": "w",
+     "n": "Aspirin 150–325 mg chỉ đặt ra khi nghi hội chứng vành cấp và không chống chỉ định (QĐ 2187/2019); ở đây chưa nghi, lại thêm nguy cơ xuất huyết khi đi cùng corticoid (JSGE 2026)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Bệnh cấp: viêm dạ dày – ruột cấp (tiêu chảy cấp phân nước) nghi do độc tố trong thức ăn đường phố; mất nước độ 1 (QĐ 5642/2015, mục 3.1, 3.2).",
+     "Bệnh mạn: gan nhiễm mỡ liên quan rối loạn chuyển hóa (MASLD; tên cũ NAFLD), chưa biết mức xơ hóa – FIB-4 2,31, vùng chưa xác định ở người > 65 tuổi (EASL-EASD-EASO 2024, Hình 2).",
+     "Yếu tố làm nặng: prednisolon tự mua chừng 5 tháng, có dấu cường corticoid; coi như có nguy cơ suy thượng thận (ESE/ES 2024, R 2.10).",
+     "Đã xét và loại: viêm gan B, C (test nhanh âm); viêm gan do rượu (rượu khoảng 9,5 g/ngày, không vàng da).",
+     "Hội chứng vành cấp: hiện ít khả năng, chưa loại hoàn toàn (chưa có troponin).",
+     "Bệnh kèm: tăng huyết áp đang dùng amlodipin; rối loạn đường huyết lúc đói từ trước; thừa cân kiểu người châu Á; đau hai gối chưa được khám."
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: bắt đầu từ bữa ăn (ăn gì, lúc nào, ai cùng bị), số lần ói – đi cầu, máu, sốt, lượng nước tiểu. Người 77 tuổi than tức đầy thượng vị thì hỏi ngay đau ngực, khó thở, vã mồ hôi, ngất (ESC 2023, mục 3.1.1). Rồi hỏi thuốc theo cách cụ thể: thuốc đau khớp, thuốc mua ngoài tiệm, thuốc nam, cho xem vỉ (ACG 2017, KC 11). Cuối cùng hỏi điều ông lo nhất.",
+     "Khám: toàn trạng, mức mất nước, huyết áp nằm – đứng, bụng, tim phổi; nhìn mặt, gáy, da, cơ gốc chi. Cận lâm sàng tối nay: điện tim, đường mao mạch, test nhanh HBsAg và anti-HCV.",
+     "Vì sao không dừng ở 'trúng thực': nó giải thích được ói, tiêu chảy, đau quặn, khát, nhưng KHÔNG giải thích được mỡ gan trên siêu âm từ trước, ALT và triglycerid cao ở lần khám sức khỏe, mặt tròn, da bầm, yếu gốc chi, tăng cân.",
+     "Vì sao không quy hết cho gan: gan nhiễm mỡ thường không triệu chứng hoặc mơ hồ (AASLD 2023), KHÔNG giải thích ói, tiêu chảy xảy ra 3 giờ sau bữa ăn ở cả hai người. Ủ bệnh ngắn, nôn, phân nước, không sốt hợp kiểu độc tố tụ cầu (QĐ 5642/2015, mục 3.2); đây là suy luận lâm sàng, không có xét nghiệm xác định.",
+     "MASLD: có mỡ gan trên siêu âm, đủ cả năm tiêu chí tim chuyển hóa (BMI ≥ 23 ở người châu Á, vòng eo ≥ 90 cm, đường đói 5,6–6,9 mmol/L, triglycerid ≥ 1,7, HDL < 1,0 mmol/L, huyết áp đang điều trị) (EASL-EASD-EASO 2024, Bảng 3). Rượu dưới 30 g/ngày (AASLD 2023; EASL-EASD-EASO 2024, Hình 1).",
+     "Corticoid đóng vai gì: là nguyên nhân gây mỡ gan do thuốc phải hỏi (EASL-EASD-EASO 2024, Bảng 4), làm nặng rối loạn chuyển hóa và gây mỡ gan (AASLD 2023, Bảng 3). Mỡ gan đã có trước khi ông uống thuốc nên không quy hết cho thuốc, nhưng từ độ 1 lên độ 2 sau khi dùng thì thuốc nhiều khả năng góp phần (suy luận, không chứng minh được).",
+     "FIB-4 = tuổi × AST / (tiểu cầu × căn bậc hai ALT) = 77 × 42 / (200 × 7) = 2,31. Người > 65 tuổi dùng ngưỡng thấp 2,0 thay cho 1,3 (EASL-EASD-EASO 2024; AASLD 2023, Hình 2). Dùng số của 6 tuần trước, không dùng số lấy lúc đang bệnh cấp (AASLD 2023).",
+     "Viêm gan virus: test nhanh HBsAg, anti-HCV âm (ACG 2017, KC 2, 3). Viêm gan do rượu: 30 ml × 40% × 0,79 ≈ 9,5 g cồn/ngày, không vàng da, AST/ALT 0,86 – không đạt tiêu chí (ACG 2024, Bảng 5). Nên hỏi thêm người nhà để xác nhận lượng rượu.",
+     "Tim: điện tim không đổi, không triệu chứng ngực, có lời giải tiêu hóa. Nhưng người ≥ 75 tuổi ít có mặt trong các nghiên cứu (ESC 2023, mục 12.3.4.1) và điện tim có thể bình thường dù đang có hội chứng vành cấp (mục 3.2.2). CHƯA loại được tối nay: hội chứng vành cấp không ST chênh – làm troponin sáng mai, có triệu chứng thì chuyển ngay."
+    ],
+    "phan_tich_xu_tri": [
+     "Theo dõi tại chỗ rồi mới cho về: ông uống được, huyết áp giữ khi đứng, nhà cách 4 km, con gái ở cùng. Điều kiện cho về (chọn của ca này, không có trong tài liệu đã tải): 1–2 giờ không ói thêm, uống được, giữ được viên thuốc, điện tim không đổi, không triệu chứng ngực. Thiếu một điều thì chuyển.",
+     "Corticoid: viên 'thuốc khớp' chính là prednisolon 5 mg, tương đương liều sinh lý (4–6 mg) (ESE/ES 2024, mục định nghĩa). Dùng 5 tháng là đủ lâu để ức chế trục; đợt dùng dưới 3–4 tuần mới được ngưng ngang (R 2.1). Đang ói, tiêu chảy thì phải tăng liều chứ không bỏ (R 3.1; Bảng 8). Hấp thu đường uống không chắc khi viêm dạ dày – ruột, nên ói lại là chuyển sang tiêm.",
+     "Kháng sinh: trả lời bằng tiêu chuẩn. Câu nói mẫu: 'Bác ơi, đi cầu phân nước, không sốt, không máu thì phần lớn tự khỏi, thuốc cần nhất là nước muối đường. Trụ sinh không làm mau cầm mà còn có hại. Nếu bác sốt, đi cầu ra máu, hay mệt hơn thì tôi xét lại liền.' Có nguồn cho chưa dùng (IDSA 2017, KC 36; ACG 2016, KC 9) và có nguồn cho cân nhắc dùng vì tuổi (QĐ 5642/2015, mục 4.2.1): chọn cách nào cũng phải nói rõ lý do.",
+     "Nỗi sợ tim: công nhận nỗi lo, nói phần đã kiểm (điện tim, mạch, huyết áp), phần chưa kiểm (men tim) và giờ làm, dấu phải gọi 115. Nói cả với chị Nhanh.",
+     "Gan: tối nay không làm gì thêm. Khi khỏi: đo đàn hồi gan, hoặc lối sống 1 năm rồi tính lại FIB-4 (EASL-EASD-EASO 2024, Hình 2). VCTE ≥ 8,0 kPa thì chuyển chuyên khoa gan; FIB-4 > 2,67 hay men gan cao quá 6 tháng cũng chuyển (AASLD 2023, Hình 2).",
+     "Người ≥ 75 tuổi: EASL-EASD-EASO 2024 không khuyến cáo chủ động đi tìm xơ hóa khi tiên lượng sống đã do bệnh ngoài gan quyết định (ví dụ tuổi rất cao). Ông còn đi chợ, tự sinh hoạt và đã có sẵn kết quả bất thường nên đáng đánh giá tiếp; vẫn nên hỏi ông muốn đi tới đâu."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oresol (ORS áp lực thẩm thấu giảm)",
+      "ham_luong": "Gói bột, pha đúng lượng nước ghi trên gói",
+      "lieu": "Uống từng ngụm, tổng chừng 2–4 L trong lúc bù nước; sau đó bù thêm sau mỗi lần đi cầu, ói, tối đa khoảng 2 L/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Bắt đầu ngay tại phòng khám",
+      "so_ngay": "Đến khi hết ói và đi cầu lỏng",
+      "ghi_chu": "IDSA 2017, KC 39, 43, Bảng 7; QĐ 5642/2015, mục 4.2.3a. Người già: theo dõi khó thở, phù khi uống nhiều."
+     },
+     {
+      "thuoc": "Prednisolon (liều tăng trong đợt bệnh)",
+      "ham_luong": "5 mg",
+      "lieu": "Thêm 5 mg tối nay; từ mai 10 mg/ngày chia 1–2 lần trong 2–5 ngày đến khi khỏe, rồi về 5 mg mỗi sáng",
+      "duong": "Uống",
+      "thoi_diem": "Sau khi đã hết ói; viên sáng như cũ",
+      "so_ngay": "2–5 ngày liều tăng; liều nền giữ đến khi có kế hoạch giảm",
+      "ghi_chu": "ESE/ES 2024, Bảng 8 (prednisolon dưới 10 mg thì tăng lên 10 mg); R 3.1A. Ói ra trong lúc uống thì chuyển tiêm."
+     },
+     {
+      "thuoc": "Hydrocortison (chỉ khi còn ói, tiêu chảy kéo dài hoặc nghi cơn suy thượng thận)",
+      "ham_luong": "100 mg",
+      "lieu": "100 mg một lần; lặp lại sau 6 giờ nếu cần; nghi cơn thì tiêm rồi chuyển cấp cứu",
+      "duong": "Tiêm bắp (hoặc tĩnh mạch)",
+      "thoi_diem": "Ngay khi có chỉ định",
+      "so_ngay": "Theo diễn tiến",
+      "ghi_chu": "ESE/ES 2024, Bảng 8; R 3.1B, 3.2."
+     },
+     {
+      "thuoc": "Azithromycin (chỉ khi bác sĩ cân nhắc thấy cần, không phải thuốc mặc định)",
+      "ham_luong": "500 mg",
+      "lieu": "0,5 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Một lần mỗi ngày",
+      "so_ngay": "5 ngày",
+      "ghi_chu": "QĐ 5642/2015, mục 4.2.2a (thuốc thay thế). Xem QT trước khi dùng (QTc 430 ms) và thận trọng rối loạn nhịp (WHO AWaRe 2022, chú thích Bảng 14.6). Không chọn quinolon vì tuổi và corticoid."
+     },
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "Thuốc đang dùng, giữ nguyên; đo huyết áp lại nếu chóng mặt."
+     },
+     {
+      "thuoc": "Paracetamol (khi đau gối, sau khi đã khỏi đợt này)",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg mỗi lần, không quá 2 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau, cách nhau ít nhất 6 giờ",
+      "so_ngay": "Ngắn ngày",
+      "ghi_chu": "QĐ 361/2014, Thoái hóa khớp gối mục 4.2.2 (1–2 g/ngày) và phụ lục 3.1 (cách nhau 6–8 giờ; chống chỉ định khi tăng men gan). Có thể chờ kết quả men gan sáng mai rồi mới cho."
+     }
+    ],
+    "dan_do": [
+     "KHÔNG tự bỏ viên 'thuốc khớp'. Đó là corticoid; bỏ ngang có thể tụt huyết áp, ngất (ESE/ES 2024). Cũng không mua thêm ngoài tiệm: từ nay bác sĩ kê và giảm.",
+     "Ói lại, không uống được, không giữ được thuốc, chóng mặt khi đứng, mệt lả, lơ mơ: đến ngay hoặc gọi 115, đưa giấy ghi đang dùng prednisolon (ESE/ES 2024, R 3.1B, 3.2).",
+     "Đau ngực hoặc thượng vị quá 15 phút hay tái lại trong 1 giờ, khó thở, vã mồ hôi, ngất: gọi 115, không tự chạy xe (ESC 2023, mục 3.1.1; QĐ 2187/2019).",
+     "Sốt, đi cầu ra máu hoặc nhầy, đau bụng tăng hay đau liên tục một chỗ, không đi tiểu: quay lại ngay, không chờ sáng.",
+     "Uống ORS từng ngụm; ăn cháo, súp; tạm nghỉ rượu thuốc.",
+     "Bảy giờ sáng mai đến khám và lấy máu, mang theo mọi thuốc đang uống và các giấy khám cũ.",
+     "Sau khi khỏi: hẹn khám lại để giảm thuốc, xem khớp gối và đánh giá gan; đi bộ, tập chân vừa sức, ăn đủ đạm, bớt đồ ngọt, bỏ rượu thuốc.",
+     "Ông bạn ăn cùng bánh cũng nên được khám nếu còn ói, tiêu chảy; lần sau tránh đồ ăn để ngoài lâu."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ông được theo dõi 2 giờ, uống được ORS, không ói thêm, điện tim lúc 22 giờ không đổi, rồi về cùng con gái với liều prednisolon tăng và giấy dặn. Sáng hôm sau đỡ nhiều; troponin bình thường, natri 137, kali 3,8, creatinin 96 µmol/L, AST 40, ALT 47, HBsAg và anti-HCV âm. Sau 3 tuần đo đàn hồi gan 7,4 kPa: tiếp tục lối sống, tính lại FIB-4 trong vòng 1 năm. Sau 6 tuần cortisol 8 giờ sáng 4,1 µg/dL, nên giữ liều sinh lý và hẹn thử lại sau vài tháng. Đến tháng thứ 5 ông bỏ hẹn vì bận đám giỗ, gối đau lại, ra tiệm mua thêm 'thuốc khớp' và ghé xe bánh mì cũ. Ông ói, tiêu chảy trở lại; lần này nhớ đưa giấy đang dùng corticoid nên được tăng liều ngay, không tụt huyết áp. Nhưng cân nặng đã lên 69 kg, ALT 68, đường sau ăn 12,8 mmol/L. Nguyên nhân tái phát: đau gối chưa được giải quyết, thói quen tự mua thuốc, quay lại chỗ ăn cũ và mất theo dõi.",
+ "nhieu": [
+  "Đòi kháng sinh: ông mở lời bằng xin trụ sinh, con gái hùa theo. Nếu bác sĩ chiều lòng ngay thì buổi khám kết thúc ở 'trúng thực' và không ai hỏi tới thuốc khớp.",
+  "Bữa bánh mì khớp với triệu chứng nên dễ dừng suy nghĩ ở bệnh cấp.",
+  "Ông không coi 'thuốc khớp' là thuốc; hỏi chung chung chỉ ra amlodipin.",
+  "Nỗi sợ nhồi máu nằm sau lời xin trụ sinh; chỉ nói khi được hỏi điều lo nhất."
+ ],
+ "bai_hoc_bien": [
+  "Hai chẩn đoán cùng lúc: với mỗi chẩn đoán, hỏi 'dữ kiện nào nó không giải thích được'.",
+  "Đòi kháng sinh: trả lời bằng tiêu chuẩn (sốt, máu, miễn dịch, tuổi) và hẹn xét lại.",
+  "Corticoid tự mua: vừa là chuyện gan – đường huyết, vừa là chuyện cấp cứu nếu ngưng ngang lúc đang bệnh.",
+  "Ngoài giờ không có kỹ thuật viên: vẫn hỏi, khám, điện tim, đường mao mạch, test nhanh; phần còn lại hẹn giờ và nói rõ cái gì chưa loại.",
+  "Tái phát: trị đúng đợt này chưa đủ nếu không giải quyết đau gối, chỗ mua thuốc và lịch theo dõi."
+ ],
+ "diem_nho": [
+  "Người > 65 tuổi: ngưỡng thấp của FIB-4 là 2,0 (EASL-EASD-EASO 2024; AASLD 2023); không tính FIB-4 lúc bệnh cấp (AASLD 2023).",
+  "Đang dùng corticoid mà ói, tiêu chảy: nghĩ tới cơn suy thượng thận, bù liều, ói kéo dài thì tiêm (ESE/ES 2024, R 3.1, 3.2).",
+  "Điện tim bình thường chưa loại hội chứng vành cấp (ESC 2023, mục 3.2.2).",
+  "Tiêu chảy cấp phân nước: bù dịch là chính; người già là nhóm phải cân nhắc kháng sinh theo QĐ 5642/2015 nhưng không phải cứ già là kê.",
+  "Quinolon + tuổi cao + corticoid: nguy cơ đứt gân (BYT 2015)."
+ ],
+ "nguon": [
+  "EASL-EASD-EASO 2024 – bệnh gan nhiễm mỡ (MASLD) – TL-0204 – Hình 1, 2, 3; Bảng 3, 4; khuyến cáo về rượu, giảm cân, vận động",
+  "AASLD 2023 – NAFLD – TL-0207 – định nghĩa, Bảng 3, Hình 2, mục giảm cân, vận động, statin",
+  "ACG 2024 – bệnh gan do rượu – TL-0202 – Bảng 5",
+  "ACG 2017 – men gan bất thường – TL-0231 – Bảng 1 (KC 1–7, 11)",
+  "IDSA 2017 – tiêu chảy nhiễm trùng – TL-0230 – KC 9, 36, 39, 41, 43, 47, 49, Bảng 7",
+  "ACG 2016 – tiêu chảy cấp ở người lớn – TL-0233 – Bảng 1 (KC 1, 2, 5, 6, 9, 10)",
+  "WHO AWaRe 2022 – TL-0018 – chương 14, Bảng 14.6",
+  "BYT, QĐ 5642/2015 – bệnh tiêu chảy do vi khuẩn – TL-0038 – mục 3, 4.2, 6",
+  "Bộ Y tế 2015 – Hướng dẫn sử dụng kháng sinh – TL-0015 – nhóm quinolon",
+  "ESC 2023 – hội chứng vành cấp – TL-0069 – mục 3.1.1, 3.2, 12.3.4.1",
+  "BYT, QĐ 2187/2019 – hội chứng mạch vành cấp – TL-0033 – xử trí trước nhập viện",
+  "ESE/ES 2024 – suy thượng thận do glucocorticoid – TL-0063 – R 1–3, Bảng 1, 5, 8",
+  "ADA 2026 – chẩn đoán, phân loại đái tháo đường – TL-0674 – KC 2.18",
+  "JSGE 2026 – loét dạ dày tá tràng – TL-0190 – NSAID, aspirin liều thấp dùng cùng corticoid",
+  "BYT, QĐ 361/2014 – bệnh cơ xương khớp – TL-0286 – thoái hóa khớp gối, phụ lục thuốc giảm đau"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 27/12/2026. Đã đọc: TL-0204, TL-0207, TL-0188 (dòng ngưỡng FIB-4), TL-0202, TL-0231, TL-0230, TL-0233, TL-0018 (chương 14), TL-0038 (tiêu chảy do vi khuẩn), TL-0015 (quinolon), TL-0069, TL-0033, TL-0063, TL-0674, TL-0190, TL-0286.",
+  "Không có trong tài liệu đã tải: thời gian theo dõi 1–2 giờ tại phòng khám và bộ điều kiện cho về; cách pha gói ORS; thể tích, độ cồn của rượu thuốc (dữ kiện dựng ca); số liệu diễn tiến trong kết cục.",
+  "Chẩn đoán độc tố tụ cầu là suy luận lâm sàng theo dịch tễ và thời gian ủ bệnh, không có xét nghiệm xác định.",
+  "Hai cách được ghi song song: kháng sinh ở người già tiêu chảy phân nước; đánh giá bước hai khi FIB-4 chưa xác định; mức giảm cân (≥ 5% hoặc 3–5%); paracetamol khi men gan tăng nhẹ; liều corticoid đường uống hoặc tiêm theo mức ói."
+ ]
+}
