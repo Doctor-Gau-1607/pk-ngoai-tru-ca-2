@@ -1,0 +1,859 @@
+{
+ "ma_ca": "TH-0032",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TH_kho_tieu_chuc_nang",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Khó tiêu chức năng",
+  "chan_doan_phai_loai_tru": [
+   "Loét dạ dày-tá tràng",
+   "Ung thư dạ dày"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Sai lầm của người đi trước",
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Phủ nhận triệu chứng nặng",
+  "rang_buoc_nguon_luc": "Không có xét nghiệm nào",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Shipper",
+  "yeu_to_khoi_phat": "Tiếp xúc động vật",
+  "thuoc_dang_dung": "Thuốc đái tháo đường đang dùng",
+  "ly_do_that_su_den_kham": "Muốn được nghỉ khỏi công việc"
+ },
+ "benh_nhan": {
+  "ten": "Nghiêm Thị Kim Tuyến",
+  "tuoi": 45,
+  "gioi": "Nữ",
+  "nghe": "Shipper: giao đồ ăn và bưu kiện bằng xe máy qua ứng dụng",
+  "can_nang": 54,
+  "chieu_cao": 156,
+  "xung_ho": "Bác sĩ gọi chị là 'chị Tuyến'. Chị xưng 'em', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Lanh lẹ, cứng cỏi, quen tự lo; hay cười trừ, gạt đi 'không sao đâu'. Một mình nuôi con gái đang học đại học, sợ mất tài khoản giao hàng.",
+  "kieu_nhieu": "Phủ nhận triệu chứng nặng: hỏi cảm giác ('có mệt không, có sao không') thì đáp 'không sao, đầy tí à'. Hỏi việc cụ thể (hôm qua ăn mấy bữa, mấy chén; có lần nào phải tấp xe; quần rộng không) thì dần kể thật.",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c4916a",
+   "toc": "#2b221d",
+   "kieuToc": "bui",
+   "ao": "#2f8f5b",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Đầy bụng, ăn mau no nhiều tháng; xin thuốc và giấy nghỉ vài hôm",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám không làm được xét nghiệm nào (không máu, không phân, không test H. pylori, máy thử đường huyết đang hết que) và không có máy siêu âm; vì vậy cũng không có X-quang, CT, nội soi. Có huyết áp kế, nhiệt kế, máy đo SpO₂, máy điện tim. Bệnh viện huyện cách 8 km có nội soi dạ dày, xét nghiệm máu, soi phân và siêu âm."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Nghiêm Thị Kim Tuyến, 45 tuổi, shipper, ghé lúc 13 giờ, còn mặc áo khoác giao hàng, điện thoại báo đơn liên tục. Chị xin thuốc đầy bụng và một tờ giấy nghỉ vài hôm. Đang điều trị đái tháo đường. Sinh hiệu: HA 118/74 mmHg, mạch 84 l/p, nhiệt độ 36,7 °C, nhịp thở 17 l/p, SpO₂ 99%. Cân nặng 54 kg, cao 156 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Chị Tuyến tỉnh, huyết động ổn, không xuất huyết, không nôn dai dẳng, và đã ăn uống được sau cơn run: nhập viện để 'ổn định đường huyết và soi dạ dày' là quá tay. Chị mất vài ngày chạy đơn, con gái sinh viên phải vào trông, trong khi việc cần làm làm được ngay ngoài viện: ngưng metoclopramid, giảm thuốc gây hạ đường huyết và hẹn nội soi (ADA 2026, mục 6; VNAGE 2024, KC 1). Lần sau chị càng ngại nói ra cơn run vì sợ bị giữ lại.",
+    "chuyen_tuyen": "Chuyển chị lên bệnh viện tỉnh để 'đo làm rỗng dạ dày' vì nhãn liệt dạ dày là đi sai thứ tự: chị không nôn, không buồn nôn trội, chưa nội soi; phải xem lại thuốc và loại tổn thương thực thể trước đã (ADA 2026, mục 12; Rome V 2026, Treatment). Chị tốn một ngày lương và tiền xét nghiệm, còn cơn hạ đường huyết khi đang chạy xe vẫn chưa được xử trí nếu chờ tuyến trên.",
+    "cap_cuu": "Lúc khám chị tỉnh, mạch 84, huyết áp 118/74, không có triệu chứng hạ đường huyết và không đau bụng cấp: gọi cấp cứu, truyền glucose không có chỉ định. Người bệnh tỉnh, tự uống được thì xử trí hạ đường huyết bằng đường uống (QĐ 5481/2020, Phần 6, mục 1c). Chị hoảng, mất buổi làm và không được dạy tự xử trí cho lần sau."
+   },
+   "loi_mo": "Bác sĩ cho em xin toa thuốc đầy bụng, với cái giấy nghỉ vài bữa. Bên phòng mạch kia nói em bị liệt dạ dày do tiểu đường rồi, bác sĩ cho uống tiếp thuốc đó là được. Em không sao đâu, đầy tí à.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "118/74",
+    "nhiet": "36,7",
+    "nhip_tho": 17,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đầy bụng, ậm ạch sau ăn đã lâu, dạo này ăn ít hẳn. Muốn xin thuốc và giấy nghỉ vài hôm.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "dac_diem",
+     "noi_dung": "Ăn chừng nửa chén là no ngang, sau ăn đầy tức trên rốn 2–3 giờ, gần như ngày nào cũng vậy, mấy tháng liền. Thỉnh thoảng tức nhẹ trên rốn sau ăn. Không ợ nóng, không ợ chua. Đi cầu bình thường, đi xong không đỡ đầy. Không đau quặn từng cơn sau bữa nhiều mỡ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng kiểu khó chịu sau ăn (PDS)"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Tám tháng trước đi giao hàng gặp con chó con bị bỏ bên lề, ỉa chảy, chị chở về tắm rửa, dọn phân. Vài ngày sau chị bị nôn, đi tiêu lỏng, sốt nhẹ 3 ngày, mua thuốc uống rồi hết. Từ đợt đó bụng không còn như trước, ăn mau no. Con chó giờ khỏe, vẫn nuôi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiếp xúc động vật, khởi phát sau viêm dạ dày – ruột cấp",
+     "dieu_kien_lo": "Khi bác sĩ hỏi bắt đầu từ bao giờ, trước đó có đợt ốm, tiêu chảy hay chuyện gì."
+    },
+    {
+     "id": "bs_truoc",
+     "noi_dung": "Sáu tuần trước khám ở phòng mạch gần bến xe. Bác sĩ nghe có tiểu đường, ăn mau no, đường lúc cao lúc thấp thì ghi toa 'liệt dạ dày do đái tháo đường', không xét nghiệm, không soi; kê metoclopramid 10 mg ngày 3 lần trước ăn, dặn ăn ít lại. Hết thuốc chị cầm toa cũ ra nhà thuốc mua tiếp, sáng nay vẫn uống.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chẩn đoán và toa của người đi trước",
+     "dieu_kien_lo": "Khi bác sĩ hỏi đã khám ở đâu, đang uống gì, xin xem toa."
+    },
+    {
+     "id": "tac_dung_phu",
+     "noi_dung": "Chừng ba tuần nay tối ngồi là hai chân bứt rứt, phải đứng dậy đi tới đi lui; trưa chạy xe hay ríu mắt. Chị tưởng do cà phê.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Bồn chồn không yên: nghĩ tới ngoại tháp do metoclopramid",
+     "dieu_kien_lo": "Khi bác sĩ hỏi từ lúc uống thuốc đó chân tay, giấc ngủ, trong người có gì khác."
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Sáng nửa ổ bánh mì ăn không hết. Trưa hầu như bỏ, có hôm chỉ ly trà sữa. Tối nửa chén cơm. Trước đây chị ăn hai chén.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Giảm nhẹ: thực ra ăn rất ít, bỏ bữa",
+     "dieu_kien_lo": "Hỏi 'ăn uống được không' thì đáp 'được, ăn ít cho nhẹ người'. Chỉ kể thật khi bác sĩ hỏi từng bữa hôm qua ăn gì, mấy chén, bỏ bữa nào."
+    },
+    {
+     "id": "ha_duong",
+     "noi_dung": "Hai tuần nay có 3 lần đang chạy xe thì tay run, vã mồ hôi, hoa mắt, tim đập thình thịch; phải tấp vào lề uống ly trà sữa mới đỡ. Một lần dừng đèn đỏ chân khuỵu, xe nghiêng, may chị chống kịp. Một tối về run quá, con gái lấy máy thử đường của nhà đo: 3,2 mmol/L. Ít khi chị đo.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Hạ đường huyết khi đang chạy xe (bị phủ nhận)",
+     "dieu_kien_lo": "Hỏi 'có mệt, có sao không' thì đáp 'không, khỏe re'. Chỉ kể khi bác sĩ hỏi cụ thể: có lần nào phải tấp xe, ngừng giữa đơn, run tay vã mồ hôi, suýt té, hay đo đường ở nhà thấp không."
+    },
+    {
+     "id": "sut_can",
+     "noi_dung": "Quần giao hàng rộng, phải siết thêm một nấc thắt lưng. Cân ở nhà thuốc hồi đầu năm 57 kg, nay 54 kg.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Sụt khoảng 3 kg (khoảng 5%)",
+     "dieu_kien_lo": "Khi bác sĩ hỏi quần áo, thắt lưng, cân nặng lần gần nhất cụ thể bao nhiêu."
+    },
+    {
+     "id": "dtd",
+     "noi_dung": "Đái tháo đường típ 2 bốn năm, uống metformin 500 mg sáng và tối sau ăn. Bốn tháng trước trạm y tế thêm gliclazid phóng thích kéo dài 60 mg mỗi sáng vì HbA1c 8,1%. Sáng nào chị cũng uống đủ, kể cả hôm không ăn mấy. Sổ khám đó ghi creatinin 64 µmol/L, eGFR 98.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đái tháo đường đang dùng (có sulfonylurea)"
+    },
+    {
+     "id": "bien_chung",
+     "noi_dung": "Không tê, châm chích bàn chân. Không choáng khi đứng dậy, tiểu bình thường. Không nôn, ít khi buồn nôn, chưa từng ói ra thức ăn từ bữa trước.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không nôn trội, chưa thấy bệnh thần kinh tự chủ"
+    },
+    {
+     "id": "bao_dong_am",
+     "noi_dung": "Không nôn máu, không đi cầu phân đen, không nuốt nghẹn hay đau khi nuốt, không sờ thấy u cục. Trong nhà không ai ung thư dạ dày, thực quản.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc dấu báo động"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không uống thuốc đau nhức, không aspirin, không thuốc nam. Cả tháng nay không uống kháng sinh, không thuốc bao tử. Chưa từng soi dạ dày hay thử vi khuẩn HP.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại thuốc gây khó tiêu, điều kiện test H. pylori"
+    },
+    {
+     "id": "sinh_hoat",
+     "noi_dung": "Cà phê sữa đá 2–3 ly mỗi ngày. Không rượu bia, không thuốc lá. Chạy xe từ 7 giờ sáng tới 9 giờ tối, mùa này đơn Tết nhiều.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "kinh",
+     "noi_dung": "Kinh đều, kỳ gần nhất cách đây 12 ngày, đang đặt vòng.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Từ lần suýt đổ xe chị sợ, chỉ muốn nghỉ cho khỏe người. Nhưng ứng dụng tính điểm: nghỉ, hủy đơn nhiều không có giấy thì bị khóa tài khoản. Chị ngại kể cơn run vì sợ bác sĩ bảo không được chạy nữa, con gái đang học năm hai cần tiền.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật: muốn được nghỉ việc",
+     "dieu_kien_lo": "Khi bác sĩ hỏi cần giấy nghỉ để làm gì, chị lo nhất điều gì, công việc dạo này ra sao."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, niêm mạc hồng, không vàng da, môi và da không khô. Không hạch thượng đòn. BMI 22,2.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng. Ấn tức nhẹ vùng thượng vị, không phản ứng thành bụng, không khối, gan lách không to, không óc ách lúc đói, Murphy âm tính.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, không dấu thần kinh khu trú. Cảm giác monofilament hai bàn chân còn đủ, phản xạ gân gót đều. Ngồi chờ liên tục đổi chân, nhịp gót: nói 'khó chịu, muốn đứng dậy'. Không cử động bất thường ở mặt, lưỡi.",
+     "k": 1
+    },
+    "run_nghi": {
+     "a": "Không run khi nghỉ hay khi giữ tư thế, trương lực cơ bình thường.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 118/74 mmHg, mạch 84 l/p; đứng 1 phút 114/74 mmHg, mạch 92 l/p, không choáng.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 84 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 84 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, phổi không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "noi_soi": {
+     "v": "e",
+     "r": "(Phòng khám không có nội soi.)",
+     "n": "Có chỉ định: khó tiêu từ 40 tuổi (VNAGE 2024, KC 1), chưa thăm dò, ở nữ từ 35 tuổi (VNAGE 2023, Statement 3), lại sụt cân. Không cấp cứu vì không xuất huyết, không nuốt nghẹn: viết giấy hẹn bệnh viện huyện."
+    },
+    "hp_ubt": {
+     "v": "e",
+     "r": "(Phòng khám không làm được test thở urê.)",
+     "thay_the": "noi_soi",
+     "n": "Xác định H. pylori ở mọi người khó tiêu (Rome V 2026, Clinical Evaluation; VNAGE 2024, KC 3). Đã có chỉ định soi thì làm urease nhanh lúc soi (VNAGE 2023, Statement 3, 4)."
+    },
+    "hp_phan": {
+     "v": "a",
+     "r": "(Phòng khám không làm được.)",
+     "n": "Không cần làm riêng khi đã hẹn soi có urease (VNAGE 2023, Statement 3, 4)."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "(Phòng khám hết que thử đường huyết.) Máy nhà chị còn lưu một kết quả 3,2 mmol/L cách đây vài hôm.",
+     "n": "Nghĩ tới đo là đúng: người dùng sulfonylurea phải được hỏi, theo dõi cơn hạ đường huyết (QĐ 5481/2020, Phần 6, mục 1a, 1b). Không đo được thì dựa vào triệu chứng và số ở nhà."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "(Phòng khám không làm được xét nghiệm máu.)",
+     "n": "VNAGE 2024, KC 4 khuyên xét nghiệm cơ bản; Rome V 2026 không khuyến cáo làm thường quy. Gộp làm cùng buổi soi ở bệnh viện huyện."
+    },
+    "hba1c": {
+     "v": "a",
+     "r": "(Phòng khám không làm được. Sổ khám 4 tháng trước: 8,1%.)",
+     "n": "Gộp làm ở bệnh viện huyện để chỉnh thuốc đái tháo đường."
+    },
+    "creat": {
+     "v": "a",
+     "r": "(Phòng khám không làm được. Sổ khám 4 tháng trước: creatinin 64 µmol/L.)",
+     "n": "VNAGE 2024, KC 4."
+    },
+    "soi_phan": {
+     "v": "a",
+     "r": "(Phòng khám không soi phân được.)",
+     "n": "Việt Nam tỉ lệ nhiễm ký sinh trùng cao, Giardia có thể gây khó tiêu (VNAGE 2024, KC 4 và phần bàn luận); khởi phát sau khi nuôi chó con bị tiêu chảy nên gửi kèm."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "(Phòng khám không có máy siêu âm.)",
+     "n": "VNAGE 2024, KC 4; Rome V 2026 không ủng hộ hình ảnh thường quy."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "(Phòng khám không làm được.)",
+     "n": "VNAGE 2024, KC 4."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 84 l/p. Không ST chênh, không sóng Q, không biến đổi ST–T.",
+     "n": "Đầy tức sau ăn, không liên quan gắng sức: làm hay không đều được ở người đái tháo đường."
+    },
+    "ct_bung": {
+     "v": "n",
+     "r": "(Không có CT.)",
+     "n": "Không có chỉ định."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Khó tiêu chức năng thể khó chịu sau ăn (khởi phát sau viêm dạ dày – ruột cấp), chẩn đoán tạm, cần nội soi và test H. pylori; kèm hạ đường huyết do gliclazid khi ăn ít; bồn chồn nghi do metoclopramid",
+     "ok": 1,
+     "n": "No sớm, đầy sau ăn mấy tháng, khởi phát sau nhiễm trùng tiêu hóa, không nôn trội, không xuất huyết; còn phải loại tổn thương thực thể."
+    },
+    {
+     "t": "Liệt dạ dày do đái tháo đường (chẩn đoán trong toa cũ)",
+     "n": "Chưa đủ cơ sở: không nôn hay buồn nôn trội, chưa nội soi, chưa đo làm rỗng dạ dày. Phải loại thuốc và tổn thương thực thể trước (ADA 2026, mục 12); Rome V 2026 dành chữ liệt dạ dày cho người nôn, buồn nôn trội."
+    },
+    {
+     "t": "Loét dạ dày – tá tràng",
+     "n": "Không dùng NSAID, không đau lúc đói, không xuất huyết; chỉ nội soi mới loại được."
+    },
+    {
+     "t": "Ung thư dạ dày",
+     "n": "45 tuổi, sụt khoảng 5% cân nặng, ăn mau no: không được bỏ qua. Không nuốt nghẹn, không nôn, không hạch, không tiền sử gia đình; cần nội soi (VNAGE 2024, KC 1)."
+    },
+    {
+     "t": "Khó tiêu do H. pylori",
+     "n": "Chưa xét nghiệm; nếu dương tính thì diệt trước khi gọi là khó tiêu chức năng (Rome V 2026, Pathophysiology)."
+    },
+    {
+     "t": "Khó tiêu do metformin",
+     "n": "Metformin gây được triệu chứng tiêu hóa (VNAGE 2024, Bảng 3), nhưng chị uống liều này đã nhiều năm, triệu chứng bắt đầu sau đợt viêm ruột."
+    },
+    {
+     "t": "Nhiễm ký sinh trùng đường ruột (Giardia) sau khi chăm chó con",
+     "n": "Có thể gây khó tiêu (VNAGE 2024, KC 4 phần bàn luận); soi phân ở bệnh viện huyện."
+    },
+    {
+     "t": "Bệnh túi mật, tụy",
+     "n": "Không đau quặn sau bữa mỡ, không vàng da, Murphy âm tính; siêu âm nếu có dịp (VNAGE 2024, KC 4)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ngưng hẳn metoclopramid (mang vỉ thuốc còn lại theo), không tự mua lại bằng toa cũ; dặn báo ngay nếu bứt rứt không giảm hoặc có cử động bất thường ở mặt, lưỡi, tay chân",
+     "v": "c",
+     "n": "VNAGE 2024, Bảng 5: metoclopramid tối đa 5 ngày, tối đa 0,5 mg/kg/ngày, có tác dụng phụ ngoại tháp; chị đã uống 6 tuần, 30 mg/ngày, vượt cả mức 0,5 mg/kg (khoảng 27 mg/ngày với 54 kg). ADA 2026, mục 12: FDA không còn khuyến cáo quá 12 tuần ngay cả cho liệt dạ dày, nguy cơ đứng ngồi không yên, loạn động muộn."
+    },
+    {
+     "t": "Tạm ngưng gliclazid, giữ metformin 500 mg × 2 sau ăn; đo đường huyết tại nhà và báo bác sĩ đang quản lý đái tháo đường rà lại phác đồ",
+     "v": "c",
+     "n": "Ba cơn trong 2 tuần: hạ đường huyết thường xuyên phải đổi kế hoạch điều trị (ADA 2026, mục 6; QĐ 5481/2020, Phần 6, mục 1e). Sulfonylurea gây hạ đường huyết, nhất là khi bỏ ăn (QĐ 5481/2020, Phụ lục 01, mục 1). Trạm y tế gặp hạ đường huyết tái diễn thì chuyển tuyến trên (QĐ 5904/2019, ĐTĐ Bước 4)."
+    },
+    {
+     "t": "Dạy nhận biết và xử trí hạ đường huyết: uống ngay nước đường hoặc viên glucose, đo lại sau 15 phút, ăn nhẹ; luôn để đường trong cốp xe; đo trước khi chạy, có triệu chứng thì tấp xe, không chạy tiếp",
+     "v": "c",
+     "n": "Glucose dưới 3,9 mmol/L: 15–20 g glucose, đo lại sau 15 phút, ổn thì ăn nhẹ (QĐ 5481/2020, Phần 6, mục 1c), hoặc một cốc nước đường 10–15 g (QĐ 5904/2019, xử trí hạ glucose máu). Không dùng đồ nhiều béo, đạm để chữa cơn lúc đầu (ADA 2026, KC 6.15); trà sữa có béo nên không phải lựa chọn tốt (nhận định). Dặn tránh lái xe khi đang hạ đường huyết (ADA 2026, mục 6, Hypoglycemia Prevention)."
+    },
+    {
+     "t": "Ghi giấy tóm tắt khám đúng sự thật: khó tiêu đang thăm dò, có cơn hạ đường huyết nghi do thuốc, khuyên tạm không chạy xe khoảng 5 ngày và chỉ chạy lại khi hết cơn; hẹn ngày đánh giá",
+     "v": "c",
+     "n": "Nghỉ vì an toàn khi lái là có lý do y khoa (ADA 2026, mục 6: tránh lái xe khi hạ đường huyết). Số ngày là lựa chọn của ca, tài liệu đã tải không nêu. Không ghi 'liệt dạ dày'; chị không đóng bảo hiểm xã hội nên đây không phải giấy nghỉ hưởng BHXH."
+    },
+    {
+     "t": "Điều trị triệu chứng theo thể khó chịu sau ăn trong khi chờ soi: mosaprid 5 mg × 3 lần/ngày; hoặc PPI liều chuẩn 1 lần/ngày (khi đó soi có test H. pylori sau khi ngưng PPI đủ 2 tuần)",
+     "v": "c",
+     "n": "Thuốc vận động là lựa chọn đầu ở thể PDS (VNAGE 2024, KC 10, Bảng 5); PPI liều chuẩn dùng được cho cả hai thể (KC 7; Rome V 2026, Treatment). Sau bồn chồn do metoclopramid, chọn thuốc không đối kháng dopamin là nhận định an toàn: mosaprid tác dụng qua 5-HT4 (VNAGE 2024, Bảng 5). Ngưng PPI 2 tuần trước test (VNAGE 2023, Statement 6)."
+    },
+    {
+     "t": "Viết giấy giới thiệu nội soi dạ dày – tá tràng có urease nhanh ở bệnh viện huyện trong 2–3 tuần (không cấp cứu), gộp công thức máu, đường huyết, HbA1c, creatinin, soi phân, và ghi rõ các cơn hạ đường huyết để bác sĩ đái tháo đường ở đó rà phác đồ",
+     "v": "c",
+     "n": "Khó tiêu từ 40 tuổi: nội soi (VNAGE 2024, KC 1; VNAGE 2023, Statement 3); H. pylori làm trên mẫu sinh thiết (Statement 4). Đồng thuận châu Á 2025, Statement 3: cân nhắc soi ở nơi nhiều ung thư đường tiêu hóa trên. Hạ đường huyết tái diễn là tiêu chí chuyển tuyến trên của trạm y tế (QĐ 5904/2019, ĐTĐ Bước 4) nên đi cùng chuyến. Mốc 2–3 tuần là lựa chọn của ca."
+    },
+    {
+     "t": "Ăn 3 bữa chính vừa phải, bớt dầu mỡ, thêm bữa phụ nhỏ mang theo vào giờ dễ run; bớt cà phê sữa, trà sữa",
+     "v": "c",
+     "n": "Bữa nhỏ, tránh nhiều mỡ (Rome V 2026, Treatment; VNAGE 2024, KC 13). Người dùng thuốc kích thích tiết insulin có nguy cơ hạ đường huyết lúc nào thì có bữa phụ lúc đó (QĐ 5481/2020, Phần 4, mục 5.2.4)."
+    },
+    {
+     "t": "Giải thích cho chị: chưa đủ cơ sở gọi là liệt dạ dày; bác sĩ trước suy nghĩ có lý khi chị có đái tháo đường và ăn mau no, nay có thêm thông tin nên phải xét lại",
+     "v": "c",
+     "n": "Gỡ nhãn cũ mà không chê đồng nghiệp; chị hiểu vì sao phải bỏ thuốc và phải soi. Trấn an và lắng nghe là một phần điều trị khó tiêu (VNAGE 2024, phần bàn luận điều trị)."
+    },
+    {
+     "t": "Dặn dấu hiệu phải đến ngay (nôn máu, phân đen, nôn nhiều, nuốt nghẹn, đau bụng dữ dội, ngất, hạ đường huyết không tỉnh táo) và hẹn tái khám sau 4 tuần, sớm hơn nếu còn cơn run",
+     "v": "c",
+     "n": "Dấu báo động phải soi ngay (VNAGE 2024, KC 2); hạ đường huyết có rối loạn ý thức là mức 3, cần cấp cứu (QĐ 5481/2020, Phần 6, mục 2). Mốc 4 tuần là lựa chọn của ca."
+    },
+    {
+     "t": "Giảm gliclazid còn 30 mg mỗi sáng thay vì tạm ngưng, kèm ăn đúng bữa và đo đường huyết",
+     "v": "a",
+     "n": "Cũng là giảm bậc (ADA 2026, mục 6). Chị đang bỏ bữa và chạy xe nên tạm ngưng an toàn hơn; đây là lựa chọn của ca."
+    },
+    {
+     "t": "Dùng itopride 50 mg × 3 lần/ngày",
+     "v": "a",
+     "n": "Có trong VNAGE 2024, Bảng 5 nhưng itopride có đối kháng dopamin D2; chị đang bồn chồn sau metoclopramid nên mosaprid hoặc PPI hợp hơn (nhận định)."
+    },
+    {
+     "t": "Ghi nhận chẩn đoán liệt dạ dày, kê tiếp metoclopramid cho đủ 1 tháng",
+     "v": "h",
+     "n": "Quá thời hạn tối đa (VNAGE 2024, Bảng 5), đang có dấu ngoại tháp, tăng nguy cơ loạn động muộn (ADA 2026, mục 12); lại bỏ lỡ nội soi và cơn hạ đường huyết."
+    },
+    {
+     "t": "Đổi metoclopramid sang domperidon dùng dài",
+     "v": "w",
+     "n": "Domperidon tối đa 1 tuần (VNAGE 2024, Bảng 5); không trả lời câu hỏi chẩn đoán."
+    },
+    {
+     "t": "Giữ nguyên gliclazid 60 mg, chỉ dặn ăn đúng giờ",
+     "v": "w",
+     "n": "Đã 3 cơn trong 2 tuần, có lần suýt đổ xe: phải đổi phác đồ, không chỉ dặn (ADA 2026, mục 6)."
+    },
+    {
+     "t": "Đổi gliclazid sang thuốc đồng vận GLP-1",
+     "v": "w",
+     "n": "GLP-1 RA làm chậm làm rỗng dạ dày và giảm cảm giác đói (QĐ 5481/2020, Phụ lục 01): làm nặng no sớm, sụt cân."
+    },
+    {
+     "t": "Kê phác đồ diệt H. pylori theo kinh nghiệm",
+     "v": "w",
+     "n": "Diệt dành cho khó tiêu có nhiễm H. pylori (VNAGE 2024, KC 6), chưa biết chị có nhiễm không; xét nghiệm khi định diệt (VNAGE 2023, Statement 1) và chị sẽ được test lúc soi."
+    },
+    {
+     "t": "Cho amitriptylin liều thấp ngay hôm nay",
+     "v": "w",
+     "n": "Thuốc chống trầm cảm ba vòng là bậc sau, khi không đáp ứng PPI hoặc thuốc vận động (VNAGE 2024, KC 11; Rome V 2026, Treatment); thuốc còn có thể gây buồn ngủ, bất lợi cho người chạy xe (nhận định; VNAGE 2024 ghi an thần ban ngày khi dùng liều cao)."
+    },
+    {
+     "t": "Cấp giấy nghỉ 1 tháng ghi 'liệt dạ dày nặng' theo lời chị",
+     "v": "w",
+     "n": "Ghi chẩn đoán chưa được chứng minh là không trung thực, có thể đeo theo chị trong hồ sơ và công việc (nhận định, không lấy từ tài liệu)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Khó tiêu chức năng thể khó chịu sau ăn (PDS), khởi phát sau viêm dạ dày – ruột cấp: chẩn đoán tạm, chờ nội soi và test H. pylori",
+     "Nhãn 'liệt dạ dày do đái tháo đường' của lần khám trước: chưa được chứng minh, không dùng tiếp",
+     "Hạ đường huyết tái diễn do gliclazid trên nền ăn rất ít, xảy ra khi đang chạy xe (người bệnh giảm nhẹ)",
+     "Bồn chồn không yên, buồn ngủ: nghi tác dụng phụ metoclopramid dùng 6 tuần",
+     "Sụt khoảng 3 kg; đái tháo đường típ 2, HbA1c 8,1% bốn tháng trước"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi lại từ đầu (bắt đầu khi nào, sau chuyện gì), hỏi chức năng (mấy chén, bỏ bữa nào, có lần nào phải tấp xe), xem toa và mọi thuốc, rồi mới khám và quyết định gửi đi đâu.",
+     "Tiêu chuẩn: đầy sau ăn hoặc no sớm gây khó chịu ít nhất 2 ngày/tuần trong 3 tháng, khởi phát trên 6 tháng (Rome V 2026, B1a); VNAGE 2024 theo Rome IV ghi ít nhất 3 ngày/tuần: chị gần như ngày nào cũng có nên đạt cả hai.",
+     "Nhiễm trùng tiêu hóa cấp làm tăng nguy cơ khó tiêu chức năng, thể sau nhiễm trùng hay kèm no sớm, sụt cân (Rome V 2026, Pathophysiology). Con chó con chỉ là bối cảnh của đợt tiêu chảy; chưa có bằng chứng chị lây từ nó.",
+     "Vì sao chưa nhận liệt dạ dày: nghi khi đường huyết thất thường hoặc triệu chứng tiêu hóa trên chưa rõ nguyên nhân, nhưng phải loại thuốc và loét, tắc nghẽn (nội soi) trước, chẩn đoán xác định bằng đo làm rỗng dạ dày (ADA 2026, mục 12). Đường thất thường ở đây giải thích được bằng gliclazid và bỏ bữa.",
+     "Phủ nhận triệu chứng nặng: hỏi 'có sao không' chị đáp 'không'; hỏi việc cụ thể mới ra cơn run khi chạy xe. Người dùng sulfonylurea phải được hỏi cơn hạ đường huyết mỗi lần khám (ADA 2026, KC 6.10; QĐ 5481/2020, Phần 6, mục 1a).",
+     "Cờ cần để ý: sụt cân. VNAGE 2024, KC 2 lấy ngưỡng trên 10% là báo động; VNAGE 2023, Bảng 2 ghi sụt cân không chủ ý, không nêu ngưỡng. Với tuổi 45 thì đằng nào cũng phải nội soi (VNAGE 2024, KC 1)."
+    ],
+    "phan_tich_xu_tri": [
+     "Việc gấp nhất hôm nay không phải dạ dày mà là an toàn khi lái xe: giảm thuốc hạ đường huyết, dạy xử trí, tạm nghỉ chạy (ADA 2026, mục 6).",
+     "QĐ 5481/2020 (Phần 6, mục 3) ghi người uống sulfonylurea bị hạ đường huyết phải xử trí cấp cứu thì cần theo dõi trong bệnh viện: áp cho cơn đang xảy ra. Hôm nay chị không trong cơn, các cơn cũ tự xử trí được, nên về được nếu ngưng thuốc và được dặn kỹ (nhận định).",
+     "Ngưng metoclopramid vì quá thời hạn và đang có dấu ngoại tháp (VNAGE 2024, Bảng 5; ADA 2026, mục 12).",
+     "Không có xét nghiệm không có nghĩa là chờ: chẩn đoán tạm bằng lâm sàng, điều trị triệu chứng, gửi đúng một chuyến đủ việc (soi, urease, xét nghiệm cơ bản, soi phân). VNAGE 2024, KC 4 khuyên làm; Rome V 2026 cho rằng không cần thường quy.",
+     "Thuốc dạ dày: mosaprid hoặc PPI liều chuẩn, thử 8 tuần rồi đánh giá (VNAGE 2024, KC 11); Rome V 2026 dùng PPI 4–8 tuần, không tăng liều. Chọn mosaprid thì không ảnh hưởng test H. pylori.",
+     "Giấy nghỉ: viết đúng điều đã biết và lý do an toàn; hỏi ra lý do thật thì chị không cần giấu nữa và hợp tác hơn."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Mosaprid",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên × 3 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Cùng ba bữa ăn trong ngày",
+      "so_ngay": "4 tuần đến tái khám; đủ đợt 8 tuần nếu đỡ",
+      "ghi_chu": "VNAGE 2024, KC 10, 11, Bảng 5 (5 mg × 3). Giờ uống so với bữa ăn không có trong tài liệu đã tải: gắn vào bữa để khỏi quên. Thay thế: omeprazol 20 mg (VNAGE 2024, Bảng 4), uống 30–60 phút trước ăn sáng (giờ uống theo khuyến cáo cho GERD, ACG GERD 2022, KC 8); nếu chọn PPI phải ngưng đủ 2 tuần trước khi test H. pylori (VNAGE 2023, Statement 6)."
+     },
+     {
+      "thuoc": "Metformin (đang dùng)",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên × 2 lần/ngày, giữ nguyên",
+      "duong": "Uống",
+      "thoi_diem": "Ngay sau ăn sáng và ăn tối",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "QĐ 5481/2020, Phụ lục 01, mục 2: uống sau ăn để bớt khó chịu tiêu hóa."
+     },
+     {
+      "thuoc": "Gliclazid phóng thích kéo dài (đang dùng)",
+      "ham_luong": "60 mg",
+      "lieu": "Tạm ngưng",
+      "duong": "Uống",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Đến khi bác sĩ đái tháo đường đánh giá lại",
+      "ghi_chu": "ADA 2026, mục 6; QĐ 5481/2020, Phần 6, mục 1e."
+     },
+     {
+      "thuoc": "Metoclopramid (đang dùng)",
+      "ham_luong": "10 mg",
+      "lieu": "Ngưng hẳn",
+      "duong": "Uống",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Không dùng lại",
+      "ghi_chu": "VNAGE 2024, Bảng 5; ADA 2026, mục 12."
+     },
+     {
+      "thuoc": "Glucose (viên hoặc gói, mang theo xe)",
+      "ham_luong": "15–20 g",
+      "lieu": "Uống 1 lần khi đường huyết dưới 3,9 mmol/L hoặc run, vã mồ hôi, đói lả",
+      "duong": "Uống",
+      "thoi_diem": "Khi có triệu chứng",
+      "so_ngay": "Luôn mang theo",
+      "ghi_chu": "QĐ 5481/2020, Phần 6, mục 1c: đo lại sau 15 phút, còn thấp thì uống lần nữa; QĐ 5904/2019 ghi 10–15 g."
+     }
+    ],
+    "dan_do": [
+     "Bỏ metoclopramid, không lấy toa cũ mua tiếp; bứt rứt không hết sau vài ngày thì quay lại.",
+     "Tạm ngưng gliclazid; đo đường huyết trước bữa sáng, trước khi chạy xe và mỗi khi run, ghi vào sổ; đường lên cao kèm khát, tiểu nhiều thì đến ngay (QĐ 5904/2019, ĐTĐ Bước 4).",
+     "Hạ đường huyết: 15–20 g glucose hoặc nước đường, 15 phút đo lại, ổn thì ăn nhẹ (QĐ 5481/2020, Phần 6, mục 1c). Đang chạy thì tấp xe trước.",
+     "Khoảng 5 ngày chưa chạy xe, chỉ chạy lại khi không còn cơn (số ngày là lựa chọn của ca, không có trong tài liệu đã tải).",
+     "Ăn 3 bữa vừa phải, thêm bữa phụ, bớt mỡ và cà phê sữa (Rome V 2026; QĐ 5481/2020, Phần 4, mục 5.2.4).",
+     "Đi soi ở bệnh viện huyện trong 2–3 tuần (mốc của ca, không có trong tài liệu đã tải), nhịn ăn theo dặn của nơi soi, mang giấy giới thiệu và toa đang uống.",
+     "Đến ngay nếu nôn máu, phân đen, nôn nhiều, nuốt nghẹn (dấu báo động, VNAGE 2024, KC 2), đau bụng dữ dội hoặc ngất.",
+     "Hạ đường huyết mà lơ mơ, không tự uống được, hoặc uống đường rồi vẫn run lại: người nhà đưa đi cấp cứu, không chạy xe (mức 3 và theo dõi người uống sulfonylurea: QĐ 5481/2020, Phần 6, mục 2, 3).",
+     "Tái khám sau 4 tuần (mốc của ca, không có trong tài liệu đã tải), mang kết quả soi và sổ đường huyết."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 4 tuần",
+   "tiep_don": "Chị Tuyến quay lại sau 4 tuần, mang tờ nội soi và phiếu xét nghiệm làm ở bệnh viện huyện hai tuần trước, cùng sổ ghi đường huyết. Đã bỏ metoclopramid, tạm ngưng gliclazid. Sinh hiệu: HA 120/76 mmHg, mạch 78 l/p, nhiệt độ 36,7 °C, nhịp thở 16 l/p, SpO₂ 99%. Cân nặng 54,8 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chị đang đỡ dần, nội soi không loét không u, urease âm: chuyển tuyến tỉnh để soi lại hay đo làm rỗng dạ dày lúc này là quá sớm, vì VNAGE 2024, KC 11 đánh giá sau 8 tuần và Rome V 2026 chỉ tính đo làm rỗng khi đã qua các bậc điều trị mà không đáp ứng. Chị mất thêm ngày công, tốn tiền và nghĩ mình 'bệnh nặng mà chữa không nổi'.",
+    "nhap_vien": "Không mất nước, không xuất huyết, không còn hạ đường huyết, cân đã nhích lên: nhập viện không giải quyết được gì mà việc chính là uống đủ thuốc và ăn đủ bữa. Chị mất thu nhập đúng mùa Tết, và có thêm một đợt 'nằm viện vì dạ dày' càng củng cố ý nghĩ mình bệnh nặng."
+   },
+   "loi_mo": "Em soi rồi nè bác sĩ. Có đỡ mà chưa hết. Giấy ghi viêm hang vị, chắc phải uống thuốc mạnh hơn hả? Với bác sĩ ghi giúp em nghỉ thêm nửa tháng nghen.",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "120/76",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ket_qua_soi",
+     "noi_dung": "Tờ nội soi: thực quản, hành tá tràng bình thường; dạ dày sạch, không còn thức ăn cũ; niêm mạc hang vị sung huyết nhẹ từng đám, không trợt, không loét, không u. Urease nhanh âm tính.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không tổn thương giải thích triệu chứng, H. pylori âm"
+    },
+    {
+     "id": "ket_qua_xn",
+     "noi_dung": "Phiếu bệnh viện huyện: Hb 128 g/L, creatinin 64 µmol/L, TSH bình thường, HbA1c 7,4%, đường đói 7,8 mmol/L; soi phân không thấy Giardia hay trứng giun; siêu âm bụng không sỏi mật.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Xét nghiệm kèm theo"
+    },
+    {
+     "id": "do_mot_phan",
+     "noi_dung": "Ăn được gần 3/4 chén mỗi bữa. Đầy, no sớm còn chừng 3 ngày/tuần, trước đây ngày nào cũng bị. Không đau thêm.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đỡ một phần"
+    },
+    {
+     "id": "uong_thuoc",
+     "noi_dung": "Mosaprid sáng tối uống đủ; viên trưa hầu như quên vì đang giao hàng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bỏ liều trưa",
+     "dieu_kien_lo": "Khi bác sĩ hỏi từng viên uống lúc nào, hôm qua quên viên nào."
+    },
+    {
+     "id": "sinh_hoat",
+     "noi_dung": "Nghỉ 5 ngày rồi chạy lại. Đơn Tết nhiều, tuần 3–4 hôm bỏ cơm trưa, cà phê sữa lại 2 ly, ngủ chừng 5 tiếng.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Nguyên nhân duy trì triệu chứng",
+     "dieu_kien_lo": "Hỏi chung thì nói 'ăn uống đàng hoàng rồi'. Chỉ kể khi bác sĩ hỏi hôm qua ăn những bữa nào, mấy giờ, ngủ mấy tiếng."
+    },
+    {
+     "id": "duong_huyet",
+     "noi_dung": "Sổ: đói 7,2–8,6 mmol/L, sau ăn 2 giờ 9–11, thấp nhất 5,8. Không còn cơn run, vã mồ hôi nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hết hạ đường huyết sau ngưng gliclazid"
+    },
+    {
+     "id": "chan",
+     "noi_dung": "Sau khi bỏ thuốc cũ vài ngày, chân hết bứt rứt, trưa bớt buồn ngủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tác dụng phụ metoclopramid đã hết"
+    },
+    {
+     "id": "bao_dong_am2",
+     "noi_dung": "Không nôn, không phân đen, không nuốt nghẹn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu báo động mới"
+    },
+    {
+     "id": "viem",
+     "noi_dung": "Đọc chữ 'viêm' chị nghĩ phải uống kháng sinh. Chị hàng xóm bảo viêm dạ dày không trị thì thành ung thư.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "giay_nghi",
+     "noi_dung": "Chị mệt, muốn nghỉ tới gần Tết cho đỡ đuối. Nghỉ có giấy thì ứng dụng không trừ điểm, không khóa tài khoản.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật: muốn được nghỉ việc",
+     "dieu_kien_lo": "Khi bác sĩ hỏi xin nghỉ để làm gì, điều gì khiến chị muốn nghỉ."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, niêm mạc hồng, không vàng da, không hạch thượng đòn. BMI 22,5.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn thượng vị không đau, không khối.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Ngồi yên được, không cử động bất thường ở mặt, lưỡi, chân tay.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 78 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 78 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, phổi không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "noi_soi": {
+     "v": "n",
+     "r": "(Đã soi 2 tuần trước ở bệnh viện huyện.)",
+     "n": "Không soi lại khi không có dấu hiệu mới."
+    },
+    "hp_ubt": {
+     "v": "n",
+     "r": "(Không làm được tại phòng khám.)",
+     "n": "Urease lúc soi âm tính, khi đó không dùng PPI hay kháng sinh (VNAGE 2023, Statement 6)."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "(Phòng khám hết que.) Xem sổ đường huyết ở nhà của chị.",
+     "n": "Sổ ở nhà đủ cho quyết định hôm nay."
+    },
+    "ecg": {
+     "v": "n",
+     "r": "Nhịp xoang 78 l/p, như lần trước.",
+     "n": "Không có triệu chứng mới."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Khó tiêu chức năng thể khó chịu sau ăn, H. pylori âm tính, đỡ một phần sau 4 tuần; đái tháo đường típ 2 đã hết hạ đường huyết sau khi ngưng gliclazid",
+     "ok": 1,
+     "n": "Nội soi không có tổn thương giải thích triệu chứng; còn triệu chứng đi với bỏ liều trưa, bỏ bữa, ngủ ít."
+    },
+    {
+     "t": "Viêm dạ dày (sung huyết hang vị) là nguyên nhân, cần kháng sinh",
+     "n": "Sung huyết nhẹ từng đám, không trợt, urease âm: không có chỉ định diệt H. pylori (VNAGE 2024, KC 6)."
+    },
+    {
+     "t": "Loét dạ dày – tá tràng",
+     "n": "Nội soi không thấy loét."
+    },
+    {
+     "t": "Ung thư dạ dày",
+     "n": "Nội soi không u, cân tăng lại 0,8 kg, không dấu báo động."
+    },
+    {
+     "t": "Liệt dạ dày do đái tháo đường",
+     "n": "Không nôn, dạ dày không còn thức ăn cũ, đang đỡ; chỉ nghĩ lại khi buồn nôn, nôn trội hoặc không đáp ứng dù uống đủ (Rome V 2026, Treatment)."
+    },
+    {
+     "t": "Thất bại điều trị, cần đổi sang thuốc bậc sau",
+     "n": "Chưa đủ 8 tuần, lại quên liều trưa: chưa gọi là thất bại (VNAGE 2024, KC 11)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích kết quả: không loét, không u, H. pylori âm; 'sung huyết hang vị nhẹ' không phải bệnh cần kháng sinh hay thuốc mạnh; đây là khó tiêu chức năng, có thật và chữa được",
+     "v": "c",
+     "n": "Khó tiêu chức năng là khi thăm dò không tìm ra bệnh cấu trúc giải thích được triệu chứng (Rome V 2026, B1). Diệt H. pylori là cho khó tiêu có nhiễm (VNAGE 2024, KC 6), chị âm tính."
+    },
+    {
+     "t": "Tiếp tục mosaprid cho đủ 8 tuần, đổi dạng phóng thích kéo dài 15 mg 1 lần/ngày để khỏi quên (hoặc giữ 5 mg × 3 và đặt chuông, mang viên trưa theo)",
+     "v": "c",
+     "n": "Đã đỡ sau 4 tuần: đang đáp ứng, điều trị đủ 8 tuần rồi đánh giá (VNAGE 2024, KC 11). Hai dạng liều có trong Bảng 5."
+    },
+    {
+     "t": "Lên lịch ăn trên đường: bữa trưa giờ cố định, hộp bữa phụ trong cốp, bớt cà phê sữa, ngủ đủ hơn; đi bộ, giãn cơ khi chờ đơn",
+     "v": "c",
+     "n": "Chế độ ăn và lối sống giúp triệu chứng (VNAGE 2024, KC 13; Rome V 2026, Treatment); bữa phụ phòng hạ đường huyết (QĐ 5481/2020, Phần 4, mục 5.2.4)."
+    },
+    {
+     "t": "Không dùng lại gliclazid; giữ metformin, ghi sổ đường huyết, làm lại HbA1c sau 3 tháng; chưa đạt đích thì bác sĩ đái tháo đường thêm thuốc ít gây hạ đường huyết (như DPP-4i)",
+     "v": "c",
+     "n": "Đích HbA1c dưới 7% (QĐ 5481/2020, Phần 4, Bảng 4), hoặc 7,5% khi nguy cơ hạ đường huyết cao như người lái xe (QĐ 5904/2019, ĐTĐ Bước 5A). Nguy cơ hạ đường huyết cao thì ưu tiên DPP-4i, SGLT2i, GLP-1 hoặc TZD (QĐ 5481/2020, Phần 4, mục 4.2e); GLP-1 RA không hợp lúc này vì chậm làm rỗng dạ dày."
+    },
+    {
+     "t": "Không ghi nghỉ nửa tháng khi không có lý do y khoa; nói thật với chị, đưa bản tóm tắt khám đúng tình trạng kèm đề nghị có giờ nghỉ ăn, và bàn cách nghỉ Tết hợp lệ với ứng dụng",
+     "v": "c",
+     "n": "Cơn hạ đường huyết đã hết, bệnh đang đỡ, không còn chỉ định nghỉ dài (nhận định lâm sàng). Giấy phải đúng điều bác sĩ khám thấy."
+    },
+    {
+     "t": "Dặn lại dấu báo động; hẹn tái khám khi đủ 8 tuần (sau 4 tuần nữa); nếu vẫn chưa đáp ứng thì đánh giá lại kỹ, cân nhắc amitriptylin liều thấp hoặc liệu pháp tâm lý",
+     "v": "c",
+     "n": "VNAGE 2024, KC 2, 11, 12."
+    },
+    {
+     "t": "Thêm PPI liều chuẩn (omeprazol 20 mg) vào mosaprid",
+     "v": "a",
+     "n": "VNAGE 2024, KC 11 cho phép PPI và/hoặc thuốc vận động; nhưng nên sửa việc quên liều trước khi thêm thuốc."
+    },
+    {
+     "t": "Thêm linagliptin 5 mg ngay hôm nay",
+     "v": "a",
+     "n": "Không cần chỉnh liều theo thận, ít hạ đường huyết khi dùng đơn độc (QĐ 5481/2020, Phụ lục 01). Chờ HbA1c 3 tháng cũng hợp lý (nhận định)."
+    },
+    {
+     "t": "Chuyển amitriptylin ngay vì 'chưa khỏi'",
+     "v": "w",
+     "n": "Chưa đủ 8 tuần, chưa uống đủ liều; chỉ cân nhắc sau 8 tuần không đáp ứng (VNAGE 2024, KC 11); thuốc còn có thể gây buồn ngủ khi chạy xe (nhận định)."
+    },
+    {
+     "t": "Kê kháng sinh 'trị viêm hang vị'",
+     "v": "w",
+     "n": "Urease âm, không có chỉ định diệt (VNAGE 2024, KC 6)."
+    },
+    {
+     "t": "Dùng lại gliclazid 60 mg vì đường đói còn hơi cao",
+     "v": "w",
+     "n": "Chính thuốc này gây cơn hạ đường huyết khi chị ăn thất thường (QĐ 5481/2020, Phụ lục 01, mục 1; ADA 2026, mục 6)."
+    },
+    {
+     "t": "Dùng lại metoclopramid cho 'nhanh hết'",
+     "v": "w",
+     "n": "Đã bồn chồn khi dùng; tối đa 5 ngày (VNAGE 2024, Bảng 5)."
+    },
+    {
+     "t": "Ghi nghỉ 15 ngày với chẩn đoán 'viêm dạ dày nặng'",
+     "v": "w",
+     "n": "Sai sự thật so với nội soi (nhận định, không lấy từ tài liệu)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Khó tiêu chức năng thể khó chịu sau ăn, khởi phát sau nhiễm trùng tiêu hóa, H. pylori âm",
+     "Đỡ một phần sau 4 tuần: đáp ứng chậm, có yếu tố duy trì (quên liều trưa, bỏ bữa, ngủ ít)",
+     "Đái tháo đường típ 2: hết hạ đường huyết sau ngưng gliclazid, HbA1c 7,4%",
+     "Tác dụng phụ của metoclopramid đã hết"
+    ],
+    "phan_tich_chan_doan": [
+     "Chẩn đoán nay đứng vững: triệu chứng đủ thời gian, nội soi và xét nghiệm không thấy bệnh giải thích, H. pylori âm (Rome V 2026, B1). Sung huyết nhẹ trên giấy soi không đủ để đổi chẩn đoán.",
+     "Đỡ một phần khác thất bại sớm: triệu chứng giảm rõ, không dấu báo động, chưa hết 8 tuần, còn lý do sửa được. Thất bại là khi đã uống đủ 8 tuần mà không đáp ứng (VNAGE 2024, KC 11).",
+     "Đã đỡ, dạ dày sạch, không nôn: nhãn liệt dạ dày càng không hợp.",
+     "Đái tháo đường là bệnh chuyển hóa, nhưng Rome V 2026 (B1) chỉ loại chẩn đoán khi bệnh đó có khả năng giải thích triệu chứng: ở chị khởi phát sau viêm ruột, không nôn, không dấu thần kinh, liều metformin không đổi (nhận định)."
+    ],
+    "phan_tich_xu_tri": [
+     "Sửa cách uống và cách ăn trước, chưa leo thang thuốc; đổi dạng 1 lần/ngày là cách rẻ nhất để đủ liều (VNAGE 2024, Bảng 5).",
+     "Đái tháo đường: an toàn đứng trước con số; đích HbA1c 7,5% chấp nhận cho người lái xe (QĐ 5904/2019, ĐTĐ Bước 5A), dưới 7% theo đích chung (QĐ 5481/2020, Bảng 4).",
+     "Giấy nghỉ: từ chối phần không đúng, giữ phần giúp được (tóm tắt khám, xin giờ nghỉ ăn). Hỏi điều gì làm chị đuối để gỡ: giờ chạy, giấc ngủ, tiền nong."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Mosaprid phóng thích kéo dài",
+      "ham_luong": "15 mg",
+      "lieu": "1 viên × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Một giờ cố định mỗi sáng",
+      "so_ngay": "Đủ 8 tuần tính từ lượt đầu, rồi đánh giá",
+      "ghi_chu": "VNAGE 2024, KC 11, Bảng 5. Hoặc giữ mosaprid 5 mg × 3 nếu chị uống được đều."
+     },
+     {
+      "thuoc": "Metformin (đang dùng)",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn sáng, tối",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "QĐ 5481/2020, Phụ lục 01, mục 2; giữ nguyên, không tăng liều lúc còn khó tiêu (nhận định)."
+     },
+     {
+      "thuoc": "Glucose (mang theo xe)",
+      "ham_luong": "15–20 g",
+      "lieu": "Khi có triệu chứng hạ đường huyết",
+      "duong": "Uống",
+      "thoi_diem": "Khi cần",
+      "so_ngay": "Luôn mang theo",
+      "ghi_chu": "QĐ 5481/2020, Phần 6, mục 1c. Nguy cơ đã giảm khi ngưng gliclazid."
+     }
+    ],
+    "dan_do": [
+     "Uống mosaprid đủ đến tuần thứ 8, không tự thêm thuốc bao tử, không tự mua kháng sinh hay metoclopramid.",
+     "Bữa trưa giờ cố định, mang hộp bữa phụ; bớt cà phê sữa; ngủ đủ hơn.",
+     "Đo đường huyết vài lần mỗi tuần và khi mệt, run; làm lại HbA1c sau 3 tháng (QĐ 5904/2019, ĐTĐ Bước 5A); không tự uống lại gliclazid.",
+     "Đến ngay nếu nôn nhiều, nôn máu, phân đen, nuốt nghẹn, sụt cân (VNAGE 2024, KC 2).",
+     "Tái khám sau 4 tuần nữa, khi đủ 8 tuần điều trị (VNAGE 2024, KC 11)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị Tuyến uống mosaprid loại 1 viên mỗi sáng, mang cơm hộp chia làm bữa trưa và bữa phụ. Đủ 8 tuần, chị ăn hết chén cơm, hết đầy bụng, ngưng thuốc; cân 56 kg. Không còn cơn hạ đường huyết nào. Ba tháng sau HbA1c 7,6%, bác sĩ đái tháo đường thêm linagliptin 5 mg vào metformin, không dùng lại gliclazid. Chị vẫn chạy giao hàng, tự đăng ký nghỉ ba ngày Tết và thôi cầm toa cũ đi mua thuốc.",
+ "nhieu": [
+  "Nhãn 'liệt dạ dày do đái tháo đường' có sẵn trong toa: nghe hợp lý nhưng không có nôn, không nội soi, không đo làm rỗng dạ dày.",
+  "Con chó con: là mốc khởi phát của đợt viêm ruột, không phải lý do để đi tìm bệnh ký sinh trùng rồi dừng lại.",
+  "Chữ 'viêm hang vị' trên giấy soi dễ kéo sang kháng sinh và thuốc mạnh.",
+  "Câu 'em không sao, đầy tí à' che cơn hạ đường huyết khi đang chạy xe."
+ ],
+ "bai_hoc_bien": [
+  "Sai lầm của người đi trước: xây lại bệnh sử như chưa ai khám; neo vào chẩn đoán có sẵn thì kê tiếp thuốc gây hại.",
+  "Phủ nhận triệu chứng nặng: hỏi chức năng, hành vi thay vì hỏi cảm giác.",
+  "Không có xét nghiệm: vẫn quyết định được việc an toàn hôm nay, và gửi đúng một chuyến đủ việc.",
+  "Thuốc đái tháo đường: ăn ít do khó tiêu cộng sulfonylurea là công thức hạ đường huyết.",
+  "Đỡ một phần: xem lại liều đã uống, bữa ăn và thời gian trước khi đổi thuốc.",
+  "Muốn nghỉ việc: tìm lý do thật, cấp đúng giấy cho đúng điều cần."
+ ],
+ "diem_nho": [
+  "Khó tiêu từ 40 tuổi: nội soi (VNAGE 2024, KC 1), H. pylori làm urease trên mẫu soi (VNAGE 2023, Statement 3, 4).",
+  "Liệt dạ dày: loại thuốc và tổn thương thực thể trước, xác định bằng đo làm rỗng (ADA 2026, mục 12).",
+  "Metoclopramid: tối đa 5 ngày trong khó tiêu (VNAGE 2024, Bảng 5), không quá 12 tuần cả với liệt dạ dày (ADA 2026, mục 12).",
+  "Người dùng sulfonylurea: hỏi cơn hạ đường huyết mỗi lần khám (ADA 2026, KC 6.10).",
+  "Khó tiêu chức năng: điều trị 8 tuần rồi mới đánh giá thất bại (VNAGE 2024, KC 11)."
+ ],
+ "nguon": [
+  "VNAGE 2024 – đồng thuận khó tiêu chức năng (Clin Ter 2024;175:307) – TL-0178: KC 1–7, 10–13; Bảng 2, 3, 4, 5",
+  "Rome V 2026 – Gastroduodenal Disorders (Gastroenterology 2026;170:1240) – TL-0191: B1, B1a, Pathophysiology, Clinical Evaluation, Treatment",
+  "VNAGE 2023 – H. pylori (Front Med 2023) – TL-0179: Statement 1, 3, 4, 6; Bảng 2",
+  "Đồng thuận châu Á về khó tiêu chức năng 2025 (J Gastroenterol Hepatol 2026) – TL-0193: Statement 3",
+  "ADA 2026 – Standards of Care – TL-0296 mục 6 (KC 6.10, 6.15, Setting and Modifying Glycemic Goals, Hypoglycemia Prevention); TL-0446 mục 12 (gastroparesis)",
+  "BYT QĐ 5481/QĐ-BYT 2020 – ĐTĐ típ 2 – TL-0031: Phần 4 (Bảng 4; mục 4.2e, 5.2.4), Phần 6 mục 1, 2, Phụ lục 01",
+  "BYT QĐ 5904/QĐ-BYT 2019 – bệnh không lây ở trạm y tế – TL-0284: ĐTĐ Bước 4, 5A, xử trí hạ glucose máu",
+  "ACG 2022 GERD – TL-0212: KC 8 (giờ uống PPI)",
+  "Không có trong tài liệu đã tải: số ngày tạm nghỉ lái xe sau cơn hạ đường huyết, thời hạn nội soi theo hẹn, mốc tái khám 4 tuần, quy định giấy tóm tắt khám cho ứng dụng giao hàng."
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-28: viết mới (bản 1). Đọc TL-0178 (KC 1–14, Bảng 2–5), TL-0191 bản 02 (B1, Clinical Evaluation, Treatment), TL-0179 (Statement 1–7, Bảng 2), TL-0193 (Statement 3), TL-0446 mục 12, TL-0296 mục 6, TL-0031 (Phần 4, 6, Phụ lục 01), TL-0284 (ĐTĐ), TL-0212 (KC 8).",
+  "Lựa chọn thiết kế: tạm ngưng gliclazid (giảm liều chấm a); ưu tiên mosaprid hơn itopride sau bồn chồn do metoclopramid (nhận định, không có nguồn so sánh trực tiếp); số ngày nghỉ lái và các mốc hẹn là của ca."
+ ]
+}
