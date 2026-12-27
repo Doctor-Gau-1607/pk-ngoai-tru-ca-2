@@ -1,0 +1,940 @@
+{
+ "ma_ca": "TH-0397",
+ "phien_ban_kho": "0.3",
+ "benh": "TH_trao_nguoc_da_day_thuc_quan",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Trào ngược dạ dày thực quản (GERD)",
+  "chan_doan_phai_loai_tru": [
+   "Bệnh mạch vành",
+   "Loét thực quản"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 3,
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Không có xét nghiệm nào",
+  "nghe_nghiep": "Thợ mộc",
+  "yeu_to_khoi_phat": "Sau tự uống kháng sinh",
+  "thuoc_dang_dung": "Thuốc bôi ngoài da không rõ loại",
+  "ly_do_that_su_den_kham": "Muốn được kê kháng sinh",
+  "loai_ket_cuc": "Xử trí ẩu nhưng may mắn không sao"
+ },
+ "benh_nhan": {
+  "ten": "Bùi Thị Thắm",
+  "tuoi": 46,
+  "gioi": "Nữ",
+  "nghe": "Thợ mộc (chà nhám, đánh vecni, ráp bàn ghế ở xưởng gia đình)",
+  "can_nang": 62,
+  "chieu_cao": 155,
+  "xung_ho": "Bác sĩ gọi 'chị'. Chị xưng 'tôi', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Nói nhanh, thẳng, tính toán chi li vì đang nuôi con học đại học. Tin lời chị em trong xưởng. Ít khi đi khám, hay ra quầy thuốc đầu làng mua gì người bán đưa.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: cứ nhắc tới soi, đi huyện là gạt đi vì tốn tiền và mất công làm; uống thuốc dè sẻn. Chỉ nói thẳng khi được hỏi về điều kiện.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#d6a882",
+   "toc": "#231c18",
+   "kieuToc": "buoc",
+   "ao": "#8a6d5a",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Nóng rát ngực, ợ chua; bàn tay đỏ ngứa",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám không làm được xét nghiệm nào, không có X-quang, siêu âm hay nội soi; chỉ có máy điện tim. Bệnh viện huyện cách 18 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Bùi Thị Thắm, 46 tuổi, thợ mộc ở xưởng gia đình. Đến vì nóng rát giữa ngực, ợ chua tăng khoảng một tuần nay và mảng đỏ ngứa ở bàn tay. Sinh hiệu: HA 124/78 mmHg, mạch 78 l/p, nhiệt độ 36,7 °C, SpO₂ 98%. Cân nặng 62 kg, cao 155 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Gửi chị Thắm đi huyện soi ngay: chị mất buổi công và tiền đi lại, tiền soi, trong khi không nuốt nghẹn, không nuốt đau, không nôn, không đi cầu phân đen. Người có ợ nóng, ợ chua điển hình không báo động được thử PPI 8 tuần trước (ACG 2022, khuyến cáo chẩn đoán 1); nếu muốn soi theo ngưỡng tuổi của VNAGE thì hẹn không khẩn sau đợt thuốc. Vì tốn kém, chị dễ bỏ dở cả việc điều trị, còn kháng sinh thừa vẫn nằm trong túi.",
+    "cap_cuu": "Chuyển cấp cứu như hội chứng vành cấp: chị không đau lúc khám, cơn tức ngắn, không liên quan gắng sức, điện tim bình thường, khả năng bệnh mạch vành tắc nghẽn ước khoảng 1% (ESC 2024, Hình 4). Chị tốn xe cấp cứu, nghỉ việc, lo thêm bệnh tim, còn trào ngược và bàn tay vẫn chưa được xử trí. Cờ đỏ cần gọi cấp cứu là đau ngực kéo dài trên 15 phút hoặc tái lại trong 1 giờ (ESC 2023, mục thông tin cho người dân)."
+   },
+   "loi_mo": "Chào bác sĩ. Cả tuần nay tôi nóng trong ngực, ợ chua suốt. Bàn tay thì đỏ ngứa. Bác sĩ cho tôi ít thuốc với.",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "124/78",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Khoảng một tuần nay nóng rát giữa ngực, ợ chua nhiều. Bàn tay phải nổi mảng đỏ ngứa.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "trao_nguoc",
+     "noi_dung": "Nóng rát sau xương ức, lan từ trên rốn lên cổ, nước chua trào lên miệng. Rõ nhất sau bữa tối, khi nằm và khi cúi chà nhám. Ngồi dậy, uống ngụm nước thì dịu. Tuần này ngày nào cũng bị, ba đêm thức giấc vì trào chua.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ợ nóng, ợ chua điển hình"
+    },
+    {
+     "id": "tuc_nguc",
+     "noi_dung": "Có lúc tức nặng sau xương ức sau bữa tối, chừng 5–10 phút, ngồi dậy thì hết. Khiêng ván, cưa, leo gác không tức thêm. Không lan tay hay hàm, không vã mồ hôi, không khó thở.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm tức ngực: không theo gắng sức"
+    },
+    {
+     "id": "truoc_do",
+     "noi_dung": "Mấy tháng trước thỉnh thoảng ợ chua sau bữa cỗ, mỗi tháng đôi ba lần, không phải uống thuốc. Rát hằng ngày chỉ từ hôm thứ hai uống thuốc tây mua ngoài.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dòng thời gian: bùng sau khi uống thuốc"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Tám ngày trước mua ở quầy thuốc đầu làng 10 viên nang doxycyclin 100 mg, không đơn; người bán bảo uống cho 'nhiễm trùng da'. Uống ngày 2 viên được 4 ngày thì rát quá nên ngưng, còn 2 viên mang theo.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'đang dùng thuốc gì' chỉ kể thuốc bôi. Chỉ kể khi bác sĩ hỏi cụ thể thuốc uống gần đây, kháng sinh, hoặc thuốc mua ở quầy.",
+     "k": 1,
+     "y": "Tự uống doxycyclin"
+    },
+    {
+     "id": "cach_uong",
+     "noi_dung": "Viên tối uống lúc sắp đi ngủ, một ngụm nước cho trôi rồi nằm luôn. Không ai dặn cách uống.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Uống thuốc viên ít nước rồi nằm: nguy cơ viêm thực quản do thuốc"
+    },
+    {
+     "id": "nuot",
+     "noi_dung": "Nuốt không đau, không nghẹn, ăn uống bình thường. Không nôn, không nôn ra máu, phân vàng, không đen. Cân giữ quanh 62 kg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có nuốt đau, nuốt nghẹn, dấu báo động"
+    },
+    {
+     "id": "tay",
+     "noi_dung": "Mảng đỏ ở mu bàn tay phải khoảng ba tuần, ngứa, khô, tróc vảy li ti; nặng hơn sau hôm đánh vecni rồi lau tay bằng xăng thơm. Chà nhám không đeo găng. Không sưng nóng, không mủ, không sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Viêm da tiếp xúc do nghề, chưa bội nhiễm"
+    },
+    {
+     "id": "thuoc_boi",
+     "noi_dung": "Bôi hũ kem trắng mua ở cùng quầy, không nhãn, ngày 2–3 lần khi ngứa; dịu vài hôm rồi lại đỏ. Không biết trong đó có gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc bôi ngoài da không rõ loại"
+    },
+    {
+     "id": "nguy_co",
+     "noi_dung": "Chưa từng được báo tăng huyết áp hay tiểu đường, mỡ máu chưa thử. Không hút thuốc, không uống rượu. Nhà không ai bệnh tim sớm. Không uống thuốc giảm đau, thuốc khớp hay thuốc huyết áp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố nguy cơ tim mạch, thuốc kèm"
+    },
+    {
+     "id": "sinh_hoat",
+     "noi_dung": "Làm ở xưởng đến 19–20 giờ, ăn tối khoảng 20 giờ 30, ăn no, canh chua cay, trà đá đặc, 21 giờ nằm. Hai năm nay lên 4 kg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn tối muộn, nằm ngay, tăng cân"
+    },
+    {
+     "id": "hong",
+     "noi_dung": "Sáng dậy hơi rát họng, hay hắng giọng. Không sốt, không ho, không sưng hạch.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "kinh",
+     "noi_dung": "Kinh còn, không đều, kỳ cuối cách đây hai tuần. Không nghĩ là có thai.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tien",
+     "noi_dung": "Con đang học đại học, cuối tháng phải gửi tiền trọ. Làm công theo sản phẩm, nghỉ buổi nào mất tiền buổi đó. Lúc này không đủ tiền đi huyện soi hay xét nghiệm.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ nhắc tới xét nghiệm, soi dạ dày, đi bệnh viện huyện hoặc hỏi về tiền thuốc.",
+     "k": 1,
+     "y": "Không đủ tiền xét nghiệm"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Muốn được kê kháng sinh 'mạnh hơn': chị làm cùng xưởng bảo đau dạ dày là do vi khuẩn, tay đỏ là nhiễm trùng, uống một đợt là dứt cả hai.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chị mong được cho thuốc gì, chị nghĩ mình bị gì, hoặc khi bác sĩ bảo không cần kháng sinh.",
+     "k": 1,
+     "y": "Lý do thật: muốn được kê kháng sinh"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, niêm mạc hồng, không vàng da. Cao 155 cm, nặng 62 kg, BMI 25,8.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không hạch cổ, hạch thượng đòn; tuyến giáp không to.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Thành sau họng hơi đỏ, không giả mạc, không mủ; amiđan không to.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn hơi tức thượng vị, không phản ứng thành bụng, không khối, gan lách không to.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Ấn khớp ức sườn và thành ngực không đau.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 78 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 78 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "da": {
+     "a": "Mu bàn tay phải: mảng đỏ hồng nhạt, ranh giới không rõ, khô, vảy mịn, sẩn li ti, một chấm vảy nhỏ; không mủ, không vảy vàng, không sưng nóng, không vệt đỏ lan. Phù hợp viêm da tiếp xúc, chưa bội nhiễm. Nơi khác không ban.",
+     "k": 1,
+     "hien": "Mu bàn tay phải, phía gốc ngón cái – ngón trỏ, một vùng khoảng 5 × 6 cm.",
+     "media": [
+      {
+       "vi_tri": "Mu bàn tay phải",
+       "id": "HA-DA-0139",
+       "chu": "Mảng đỏ hồng nhạt, khô, vảy mịn, sẩn nhỏ ở mu bàn tay, không mủ."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang đều 78 l/p, trục bình thường. Không ST chênh, không sóng T đảo, không sóng Q.",
+     "n": "Người kể tức ngực, chưa có nguyên nhân ngoài tim rõ: làm ECG nghỉ (ESC 2024, Bảng khuyến cáo 1, I C). Máy có sẵn, đây là thăm dò đổi được quyết định hôm nay."
+    },
+    "trop": {
+     "v": "n",
+     "n": "Phòng khám không có. Không cần: không đau lúc khám, điện tim bình thường, khả năng bệnh vành rất thấp."
+    },
+    "noi_soi": {
+     "v": "a",
+     "r": "(Phòng khám không có nội soi.)",
+     "n": "Chưa có dấu báo động, soi không đổi xử trí hôm nay (ACG 2022, khuyến cáo chẩn đoán 1)."
+    },
+    "hp_ubt": {
+     "v": "n",
+     "n": "Vừa uống kháng sinh trong 4 tuần, thử dễ sai (VNAGE 2023, Statement 6). Chỉ thử khi định diệt trừ (Statement 1)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Bệnh trào ngược dạ dày – thực quản (chẩn đoán lâm sàng), bùng sau đợt tự uống doxycyclin; kèm viêm da tiếp xúc bàn tay do nghề mộc, chưa bội nhiễm",
+     "ok": 1,
+     "n": "Ợ nóng, ợ chua điển hình, tăng sau ăn và khi nằm; không dấu báo động."
+    },
+    {
+     "t": "Bệnh mạch vành",
+     "n": "Loại trừ trên lâm sàng và điện tim: tức ngực không theo gắng sức, không lan, không khó thở; không yếu tố nguy cơ đã biết; ECG bình thường; ESC 2024 Hình 4 ước khoảng 1%."
+    },
+    {
+     "t": "Loét thực quản (do viên doxycyclin, hoặc biến chứng trào ngược)",
+     "n": "Ít nghĩ: không nuốt đau, không nuốt nghẹn, không chảy máu, ợ chua điển hình có từ trước khi uống thuốc. Chưa soi nên chưa loại trừ hẳn: xuất hiện nuốt đau, nghẹn thì soi."
+    },
+    {
+     "t": "Viêm họng do vi khuẩn",
+     "n": "Không sốt, không mủ, không hạch; rát họng buổi sáng đi cùng ợ chua."
+    },
+    {
+     "t": "Nhiễm khuẩn da bàn tay",
+     "n": "Không mủ, không vảy vàng, không sưng nóng: không có lý do dùng kháng sinh."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Đo điện tim 12 chuyển đạo tại phòng khám",
+     "v": "c",
+     "n": "ESC 2024, Bảng khuyến cáo 1 (I C)."
+    },
+    {
+     "t": "PPI liều chuẩn 1 lần/ngày, 30–60 phút trước bữa sáng, đợt 8 tuần, kèm đổi lối sống; hoặc đổi lối sống rồi dùng alginat, còn triệu chứng thì dùng PPI",
+     "v": "c",
+     "n": "Cách 1: ACG 2022, khuyến cáo chẩn đoán 1 và điều trị 8. Cách 2: VNAGE 2026, khuyến cáo 14 cho thể nhẹ–vừa. VNAGE tách theo mức độ, theo đồng thuận Đông Nam Á; cả hai đúng."
+    },
+    {
+     "t": "Chỉnh giờ ăn và tư thế: ăn tối sớm, đợi 2–3 giờ mới nằm; kê cao đầu giường; giảm cân; hạn chế món làm mình rát hơn (canh chua cay, trà đặc)",
+     "v": "c",
+     "n": "ACG 2022, khuyến cáo điều trị 1, 2, 4, 5; VNAGE 2026, khuyến cáo 12."
+    },
+    {
+     "t": "Không kê kháng sinh; ngưng hẳn 2 viên doxycyclin còn lại; giải thích vì sao",
+     "v": "c",
+     "n": "Không có bệnh nhiễm khuẩn thì không dùng kháng sinh, kể cả khi người bệnh yêu cầu (QĐ 708/QĐ-BYT 2015, phần đề kháng kháng sinh). Viêm da tiếp xúc chỉ dùng kháng sinh khi bội nhiễm (QĐ 4416/QĐ-BYT 2023)."
+    },
+    {
+     "t": "Bàn tay: ngưng hũ kem không nhãn; tránh dung môi, đeo găng khi chà nhám, đánh vecni; bôi dưỡng ẩm nhiều lần; corticoid bôi loại mạnh một đợt ngắn",
+     "v": "c",
+     "n": "QĐ 4416/QĐ-BYT 2023, Viêm da tiếp xúc, mục 3.1, 3.2 và 4: loại bỏ căn nguyên, bàn tay dùng corticosteroid loại mạnh 1–2 lần/ngày, 2–4 tuần."
+    },
+    {
+     "t": "Dặn dấu hiệu phải quay lại ngay: nuốt đau, nuốt nghẹn, nôn kéo dài, sụt cân, nôn máu, phân đen; đau ngực quá 15 phút hoặc tái lại trong 1 giờ thì gọi cấp cứu",
+     "v": "c",
+     "n": "Dấu báo động: VNAGE 2026, khuyến cáo 3; ACG 2022, khuyến cáo chẩn đoán 6. Đau ngực: ESC 2023."
+    },
+    {
+     "t": "Chưa soi hôm nay. Nói rõ kế hoạch: xem đáp ứng sau đợt thuốc rồi mới bàn soi",
+     "v": "c",
+     "n": "ACG 2022, khuyến cáo chẩn đoán 1 và 3; tiết kiệm tiền cho người bệnh."
+    },
+    {
+     "t": "Hẹn tái khám sau 4 tuần, mang theo mọi thuốc đang dùng",
+     "v": "c",
+     "n": "PPI cho thể không trợt tối thiểu 4 tuần (VNAGE 2026, khuyến cáo 15 và phần bàn luận). Mốc hẹn đúng 4 tuần không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn từ nay uống thuốc viên với một cốc nước đầy, ít nhất 1 giờ sau mới nằm",
+     "v": "a",
+     "n": "CDC 2024 (hướng dẫn doxycyclin dự phòng sau phơi nhiễm) để phòng viêm thực quản do thuốc."
+    },
+    {
+     "t": "Thêm alginat khi còn rát sau ăn hoặc trước ngủ",
+     "v": "a",
+     "n": "VNAGE 2026, phần bàn luận khuyến cáo 14 (alginat tác dụng nhanh, phối hợp PPI)."
+    },
+    {
+     "t": "Thuốc kháng histamin uống khi ngứa nhiều",
+     "v": "a",
+     "n": "QĐ 4416/QĐ-BYT 2023, Viêm da tiếp xúc, mục 3.2.1."
+    },
+    {
+     "t": "Kê thêm kháng sinh 'mạnh hơn' cho họng và bàn tay theo ý người bệnh",
+     "v": "w",
+     "n": "QĐ 708/QĐ-BYT 2015: không điều trị kháng sinh khi không có nhiễm khuẩn."
+    },
+    {
+     "t": "Cho uống nốt 2 viên doxycyclin cho đủ liều",
+     "v": "h",
+     "n": "Không có chỉ định; cyclin đọng ở thực quản gây kích ứng, loét (QĐ 708/QĐ-BYT 2015, nhóm cyclin, tác dụng không mong muốn)."
+    },
+    {
+     "t": "Kê thêm sucralfat và thuốc tăng co bóp dạ dày (domperidon) thường quy",
+     "v": "w",
+     "n": "ACG 2022, khuyến cáo điều trị 14, 15: không dùng prokinetic khi không liệt dạ dày, không dùng sucralfat ngoài thai kỳ."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Bệnh trào ngược dạ dày – thực quản, chẩn đoán lâm sàng (chưa có bằng chứng khách quan)",
+     "Đợt nặng lên sau khi tự uống doxycyclin ít nước rồi nằm",
+     "Đã đánh giá tim: tức ngực không theo gắng sức, ECG bình thường",
+     "Chưa có dấu báo động; loét thực quản ít nghĩ tới",
+     "Viêm da tiếp xúc mu bàn tay phải do nghề mộc, chưa bội nhiễm; đang bôi kem không rõ loại",
+     "Thừa cân (BMI 25,8)"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: ợ nóng và ợ chua là hai triệu chứng điển hình, nóng rát sau xương ức tăng sau ăn, khi nằm (VNAGE 2026, khuyến cáo 1). Đáp ứng thử PPI hay bộ câu hỏi không đủ để khẳng định (VNAGE 2026, khuyến cáo 2), nên đây là chẩn đoán lâm sàng.",
+     "Câu hỏi quyết định: 'Gần đây chị uống thuốc gì, uống thế nào?'. Doxycyclin đọng ở thực quản có thể gây loét (QĐ 708/2015). Trong loạt 48 người viêm thực quản do thuốc, 79,1% nuốt đau, 62,5% đau sau xương ức, 47,9% nuốt khó; đa số uống ít nước hoặc nằm; doxycyclin và tetracyclin chiếm 52% (Dağ 2014). Chị không nuốt đau, không nghẹn: ít nghĩ tới, nhưng phải dặn theo dõi.",
+     "Tim: tức sau xương ức, không theo gắng sức: điểm triệu chứng thấp; nữ 40–49 tuổi, ít yếu tố nguy cơ thì khả năng bệnh vành tắc nghẽn khoảng 1% (ESC 2024, Hình 4), mức rất thấp nên có thể hoãn thăm dò thêm (khi ≤ 5%, IIa B). Mỡ máu chưa biết, dù tính 2–3 yếu tố nguy cơ vẫn rất thấp. ECG bình thường không tự nó loại trừ bệnh vành; phải đi cùng bệnh sử.",
+     "Da: mảng đỏ vảy mịn ở mu bàn tay, liên quan dung môi, vecni, bụi gỗ: nghĩ viêm da tiếp xúc (kích ứng hay dị ứng cần test áp mới phân biệt; QĐ 4416/2023). Không mủ, không sốt: không bội nhiễm.",
+     "Đừng để yêu cầu 'cho kháng sinh' dẫn đường: họng rát buổi sáng và tay đỏ đều không phải bằng chứng nhiễm khuẩn."
+    ],
+    "phan_tich_xu_tri": [
+     "Thứ tự ưu tiên khi người bệnh ít tiền: chỉ làm thăm dò đổi được quyết định (ECG). Chưa soi, chưa thử H. pylori; kê thuốc gốc rẻ tiền.",
+     "Hai cách khởi đầu đều đúng: PPI ngay (ACG 2022) hoặc lối sống rồi alginat, còn triệu chứng thì PPI (VNAGE 2026, khuyến cáo 14). Chị rát hằng ngày, mất ngủ, không có nhiều dịp tái khám nên đơn mẫu chọn PPI.",
+     "Soi dạ dày: chưa làm hôm nay. VNAGE 2026 (khuyến cáo 3) dành soi cho người có báo động, không đáp ứng PPI, hoặc trước can thiệp; về tuổi, xem lại ở lượt đánh giá sau đợt thuốc.",
+     "Trả lời thẳng yêu cầu kháng sinh: tay không nhiễm khuẩn, họng rát do trào chua được; uống kháng sinh thêm không chữa được và có thể hại thực quản (QĐ 708/2015).",
+     "Nghề mộc là một phần đơn thuốc: găng, tránh rửa tay bằng dung môi, dưỡng ẩm sau việc (QĐ 4416/2023, mục 4)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Omeprazol",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "30–60 phút trước bữa sáng, không uống lúc đi ngủ",
+      "so_ngay": "8 tuần, đánh giá ở tuần 4",
+      "ghi_chu": "VNAGE 2024 (khó tiêu), Bảng 4: liều chuẩn 20 mg; ACG 2022, khuyến cáo chẩn đoán 1, điều trị 8."
+     },
+     {
+      "thuoc": "Alginat (nếu chọn cách lối sống trước, hoặc thêm khi còn rát)",
+      "ham_luong": "Theo sản phẩm",
+      "lieu": "Không có trong tài liệu đã tải",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn, trước ngủ theo tờ hướng dẫn",
+      "so_ngay": "Theo triệu chứng",
+      "ghi_chu": "VNAGE 2026, khuyến cáo 14. Liều: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Betamethason dipropionat",
+      "ham_luong": "Mỡ hoặc kem 0,05% (dạng thường, không phải dạng augmented)",
+      "lieu": "Bôi lớp mỏng 1–2 lần/ngày",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Chỉ lên mảng tổn thương mu bàn tay",
+      "so_ngay": "2 tuần, chưa lành thì tối đa 4 tuần",
+      "ghi_chu": "QĐ 4416/2023, Viêm da tiếp xúc mục 3.2 (bàn tay dùng loại mạnh, theo dõi teo da, giãn mạch); xếp loại mạnh: AAD 2023, Bảng IV."
+     },
+     {
+      "thuoc": "Kem dưỡng ẩm không chứa dị nguyên (petrolatum, urê hoặc glycerin)",
+      "ham_luong": "Theo sản phẩm",
+      "lieu": "Bôi nhiều lần/ngày",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Nhất là sau khi làm việc, rửa tay",
+      "so_ngay": "Dùng lâu dài",
+      "ghi_chu": "QĐ 4416/2023, Viêm da tiếp xúc mục 3.2.2 và 4."
+     }
+    ],
+    "dan_do": [
+     "Uống omeprazol mỗi sáng trước ăn 30–60 phút, đủ ngày (ACG 2022, khuyến cáo điều trị 8).",
+     "Ăn tối sớm, cách lúc nằm 2–3 giờ; kê cao đầu giường; giảm dần cân nặng; bớt món làm rát (ACG 2022, khuyến cáo điều trị 1, 2, 4, 5).",
+     "Bỏ 2 viên doxycyclin còn lại và hũ kem không nhãn. Không tự mua kháng sinh.",
+     "Đeo găng khi chà nhám, đánh vecni; không lau tay bằng xăng thơm; bôi dưỡng ẩm sau việc (QĐ 4416/2023).",
+     "Quay lại ngay nếu nuốt đau, nuốt nghẹn, nôn kéo dài, sụt cân, nôn máu, đi cầu phân đen (VNAGE 2026, khuyến cáo 3).",
+     "Gọi cấp cứu nếu đau ngực quá 15 phút hoặc tái lại trong 1 giờ (ESC 2023).",
+     "Tái khám sau 4 tuần, mang theo thuốc đang uống và đang bôi (đợt PPI cho thể không trợt tối thiểu 4 tuần: VNAGE 2026, khuyến cáo 15)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 4 tuần",
+   "tiep_don": "Chị Thắm tái khám sau 4 tuần theo hẹn. Sinh hiệu: HA 122/76 mmHg, mạch 76 l/p, nhiệt độ 36,6 °C, SpO₂ 98%. Cân nặng 61,5 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Gửi chị đi soi ngay vì đêm còn trào chua: đợt 8 tuần mới đi được nửa đường, cách uống chưa được kiểm, không có dấu báo động. Soi lúc đang uống PPI dễ không thấy viêm thực quản (ACG 2022: nên ngưng 2–4 tuần trước soi), chị tốn tiền mà kết quả khó đọc. Việc cần làm trước là kiểm tuân thủ và giờ uống (VNAGE 2026, khuyến cáo 17).",
+    "nhap_vien": "Cho chị nhập viện để làm cho ra lẽ: chị ăn uống được, không sụt cân ngoài ý muốn, không chảy máu, sinh hiệu ổn. Nằm viện làm chị mất tiền công và có thể bỏ việc gửi tiền cho con, mà không thay đổi điều trị: cái cần sửa là lối sống và cách uống thuốc giảm tiết acid, can thiệp chỉ dành cho ca chọn lọc (VNAGE 2026, khuyến cáo 11)."
+   },
+   "loi_mo": "Bác sĩ ơi, đỡ được chừng một nửa. Ban ngày ít rát rồi, mà đêm vẫn còn trào chua.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "122/76",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "do_mot_phan",
+     "noi_dung": "Ban ngày rát còn một, hai lần mỗi tuần. Đêm vẫn trào chua, mỗi tuần thức giấc hai đêm.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đỡ một phần"
+    },
+    {
+     "id": "cach_uong",
+     "noi_dung": "Sáng ra xưởng sớm hay quên nên nhiều hôm uống lúc đi ngủ. Sợ tốn nên chỉ mua 21 viên: hai tuần đầu uống hằng ngày, hai tuần sau uống cách ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Uống sai giờ, không đủ ngày"
+    },
+    {
+     "id": "sinh_hoat",
+     "noi_dung": "Ngày thường ăn lúc 19 giờ 30, nhưng ba tối giao hàng gấp vẫn ăn 21 giờ rồi nằm. Đầu giường chưa kê, chỉ chồng thêm gối.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lối sống chưa đủ"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Không nuốt đau, không nghẹn, không nôn, phân vàng. Sụt nửa ký vì bớt ăn khuya. Không đau ngực khi làm nặng; hết hẳn cơn tức sau bữa tối.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu báo động, không đau ngực gắng sức"
+    },
+    {
+     "id": "tay",
+     "noi_dung": "Đeo găng lót vải khi chà nhám, bỏ hũ kem cũ. Bôi thuốc bác sĩ kê được ba tuần thì gần hết, đã ngưng; còn hơi khô.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Viêm da gần khỏi"
+    },
+    {
+     "id": "xin_khang_sinh",
+     "noi_dung": "Chị cùng xưởng cho mấy viên amoxicillin còn thừa, bảo phải 'diệt con vi khuẩn' thì đêm mới hết. Chị chưa uống, định hỏi bác sĩ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi có uống thêm hay ai cho thuốc gì không, chị nghĩ vì sao chưa hết, hoặc còn muốn kê gì.",
+     "k": 1,
+     "y": "Vẫn muốn dùng kháng sinh"
+    },
+    {
+     "id": "tien",
+     "noi_dung": "Một vỉ thuốc không đắt lắm, nhưng cuối tháng dồn tiền trọ cho con nên tằn tiện. Nếu bác sĩ tính rõ uống đúng thì khỏi phải kéo dài, tôi sẽ mua đủ.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, niêm mạc hồng. Nặng 61,5 kg.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không điểm đau, không khối.",
+     "k": 1
+    },
+    "da": {
+     "a": "Mu bàn tay phải còn vùng da hơi khô, hồng rất nhạt, không vảy tiết, không mụn nước, không teo da.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "n",
+     "r": "Nhịp xoang 76 l/p, không đổi so với lần trước.",
+     "n": "Không cần làm lại: không còn tức ngực, không đau khi gắng sức."
+    },
+    "noi_soi": {
+     "v": "n",
+     "n": "Đợt thuốc chưa đủ và chưa uống đúng; không có dấu báo động."
+    },
+    "hp_phan": {
+     "v": "n",
+     "n": "Đang dùng PPI thì dễ âm tính giả (VNAGE 2023, Statement 6)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Trào ngược dạ dày – thực quản đáp ứng một phần do uống PPI chưa đúng giờ, không đủ ngày và còn ăn muộn; viêm da tiếp xúc gần khỏi",
+     "ok": 1,
+     "n": "Ban ngày đỡ rõ; đêm còn triệu chứng đúng vào các hôm ăn muộn, thuốc uống thất thường."
+    },
+    {
+     "t": "Trào ngược dạ dày – thực quản kháng trị",
+     "n": "Chưa đủ tiêu chuẩn: cần bằng chứng khách quan và đã tối ưu điều trị (VNAGE 2026, khuyến cáo 10)."
+    },
+    {
+     "t": "Loét thực quản",
+     "n": "Không nuốt đau, không nghẹn, không chảy máu, đang đỡ dần: càng ít nghĩ tới; chưa soi nên vẫn dặn báo động."
+    },
+    {
+     "t": "Bệnh mạch vành",
+     "n": "Hết tức ngực, làm nặng không đau."
+    },
+    {
+     "t": "Nhiễm H. pylori cần uống kháng sinh mới hết",
+     "n": "Chưa hề xét nghiệm; triệu chứng đêm có lời giải thích khác."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Tối ưu PPI: mỗi ngày một lần, 30–60 phút trước bữa sáng (để thuốc cạnh ấm nước), đủ cho hết 8 tuần; tính trước số viên và tiền",
+     "v": "c",
+     "n": "ACG 2022, mục tối ưu PPI trong GERD kháng trị; VNAGE 2026, khuyến cáo 17: kiểm tuân thủ trước khi tăng liều, đổi hay thêm thuốc."
+    },
+    {
+     "t": "Ăn tối sớm cả những hôm giao hàng, đợi 2–3 giờ mới nằm; kê cao chân đầu giường khoảng 20 cm thay cho chồng gối",
+     "v": "c",
+     "n": "ACG 2022, khuyến cáo điều trị 2, 5; VNAGE 2026, khuyến cáo 12 (nghiên cứu kê cao 20 cm)."
+    },
+    {
+     "t": "Không uống amoxicillin người khác cho; không kê kháng sinh diệt H. pylori khi chưa có chỉ định và xét nghiệm",
+     "v": "c",
+     "n": "QĐ 708/QĐ-BYT 2015; VNAGE 2023, Statement 1–2 (chỉ định xét nghiệm H. pylori, gồm người cần PPI duy trì dài ngày)."
+    },
+    {
+     "t": "Bàn tay: ngưng corticoid, giữ dưỡng ẩm và găng; tái phát thì bôi lại đợt ngắn",
+     "v": "c",
+     "n": "QĐ 4416/QĐ-BYT 2023: hạn chế kéo dài quá 2–4 tuần, dùng nhắc lại khi tái phát."
+    },
+    {
+     "t": "Nhắc dấu báo động; hẹn khám lại khi hết đợt, sau 4 tuần nữa",
+     "v": "c",
+     "n": "VNAGE 2026, khuyến cáo 3; ACG 2022, khuyến cáo chẩn đoán 1 (đợt 8 tuần)."
+    },
+    {
+     "t": "Thêm alginat buổi tối cho đến khi hết trào đêm",
+     "v": "a",
+     "n": "VNAGE 2026, phần bàn luận khuyến cáo 17."
+    },
+    {
+     "t": "Thêm thuốc kháng H2 trước ngủ khi cần, sau khi đã uống PPI đúng mà đêm còn triệu chứng",
+     "v": "a",
+     "n": "ACG 2022, mục H2RA; VNAGE 2026, bàn luận khuyến cáo 17. Liều không nêu trong hai đoạn này."
+    },
+    {
+     "t": "Tăng PPI lên 2 lần/ngày ngay hôm nay",
+     "v": "w",
+     "n": "Chưa sửa cách uống (VNAGE 2026, khuyến cáo 17)."
+    },
+    {
+     "t": "Chuyển tuyến soi ngay",
+     "v": "w",
+     "n": "Đợt thử chưa đủ 8 tuần, không báo động (ACG 2022, khuyến cáo chẩn đoán 3)."
+    },
+    {
+     "t": "Kê một đợt kháng sinh cho chị yên tâm",
+     "v": "w",
+     "n": "Không có nhiễm khuẩn được xác định (QĐ 708/QĐ-BYT 2015)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Trào ngược dạ dày – thực quản đáp ứng một phần sau 4 tuần",
+     "Nguyên nhân chưa hết: PPI uống lúc đi ngủ, cách ngày; ba tối ăn muộn; chưa kê đầu giường",
+     "Không phải kháng trị, không có dấu báo động",
+     "Viêm da tiếp xúc gần khỏi"
+    ],
+    "phan_tich_chan_doan": [
+     "'Đỡ một phần' ở tuần thứ 4 chưa phải thất bại: đợt thử là 8 tuần (ACG 2022). Trước khi nghĩ bệnh khác, hỏi từng ngày uống lúc nào, bao nhiêu hôm, ăn mấy giờ.",
+     "PPI ăn khớp với bữa ăn: uống trước bữa 30–60 phút mới kiểm soát acid tốt; uống lúc đi ngủ kém hơn (ACG 2022, khuyến cáo điều trị 8).",
+     "Kháng trị chỉ đặt ra khi đã có chẩn đoán khách quan và tối ưu điều trị (VNAGE 2026, khuyến cáo 10)."
+    ],
+    "phan_tich_xu_tri": [
+     "Sửa cái rẻ trước: giờ uống, số ngày, giờ ăn, chân giường (VNAGE 2026, khuyến cáo 17; ACG 2022). Nói thật với chị: uống cách ngày để tiết kiệm làm đợt điều trị kéo dài, tốn hơn.",
+     "Thêm alginat hoặc kháng H2 buổi tối là lựa chọn nếu tiền cho phép, không thay được việc uống đúng.",
+     "Kháng sinh vẫn là không: chị mang viên amoxicillin trả lại hoặc bỏ đi.",
+     "Chưa soi: mốc đánh giá là hết đợt 8 tuần (ACG 2022, khuyến cáo chẩn đoán 3)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Omeprazol",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "30–60 phút trước bữa sáng",
+      "so_ngay": "Đủ cho hết đợt 8 tuần (còn ít nhất 4 tuần)",
+      "ghi_chu": "ACG 2022, khuyến cáo điều trị 8; VNAGE 2024, Bảng 4 (liều chuẩn). Giữ nguyên liều."
+     },
+     {
+      "thuoc": "Alginat (tùy chọn)",
+      "ham_luong": "Theo sản phẩm",
+      "lieu": "Không có trong tài liệu đã tải",
+      "duong": "Uống",
+      "thoi_diem": "Sau bữa tối, trước ngủ",
+      "so_ngay": "Đến khi hết trào đêm",
+      "ghi_chu": "VNAGE 2026, bàn luận khuyến cáo 17. Liều: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Kem dưỡng ẩm không chứa dị nguyên",
+      "ham_luong": "Theo sản phẩm",
+      "lieu": "Nhiều lần/ngày",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Sau khi làm việc",
+      "so_ngay": "Dùng lâu dài",
+      "ghi_chu": "QĐ 4416/2023, Viêm da tiếp xúc mục 4."
+     }
+    ],
+    "dan_do": [
+     "Mỗi sáng một viên trước ăn 30–60 phút, không bỏ ngày (ACG 2022, khuyến cáo điều trị 8).",
+     "Hôm giao hàng gấp: ăn nhẹ sớm ở xưởng, không ăn no lúc 21 giờ rồi nằm (ACG 2022, khuyến cáo điều trị 2).",
+     "Kê hai chân đầu giường cao khoảng 20 cm (VNAGE 2026, khuyến cáo 12).",
+     "Không uống kháng sinh người khác cho.",
+     "Quay lại sớm nếu nuốt đau, nghẹn, nôn, phân đen, sụt cân; khám lại khi hết thuốc."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 3 · sau 8 tuần",
+   "tiep_don": "Chị Thắm tái khám khi hết đợt thuốc 8 tuần. Sinh hiệu: HA 120/76 mmHg, mạch 74 l/p, nhiệt độ 36,6 °C, SpO₂ 98%. Cân nặng 61 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển chị đi soi gấp 'cho chắc' lúc đã gần hết triệu chứng và không có dấu báo động: tốn tiền, mất buổi công mà không cấp bách. Soi khi vừa hay đang dùng PPI dễ bỏ sót viêm thực quản; muốn soi thì ngưng thuốc 2–4 tuần rồi hẹn thường (ACG 2022, mục nội soi).",
+    "nhap_vien": "Nhập viện để đánh giá trước khi ngưng thuốc là quá tay: chị ổn định, thử ngừng PPI ở người đã đáp ứng là việc ngoại trú (ACG 2022, khuyến cáo chẩn đoán 2). Chị mất tiền công, nằm ghép và phơi nhiễm không cần thiết mà kế hoạch không đổi."
+   },
+   "loi_mo": "Bác sĩ, giờ tôi gần như hết rồi. Tôi có phải uống thuốc dạ dày suốt đời không? Có cần đi soi không?",
+   "sinh_hieu": {
+    "mach": 74,
+    "ha": "120/76",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "gan_het",
+     "noi_dung": "Bốn tuần nay uống đúng mỗi sáng, ăn tối trước 19 giờ 30, đã kê chân giường. Ợ nóng chừng một lần mỗi tuần sau bữa cỗ, đêm không còn thức giấc.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đã kiểm soát"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Không nuốt đau, không nghẹn, không nôn, phân vàng, ăn ngon. Cân giảm 1 kg do ăn uống điều độ. Không đau ngực khi làm nặng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu báo động"
+    },
+    {
+     "id": "tay",
+     "noi_dung": "Bàn tay lành, chỉ khô khi quên găng. Không bôi gì ngoài dưỡng ẩm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Viêm da đã ổn"
+    },
+    {
+     "id": "dieu_kien",
+     "noi_dung": "Muốn để tiền lo cho con; đi huyện soi lúc này khó. Nếu bác sĩ bảo cần thì sau vụ hàng cuối năm chị thu xếp được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khả năng đi soi"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Đã bỏ mấy viên amoxicillin. Giờ hiểu rát ngực không phải cứ uống kháng sinh là hết.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, niêm mạc hồng. Nặng 61 kg.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không điểm đau, không khối.",
+     "k": 1
+    },
+    "da": {
+     "a": "Mu bàn tay phải da gần như bình thường, hơi khô; không ban đỏ, không teo.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 74 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 74 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "noi_soi": {
+     "v": "u",
+     "r": "(Phòng khám không có nội soi; nếu chọn soi thì hẹn ở bệnh viện huyện sau khi ngưng PPI 2–4 tuần.)",
+     "n": "Tùy hướng theo đuổi (xem xử trí). Không khẩn."
+    },
+    "hp_phan": {
+     "v": "a",
+     "r": "(Phòng khám không làm được.)",
+     "n": "Chỉ cần nếu rồi phải duy trì PPI dài ngày (VNAGE 2023, Statement 2); ngưng PPI ít nhất 2 tuần trước khi thử (Statement 6)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Trào ngược dạ dày – thực quản đã kiểm soát sau 8 tuần PPI đúng cách kèm đổi lối sống; viêm da tiếp xúc đã ổn",
+     "ok": 1,
+     "n": "Gần hết triệu chứng, không báo động."
+    },
+    {
+     "t": "Loét thực quản",
+     "n": "Không nuốt đau, nghẹn, chảy máu; hết triệu chứng với điều trị: không còn nghĩ tới trên lâm sàng."
+    },
+    {
+     "t": "Bệnh mạch vành",
+     "n": "Không đau khi làm nặng, điện tim lần đầu bình thường."
+    },
+    {
+     "t": "Trào ngược kháng trị cần đo pH, can thiệp",
+     "n": "Đáp ứng tốt khi uống đúng: không đặt ra."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Thử ngừng omeprazol hằng ngày: chỉ uống khi có triệu chứng; nếu rát trở lại thường xuyên thì duy trì liều thấp nhất kiểm soát được",
+     "v": "c",
+     "n": "ACG 2022, khuyến cáo chẩn đoán 2, điều trị 9, 10; VNAGE 2026, bàn luận khuyến cáo 15 (dùng theo nhu cầu). Chưa soi nên chưa biết có trợt hay không: tái phát thì đánh giá lại."
+    },
+    {
+     "t": "Kế hoạch soi: giấy giới thiệu soi không khẩn sau khi ngưng PPI 2–4 tuần; hoặc chỉ soi khi tái phát sau ngưng thuốc, không đáp ứng hay có dấu báo động",
+     "v": "c",
+     "n": "Cách 1: ngưỡng nữ từ 35 tuổi mà VNAGE 2026 (bàn luận khuyến cáo 3) dẫn lại từ VNAGE 2023 (Statement 3 gốc viết cho khó tiêu chưa thăm dò). Cách 2: ACG 2022, khuyến cáo chẩn đoán 3. VNAGE tính theo nguy cơ ung thư ở người Việt; cả hai đúng."
+    },
+    {
+     "t": "Giữ nếp: ăn tối sớm, kê đầu giường, giữ cân, găng và dưỡng ẩm ở xưởng",
+     "v": "c",
+     "n": "VNAGE 2026, khuyến cáo 11, 12; QĐ 4416/QĐ-BYT 2023."
+    },
+    {
+     "t": "Dặn mốc quay lại: tái phát nhiều, nuốt đau, nghẹn, nôn, sụt cân, phân đen; đau ngực khi gắng sức hoặc quá 15 phút",
+     "v": "c",
+     "n": "VNAGE 2026, khuyến cáo 3; ACG 2022, khuyến cáo chẩn đoán 3, 6; ESC 2023."
+    },
+    {
+     "t": "Xét nghiệm H. pylori nếu sau này phải duy trì PPI dài ngày",
+     "v": "a",
+     "n": "VNAGE 2023, Statement 2 (khuyến cáo có điều kiện), 6."
+    },
+    {
+     "t": "Cho uống omeprazol mỗi ngày không thời hạn cho khỏi tái phát",
+     "v": "w",
+     "n": "Người không có viêm thực quản đã biết mà hết triệu chứng thì nên thử ngừng hoặc dùng theo nhu cầu (ACG 2022, khuyến cáo chẩn đoán 2, điều trị 9)."
+    },
+    {
+     "t": "Chuyển tuyến soi khẩn hoặc đo pH thực quản",
+     "v": "w",
+     "n": "Không báo động, không kháng trị (VNAGE 2026, khuyến cáo 3, 5)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Trào ngược dạ dày – thực quản đã kiểm soát",
+     "Không dấu báo động; chưa có bằng chứng nội soi",
+     "Viêm da tiếp xúc nghề nghiệp đã ổn, còn nguy cơ tái phát"
+    ],
+    "phan_tich_chan_doan": [
+     "Đối chiếu ba mốc: tuần 0 rát hằng ngày, mất ngủ; tuần 4 đỡ một phần do uống sai; tuần 8 còn khoảng một lần mỗi tuần. Đường đi này hợp với trào ngược, không buộc mở lại chẩn đoán."
+    ],
+    "phan_tich_xu_tri": [
+     "Hết đợt thì tìm liều ít nhất còn hiệu quả, bắt đầu bằng uống theo nhu cầu (ACG 2022; VNAGE 2026).",
+     "Soi hay chưa soi đều đúng nếu nói rõ điều kiện. Nói với chị: nếu soi, ngừng thuốc trước 2–4 tuần, có thể dùng thuốc trung hòa acid trong lúc chờ (ACG 2022, mục nội soi).",
+     "Thử H. pylori không phải việc của hôm nay; chỉ đặt ra khi phải dùng PPI lâu dài (VNAGE 2023, Statement 2)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Omeprazol",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg × 1 lần/ngày khi có triệu chứng",
+      "duong": "Uống",
+      "thoi_diem": "30–60 phút trước bữa ăn; ngừng khi hết rát",
+      "so_ngay": "Theo nhu cầu; đánh giá lại nếu phải uống thường xuyên",
+      "ghi_chu": "ACG 2022, khuyến cáo điều trị 8, 9, 10; VNAGE 2024, Bảng 4 (liều)."
+     },
+     {
+      "thuoc": "Kem dưỡng ẩm không chứa dị nguyên",
+      "ham_luong": "Theo sản phẩm",
+      "lieu": "Sau mỗi buổi làm",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Sau khi rửa tay",
+      "so_ngay": "Dùng lâu dài",
+      "ghi_chu": "QĐ 4416/2023, Viêm da tiếp xúc mục 4."
+     }
+    ],
+    "dan_do": [
+     "Chỉ uống omeprazol khi rát, trước bữa ăn; tuần nào cũng phải uống nhiều ngày thì quay lại (ACG 2022).",
+     "Giữ ăn tối sớm, kê đầu giường, giữ cân (VNAGE 2026, khuyến cáo 12).",
+     "Đeo găng, dưỡng ẩm; đỏ ngứa lại thì khám, không mua kem không nhãn.",
+     "Không tự mua kháng sinh; nếu buộc uống thuốc viên: một cốc nước đầy, không nằm ngay (CDC 2024).",
+     "Khám ngay nếu nuốt đau, nghẹn, nôn, phân đen, sụt cân; đau ngực quá 15 phút thì gọi cấp cứu (ESC 2023)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ba tháng sau chị chỉ uống omeprazol vài lần sau đám cỗ, bàn tay không tái phát, chưa phải soi. Nhìn lại, đoạn trước khi đến phòng khám là xử trí ẩu. Người bán thuốc đầu làng bán 10 viên doxycyclin không đơn cho một mảng da không nhiễm khuẩn, kèm một hũ kem không nhãn, không hỏi gì về nuốt hay đau ngực, không dặn cách uống. Chị nuốt viên thuốc với một ngụm nước rồi nằm ngay. Chị không bị loét thực quản, cơn tức ngực không phải do tim, bàn tay không bội nhiễm: đó là may, không phải cách làm đúng. Cùng lối đó, lần sau có thể ra một ổ loét thực quản, hoặc một cơn đau tim bị coi là 'nóng dạ dày'.",
+ "nhieu": [
+  "Tức nặng sau xương ức kéo người khám về phía bệnh tim: hỏi liên quan gắng sức, đo điện tim, ước khả năng bệnh vành rồi dừng đúng chỗ.",
+  "Đợt doxycyclin làm nghĩ 'tất cả là do thuốc': ợ chua đã có từ trước, không nuốt đau; thuốc chỉ làm đợt này bùng lên và đặt ra câu hỏi loét thực quản.",
+  "Tay đỏ, họng rát và lời xin kháng sinh: không có dấu nhiễm khuẩn nào."
+ ],
+ "bai_hoc_bien": [
+  "Khởi phát sau tự uống kháng sinh: hỏi tên thuốc, số viên, uống với bao nhiêu nước, uống xong có nằm không.",
+  "Thợ mộc bôi kem không rõ loại: xem tận bàn tay, hỏi dung môi, vecni, găng; ngưng thứ không biết thành phần.",
+  "Muốn được kê kháng sinh: hỏi điều người bệnh mong, giải thích và cho họ một việc làm thay thế.",
+  "Không xét nghiệm, ít tiền: chẩn đoán trào ngược điển hình bằng lâm sàng; chỉ làm điện tim vì nó đổi được quyết định.",
+  "Đỡ một phần: kiểm giờ uống, số ngày, giờ ăn trước khi tăng liều hay đổi chẩn đoán.",
+  "Kết cục tốt không chứng minh cách làm trước đó đúng."
+ ],
+ "diem_nho": [
+  "Ợ nóng, ợ chua điển hình không báo động: thử PPI 8 tuần, uống trước bữa ăn 30–60 phút (ACG 2022).",
+  "VNAGE 2026: test PPI đơn thuần không đủ để khẳng định; soi khi có báo động hoặc không đáp ứng.",
+  "Doxycyclin: cốc nước đầy, không nằm ngay; nuốt đau, nghẹn thì nghĩ viêm loét thực quản do thuốc.",
+  "Đáp ứng một phần: tối ưu PPI trước (ACG 2022; VNAGE 2026, khuyến cáo 17).",
+  "Hết triệu chứng: thử ngừng hoặc dùng theo nhu cầu (ACG 2022).",
+  "Viêm da tiếp xúc chỉ cần kháng sinh khi bội nhiễm (QĐ 4416/2023)."
+ ],
+ "nguon": [
+  "VNAGE 2026 – GERD – TL-0177 – khuyến cáo 1–3, 5, 10–12, 14, 15, 17 và phần bàn luận",
+  "ACG 2022 – GERD – TL-0212 – khuyến cáo chẩn đoán 1–3, 6; điều trị 1, 2, 4, 5, 8–10, 14, 15; mục nội soi, GERD kháng trị",
+  "VNAGE 2024 – khó tiêu – TL-0178 – Bảng 4 (liều chuẩn PPI)",
+  "VNAGE 2023 – H. pylori – TL-0179 – Statement 1–3, 6",
+  "ESC 2024 bệnh mạch vành mạn – TL-0304 – Bảng khuyến cáo 1, Hình 4; ESC 2023 hội chứng vành cấp – TL-0069",
+  "BYT QĐ 708/2015 – hướng dẫn sử dụng kháng sinh – TL-0015 – nhóm cyclin, đề kháng kháng sinh",
+  "BYT QĐ 4416/2023 – bệnh da liễu – Viêm da tiếp xúc; AAD 2023 viêm da cơ địa, thuốc bôi – TL-0257 – Bảng IV (xếp độ mạnh corticoid)",
+  "CDC 2024 – doxycyclin dự phòng sau phơi nhiễm – TL-0523",
+  "Nguồn bổ sung tự tìm: Dağ MS et al., Turk J Gastroenterol 2014;25:180-4 (PubMed, đọc tóm tắt) https://doi.org/10.5152/tjg.2014.5415",
+  "Không có trong tài liệu đã tải: liều alginat, mốc tái khám đúng 4 tuần, thời hạn hẹn nội soi"
+ ],
+ "phien_ban_ca": "1",
+ "ghi_chu_bien_tap": [
+  "27/12/2026 (bản 1): viết theo đặc tả TH-0397 (GERD điển hình, nữ 40–59, 3 lượt, đỡ một phần, không xét nghiệm).",
+  "Phòng khám có máy điện tim (thăm dò, không phải xét nghiệm); không troponin. Khóa xn và sieu_am.",
+  "Khởi đầu PPI hay lối sống + alginat, và soi theo tuổi hay sau thất bại: ghi cả hai cách theo sổ mâu thuẫn (TH-0422; TH-0364/TH-0373). Đã đọc bản gốc VNAGE 2023 (TL-0179): Statement 3 viết cho khó tiêu chưa thăm dò, không riêng cho GERD.",
+  "Ảnh da HA-DA-0139 (SCIN, đã có trong kho, đang dùng ở vài ca da liễu).",
+  "Thiếu tài liệu: liều alginat; tài liệu đã tải không mô tả riêng triệu chứng viêm thực quản do viên thuốc nên bổ sung Dağ 2014."
+ ]
+}
