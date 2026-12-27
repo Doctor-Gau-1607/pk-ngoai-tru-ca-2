@@ -1,0 +1,807 @@
+{
+ "ma_ca": "TH-0347",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "TH_trao_nguoc_da_day_thuc_quan",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Trào ngược dạ dày thực quản (GERD)",
+  "chan_doan_phai_loai_tru": [
+   "Bệnh mạch vành",
+   "Loét thực quản"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Xuất hiện triệu chứng mới",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "nghe_nghiep": "Tiểu thương chợ",
+  "yeu_to_khoi_phat": "Mất ngủ kéo dài",
+  "thuoc_dang_dung": "Thuốc nam không rõ loại",
+  "ly_do_that_su_den_kham": "Muốn được truyền dịch",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Phùng Thị Hợi",
+  "tuoi": 79,
+  "gioi": "Nữ",
+  "nghe": "Tiểu thương chợ (bán trầu cau, rau thơm ở chợ xã; 3 giờ sáng đi lấy hàng)",
+  "can_nang": 45,
+  "chieu_cao": 150,
+  "xung_ho": "Bác sĩ gọi bà là 'bà', xưng 'cháu' hoặc 'bác sĩ'. Bà xưng 'tôi' hoặc 'bà', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Nhanh mồm, hay kể chuyện chợ, tiếc từng buổi bán, tiếc tiền. Minh mẫn, tự quyết việc của mình. Rất sợ kim. Tin rằng 'vô chai nước' là khỏe.",
+  "kieu_nhieu": "Tự uống thuốc trước 5 ngày: mua thuốc cắt liều ở quầy thuốc (omeprazol uống khi rát, gói sữa dạ dày). Lúc đầu chỉ nói 'chưa uống gì ngoài thuốc nam'. Thuốc làm đỡ lưng chừng, dễ tưởng bệnh nhẹ.",
+  "nguoi_nha": "Con gái, chị Duyên, 52 tuổi, may gia công ở nhà, sống cách mẹ vài trăm mét; chở mẹ đi khám, giữ túi thuốc của mẹ. Lo nhưng không ép được mẹ.",
+  "ten_nguoi_nha": "Chị Duyên",
+  "ngoai_hinh": {
+   "da": "#d3a582",
+   "toc": "#dcd9d3",
+   "kieuToc": "bui",
+   "ao": "#6e5a4a",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#ddb08c",
+    "toc": "#2a1f19",
+    "kieuToc": "buoc",
+    "ao": "#b8c7b0",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Nóng rát sau xương ức về đêm, mất ngủ, mệt",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bà Phùng Thị Hợi, 79 tuổi, bán trầu cau và rau thơm ở chợ xã. Con gái là chị Duyên chở đến vì mấy tuần nay bà nóng rát trong ngực, đêm ngủ không được, người mệt. Sinh hiệu: HA 136/78 mmHg, mạch 76 l/p, nhiệt độ 36,6 °C, nhịp thở 18 l/p, SpO₂ 97%. Nặng 45 kg, cao 150 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bà Hợi ăn được, không sụt cân, không nuốt nghẹn, không đi cầu phân đen, điện tim không có dấu thiếu máu cục bộ: nằm viện không thêm được gì hôm nay. Triệu chứng điển hình không báo động được thử thuốc ngoại trú (ACG 2022 GERD, Chẩn đoán KC 1). Bà vẫn không cho lấy máu, mất chợ, con gái phải bỏ việc chăm; người 79 tuổi ngủ nơi lạ dễ mất ngủ thêm (nhận định của người viết ca).",
+    "chuyen_tuyen": "Gửi bà lên tuyến trên ngay hôm nay là quá mức: không có nuốt nghẹn, sụt cân, xuất huyết là những dấu cần nội soi trước tiên (ACG 2022 GERD, Chẩn đoán KC 6). Nội soi nên đề nghị theo tuổi và hẹn, không phải chuyển gấp. Bà đang sợ 'nuốt ống', bị đẩy đi ngay dễ bỏ luôn, về mua thuốc nam và thuốc cắt liều uống tiếp (nhận định của người viết ca)."
+   },
+   "loi_mo": "Bác sĩ ơi, mấy tuần nay cái ngực tôi nó nóng ran, tối nằm xuống là trào chua lên, thức tới sáng. Người mệt rã ra. Con gái nó bắt đi khám đó.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "136/78",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Khoảng 6 tuần nay nóng rát sau xương ức, ợ chua, nước chua đắng trào lên miệng, nhiều nhất sau bữa tối và khi nằm. Đêm bị thức vì rát 4–5 đêm mỗi tuần.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Ợ nóng và trào ngược: triệu chứng điển hình, có về đêm"
+    },
+    {
+     "id": "tinh_chat",
+     "noi_dung": "Rát kiểu bỏng, từ thượng vị chạy lên giữa ngực, không thắt, không đè. Ngồi dậy và uống gói sữa dạ dày thì dịu. Gánh rau ra chợ lúc 3 giờ sáng, đi bộ cả cây số không tức ngực, không khó thở. Không lan lên hàm hay tay, không vã mồ hôi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rát bỏng, không liên quan gắng sức"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Không nuốt nghẹn, nuốt không đau, không nôn, không nôn ra máu, phân vàng không đen. Ăn vẫn được, cân 45 kg như hồi Tết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa có dấu báo động"
+    },
+    {
+     "id": "day_tuc",
+     "noi_dung": "Ăn vô hay đầy, tức tức trên rốn, ợ hơi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kèm khó chịu thượng vị (khó tiêu)"
+    },
+    {
+     "id": "mat_ngu",
+     "noi_dung": "Mất ngủ 4 tháng nay, từ khi chợ dời chỗ, buôn bán ế, lo nghĩ: mỗi đêm ngủ 3–4 tiếng. Nằm trằn trọc thì dậy ăn chén cháo hay cái bánh lúc 10 giờ đêm rồi nằm lại. Ra chợ uống chè xanh đặc cả buổi cho tỉnh. Vẫn thích đi chợ, không nghĩ chuyện dại dột.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mất ngủ kéo dài, ăn khuya, chè đặc"
+    },
+    {
+     "id": "thuoc_nam",
+     "noi_dung": "Ba tháng nay tối nào cũng uống một nhúm viên hoàn nâu đen mua của người bán thuốc nam ở chợ, bảo là 'an thần, bổ tỳ'. Viên không nhãn. Nuốt với hớp nước nhỏ rồi nằm luôn.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Nói khi hỏi có uống thuốc nam, thuốc viên, thuốc mua ở chợ không, hoặc uống gì để ngủ.",
+     "k": 1,
+     "y": "Thuốc nam không rõ thành phần, nuốt ít nước rồi nằm"
+    },
+    {
+     "id": "tu_uong",
+     "noi_dung": "5 ngày trước rát quá, ra quầy thuốc cắt liều: vỉ omeprazol 20 mg và gói sữa dạ dày. Omeprazol chỉ uống buổi tối lúc đang rát, mới được 3 viên; gói sữa 2–3 gói một ngày. Đỡ được vài tiếng rồi rát lại.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'mấy hôm nay bà đã uống gì cho đỡ', 'có mua thuốc ở quầy không', hoặc bảo chị Duyên đưa túi thuốc ra.",
+     "k": 1,
+     "y": "Tự uống PPI sai cách 5 ngày, đỡ lưng chừng"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Chưa được chẩn đoán tăng huyết áp, tiểu đường hay bệnh tim; chưa bao giờ xét nghiệm mỡ máu, đường máu. Nhà không ai đau tim sớm. Không hút thuốc, không rượu. Bán trầu nhưng rụng răng nên bỏ ăn trầu lâu rồi. Không uống thuốc giảm đau, không aspirin.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ít yếu tố nguy cơ tim mạch đã biết; không NSAID"
+    },
+    {
+     "id": "muon_truyen",
+     "noi_dung": "Thật ra bà đi khám để xin vô chai nước biển hoặc chai đạm cho lại sức, ngủ được, sáng mai còn đi chợ. Năm ngoái vô một chai ở phòng tư thấy ngủ ngon, mấy bà bạn hàng cũng bảo vậy.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi bà mong bác sĩ giúp gì nhất, bà tính chữa thế nào, hoặc vì sao hôm nay chịu đi khám.",
+     "k": 1,
+     "y": "Lý do thật: muốn được truyền dịch"
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "Nghe lấy máu là rụt tay: 'già rồi, rút máu ra ăn mấy tháng mới bù'. Nghe nội soi thì lắc: 'nuốt cái ống vô bụng tôi không chịu, lại mất buổi chợ'. Bà chịu đo điện tim vì không đau. Giải thích xong bà hiểu, vẫn không làm, chịu ký giấy và hẹn: nếu thuốc không đỡ thì tính.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Từ chối lấy máu và nội soi, đồng ý điện tim"
+    },
+    {
+     "id": "nha_cua",
+     "noi_dung": "Ở một mình, chồng mất lâu rồi; con gái ở cách vài trăm mét, tối ghé qua.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, người nhỏ, BMI khoảng 20. Niêm mạc hồng, không vàng da, môi lưỡi ẩm. Mặt không tròn, da không bầm hay rạn (không thấy dấu Cushing).",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, T1 T2 rõ, không âm thổi, không T3. Mỏm tim không lệch.",
+     "k": 1,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn tức nhẹ thượng vị, không phản ứng thành bụng, không sờ thấy khối, gan lách không to.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 18 l/p, rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên, nhịp thở 18 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "co_xuong_khop": {
+     "a": "Ấn thành ngực, xương ức không đau. Lưng hơi còng, không đau khi xoay người.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Không sờ thấy hạch thượng đòn, tuyến giáp không to.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Răng còn thưa thớt, niêm mạc miệng không loét, họng không đỏ nhiều.",
+     "k": 0
+    },
+    "quan_sat_nuot": {
+     "a": "Uống ngụm nước, ăn miếng bánh mềm: nuốt không đau, không vướng, không ho sặc.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân mềm, không đau.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Khí sắc lo lắng chuyện buôn bán nhưng vẫn cười nói, còn hứng thú đi chợ, không có ý nghĩ tự hại, định hướng đúng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang đều 76 l/p, trục trung gian, PR 0,16 giây, QRS hẹp; không ST chênh lên hay chênh xuống, không sóng Q bệnh lý, sóng T không đảo.",
+     "n": "Người 79 tuổi rát sau xương ức: hội chứng vành cấp có thể biểu hiện là nóng rát (ESC 2023 mục 3.1.1); đau thượng vị là triệu chứng tương đương đau ngực (ESC 2023, New/revised concepts). Không kim, bà đồng ý."
+    },
+    "trop": {
+     "v": "u",
+     "r": "(Bà không cho lấy máu. Đã giải thích và ghi nhận từ chối.)",
+     "n": "Nên đề nghị vì tuổi cao, rát về đêm lúc nghỉ; không đặt như bắt buộc vì kiểu rát bỏng theo bữa ăn, không gắng sức, ECG bình thường. Một lần ECG không thay được troponin nếu có cơn đau mới."
+    },
+    "noi_soi": {
+     "v": "u",
+     "r": "(Bà không đồng ý nội soi: 'nuốt ống tôi không chịu'. Đã giải thích, viết giấy giới thiệu để dành.)",
+     "n": "Nữ từ 35 tuổi khó tiêu chưa thăm dò nên nội soi (VNAGE 2023, Statement 3); khó tiêu từ 40 tuổi (VNAGE 2024 KC 1); từ 60 tuổi (ACG-CAG 2017 Statement 1). ACG 2022 cho phép thử PPI trước khi chỉ có ợ nóng, trào chua không báo động (Chẩn đoán KC 1)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "(Bà không cho lấy máu. Đã ghi nhận từ chối.)",
+     "n": "Thiếu máu là dấu báo động cần nội soi (VNAGE 2026 KC 3). Không có công thức máu: dựa vào niêm mạc hồng, phân vàng, không sụt cân; đây là thay thế yếu hơn."
+    },
+    "creat": {
+     "v": "a",
+     "n": "Người 79 tuổi nên biết chức năng thận khi dùng thuốc kéo dài; bà không cho lấy máu (nhận định của người viết ca)."
+    },
+    "glu": {
+     "v": "a",
+     "n": "Chưa từng thử đường máu; là một yếu tố tính xác suất bệnh mạch vành (ESC 2024, Hình 4). Bà không cho lấy máu."
+    },
+    "lipid": {
+     "v": "a",
+     "n": "Rối loạn mỡ máu là một trong năm yếu tố của mô hình RF-CL (ESC 2024, Hình 4); không quyết định xử trí hôm nay."
+    },
+    "tsh": {
+     "v": "a",
+     "n": "Mất ngủ, mệt ở người già có thể làm khi bà chịu lấy máu (nhận định của người viết ca)."
+    },
+    "hp_ubt": {
+     "v": "n",
+     "n": "Không phải xét nghiệm chẩn đoán GERD; bà vừa uống omeprazol: cần ngưng PPI đủ 2 tuần trước khi thử (VNAGE 2023, Statement 6)."
+    },
+    "cxr": {
+     "v": "n",
+     "n": "Không ho, không khó thở, phổi bình thường."
+    },
+    "abdus": {
+     "v": "n",
+     "n": "Không đau hạ sườn phải, không vàng da; không trả lời câu hỏi trào ngược."
+    },
+    "echo": {
+     "v": "n",
+     "n": "Không khó thở, không phù, không âm thổi, ECG bình thường."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Trào ngược dạ dày thực quản (GERD), chẩn đoán lâm sàng chưa có bằng chứng khách quan; yếu tố thúc đẩy: ăn khuya rồi nằm, chè đặc, mất ngủ; kèm khó chịu thượng vị",
+     "ok": 1,
+     "n": "Ợ nóng và trào ngược là triệu chứng điển hình (VNAGE 2026 KC 1). Thử thuốc PPI không đủ để khẳng định GERD (VNAGE 2026 KC 2): ghi 'lâm sàng', không ghi 'đã xác định'."
+    },
+    {
+     "t": "Bệnh mạch vành (đau ngực do tim)",
+     "n": "Ít nghĩ: rát bỏng, sau ăn và khi nằm, dịu với thuốc kháng acid, không xuất hiện khi gắng sức, ECG bình thường. Rát bỏng và đỡ nhờ kháng acid làm giảm khả năng mạch vành mạn (ESC 2024, Hình 3). Xác suất RF-CL: nữ 70–80 tuổi, 0 điểm triệu chứng, 0–1 yếu tố nguy cơ là 4%; nếu đường và mỡ máu chưa biết mà đều bất thường (2–3 yếu tố) là 7% (Hình 4). Không loại trừ tuyệt đối: dặn quay lại khi đau kiểu khác."
+    },
+    {
+     "t": "Loét thực quản (do trào ngược hoặc do viên thuốc nuốt ít nước rồi nằm)",
+     "n": "Chưa có nuốt đau, nuốt nghẹn, xuất huyết; uống nước, ăn bánh tại chỗ bình thường. Biến chứng này ít gặp (VNAGE 2026 KC 4) nhưng chỉ nội soi mới loại trừ chắc. Nguy cơ từ viên hoàn: nhận định của người viết ca."
+    },
+    {
+     "t": "Loét dạ dày – tá tràng hoặc ung thư đường tiêu hóa trên",
+     "n": "Không sụt cân, không nôn, không phân đen, không khối bụng, không hạch. Tuổi 79 vẫn là lý do đề nghị nội soi (VNAGE 2024 KC 1)."
+    },
+    {
+     "t": "Khó tiêu chức năng đơn thuần",
+     "n": "Triệu chứng chính là ợ nóng, trào chua về đêm, không phải đau, đầy thượng vị; khó tiêu chức năng cần loại tổn thương thực thể trước (VNAGE 2024 KC 2, KC 5)."
+    },
+    {
+     "t": "Trầm cảm hoặc lo âu là nguyên nhân chính",
+     "n": "Mất ngủ có lý do (buôn bán ế), còn hứng thú đi chợ, không ý nghĩ tự hại. Theo dõi, sàng lọc lại nếu ngủ không cải thiện khi đã hết rát."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Loại trừ tim trước: hỏi đau khi gắng sức, đo điện tim ngay, đề nghị troponin",
+     "v": "c",
+     "n": "Nóng rát có thể là hội chứng vành cấp (ESC 2023 mục 3.1.1). Với bệnh mạch vành mạn, đánh giá đầu gồm bệnh sử, khám, ECG lúc nghỉ (ESC 2024, Hình 2)."
+    },
+    {
+     "t": "Nói rõ ở tuổi này nên nội soi, đề nghị và viết sẵn giấy giới thiệu (làm sớm theo mốc tuổi, hoặc sau đợt thuốc nếu còn rát)",
+     "v": "c",
+     "n": "Mốc tuổi: nữ ≥ 35 (VNAGE 2023, Statement 3), ≥ 40 (VNAGE 2024 KC 1), ≥ 60 (ACG-CAG 2017) cho khó tiêu chưa thăm dò. Cách kia: thử PPI 8 tuần, nội soi khi không đáp ứng hoặc tái phát (ACG 2022 GERD, Chẩn đoán KC 1, 3). Cả hai được chấp nhận."
+    },
+    {
+     "t": "Ghi nhận bà từ chối lấy máu và nội soi: tư vấn, ghi hồ sơ, để bà ký cam kết; chọn phương án B (chẩn đoán lâm sàng, điện tim, điều trị thử, hẹn sớm)",
+     "v": "c",
+     "n": "Người bệnh được từ chối khám chữa bệnh sau khi được tư vấn và phải cam kết bằng văn bản (Luật KBCB 2023, Điều 13 khoản 1). Vẫn điều trị, không lấy thuốc ra ép."
+    },
+    {
+     "t": "Omeprazol 20 mg ngày 1 lần, uống đều 30–60 phút trước bữa sáng (thay cho kiểu uống khi rát), đợt 8 tuần, đánh giá lại sớm",
+     "v": "c",
+     "n": "Liều chuẩn 20 mg (VNAGE 2024, Bảng 4). PPI là nền tảng (VNAGE 2026 KC 13); thử 8 tuần trước ăn (ACG 2022 GERD, Chẩn đoán KC 1; Điều trị KC 8). VNAGE 2026 KC 15 ghi 4–8 tuần cho thể không viêm trợt. Đêm còn rát có thể uống trước bữa tối, không uống lúc đi ngủ (ACG 2022 mục Proton Pump Inhibitors)."
+    },
+    {
+     "t": "Lối sống: bỏ bữa khuya, ăn tối xong ít nhất 2–3 giờ mới nằm, kê cao đầu giường, nằm nghiêng trái, bớt chè đặc",
+     "v": "c",
+     "n": "Không nằm trong 2–3 giờ sau ăn, kê cao đầu khi có triệu chứng đêm (ACG 2022 GERD, Điều trị KC 2, 5; VNAGE 2026 KC 12, kê khoảng 20 cm). Nằm nghiêng trái (ACG 2022, Bảng 3). Uống nhiều cà phê, trà, nước ngọt đi kèm tăng triệu chứng (ACG 2022, mục Diet and Lifestyle Changes); bằng chứng cho từng món chưa đồng nhất (VNAGE 2026, bàn luận KC 12)."
+    },
+    {
+     "t": "Ngưng viên hoàn không nhãn, dặn mang mẫu đến; dặn báo nếu mệt lả, buồn nôn, chóng mặt khi đứng",
+     "v": "c",
+     "n": "Không biết thành phần, nuốt ít nước rồi nằm (nhận định của người viết ca). Nếu viên bị trộn corticoid, ngưng sau 3 tháng có thể lộ suy thượng thận: mệt, buồn nôn, hạ huyết áp tư thế (ESE/ES 2024, Bảng 5). Ngưng đột ngột sau khi dùng lâu cũng là yếu tố thúc đẩy cơn suy thượng thận (ESE/ES 2024, bảng các yếu tố nguy cơ cơn suy thượng thận). Hiện không có dấu Cushing nên chọn ngưng và theo dõi sát (nhận định); có triệu chứng thì đi khám ngay và đo cortisol sáng."
+    },
+    {
+     "t": "Không truyền dịch; giải thích bằng kết quả khám của chính bà và đáp lại điều bà cần (ngủ, sức đi chợ)",
+     "v": "c",
+     "n": "Ăn uống được, niêm mạc ẩm, mạch và huyết áp ổn: không có chỉ định. Chỉ dùng đường tiêm khi không dùng được đường khác (TT 51/2017, Điều 4 khoản 1). Tài liệu GERD đã tải không có chỉ định truyền dịch."
+    },
+    {
+     "t": "Chăm sóc giấc ngủ không dùng thuốc: giờ dậy cố định, chỉ lên giường khi buồn ngủ, trằn trọc thì ngồi dậy (không ăn), bớt chè sau trưa",
+     "v": "c",
+     "n": "Liệu pháp nhận thức – hành vi cho mất ngủ (CBT-I) là đầu tay (ESRS 2023; AASM 2021 KC 1); kiểm soát kích thích là một thành phần (AASM 2021 KC 3). Dặn vệ sinh giấc ngủ đơn thuần không đủ (AASM 2021 KC 6). Hết rát đêm cũng giúp ngủ (nhận định)."
+    },
+    {
+     "t": "Dặn dấu hiệu quay lại ngay và hẹn tái khám sau 2 tuần, mang theo túi thuốc",
+     "v": "c",
+     "n": "Đau ngực đè, thắt hoặc kéo dài, vã mồ hôi, khó thở (ESC 2023 mục 3.1.1); nuốt nghẹn, nuốt đau, nôn máu, phân đen, sụt cân (VNAGE 2026 KC 3). Mốc 2 tuần là lựa chọn của người viết ca vì 79 tuổi và không có xét nghiệm."
+    },
+    {
+     "t": "Thêm alginat khi rát sau ăn hoặc trước ngủ",
+     "v": "a",
+     "n": "VNAGE 2026 KC 14 cho GERD nhẹ–vừa: lối sống rồi alginat, còn triệu chứng thì PPI đơn thuần hoặc phối hợp. Bà đã còn rát dù uống gói sữa nên PPI là chính. Liều alginat không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Truyền chai nước biển hoặc đạm theo yêu cầu cho bà vui",
+     "v": "w",
+     "n": "Không có chỉ định (TT 51/2017, Điều 4 khoản 1); củng cố niềm tin 'truyền là khỏe'; nguy cơ viêm tĩnh mạch, quá tải dịch ở người già (nhận định của người viết ca)."
+    },
+    {
+     "t": "Kê thuốc ngủ nhóm benzodiazepin hoặc zolpidem cho ngủ được",
+     "v": "w",
+     "n": "Người ≥ 65 tuổi nên tránh: sảng, té ngã, gãy xương (AGS Beers 2023, Bảng 2)."
+    },
+    {
+     "t": "Kê metoclopramid hoặc thuốc 'chống trào' tăng vận động",
+     "v": "w",
+     "n": "Không dùng thuốc tăng vận động cho GERD khi không có liệt dạ dày (ACG 2022, Điều trị KC 14); metoclopramid: tránh ở người già, nguy cơ ngoại tháp (AGS Beers 2023, Bảng 2)."
+    },
+    {
+     "t": "Chuyển cấp cứu vì 'người già đau ngực'",
+     "v": "w",
+     "n": "Không có cơn đau cấp kéo dài, sinh hiệu ổn, ECG không biến đổi; đã có lời giải thích khác phù hợp (ESC 2023 mục 3.1.1; ESC 2024, Hình 4). Đổi quyết định nếu có cơn đau mới."
+    },
+    {
+     "t": "Cho về với câu 'chắc chắn không phải tim, chỉ là dạ dày, khỏi cần quay lại'",
+     "v": "h",
+     "n": "Chưa có troponin, chưa nội soi, tuổi 79: không được khẳng định chắc và bỏ lưới an toàn. Đau ngực phải được đánh giá kỹ trước khi xếp là không do tim (ESC 2024 mục 3.1.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Trào ngược dạ dày thực quản, chẩn đoán lâm sàng (chưa nội soi, chưa đo pH)",
+     "Người rất cao tuổi (79), đã tự uống PPI không đúng cách 5 ngày",
+     "Yếu tố thúc đẩy: mất ngủ kéo dài, ăn khuya rồi nằm, chè xanh đặc; viên hoàn không rõ thành phần",
+     "Chưa có dấu báo động; bệnh mạch vành ít khả năng (ECG bình thường, RF-CL rất thấp đến thấp)",
+     "Loét thực quản chưa loại trừ được hẳn vì người bệnh từ chối nội soi",
+     "Nhu cầu thật: muốn được truyền dịch cho ngủ được, khỏe để đi chợ"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: (1) rát, trào: khi nào, tư thế, bữa ăn; (2) tim: gắng sức, kiểu đau, lan, vã mồ hôi; (3) báo động: nuốt nghẹn, nuốt đau, nôn, phân đen, sụt cân; (4) thuốc đã tự uống, thuốc nam; (5) giấc ngủ, ăn khuya, chè; (6) bà mong gì.",
+     "Khám: tổng trạng (thiếu máu, mất nước, Cushing), tim, phổi, bụng, hạch thượng đòn, cho nuốt thử. Cận lâm sàng: ECG ngay; đề nghị troponin, công thức máu, nội soi; bà từ chối thì ghi nhận.",
+     "Vì sao là GERD: ợ nóng, trào chua đắng sau ăn và khi nằm là triệu chứng điển hình (VNAGE 2026 KC 1); khoảng ăn–nằm ngắn làm triệu chứng tăng (ACG 2022, mục Diet and Lifestyle Changes); khảo sát ở người Việt ghi mất ngủ, ăn quá no, căng thẳng đi kèm triệu chứng trào ngược (VNAGE 2026, bàn luận KC 12).",
+     "Mạch vành: rát bỏng, đỡ nhờ kháng acid làm giảm khả năng; cơn sau bữa ăn no lại có thể là đau thắt ngực, nên phải hỏi gắng sức (ESC 2024, Hình 3). Bà gánh hàng đi bộ không đau. RF-CL: 0 điểm triệu chứng, 4% nếu 0–1 yếu tố nguy cơ, 7% nếu 2–3 (ESC 2024, Hình 4). ECG bình thường không loại trừ hẳn, nên có dặn dò.",
+     "Loét thực quản: không nuốt đau, không nghẹn, không chảy máu. Muốn khẳng định hay loại trừ phải nội soi; thử PPI đỡ cũng không chứng minh được gì (VNAGE 2026 KC 2).",
+     "Tự uống thuốc 5 ngày: omeprazol uống lúc đang rát, không trước ăn, nên đỡ lưng chừng; không được kết luận 'kháng PPI'. PPI còn làm test H. pylori âm tính giả (VNAGE 2023, Statement 6)."
+    ],
+    "phan_tich_xu_tri": [
+     "Ở 79 tuổi, ý kiến đúng là nên nội soi (VNAGE 2023 Statement 3; VNAGE 2024 KC 1; ACG-CAG 2017). ACG 2022 cho thử PPI 8 tuần trước khi triệu chứng điển hình, không báo động. Ở đây đề nghị trung thực, bà từ chối thì đi phương án thử thuốc có hẹn mốc.",
+     "Từ chối: giải thích một lần rõ ràng cái mất (không thấy được loét, ung thư; không biết thiếu máu), để ký cam kết (Luật KBCB 2023, Điều 13), để ngỏ đổi ý. Không dọa, không từ chối kê thuốc.",
+     "PPI: sửa cách uống quan trọng hơn đổi thuốc: trước ăn 30–60 phút, không uống lúc đi ngủ (ACG 2022, Điều trị KC 8). Giờ ăn sáng của bà ở chợ là mốc uống thuốc.",
+     "Người ≥ 65 tuổi: tránh dùng PPI đều đặn quá 8 tuần nếu không có lý do (AGS Beers 2023, Bảng 2). Hẹn trước ngày đánh giá lại.",
+     "Truyền dịch: bà ăn uống được, không mất nước; đường tiêm chỉ khi không dùng được đường khác (TT 51/2017, Điều 4). Trả lời nỗi mệt bằng việc chữa rát đêm và giấc ngủ, không bằng chai nước.",
+     "Mất ngủ: CBT-I đầu tay (ESRS 2023; AASM 2021 KC 1); tránh benzodiazepin và thuốc Z ở tuổi này (AGS Beers 2023)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Omeprazol",
+      "ham_luong": "20 mg, viên bao tan trong ruột",
+      "lieu": "20 mg x 1 lần/ngày",
+      "duong": "Uống, nuốt nguyên viên với đủ nước",
+      "thoi_diem": "30–60 phút trước bữa sáng",
+      "so_ngay": "8 tuần (ACG 2022), đánh giá lại sau 2 tuần (mốc người viết ca chọn); VNAGE 2026 ghi 4–8 tuần cho thể không viêm trợt",
+      "ghi_chu": "VNAGE 2024 Bảng 4 (liều); ACG 2022 GERD Chẩn đoán KC 1, Điều trị KC 8. Thay cách uống khi rát của vỉ bà đã mua."
+     },
+     {
+      "thuoc": "Alginat (natri alginat, hỗn dịch) – không bắt buộc",
+      "ham_luong": "theo sản phẩm có ở quầy",
+      "lieu": "theo hướng dẫn trên nhãn (không có trong tài liệu đã tải)",
+      "duong": "Uống",
+      "thoi_diem": "Sau bữa ăn và trước khi ngủ khi còn rát",
+      "so_ngay": "Khi cần trong lúc chờ PPI có tác dụng",
+      "ghi_chu": "VNAGE 2026 KC 14. Đọc nhãn, mang đến khi tái khám."
+     }
+    ],
+    "dan_do": [
+     "Ngưng viên hoàn; mang vỉ, gói, viên còn lại đến lần sau.",
+     "Omeprazol uống mỗi sáng trước ăn 30–60 phút, không đợi rát mới uống.",
+     "Ăn tối sớm, bỏ cháo bánh khuya; ăn xong 2–3 giờ mới nằm; kê chân giường phía đầu cao khoảng 20 cm bằng gạch hoặc khúc gỗ chắc; nằm nghiêng trái (ACG 2022, Điều trị KC 2, 5, Bảng 3; VNAGE 2026 KC 12).",
+     "Chè pha nhạt, không uống sau trưa; khó ngủ thì ngồi dậy, không ăn, buồn ngủ mới lên giường.",
+     "Đi cấp cứu (chị Duyên gọi xe) nếu đau đè, thắt giữa ngực, kéo dài, vã mồ hôi, khó thở, ngất; nôn ra máu, đi cầu phân đen; hoặc mệt lả không dậy nổi, nôn liên tục, choáng muốn xỉu sau khi ngưng viên hoàn (nhớ mang viên đi theo).",
+     "Quay lại sớm nếu nuốt nghẹn, nuốt đau, ăn kém sụt cân, hoặc mệt lả, buồn nôn, chóng mặt khi đứng.",
+     "Gói sữa dạ dày đã mua chỉ uống khi còn rát, không quá số gói ghi trên nhãn.",
+     "Hẹn tái khám sau 2 tuần (mốc do người viết ca chọn, không có trong tài liệu đã tải)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 2 tuần",
+   "tiep_don": "Tái khám sau 2 tuần, chị Duyên đi cùng. Bà đã ký giấy không làm xét nghiệm máu và nội soi, uống omeprazol và đổi bữa tối như dặn. Bà nói ngực đỡ nhiều nhưng mấy hôm nay đi ngoài phân lỏng, người mệt. Sinh hiệu: HA 132/76 mmHg, mạch 80 l/p, nhiệt độ 36,7 °C, nhịp thở 18 l/p, SpO₂ 97%. Cân nặng 44,8 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bà đi lỏng 2–3 lần mỗi ngày, uống được, không sốt, không có máu, huyết áp đứng không tụt: không cần nằm viện hay truyền dịch. Dịch đẳng trương tĩnh mạch dành cho mất nước nặng, sốc, rối loạn tri giác, thất bại bù uống hoặc liệt ruột (IDSA 2017 KC 41). Vào viện còn dễ bỏ sót việc đơn giản là xem bà đang uống gì (nhận định của người viết ca).",
+    "chuyen_tuyen": "Chuyển tuyến vì triệu chứng mới là chưa cần: tiêu chảy nhẹ, mới vài ngày, không phải dấu báo động của trào ngược; xét nghiệm phân dành cho lỵ, mức vừa–nặng hoặc kéo dài trên 7 ngày (ACG 2016 tiêu chảy cấp). Bà tốn một ngày đường, mất chợ, và nguyên nhân nằm ngay trong túi thuốc nếu chịu hỏi (nhận định)."
+   },
+   "loi_mo": "Cái ngực đỡ lắm rồi bác sĩ, đêm ngủ được hơn. Mà năm sáu hôm nay đi cầu lỏng, bụng sôi, mệt. Kiểu này chắc phải vô chai nước chứ bác sĩ?",
+   "sinh_hieu": {
+    "mach": 80,
+    "ha": "132/76",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "do",
+     "noi_dung": "Rát ngực, trào chua giảm rõ: cả tuần chỉ còn một đêm thức. Ngủ được khoảng 5 tiếng.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "GERD đáp ứng điều trị"
+    },
+    {
+     "id": "tieu_chay",
+     "noi_dung": "5 ngày nay đi ngoài phân lỏng 2–3 lần mỗi ngày, bụng sôi, hơi mệt.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Triệu chứng mới: tiêu lỏng"
+    },
+    {
+     "id": "tinh_chat_cl",
+     "noi_dung": "Không máu, không nhầy, phân không đen, không sốt, không đau bụng quặn, không nôn. Uống được, ăn cháo cơm bình thường, tiểu vẫn đều. Đứng dậy không choáng. Con gái và cháu ăn chung không ai bị.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiêu chảy nhẹ, không dấu nguy hiểm"
+    },
+    {
+     "id": "goi_sua",
+     "noi_dung": "Sợ rát trở lại nên mua thêm gói sữa dạ dày (nhôm hydroxid – magnesi hydroxid), 5–6 gói mỗi ngày, hễ ợ một cái là uống. Số gói tăng từ khoảng một tuần nay.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi ngoài thuốc bác sĩ kê còn uống gì, hỏi về gói sữa lần trước, hoặc bảo đưa túi thuốc ra.",
+     "k": 1,
+     "y": "Uống nhiều kháng acid có magnesi"
+    },
+    {
+     "id": "ppi_dung",
+     "noi_dung": "Omeprazol uống đều mỗi sáng trước ăn, không bỏ ngày nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ PPI"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Mấy tháng nay không uống kháng sinh, không nằm viện.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không kháng sinh, không nằm viện"
+    },
+    {
+     "id": "thuoc_nam_2",
+     "noi_dung": "Đã bỏ viên hoàn từ hôm khám. Không mệt lả, không buồn nôn, không đau nhức người.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã ngưng thuốc nam, không có dấu suy thượng thận"
+    },
+    {
+     "id": "khong_bao_dong",
+     "noi_dung": "Không nuốt nghẹn, không nuốt đau, không đau ngực khi gánh hàng, cân gần như cũ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu báo động mới"
+    },
+    {
+     "id": "noi_soi_2",
+     "noi_dung": "Vẫn chưa muốn soi: 'đỡ rồi mà'. Nếu hết đợt thuốc mà rát lại thì bà chịu đi soi, con gái chở.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "van_muon_truyen",
+     "noi_dung": "Nghe nói đi ngoài là mất nước nên càng muốn vô chai nước; mai là phiên chợ đông.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vẫn muốn truyền dịch"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, môi lưỡi ẩm, nếp véo da về ở mức bình thường của người già, mắt không trũng, niêm mạc hồng.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm: HA 132/76 mmHg, mạch 80 l/p. Đứng 1 phút: HA 128/74 mmHg, mạch 84 l/p, không choáng.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, sôi ruột nhẹ, không ấn đau khu trú, không phản ứng thành bụng, không khối.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 80 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 80 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 18 l/p, phổi không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, nhịp thở 18 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "truc_trang": {
+     "a": "Phân vàng lỏng, không máu, không đen.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cdiff": {
+     "v": "n",
+     "n": "Không kháng sinh, không nằm viện, mới 5 ngày, đã thấy nguyên nhân khác. Xét nghiệm có thể cân nhắc nếu tiêu chảy kéo dài không rõ nguyên nhân (IDSA 2017 KC 18)."
+    },
+    "soi_phan": {
+     "v": "n",
+     "n": "Không lỵ, mức nhẹ, dưới 7 ngày (ACG 2016 tiêu chảy cấp)."
+    },
+    "cay_phan": {
+     "v": "n",
+     "n": "Như trên: không chỉ định (ACG 2016)."
+    },
+    "lyte": {
+     "v": "a",
+     "n": "Người 79 tuổi tiêu lỏng, nên xem nếu bà chịu lấy máu hoặc nếu nặng hơn (nhận định)."
+    },
+    "creat": {
+     "v": "a",
+     "n": "Kháng acid chứa magnesi cần thận trọng khi suy thận (AGA-ACG 2023, bảng thuốc táo bón, dòng magnesium oxide); bà chưa từng đo chức năng thận."
+    },
+    "ctm": {
+     "v": "a",
+     "n": "Bà vẫn không cho lấy máu; hiện không sốt, không máu trong phân, không chóng mặt."
+    },
+    "ecg": {
+     "v": "n",
+     "n": "Không đau ngực mới, triệu chứng cũ đã giảm, ECG lần trước bình thường."
+    },
+    "trop": {
+     "v": "n",
+     "n": "Không có cơn đau ngực."
+    },
+    "noi_soi": {
+     "v": "a",
+     "r": "(Bà vẫn chưa đồng ý; hẹn nếu rát lại sau đợt thuốc thì đi soi.)",
+     "n": "Đỡ rõ sau 2 tuần, không báo động: chưa cần thúc. Nhắc lại nội soi khi còn triệu chứng sau đủ đợt hoặc tái phát khi ngưng thuốc (ACG 2022, Chẩn đoán KC 3)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "GERD đáp ứng điều trị; tiêu chảy nhẹ không biến chứng, nghĩ nhiều do uống nhiều kháng acid chứa magnesi, có thể thêm tác dụng phụ của omeprazol",
+     "ok": 1,
+     "n": "Số gói tăng từ một tuần, tiêu lỏng 5 ngày; magnesi oxid có tác dụng nhuận tràng thẩm thấu (AGA-ACG 2023); ICD-11 cũng ghi thuốc kháng acid chứa magnesi gây mất tự chủ phân. PPI có tác dụng phụ tiêu chảy (ACG 2022, mục PPI)."
+    },
+    {
+     "t": "Nhiễm Clostridioides difficile",
+     "n": "PPI làm tăng nguy cơ (ACG 2022, Bảng 5; AGS Beers 2023) nhưng bà không dùng kháng sinh, không nằm viện, không sốt, phân ít lần. Nghĩ lại nếu kéo dài sau khi ngưng gói."
+    },
+    {
+     "t": "Nhiễm khuẩn đường ruột hoặc ngộ độc thức ăn",
+     "n": "Không sốt, không nôn, không quặn bụng, người ăn chung không bị. Dùng PPI làm dễ nhiễm khuẩn ruột hơn (ACG 2022, Bảng 5) nên vẫn dặn dấu hiệu."
+    },
+    {
+     "t": "Suy thượng thận sau ngưng viên hoàn",
+     "n": "Không mệt lả, buồn nôn, không tụt huyết áp tư thế, không sụt cân (ESE/ES 2024, Bảng 5). Chưa đủ nghi để ép xét nghiệm; nếu còn mệt, đi lỏng sau khi đã bỏ gói hoặc có thêm dấu trên thì thuyết phục đo cortisol sáng."
+    },
+    {
+     "t": "Bệnh mạch vành",
+     "n": "Không đau khi gắng sức, triệu chứng giảm theo thuốc kháng tiết; không nghĩ thêm, giữ lời dặn."
+    },
+    {
+     "t": "Loét thực quản",
+     "n": "Không nuốt đau, không nghẹn, không chảy máu, đỡ nhanh: ít khả năng, nhưng vẫn chưa loại trừ chắc vì không nội soi."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ngưng gói sữa nhôm–magnesi (bỏ uống theo mỗi lần ợ); còn rát thỉnh thoảng thì dùng alginat",
+     "v": "c",
+     "n": "Bỏ nguyên nhân nghi ngờ nhất trước (AGA-ACG 2023: magnesi nhuận tràng thẩm thấu). ACG 2022 (mục Medications) xem kháng acid là thuốc khi cần, không uống dày quanh ngày. Nội dung chọn alginat: VNAGE 2026 KC 14."
+    },
+    {
+     "t": "Giữ omeprazol 20 mg trước bữa sáng cho đủ đợt, không tự ngưng vì sợ đi ngoài",
+     "v": "c",
+     "n": "Đang đáp ứng; đợt 8 tuần (ACG 2022, Chẩn đoán KC 1) hoặc 4–8 tuần (VNAGE 2026 KC 15). Nếu tiêu lỏng còn sau khi bỏ gói, đổi PPI khác (ACG 2022, mục Long-Term PPI Issues, ý 2)."
+    },
+    {
+     "t": "Không truyền dịch; uống oresol giảm áp lực thẩm thấu từng ngụm bù mỗi lần đi lỏng, ăn uống bình thường",
+     "v": "c",
+     "n": "Bù uống là đầu tay khi mất nước nhẹ–vừa (IDSA 2017 KC 39); bà chưa mất nước, chỉ cần bù lượng mất. Ăn lại bình thường (KC 45). Tĩnh mạch chỉ khi nặng (KC 41)."
+    },
+    {
+     "t": "Kiểm tra mất nước và dấu nguy hiểm; hẹn gọi lại sau 3–5 ngày, quay lại nếu sốt, máu trong phân, đau bụng nhiều, không uống được, choáng",
+     "v": "c",
+     "n": "ACG 2016: xét nghiệm phân khi lỵ, mức vừa–nặng hoặc > 7 ngày. Còn lỏng sau ngưng gói thì tính đến PPI và C. difficile (IDSA 2017 KC 18). Mốc 3–5 ngày là lựa chọn của người viết ca."
+    },
+    {
+     "t": "Lên kế hoạch hết đợt: ngưng hoặc dùng omeprazol khi cần; rát lại nhiều thì đi nội soi (ngưng thuốc 2–4 tuần trước)",
+     "v": "c",
+     "n": "Không viêm trợt, triệu chứng hết thì thử ngưng hoặc dùng khi cần (ACG 2022, Điều trị KC 9, 16); nội soi khi không đáp ứng hoặc tái phát (Chẩn đoán KC 3). Chưa soi nên không biết có viêm trợt hay không: phải nói rõ điều này. Người ≥ 65: tránh PPI đều quá 8 tuần (AGS Beers 2023)."
+    },
+    {
+     "t": "Tiếp tục giờ ăn, kê đầu giường và nếp ngủ; khen phần bà đã làm được",
+     "v": "c",
+     "n": "Lối sống là nền (VNAGE 2026 KC 11, 12); CBT-I đầu tay cho mất ngủ (AASM 2021 KC 1)."
+    },
+    {
+     "t": "Đổi ngay sang pantoprazol trong khi vẫn uống 5–6 gói magnesi",
+     "v": "a",
+     "n": "Đổi PPI khi tác dụng phụ nhẹ là chấp nhận được (ACG 2022, ý 2), nhưng nếu không bỏ gói thì không rõ nguyên nhân."
+    },
+    {
+     "t": "Truyền dịch hoặc đạm 'vì đi ngoài và mai có phiên chợ'",
+     "v": "w",
+     "n": "Không mất nước, uống được: không có chỉ định (IDSA 2017 KC 41; TT 51/2017, Điều 4 khoản 1)."
+    },
+    {
+     "t": "Kê kháng sinh (ciprofloxacin, metronidazol) cho chắc",
+     "v": "w",
+     "n": "Không sốt, không máu: không có chỉ định (IDSA 2017: phần lớn tiêu chảy phân nước cấp không dùng kháng sinh theo kinh nghiệm); kháng sinh tăng nguy cơ C. difficile ở người già đang dùng PPI (AGS Beers 2023)."
+    },
+    {
+     "t": "Ngưng hẳn omeprazol ngay hôm nay vì nghĩ PPI gây tiêu chảy, không thay thế",
+     "v": "w",
+     "n": "Bỏ sót nguyên nhân nghi ngờ hơn là gói magnesi, và dễ rát lại sau 2 tuần điều trị (ACG 2022, mục Maintenance: nhiều người tái phát khi ngưng)."
+    },
+    {
+     "t": "Cho tiếp tục gói sữa 'khi nào khó chịu thì uống', không hỏi số gói",
+     "v": "w",
+     "n": "Nguyên nhân tiêu lỏng còn nguyên, bà sẽ lại xin truyền nước (nhận định của người viết ca)."
+    },
+    {
+     "t": "Loperamid khi đi nhiều lần, sau khi đã bỏ gói magnesi",
+     "v": "a",
+     "n": "Người lớn miễn dịch bình thường, tiêu chảy phân nước có thể dùng; tránh khi sốt hoặc nghi tiêu chảy viêm (IDSA 2017 KC 47). Chưa cần vì mức nhẹ; không thay cho bù dịch và bỏ nguyên nhân (KC 46)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "GERD (chẩn đoán lâm sàng) đáp ứng sau 2 tuần PPI",
+     "Triệu chứng mới: tiêu lỏng nhẹ 5 ngày, nghi nhiều do kháng acid chứa magnesi uống quá nhiều; PPI có thể góp phần",
+     "Không mất nước, không dấu nguy hiểm, không dấu báo động đường tiêu hóa trên",
+     "Vẫn từ chối nội soi; vẫn muốn truyền dịch"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: rát ngực đỡ chưa; tiêu chảy bao lâu, mấy lần, máu, sốt, đau, uống được không; đang uống gì (mở túi thuốc); kháng sinh, nằm viện; viên hoàn đã bỏ, có mệt lả không; báo động cũ.",
+     "Khám: tổng trạng, huyết áp nằm–đứng, bụng; tim phổi. Không cần xét nghiệm phân hôm nay (mức nhẹ, dưới 7 ngày: ACG 2016).",
+     "Triệu chứng mới phải được xét như một bài toán riêng: bệnh thứ hai, biến chứng, hay do thuốc. Ở đây mốc thời gian theo lời kể chỉ vào thuốc: gói kháng acid tăng khoảng một tuần, tiêu lỏng 5 ngày; magnesi có tác dụng nhuận tràng (AGA-ACG 2023).",
+     "Omeprazol cũng gây tiêu chảy, đau đầu, buồn nôn (ACG 2022, mục PPI) và PPI gắn với nhiễm khuẩn ruột, C. difficile (ACG 2022, Bảng 5) nên chưa được gạt hẳn: hẹn kiểm lại sau khi bỏ gói.",
+     "Phản ứng ngưng viên hoàn: không có dấu (ESE/ES 2024, Bảng 5).",
+     "GERD: đỡ nhanh sau khi uống PPI đúng giờ phù hợp chẩn đoán, nhưng đỡ với PPI không đủ khẳng định GERD (VNAGE 2026 KC 2)."
+    ],
+    "phan_tich_xu_tri": [
+     "Bỏ gói magnesi trước, giữ PPI: đổi một thứ một lần để còn biết thứ nào gây tiêu chảy.",
+     "Bù uống, không truyền: bà uống được, huyết áp đứng không tụt (IDSA 2017 KC 39, 41). Giải thích vì sao đi ngoài nhẹ không cần chai nước.",
+     "Hết đợt PPI: thử ngưng hoặc dùng khi cần nếu hết triệu chứng (ACG 2022, Điều trị KC 9, 16); tái phát thì nội soi (Chẩn đoán KC 3). Người ≥ 65 tuổi tránh PPI đều quá 8 tuần nếu không có lý do (AGS Beers 2023, Bảng 2).",
+     "Không thêm kháng sinh, không cầm tiêu chảy khi chưa bỏ nguyên nhân.",
+     "Điều cần nói thật: chưa soi thì không biết thực quản có loét hay viêm trợt, không biết có bệnh dạ dày khác."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Omeprazol (tiếp tục)",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg x 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "30–60 phút trước bữa sáng",
+      "so_ngay": "Thêm 6 tuần cho đủ 8 tuần, sau đó ngưng hoặc dùng khi cần",
+      "ghi_chu": "ACG 2022 GERD Chẩn đoán KC 1, Điều trị KC 8, 9; VNAGE 2026 KC 15 (4–8 tuần)."
+     },
+     {
+      "thuoc": "Oresol giảm áp lực thẩm thấu",
+      "ham_luong": "gói, pha đúng lượng nước ghi trên gói",
+      "lieu": "uống từng ngụm theo khát sau mỗi lần đi lỏng, tối đa khoảng 2 lít/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau mỗi lần đi lỏng",
+      "so_ngay": "Đến khi hết tiêu lỏng",
+      "ghi_chu": "IDSA 2017 KC 39, 43; Bảng 7 (người lớn uống theo nhu cầu, khoảng 2 lít/ngày)."
+     },
+     {
+      "thuoc": "Alginat (khi cần)",
+      "ham_luong": "theo sản phẩm",
+      "lieu": "theo nhãn (không có trong tài liệu đã tải)",
+      "duong": "Uống",
+      "thoi_diem": "Khi còn rát sau ăn hoặc trước ngủ",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "VNAGE 2026 KC 14; chọn loại không chứa magnesi nếu có (nhận định)."
+     }
+    ],
+    "dan_do": [
+     "Cất gói sữa dạ dày, đừng uống mỗi lần ợ; mang gói còn lại đến lần sau.",
+     "Omeprazol vẫn uống mỗi sáng trước ăn cho đủ đợt.",
+     "Đi lỏng lần nào uống oresol lần đó; vẫn ăn cơm cháo bình thường.",
+     "Quay lại ngay nếu sốt, phân có máu hoặc đen, đau bụng nhiều, không uống được, choáng, tiểu rất ít.",
+     "Ba đến năm ngày chị Duyên gọi báo số lần đi ngoài; còn lỏng thì quay lại.",
+     "Hết 8 tuần thuốc, rát lại thường xuyên thì đi soi, con chở (ACG 2022, Chẩn đoán KC 3); giữ giấy giới thiệu."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bà cất hết gói sữa, chỉ giữ vài gói alginat. Ba ngày sau chị Duyên gọi báo phân đã đặc lại, omeprazol vẫn uống đều mỗi sáng. Tuần thứ năm bà không còn thức đêm vì rát, ngủ được 5–6 tiếng, bữa khuya thay bằng ăn tối lúc 6 giờ. Hết 8 tuần, bà ngưng omeprazol; hai tháng tiếp theo chỉ thỉnh thoảng rát sau bữa cỗ và uống một gói alginat. Bà vẫn chưa nội soi, giữ giấy giới thiệu trong túi thuốc, hẹn nếu rát lại nhiều hoặc nuốt vướng thì đi ngay. Bà không nhắc chuyện vô chai nước nữa. Kết cục: ổn định, hết triệu chứng; chưa có bằng chứng khách quan về tình trạng niêm mạc thực quản.",
+ "nhieu": [
+  "Bà xin chai nước biển, chai đạm: che mất điều thật cần chữa là rát đêm và mất ngủ.",
+  "Đã tự uống omeprazol 3 viên lúc đang rát và gói sữa dạ dày 5 ngày: đỡ lưng chừng, dễ tưởng nhẹ hoặc 'thuốc này không ăn thua'; làm test H. pylori không tin được.",
+  "Viên hoàn 'bổ tỳ an thần' của người bán thuốc ở chợ: không rõ thành phần, dễ bị bỏ qua vì bà gọi là 'thuốc nam, không phải thuốc'.",
+  "Chuyện chợ dời, buôn bán ế, bán trầu: cần lọc lấy phần liên quan là lo nghĩ, ăn khuya và chè đặc.",
+  "Lượt 2: tiêu lỏng làm câu xin truyền nước nghe có lý hơn."
+ ],
+ "bai_hoc_bien": [
+  "Rất cao tuổi: nói trung thực rằng nên nội soi theo mốc tuổi, dù triệu chứng điển hình; từ chối là quyền của bà, ghi nhận và đặt lưới an toàn (Luật KBCB 2023, Điều 13).",
+  "Tự uống thuốc trước 5 ngày: hỏi tên, liều, giờ uống, bảo mở túi; sửa cách uống trước khi kết luận thuốc không hiệu quả.",
+  "Từ chối xét nghiệm: điện tim không kim vẫn làm được; thiếu troponin thì không được nói 'chắc chắn không phải tim'.",
+  "Mất ngủ kéo dài kéo theo ăn khuya, chè đặc, thuốc nam: chữa rát mà không sửa giấc ngủ thì dễ tái.",
+  "Muốn truyền dịch: tìm ra mong muốn thật (ngủ được, đủ sức đi chợ) rồi đáp ứng nó bằng cách khác.",
+  "Triệu chứng mới sau điều trị: trước khi nghĩ bệnh mới, đếm lại mọi thứ đang uống."
+ ],
+ "diem_nho": [
+  "Rát sau xương ức ở người già: ECG và hỏi gắng sức trước khi gọi là trào ngược.",
+  "PPI: liều chuẩn, 30–60 phút trước ăn, không uống khi đang rát hay lúc đi ngủ (ACG 2022).",
+  "Đỡ với PPI không khẳng định GERD (VNAGE 2026 KC 2); chưa soi thì ghi 'chẩn đoán lâm sàng'.",
+  "≥ 65 tuổi: không để PPI kéo dài quá 8 tuần mà không có lý do (AGS Beers 2023).",
+  "Kháng acid chứa magnesi uống nhiều gây đi lỏng.",
+  "Uống được, không mất nước thì không truyền dịch."
+ ],
+ "nguon": [
+  "Hội Tiêu hóa Việt Nam (VNAGE) 2026 – GERD (TL-0177): KC 1, 2, 3, 4, 11, 12, 13, 14, 15",
+  "VNAGE 2024 – khó tiêu chức năng (TL-0178): KC 1, 2, 5; Bảng 4",
+  "VNAGE 2023 – Helicobacter pylori (TL-0179): Statement 3, 6",
+  "ACG 2022 – GERD (TL-0212): Chẩn đoán KC 1, 3, 6; Điều trị KC 2, 4, 5, 8, 9, 14, 16; mục Medications, Long-Term PPI Issues, Bảng 3, 5",
+  "ACG-CAG 2017 – khó tiêu: Statement 1 (nội soi từ 60 tuổi)",
+  "ESC 2023 – hội chứng vành cấp (TL-0069): mục 3.1.1",
+  "ESC 2024 – hội chứng vành mạn (TL-0304): mục 3.1.1, Hình 2, 3, 4",
+  "Luật Khám bệnh, chữa bệnh 15/2023/QH15 (TL-0007): Điều 13 khoản 1",
+  "Thông tư 51/2017/TT-BYT (TL-0014): Điều 4 khoản 1",
+  "AGS Beers Criteria 2023 (TL-0022): Bảng 2",
+  "ESE/Endocrine Society 2024 – suy thượng thận do glucocorticoid (TL-0063): Bảng 5",
+  "ESRS 2023 – mất ngủ (TL-0464); AASM 2021 – can thiệp hành vi cho mất ngủ (TL-0470)",
+  "IDSA 2017 – tiêu chảy nhiễm khuẩn: KC 18, 39, 41, 43, 45, 47; Bảng 7",
+  "ACG 2016 – tiêu chảy cấp ở người lớn (TL-0233)",
+  "AGA-ACG 2023 – táo bón mạn (magnesi oxid, TL-0208); WHO ICD-11 2024 (TL-0571)"
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-27 (viết mới): ca 2 lượt, GERD ở bà 79 tuổi bán trầu cau; khởi phát sau mất ngủ kéo dài; thuốc nam viên hoàn không nhãn; tự uống omeprazol và gói sữa 5 ngày; từ chối lấy máu và nội soi (ECG đồng ý); lý do thật muốn truyền dịch; lượt 2 tiêu lỏng do uống nhiều kháng acid chứa magnesi; kết cục ổn định, khỏi triệu chứng.",
+  "Đã đọc: VNAGE 2026 (KC 1–4, 11–16), VNAGE 2024 (Bảng 1, 4), VNAGE 2023 (Statement 3, 6), ACG 2022 GERD, ESC 2023 mục 3.1.1, ESC 2024 mục 3.1, Hình 2–4, AGS Beers 2023 Bảng 2, IDSA 2017, ACG 2016, ESE/ES 2024, ESRS 2023, AASM 2021.",
+  "Không có trong tài liệu đã tải: liều alginat; dữ liệu riêng về tương tác hay tổn thương do viên hoàn; mốc tái khám 2 tuần và gọi lại 3–5 ngày (lựa chọn của người viết ca); chỉ định truyền dịch trong GERD."
+ ]
+}
