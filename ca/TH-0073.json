@@ -1,0 +1,910 @@
+{
+ "ma_ca": "TH-0073",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TH_kho_tieu_chuc_nang",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Khó tiêu chức năng",
+  "chan_doan_phai_loai_tru": [
+   "Loét dạ dày-tá tràng",
+   "Ung thư dạ dày"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Nặng hơn",
+  "nhieu_benh_nhan": "Đòi truyền dịch",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "nghe_nghiep": "Kỹ sư cơ khí",
+  "yeu_to_khoi_phat": "Phơi nắng lâu",
+  "thuoc_dang_dung": "Viên tránh thai phối hợp (của vợ, anh uống nhầm mấy sáng)",
+  "ly_do_that_su_den_kham": "Xin giấy chứng nhận sức khỏe để đi công trình xa",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Bành Khắc Duy",
+  "tuoi": 31,
+  "gioi": "Nam",
+  "nghe": "Kỹ sư cơ khí, giám sát lắp đặt đường ống và thông gió nhà xưởng (khu công nghiệp)",
+  "can_nang": 68,
+  "chieu_cao": 171,
+  "xung_ho": "Bác sĩ gọi anh là 'anh'. Anh tự xưng 'em', gọi 'bác sĩ'.",
+  "tinh_cach": "Thực tế, nói gọn, hay ví cơ thể như máy móc ('châm nước làm mát', 'thay dầu'), thích con số và mốc thời gian. Nóng ruột vì việc công trình. Chấp nhận lời giải thích có lý lẽ, nhưng giữ kín chuyện công ty vì sợ ảnh hưởng việc làm.",
+  "kieu_nhieu": "Đòi truyền dịch: vào là xin 'chai đạm với vitamin' để 'sạc pin' sau ngày phơi nắng, dẫn chuyện đồng nghiệp truyền xong khỏe liền. Hỏi lại hai ba lần, chỉ nhượng khi được giải thích cụ thể vì sao không cần và được cho việc thay thế.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#b98560",
+   "toc": "#1f1a17",
+   "kieuToc": "ngan",
+   "ao": "#4a6a8a",
+   "aoKieu": "polo",
+   "kinh": true,
+   "nep": 0,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Đầy bụng, buồn nôn, mệt sau một ngày làm ngoài nắng; xin truyền đạm",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Anh Bành Khắc Duy, 31 tuổi, kỹ sư cơ khí. Đến vì đầy bụng, buồn nôn, mệt ba hôm nay sau một ngày làm ngoài nắng; vào đã xin truyền đạm. Sinh hiệu: HA 118/74 mmHg, mạch 82 l/p, nhiệt độ 36,8 °C, nhịp thở 16 l/p, SpO₂ 99%. Cân nặng 68 kg, cao 171 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Cho anh Duy nằm viện truyền dịch 'theo dõi say nắng' là quá tay: anh tỉnh, uống và ăn được, huyết áp không tụt khi đứng, thân nhiệt bình thường, không có biểu hiện sốc giảm thể tích (QĐ 1493/2015, Sốc giảm thể tích, mục 3.1). Chuyện đầy bụng cả chín tháng vẫn không được đụng tới, anh mất ngày công lúc công trình đang gấp, tốn viện phí và càng tin rằng 'cứ truyền là khỏe'.",
+    "chuyen_tuyen": "Chuyển anh lên tuyến trên nội soi gấp là không cần: 31 tuổi, không sụt cân, không nôn, không đi cầu phân đen, không nuốt nghẹn, gia đình không ai ung thư tiêu hóa, trong khi mốc nội soi thường quy là từ 40 tuổi hoặc có dấu báo động (VNAGE 2024, KC 1, 2). Một người đang mong được xác nhận đủ sức khỏe sẽ dễ hoảng vì chữ 'chuyển tuyến', nghĩ mình bị ung thư và giấu triệu chứng những lần sau."
+   },
+   "loi_mo": "Bác sĩ ơi, cho em chai đạm với vitamin được không? Thứ Bảy em đứng ngoài nắng cả ngày, giờ bụng cứ ì ạch, buồn nôn, người như máy cạn nước làm mát.",
+   "sinh_hieu": {
+    "mach": 82,
+    "ha": "118/74",
+    "nhiet": "36,8",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Ba hôm nay đầy bụng hơn, buồn nôn nhẹ, mệt, từ sau ngày thứ Bảy làm ngoài nắng. Muốn truyền đạm, vitamin cho mau khỏe.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám"
+    },
+    {
+     "id": "phoi_nang",
+     "noi_dung": "Thứ Bảy đứng trên mái tôn giám sát lắp ống gió từ 8 giờ đến gần 16 giờ, mải việc uống ít nước. Chiều nhức đầu, mệt, buồn nôn. Không ngất, không lú lẫn, không co giật. Tối uống nhiều nước, ngủ một giấc thì đỡ; giờ hết nhức đầu, tiểu vàng nhạt, ăn uống được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phơi nắng lâu, không có biểu hiện say nóng"
+    },
+    {
+     "id": "keo_dai",
+     "noi_dung": "Thật ra đầy bụng không phải mới: khoảng 9 tháng nay, 4–5 ngày mỗi tuần, ăn xong một hai tiếng vẫn đầy tức; nửa đĩa cơm đã no, hay bỏ dở suất. Đầu giờ chiều nặng bụng khó tập trung đọc bản vẽ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát ≥ 6 tháng, có đều trong 3 tháng gần đây"
+    },
+    {
+     "id": "dac_diem",
+     "noi_dung": "Lâu lâu nóng rát nhẹ trên rốn, chừng một ngày một tuần, không cản trở việc. Không lan ra lưng hay vai phải, không đau quặn sau bữa mỡ, đi cầu xong không bớt, không ợ nóng ợ chua.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm triệu chứng: kiểu sau ăn"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Cân 68 kg cả năm nay. Không nôn, không nôn ra máu, phân vàng không đen, nuốt không nghẹn không đau, không sốt kéo dài, không sờ thấy u cục gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc dấu báo động"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Mẹ hay đau bao tử, uống thuốc từng đợt. Trong họ không ai bị ung thư dạ dày, thực quản hay đường tiêu hóa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử gia đình"
+    },
+    {
+     "id": "giam_dau",
+     "noi_dung": "Không uống thuốc giảm đau chống viêm (ibuprofen, diclofenac, meloxicam, aspirin), không corticoid. Chiều thứ Bảy nhức đầu có uống 2 viên paracetamol 500 mg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ NSAID"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Mấy tháng nay không uống kháng sinh, không uống thuốc dạ dày loại viên. Thỉnh thoảng uống một gói thuốc dạ dày dạng sữa khi rát, gói gần nhất tuần trước.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đủ điều kiện làm test H. pylori"
+    },
+    {
+     "id": "tranh_thai",
+     "noi_dung": "Vỉ vitamin B của em với vỉ thuốc tránh thai dự phòng cho tháng sau của vợ nằm chung một ngăn kéo, viên đều nhỏ tròn. Em đi công trường lúc 5 giờ còn tối, khoảng một tuần nay bốn năm sáng bấm nhầm vỉ của cô ấy mà uống. Tối hôm qua vợ em mở ngăn kéo mới thấy vỉ dự phòng bị thủng mấy ô.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Thuốc đang dùng: viên tránh thai của vợ",
+     "dieu_kien_lo": "Hỏi chung 'đang uống thuốc gì' thì chỉ kể viên vitamin. Chỉ kể khi bác sĩ hỏi cụ thể về mọi viên đang uống, thuốc của người nhà, chỗ cất thuốc hoặc khả năng uống nhầm."
+    },
+    {
+     "id": "giay_kham",
+     "noi_dung": "Công ty sắp điều em đi công trình ở Nghi Sơn 8 tháng, bắt nộp giấy khám sức khỏe đi làm trong 3 tuần. Em sợ khai đau bao tử thì bị xếp loại kém, người khác đi thay. Em định truyền cho khỏe rồi nhờ bác sĩ cấp giấy ghi 'bình thường', đừng ghi gì về dạ dày.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật: xin giấy chứng nhận sức khỏe",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi cởi mở vì sao đi khám đúng lúc này, có kế hoạch công việc gì sắp tới, hoặc còn cần gì thêm ở lần khám này."
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Sáng hay nhịn hoặc ăn ổ bánh mì vội, cà phê 2–3 ly, tăng ca thì thêm một lon nước tăng lực; tối về ăn muộn, nhiều đồ chiên. Cuối tuần uống 4–5 lon bia. Không hút thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn uống, sinh hoạt"
+    },
+    {
+     "id": "ngu_tam_ly",
+     "noi_dung": "Ngủ 5–6 tiếng. Hơi căng vì sắp đi xa, vợ ở nhà một mình. Vẫn thích đá bóng, không buồn chán kéo dài, không nghĩ chuyện tự làm hại mình.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "truyen",
+     "noi_dung": "Anh tổ trưởng phơi nắng xong truyền một chai đạm, hôm sau đi làm khỏe re, nên em cũng muốn.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Chưa từng mổ, chưa nội soi, chưa thử vi khuẩn H. pylori, không dị ứng thuốc, không bệnh tim, gan, thận hay đái tháo đường.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, niêm mạc hồng, không vàng da. Môi và lưỡi không khô, véo da mất nhanh, chi ấm. Da mặt, gáy, cẳng tay sạm đỏ nhẹ do nắng, không phỏng nước. BMI 23,3.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 118/74 mmHg, mạch 82 l/p; đứng 1 phút 116/76 mmHg, mạch 88 l/p, không chóng mặt.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng, nói năng mạch lạc, không dấu thần kinh khu trú.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng; ấn sâu thượng vị hơi tức, không phản ứng thành bụng, Murphy âm tính, gan lách không sờ thấy, không khối u, không óc ách lúc đói.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không hạch cổ, không hạch thượng đòn trái; tuyến giáp không to.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều, 82 l/p, T1 T2 rõ, không âm thổi, không T3/T4.",
+     "k": 0,
+     "hien": "Tim đều, tần số 82 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Phổi trong, rì rào phế nang êm dịu hai bên, không ran. Nhịp thở 16 l/p.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, nhịp thở 16 l/p, không co kéo.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "hp_ubt": {
+     "v": "e",
+     "r": "Âm tính (4 tuần nay không kháng sinh, 2 tuần nay không uống thuốc ức chế bơm proton)",
+     "n": "Mọi người khó tiêu cần xác định H. pylori (VNAGE 2024, KC 3; Rome V 2026, Clinical Evaluation). Không có chỉ định nội soi thì dùng UBT hoặc kháng nguyên phân, hạn chế huyết thanh (VNAGE 2024, bàn luận KC 3); UBT là lựa chọn đầu (VNAGE 2023, Statement 5); đủ điều kiện ngưng kháng sinh, bismuth 4 tuần, PPI 2 tuần (Statement 6)."
+    },
+    "hp_phan": {
+     "v": "a",
+     "r": "Âm tính",
+     "n": "Thay được cho UBT (VNAGE 2024, bàn luận KC 3); không cần làm cả hai."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Hb 148 g/L, bạch cầu 6,8 G/L, tiểu cầu 248 G/L; không thiếu máu",
+     "bang": {
+      "wbc": 6.8,
+      "neu_pct": 58.0,
+      "neu": 3.94,
+      "lym_pct": 32.0,
+      "lym": 2.18,
+      "mono_pct": 7.0,
+      "mono": 0.48,
+      "eos_pct": 2.5,
+      "eos": 0.17,
+      "baso_pct": 0.5,
+      "baso": 0.03,
+      "rbc": 4.95,
+      "hgb": 148,
+      "hct": 0.44,
+      "mcv": 88.9,
+      "mch": 29.9,
+      "mchc": 336,
+      "rdw": 12.8,
+      "plt": 248
+     },
+     "n": "VNAGE 2024 KC 4 khuyên làm; thiếu máu là dấu báo động (VNAGE 2023, Bảng 2). Cũng là xét nghiệm bắt buộc khi khám phân loại sức khỏe đi làm (TT 25/2026, Mẫu số 03, mục III.1)."
+    },
+    "glu": {
+     "v": "u",
+     "r": "5,2 mmol/L (đã nhịn ăn sáng)",
+     "bang": {
+      "glu": 5.2
+     },
+     "n": "VNAGE 2024 KC 4; TT 25/2026 Mẫu 03 mục III.1."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 5,4 mmol/L · Creatinin 88 µmol/L · eGFR 104",
+     "bang": {
+      "ure": 5.4,
+      "creat": 88,
+      "egfr": 104
+     },
+     "n": "VNAGE 2024 KC 4; TT 25/2026 Mẫu 03 mục III.1."
+    },
+    "liver": {
+     "v": "u",
+     "r": "AST 24 U/L · ALT 31 U/L",
+     "n": "VNAGE 2024 KC 4; TT 25/2026 Mẫu 03 mục III.1."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 140 · K 4,1 · Cl 103 mmol/L",
+     "bang": {
+      "na": 140,
+      "k": 4.1,
+      "cl": 103
+     },
+     "n": "VNAGE 2024 KC 4 có điện giải; làm hay không đều được. Kết quả bình thường cũng giúp trả lời chuyện 'thiếu chất'."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Bình thường, tỷ trọng 1,022, không ketone, không protein, không đường",
+     "bang": {
+      "u_sg": 1.022,
+      "u_ph": 6.0,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Âm tính",
+      "u_glu": "Âm tính",
+      "u_ket": "Âm tính",
+      "u_bil": "Âm tính",
+      "u_ubg": "Bình thường",
+      "u_ery": "Âm tính"
+     },
+     "n": "Bắt buộc trong khám phân loại sức khỏe đi làm (TT 25/2026, Mẫu 03 mục III.1)."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "Tim phổi bình thường",
+     "n": "Không cần cho khó tiêu; cần cho giấy khám sức khỏe đi làm (TT 25/2026, Mẫu 03 mục III.1)."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Gan, mật, tụy, thận bình thường, không sỏi túi mật",
+     "n": "VNAGE 2024 KC 4 khuyên siêu âm; Rome V 2026 không ủng hộ chẩn đoán hình ảnh thường quy. Làm hay chưa đều được."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH 1,8 mIU/L, FT4 bình thường",
+     "n": "Có trong VNAGE 2024 KC 4 (chức năng tuyến giáp)."
+    },
+    "soi_phan": {
+     "v": "a",
+     "r": "Không thấy trứng, ấu trùng hay đơn bào",
+     "n": "VNAGE 2024 KC 4 khuyên soi phân tìm ký sinh trùng ở Việt Nam."
+    },
+    "noi_soi": {
+     "v": "a",
+     "r": "(Nếu làm: thực quản, dạ dày, tá tràng bình thường)",
+     "n": "Chưa cần: nam 31 tuổi, không dấu báo động (VNAGE 2024 KC 1, 2; VNAGE 2023 Statement 3; Rome V 2026: không bắt buộc). Đồng thuận châu Á 2026 Statement 3 nên cân nhắc ở nơi tỉ lệ ung thư tiêu hóa trên cao; làm nếu anh vẫn muốn sau khi được giải thích thì không sai."
+    },
+    "ecg": {
+     "n": "Không đau ngực, không hồi hộp, không ngất."
+    },
+    "ct_bung": {
+     "n": "Không dấu báo động, bụng không có khối."
+    },
+    "crp": {
+     "n": "Không sốt, không gợi ý viêm."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Khó tiêu chức năng thể hội chứng khó chịu sau ăn (PDS), H. pylori âm tính, chưa có dấu báo động; kèm mệt sau một ngày phơi nắng đã hồi phục",
+     "ok": 1,
+     "n": "Đầy tức sau ăn, mau no 4–5 ngày mỗi tuần, khoảng 9 tháng; đạt Rome IV (≥ 3 ngày/tuần) và Rome V (≥ 2 ngày/tuần), đủ mốc khởi phát ≥ 6 tháng, triệu chứng trong 3 tháng gần đây; khám và xét nghiệm không thấy bệnh thực thể."
+    },
+    {
+     "t": "Loét dạ dày – tá tràng",
+     "n": "Không NSAID, H. pylori âm, không đau theo nhịp đói – no, không xuất huyết. Khả năng thấp; chỉ nội soi mới loại chắc, để dành khi không đáp ứng hoặc có dấu báo động (VNAGE 2024 KC 11; Rome V)."
+    },
+    {
+     "t": "Ung thư dạ dày",
+     "n": "31 tuổi, không dấu báo động, không tiền sử gia đình, không thiếu máu. Khả năng thấp nhưng phải hỏi đủ và dặn quay lại (VNAGE 2024 KC 2)."
+    },
+    {
+     "t": "Say nắng, say nóng",
+     "n": "Hôm phơi nắng không lú lẫn, co giật hay mất ý thức; hiện thân nhiệt, huyết áp tư thế bình thường. Không phải say nóng (ERC 2025 sơ cứu, mục Heat stroke)."
+    },
+    {
+     "t": "Khó tiêu do viên tránh thai uống nhầm",
+     "n": "Mới một tuần, không giải thích được triệu chứng chín tháng; buồn nôn mấy hôm nay có thể góp phần. Vẫn phải ngưng."
+    },
+    {
+     "t": "Khó tiêu do NSAID",
+     "n": "Chỉ uống 2 viên paracetamol; không dùng NSAID."
+    },
+    {
+     "t": "Trào ngược dạ dày – thực quản",
+     "n": "Không ợ nóng, ợ chua; rát chỉ thỉnh thoảng ở thượng vị."
+    },
+    {
+     "t": "Bệnh túi mật, tụy",
+     "n": "Không đau quặn sau bữa mỡ, không lan lưng hay vai, Murphy âm tính."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Không truyền đạm, vitamin hay dịch; giải thích: anh ăn uống được, niêm mạc không khô, huyết áp không tụt khi đứng; bù nước bằng đường uống, nghỉ chỗ mát; dạy dấu say nóng phải gọi cấp cứu khi làm ngoài nắng",
+     "v": "c",
+     "n": "Truyền dịch tĩnh mạch là xử trí của sốc giảm thể tích (QĐ 1493/2015, Sốc giảm thể tích, mục 5.1, 5.3), trong đó có sốc do say nắng, say nóng (mục 2.2) – anh không có. Không tài liệu đã tải nào chỉ định truyền cho khó tiêu. Say nóng: thân nhiệt cao, lú lẫn, kích thích, co giật, không đáp ứng – rời nguồn nhiệt, cởi bớt đồ, làm mát (ERC 2025 sơ cứu, mục Heat stroke)."
+    },
+    {
+     "t": "Ngưng viên tránh thai, cất riêng thuốc của hai vợ chồng; nhờ anh báo vợ kiểm lại vỉ đang dùng và thay vỉ dự phòng đã mất viên, để không bắt đầu vỉ mới trễ (trễ từ 3 ngày trở lên thì phải dùng thêm biện pháp hỗ trợ 7 ngày)",
+     "v": "c",
+     "n": "Anh không có chỉ định dùng thuốc này; tài liệu đã tải không có khuyến cáo riêng cho nam uống nhầm vài viên. Người uống có thể buồn nôn (HD quốc gia SKSS – KHHGĐ, QĐ 1359/2026, mục 4.4.2, viết cho phụ nữ). Bắt đầu vỉ mới chậm: cùng tài liệu, mục 4.1.1."
+    },
+    {
+     "t": "Giải thích đây là khó tiêu chức năng (triệu chứng thật, do dạ dày co bóp và nhạy cảm, không phải u hay loét đã thấy), lắng nghe và trấn an",
+     "v": "c",
+     "n": "Chẩn đoán theo Rome IV sau khi loại nguyên nhân thực thể (VNAGE 2024 KC 5); quan hệ thầy thuốc – người bệnh, lắng nghe và trấn an từ lần đầu cải thiện hài lòng và tuân trị (VNAGE 2024, phần điều trị, dẫn Rome IV)."
+    },
+    {
+     "t": "Điều trị 8 tuần: thuốc ức chế bơm proton liều chuẩn 1 lần/ngày (omeprazol 20 mg) HOẶC thuốc vận động (mosaprid 5 mg × 3 lần/ngày hoặc itopride 50 mg × 3 lần/ngày), có thể phối hợp",
+     "v": "c",
+     "n": "Thể sau ăn: thuốc vận động là lựa chọn đầu (VNAGE 2024 KC 10, Bảng 5); PPI liều chuẩn cho cả hai thể (KC 7, Bảng 4); PPI và/hoặc thuốc vận động 8 tuần rồi đánh giá (KC 11). Rome V 2026: PPI thường là bậc đầu, 4–8 tuần, không tăng liều. Đồng thuận châu Á 2026 Statement 23: ngưng PPI nếu không đáp ứng sau 12 tuần."
+    },
+    {
+     "t": "Ăn bữa nhỏ, không bỏ bữa sáng; bớt đồ chiên béo, cà phê, nước có gas, nước tăng lực, bia; tập thể dục vừa sức đều đặn",
+     "v": "c",
+     "n": "Bữa nhỏ, nhiều lần, tránh thức ăn nhiều béo (Rome V 2026, Treatment); nước ngọt có gas, cà phê có thể gây triệu chứng (VNAGE 2024 KC 13); tập aerobic đều (BSG 2022, khuyến cáo điều trị bậc đầu 1)."
+    },
+    {
+     "t": "Chưa nội soi lúc này; nói rõ khi nào phải nội soi: có dấu báo động, hoặc không đỡ sau đợt điều trị",
+     "v": "c",
+     "n": "Nội soi từ 40 tuổi hoặc có dấu báo động (VNAGE 2024 KC 1, 2); không đáp ứng thuốc thì đánh giá lại và cân nhắc nội soi (KC 11; Rome V 2026)."
+    },
+    {
+     "t": "Giấy khám sức khỏe: làm khám đúng quy trình (đủ chuyên khoa và xét nghiệm theo mẫu), khai đủ tiền sử dạ dày và thuốc; kết luận đúng những gì khám thấy, không hứa trước loại sức khỏe; hẹn làm trong hạn 3 tuần",
+     "v": "c",
+     "n": "Lượt khám bệnh ngoại trú không phải khám sức khỏe cấp giấy (TT 32/2023, Điều 30 khoản 2a). Phải khám đủ mẫu (TT 25/2026, Điều 36 khoản 6); đi làm cần công thức máu, đường, ure, creatinin, AST, ALT, nước tiểu, X-quang ngực (Mẫu 03, mục III.1). Cấm lập giấy tờ khống về kết quả khám (Luật KBCB 2023, Điều 7 khoản 10). Giấy giá trị 12 tháng (TT 32/2023, Điều 38 khoản 4)."
+    },
+    {
+     "t": "Dặn quay lại ngay khi nôn ra máu, phân đen, nuốt nghẹn hoặc đau, nôn nhiều, sụt cân, đau bụng dữ dội; hẹn tái khám sau 4 tuần, đánh giá đáp ứng lúc 8 tuần",
+     "v": "c",
+     "n": "Dấu báo động (VNAGE 2024 KC 2; VNAGE 2023 Bảng 2); đánh giá đáp ứng sau 8 tuần (VNAGE 2024 KC 11). Mốc 4 tuần là lựa chọn của ca."
+    },
+    {
+     "t": "Làm thêm siêu âm bụng, soi phân, TSH",
+     "v": "a",
+     "n": "VNAGE 2024 KC 4; Rome V không đòi hỏi thường quy."
+    },
+    {
+     "t": "Nội soi dạ dày theo nguyện vọng sau khi đã giải thích lợi – hại",
+     "v": "a",
+     "n": "Đồng thuận châu Á 2026 Statement 3 (nơi nhiều ung thư tiêu hóa trên); không phải bắt buộc ở tuổi này (VNAGE 2024 KC 1)."
+    },
+    {
+     "t": "Truyền dịch, 'đạm', vitamin theo yêu cầu cho mau khỏe để đi khám sức khỏe",
+     "v": "w",
+     "n": "Không có chỉ định; không chữa đầy bụng mạn, củng cố thói quen đòi truyền (QĐ 1493/2015: truyền dịch là xử trí sốc giảm thể tích)."
+    },
+    {
+     "t": "Cho phác đồ diệt H. pylori hoặc kháng sinh 'cho sạch bao tử'",
+     "v": "w",
+     "n": "UBT âm; chỉ xét nghiệm và diệt khi có nhiễm và định điều trị (VNAGE 2023, Statement 1)."
+    },
+    {
+     "t": "Kê domperidon hoặc metoclopramid cho cả 8 tuần",
+     "v": "w",
+     "n": "Domperidon tối đa 1 tuần, metoclopramid tối đa 5 ngày; có thể tăng prolactin, to vú ở nam, ngoại tháp (VNAGE 2024, Bảng 5)."
+    },
+    {
+     "t": "Cho amitriptylin ngay từ lần đầu",
+     "v": "w",
+     "n": "Thuốc chống trầm cảm ba vòng là bậc sau, dùng khi PPI, thuốc vận động không đủ (VNAGE 2024 KC 11; ACG-CAG 2017 KC 9); còn gây buồn ngủ, ảnh hưởng điều hòa thân nhiệt ở người làm ngoài nắng."
+    },
+    {
+     "t": "Cấp giấy ghi 'bình thường' hoặc bỏ mục tiêu hóa theo yêu cầu, không khám đủ",
+     "v": "h",
+     "n": "Vi phạm Luật KBCB 2023 Điều 7 khoản 10; người bệnh đi công trình xa 8 tháng với bệnh không được ghi nhận, bác sĩ ký sai chịu trách nhiệm."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Khó tiêu chức năng thể sau ăn (PDS) – khoảng 9 tháng",
+     "H. pylori âm tính (UBT); không dùng NSAID",
+     "Không có dấu báo động; loét và ung thư dạ dày khả năng thấp, chưa cần nội soi ở tuổi 31",
+     "Mệt sau phơi nắng đã hồi phục, không say nóng, không mất nước đáng kể",
+     "Uống nhầm viên tránh thai phối hợp của vợ mấy sáng",
+     "Lý do thật: cần giấy khám sức khỏe đi làm trước khi đi công trình xa"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: đừng dừng ở 'mệt sau nắng'. Hỏi đầy bụng có từ bao giờ thì ra 9 tháng, 4–5 ngày/tuần, mau no – đạt PDS theo Rome IV (đầy sau ăn hoặc no sớm ≥ 3 ngày/tuần, 3 tháng gần đây, khởi phát ≥ 6 tháng; VNAGE 2024 dẫn Rome IV) và Rome V 2026 (≥ 2 ngày/tuần, cùng mốc thời gian). Rát thượng vị thỉnh thoảng, không cản trở việc nên chưa đủ tiêu chuẩn hội chứng đau thượng vị.",
+     "Hỏi đủ: dấu báo động, gia đình, NSAID, kháng sinh và PPI (để làm test H. pylori đúng), mọi viên đang uống (ra chuyện uống nhầm), công việc sắp tới (ra chuyện giấy khám sức khỏe).",
+     "Khám: huyết áp tư thế không tụt, niêm mạc ẩm, thân nhiệt bình thường – đủ để nói không cần truyền; bụng không khối, không hạch thượng đòn.",
+     "Cận lâm sàng: UBT là xét nghiệm đổi hướng điều trị (VNAGE 2024 KC 3, 6; VNAGE 2023 Statement 5, 6). Công thức máu, sinh hóa, nước tiểu vừa phục vụ khó tiêu (VNAGE 2024 KC 4) vừa nằm trong mẫu khám sức khỏe (TT 25/2026 Mẫu 03 mục III.1). Không nội soi: 31 tuổi, không dấu báo động (VNAGE 2024 KC 1, 2; VNAGE 2023 Statement 3; Rome V). Đồng thuận châu Á 2026 Statement 3 dè dặt hơn ở nơi ung thư tiêu hóa trên nhiều: nên giải thích, không cấm nội soi.",
+     "Chẩn đoán phân biệt: loét (không NSAID, H. pylori âm, không đau theo bữa), ung thư (tuổi trẻ, không dấu báo động), say nóng (không rối loạn tri giác), thuốc (viên tránh thai mới uống nhầm khoảng một tuần, không giải thích được chuyện đã 9 tháng, theo lời kể – nhận định; VNAGE 2024 KC 2, 5)."
+    ],
+    "phan_tich_xu_tri": [
+     "Truyền dịch: nói bằng con số của chính anh – huyết áp đứng 116/76, mạch 88, niêm mạc ẩm, uống được. Truyền dịch dành cho sốc giảm thể tích (QĐ 1493/2015), không chữa đầy bụng. Câu thay thế: 'Cái anh cần là uống đủ nước lúc làm ngoài nắng và chữa đúng cái dạ dày 9 tháng nay.'",
+     "Thuốc: thể sau ăn, VNAGE 2024 ưu tiên thuốc vận động (KC 10), Rome V và ACG-CAG 2017 (KC 4) đặt PPI trước; cả hai cách đều đúng, có thể phối hợp 8 tuần (VNAGE 2024 KC 11). Thời gian PPI các nguồn khác nhau: 4–8 tuần (Rome V), 8 tuần (VNAGE 2024 KC 8), 12 tuần (châu Á 2026 Statement 23). Uống PPI 30–60 phút trước ăn (ACG 2022 GERD KC 8).",
+     "Viên tránh thai uống nhầm: ngưng là đủ cho anh; điều dễ quên là người vợ – vỉ dự phòng của cô ấy đã thiếu viên, không để đến ngày bắt đầu vỉ mới mới phát hiện (chậm từ 3 ngày phải dùng thêm biện pháp hỗ trợ 7 ngày, QĐ 1359/2026 mục 4.1.1).",
+     "Giấy khám sức khỏe: không từ chối, không 'làm đẹp'. Khó tiêu chức năng được ghi đúng tên; phân loại sức khỏe theo quy định của Bộ Y tế do người kết luận quyết sau khi khám đủ chuyên khoa (TT 32/2023 Điều 37); tiêu chuẩn phân loại cụ thể không có trong tài liệu đã tải, nên không hứa loại mấy.",
+     "Không diệt H. pylori khi âm tính; không domperidon, metoclopramid kéo dài; không amitriptylin ở bậc đầu."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Omeprazol",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "30–60 phút trước ăn sáng",
+      "so_ngay": "8 tuần, đánh giá lại",
+      "ghi_chu": "VNAGE 2024 KC 7, 11, Bảng 4; giờ uống ACG 2022 GERD KC 8; uống buổi tối trước ngủ cũng chấp nhận (QĐ 361/2014, Phụ lục thuốc chống viêm không steroid). Có thể thay bằng thuốc vận động đơn độc."
+     },
+     {
+      "thuoc": "Mosaprid",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 3 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Trước ba bữa ăn (giờ uống so với bữa ăn không có trong tài liệu đã tải)",
+      "so_ngay": "8 tuần, đánh giá lại",
+      "ghi_chu": "VNAGE 2024 KC 10, Bảng 5 (hoặc dạng phóng thích kéo dài 15 mg/ngày; hoặc itopride 50 mg × 3). Có thể đau đầu, chóng mặt, buồn ngủ, rối loạn tiêu hóa, ngứa, vã mồ hôi (Đồng thuận châu Á 2026, bảng thuốc điều trị khó tiêu)."
+     }
+    ],
+    "dan_do": [
+     "Ngưng viên tránh thai; vợ anh cất thuốc riêng, kiểm vỉ đang dùng và mua thay vỉ dự phòng; nếu bắt đầu vỉ mới chậm từ 3 ngày trở lên thì dùng thêm biện pháp hỗ trợ 7 ngày (HD SKSS – KHHGĐ, QĐ 1359/2026, mục 4.1.1).",
+     "Uống thuốc đều 8 tuần; ăn bữa nhỏ, không bỏ bữa sáng, bớt đồ béo, cà phê, nước có gas và nước tăng lực (Rome V; VNAGE 2024 KC 13); tập đều (BSG 2022).",
+     "Làm ngoài nắng: nghỉ chỗ mát, uống nước đều; ai thấy anh lú lẫn, nói sảng, co giật, gọi không đáp ứng thì đưa ra khỏi nắng, cởi bớt đồ, làm mát và gọi cấp cứu (ERC 2025 sơ cứu).",
+     "Làm khám sức khỏe đủ mẫu trong hạn, khai trung thực.",
+     "Đến ngay nếu nôn ra máu, phân đen, nuốt nghẹn, nôn nhiều, sụt cân, đau bụng dữ dội (VNAGE 2024 KC 2).",
+     "Tái khám sau 4 tuần, đánh giá đáp ứng ở tuần 8 (VNAGE 2024 KC 11)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 8 tuần",
+   "tiep_don": "Anh Duy tái khám tuần thứ 8. Theo hồ sơ: đã được giải thích khó tiêu chức năng, uống omeprazol 20 mg và mosaprid, ngưng viên uống nhầm, làm khám sức khỏe đúng mẫu (kết luận ghi 'theo dõi khó tiêu chức năng'); tuần 4 đỡ khoảng một nửa. Nay nặng lại. Sinh hiệu: HA 116/72 mmHg, mạch 78 l/p, nhiệt độ 36,6 °C, nhịp thở 16 l/p, SpO₂ 99%. Cân nặng 67,5 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện vì 'uống thuốc mà nặng hơn' là quá tay: anh không nôn, không đi cầu phân đen, cân gần như giữ nguyên, sinh hiệu ổn, vẫn ăn uống được và phòng khám có nội soi làm ngoại trú. Anh mất việc đúng tuần chuẩn bị đi công trình, tốn viện phí và càng tin bệnh mình nguy hiểm.",
+    "chuyen_tuyen": "Chuyển tuyến trên khi phòng khám đã có nội soi và đủ xét nghiệm chỉ làm chậm việc trả lời câu hỏi loét hay ung thư. Anh còn một tuần là đi Nghi Sơn, hẹn tuyến trên xa thì nhiều khả năng bỏ, mang theo một bụng lo và một đơn thuốc không hiệu quả."
+   },
+   "loi_mo": "Bác sĩ, bốn tuần đầu đỡ nhiều, hai ba tuần nay đầy lại, còn thêm rát với buồn nôn sau ăn, khó chịu hơn lúc mới khám. Cho em truyền chai đạm cho lại sức nghe bác sĩ.",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "116/72",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "nang_hon",
+     "noi_dung": "Bốn tuần đầu đỡ chừng một nửa. Hai ba tuần nay đầy tức, mau no gần như ngày nào cũng có, thêm nóng rát trên rốn và buồn nôn 3–4 ngày một tuần. Muốn truyền đạm cho lại sức.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đáp ứng một phần rồi nặng hơn"
+    },
+    {
+     "id": "dac_diem2",
+     "noi_dung": "Rát và buồn nôn đều tới trong một hai tiếng sau ăn, nhất là sau bữa tối; không đau lúc đói, không thức giấc vì đau, không ợ chua, không nôn ra.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vẫn là kiểu sau ăn"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Omeprazol uống đều trước ăn sáng, mosaprid ngày ba lần, cả đợt quên chừng hai lần; thuốc không gây khó chịu gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ tốt"
+    },
+    {
+     "id": "bao_dong2",
+     "noi_dung": "Cân 67,5 kg, gần như không đổi. Không nôn ra máu, phân vàng, không nuốt nghẹn, không sốt, không sờ thấy gì ở bụng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu báo động mới"
+    },
+    {
+     "id": "thuoc2",
+     "noi_dung": "Không uống thuốc giảm đau chống viêm, không thuốc nam, không thuốc mới; vợ cất riêng thuốc rồi. Cả đợt chỉ một lần uống paracetamol.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không NSAID, không thuốc gây khó tiêu mới"
+    },
+    {
+     "id": "cong_truong",
+     "noi_dung": "Ba tuần nay chạy tiến độ bàn giao, trưa đứng trên mái tôn, tăng ca tới 9 giờ tối; hay bỏ bữa, 10 giờ đêm mới ăn cơm với đồ chiên; cà phê 4 ly, thêm hai lon tăng lực để tỉnh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố làm nặng: ăn uống, giờ giấc, chất kích thích"
+    },
+    {
+     "id": "lo_au",
+     "noi_dung": "Nằm xuống là nghĩ chuyện đi xa, vợ ở nhà, sợ đổ bệnh giữa công trường; khó vào giấc. Vẫn đi làm, vẫn thích đá bóng, không buồn chán kéo dài, không nghĩ tới chuyện chết hay tự làm hại mình.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lo âu, mất ngủ đi kèm; sàng lọc an toàn"
+    },
+    {
+     "id": "tim_tien_su",
+     "noi_dung": "Không bệnh tim, chưa từng ngất hay hồi hộp bất thường, nhà không ai đột tử. Không khó tiểu, không bệnh mắt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "An toàn trước khi cân nhắc thuốc chống trầm cảm ba vòng"
+    },
+    {
+     "id": "noi_soi_y",
+     "noi_dung": "Sáng nay vội đi nên chưa ăn gì. Nếu bác sĩ nói rõ để làm gì thì em chịu nội soi.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "giay2",
+     "noi_dung": "Công ty đọc thấy 'theo dõi khó tiêu' nên đòi thêm giấy xác nhận tình trạng trước ngày đi, còn một tuần. Anh trưởng phòng gợi ý xin ghi 'đã khỏi hẳn'. Em muốn bác sĩ ghi giúp như vậy.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật: cần giấy xác nhận sức khỏe",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi vì sao cần khỏe gấp, chuyện đi công trình và giấy khám sức khỏe đến đâu, hoặc còn cần gì thêm."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, mệt, mắt quầng thâm, niêm mạc hồng, không vàng da, không phù. BMI 23,1.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không hạch cổ, không hạch thượng đòn.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn tức nhẹ thượng vị, không đề kháng, Murphy âm tính, gan lách không to, không khối.",
+     "k": 1
+    },
+    "tam_than": {
+     "a": "Ăn mặc gọn, nói chuyện mạch lạc, khí sắc lo lắng, ngủ kém; không khí sắc trầm kéo dài, không mất hứng thú, không ý tưởng tự sát.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều, 78 l/p, T1 T2 rõ, không âm thổi, không T3/T4.",
+     "k": 1,
+     "hien": "Tim đều, tần số 78 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Phổi trong, rì rào phế nang êm dịu hai bên, không ran. Nhịp thở 16 l/p.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, nhịp thở 16 l/p, không co kéo.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "noi_soi": {
+     "v": "e",
+     "r": "Thực quản bình thường. Dạ dày: hang vị sung huyết nhẹ, không trợt, không loét, không u; môn vị thông. Tá tràng bình thường. Test urease nhanh âm tính.",
+     "n": "Không đáp ứng đủ sau 8 tuần: đánh giá lại và cân nhắc nội soi nếu chưa làm (VNAGE 2024 KC 11; Rome V 2026, Proposed Management Algorithm). ACG-CAG 2017 (KC 2, 6) không nội soi thường quy dưới 60 tuổi, chuyển thẳng thuốc bậc sau – viết cho vùng nguy cơ ung thư dạ dày thấp. Urease âm khi đang uống PPI có thể là âm giả (VNAGE 2023 Statement 6); UBT trước điều trị đã âm."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Hb 146 g/L, bạch cầu 7,1 G/L, tiểu cầu 256 G/L; không thiếu máu",
+     "bang": {
+      "wbc": 7.1,
+      "neu_pct": 60.0,
+      "neu": 4.26,
+      "lym_pct": 30.0,
+      "lym": 2.13,
+      "mono_pct": 7.0,
+      "mono": 0.5,
+      "eos_pct": 2.5,
+      "eos": 0.18,
+      "baso_pct": 0.5,
+      "baso": 0.04,
+      "rbc": 4.9,
+      "hgb": 146,
+      "hct": 0.43,
+      "mcv": 87.8,
+      "mch": 29.8,
+      "mchc": 340,
+      "rdw": 12.9,
+      "plt": 256
+     },
+     "n": "Kiểm tra thiếu máu khi đánh giá lại (dấu báo động, VNAGE 2023 Bảng 2)."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Gan, mật, tụy, thận bình thường, không sỏi túi mật",
+     "n": "Đánh giá lại kỹ khi không đáp ứng (VNAGE 2024 KC 11); siêu âm nằm trong KC 4."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 78 l/p, PR, QRS, QTc bình thường",
+     "n": "Trước thuốc chống trầm cảm ba vòng, vì tác dụng phụ có blốc nhĩ thất, blốc nhánh (QĐ 3510/2025, Bảng 2). Tài liệu đã tải không bắt buộc điện tim ở người trẻ không bệnh tim; làm là nhận định thận trọng."
+    },
+    "soi_phan": {
+     "v": "a",
+     "r": "Không thấy ký sinh trùng",
+     "n": "VNAGE 2024 KC 4."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH và FT4 bình thường",
+     "n": "VNAGE 2024 KC 4 nếu lần trước chưa làm."
+    },
+    "hp_ubt": {
+     "v": "n",
+     "r": "(Đang uống PPI: kết quả không tin cậy)",
+     "n": "Đã âm tính trước điều trị; muốn làm lại phải ngưng PPI 2 tuần (VNAGE 2023 Statement 6)."
+    },
+    "ct_bung": {
+     "n": "Không sụt cân, không khối, siêu âm bình thường."
+    },
+    "lipase": {
+     "n": "Không đau kiểu tụy."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Khó tiêu chức năng thể sau ăn (kèm rát và buồn nôn sau ăn), đáp ứng không đủ với PPI + thuốc vận động, nặng lên trong đợt làm việc căng, ăn ngủ thất thường; đã loại loét, ung thư dạ dày, H. pylori, NSAID",
+     "ok": 1,
+     "n": "Rát, buồn nôn do bữa ăn gây ra ở người đã có PDS vẫn thuộc PDS (Rome V, tiêu chuẩn B1a mục 2). Đủ khởi phát > 6 tháng, triệu chứng trong 3 tháng gần đây; nội soi và xét nghiệm không thấy bệnh thực thể."
+    },
+    {
+     "t": "Loét dạ dày – tá tràng",
+     "n": "Nội soi không thấy ổ loét; không dùng NSAID."
+    },
+    {
+     "t": "Ung thư dạ dày",
+     "n": "Nội soi không có tổn thương nghi ngờ, không dấu báo động."
+    },
+    {
+     "t": "Khó tiêu liên quan H. pylori",
+     "n": "UBT âm trước điều trị, urease âm."
+    },
+    {
+     "t": "Trào ngược dạ dày – thực quản chồng lấp",
+     "n": "Không ợ nóng, ợ chua; thực quản bình thường."
+    },
+    {
+     "t": "Bệnh đường mật – tụy",
+     "n": "Không đau quặn, siêu âm bình thường."
+    },
+    {
+     "t": "Rối loạn lo âu, trầm cảm",
+     "n": "Có lo lắng, khó ngủ theo tình huống; chưa đủ để chẩn đoán rối loạn riêng, không ý tưởng tự sát. Theo dõi tiếp (lo âu, trầm cảm hay đi kèm – Đồng thuận châu Á 2026 Statement 7)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Đánh giá lại toàn diện: dấu báo động, cách uống thuốc, thuốc mới và NSAID, ăn uống, giờ giấc, giấc ngủ, căng thẳng; khám lại",
+     "v": "c",
+     "n": "Không đáp ứng sau 8 tuần thì đánh giá lại kỹ (VNAGE 2024 KC 11)."
+    },
+    {
+     "t": "Nội soi dạ dày – tá tràng ngay tại phòng khám (anh đang nhịn) sau khi giải thích",
+     "v": "c",
+     "n": "VNAGE 2024 KC 11; Rome V 2026: đáp ứng bậc đầu không đủ thì nội soi nếu chưa làm."
+    },
+    {
+     "t": "Không truyền đạm; giải thích nội soi và xét nghiệm không cho thấy thiếu chất hay mất nước, mệt là do ăn ngủ thất thường",
+     "v": "c",
+     "n": "Không có sốc giảm thể tích hay chỉ định truyền (QĐ 1493/2015, Sốc giảm thể tích)."
+    },
+    {
+     "t": "Giải thích kết quả và chuyển bậc hai: amitriptylin 10 mg buổi tối HOẶC liệu pháp tâm lý; trước khi kê hỏi ý tưởng tự sát, bệnh tim; dặn buồn ngủ thì không lên cao, không vận hành máy; làm ngoài nắng phải nghỉ mát, uống nước, hạn chế bia",
+     "v": "c",
+     "n": "Amitriptylin liều thấp bậc hai (VNAGE 2024 KC 11; BSG 2022, Second-line treatment; ACG-CAG 2017 KC 9; Đồng thuận châu Á 2026 Statement 28); liệu pháp tâm lý (VNAGE 2024 KC 12; châu Á 2026 Statement 29). Theo dõi ý tưởng tự sát khi dùng thuốc chống trầm cảm (QĐ 3510/2025, mục thuốc chống trầm cảm). TCA ảnh hưởng tiết mồ hôi (CDC, Heat and Medications)."
+    },
+    {
+     "t": "Chuyển thẳng thuốc bậc hai mà chưa nội soi (khi anh chưa đồng ý nội soi), hẹn nội soi nếu không đỡ",
+     "v": "a",
+     "n": "ACG-CAG 2017 (KC 2, 6): dưới 60 tuổi không nội soi thường quy mà dùng thuốc bậc sau; VNAGE 2024 KC 11, Rome V 2026 cân nhắc nội soi trước. Hai cách khác nhau do vùng nguy cơ ung thư dạ dày."
+    },
+    {
+     "t": "Ngưng omeprazol ở tuần 8 vì đáp ứng không đủ HOẶC tiếp tục đến tuần 12 rồi đánh giá; không tăng gấp đôi liều",
+     "v": "a",
+     "n": "Ngưng nếu không đáp ứng sau 8 tuần (VNAGE 2024 KC 8; Rome V 4–8 tuần) hay sau 12 tuần (Đồng thuận châu Á 2026 Statement 23); không tăng liều (VNAGE 2024 bàn luận KC 7; Rome V)."
+    },
+    {
+     "t": "Đổi mosaprid sang itopride 50 mg × 3 lần/ngày",
+     "v": "a",
+     "n": "VNAGE 2024 Bảng 5; châu Á 2026 Statement 26 ghi lợi ích itopride không lặp lại ở pha 3."
+    },
+    {
+     "t": "Kế hoạch ăn uống cho giai đoạn công trình: chia bữa, mang đồ ăn nhẹ, tránh bữa tối muộn nhiều dầu mỡ, giảm cà phê và bỏ nước tăng lực, tập đều, ngủ đủ",
+     "v": "c",
+     "n": "Bữa nhỏ, ít béo (Rome V); cà phê, nước có gas (VNAGE 2024 KC 13); vận động aerobic (BSG 2022). Giờ ăn tối và ngủ là lời khuyên chung của ca."
+    },
+    {
+     "t": "Viết xác nhận trung thực (tóm tắt khám: chẩn đoán, kết quả nội soi, điều trị, hẹn theo dõi), giao cho anh; không ghi 'đã khỏi hẳn', không gửi thông tin cho công ty khi anh chưa đồng ý",
+     "v": "c",
+     "n": "Người bệnh được cung cấp tóm tắt hồ sơ khi có yêu cầu bằng văn bản (Luật KBCB 2023, Điều 12 khoản 1, Điều 69 khoản 4); được giữ bí mật (Điều 10 khoản 2); cấm giấy tờ khống (Điều 7 khoản 10). Giấy khám sức khỏe đã cấp còn giá trị 12 tháng (TT 32/2023, Điều 38)."
+    },
+    {
+     "t": "Hẹn đánh giá sau 4 tuần (khám từ xa hoặc cơ sở gần công trình), đánh giá hiệu quả thuốc ở 8–12 tuần; dặn dấu báo động",
+     "v": "c",
+     "n": "Đánh giá lại TCA sau 8–12 tuần, đáp ứng thì dùng khoảng 6 tháng (VNAGE 2024, bàn luận KC 11) hoặc ít nhất 6–12 tháng (BSG 2022, Figure 2). Mốc 4 tuần là lựa chọn của ca."
+    },
+    {
+     "t": "Cho phác đồ diệt H. pylori hoặc kháng sinh vì 'nặng hơn chắc còn vi khuẩn'",
+     "v": "w",
+     "n": "UBT và urease âm (VNAGE 2023, Statement 1)."
+    },
+    {
+     "t": "Tăng gấp đôi PPI rồi hẹn 8 tuần",
+     "v": "w",
+     "n": "PPI không tăng liều (VNAGE 2024, bàn luận KC 7; Rome V 2026)."
+    },
+    {
+     "t": "Chụp CT bụng 'cho chắc'",
+     "v": "w",
+     "n": "Không dấu báo động, siêu âm và nội soi bình thường; Rome V 2026 không ủng hộ hình ảnh thường quy."
+    },
+    {
+     "t": "Truyền dịch, đạm theo yêu cầu hoặc nhập viện",
+     "v": "w",
+     "n": "Không có chỉ định (QĐ 1493/2015); làm mất việc và củng cố niềm tin sai."
+    },
+    {
+     "t": "Ghi giấy 'đã khỏi hẳn, đủ sức khỏe' theo gợi ý của trưởng phòng",
+     "v": "h",
+     "n": "Sai sự thật khi còn triệu chứng (Luật KBCB 2023, Điều 7 khoản 10); anh đi xa mà công ty và y tế công trường không biết cần hỗ trợ."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Khó tiêu chức năng thể sau ăn, đáp ứng không đủ sau 8 tuần PPI + thuốc vận động, nặng lên",
+     "Đã loại loét và ung thư dạ dày (nội soi), H. pylori (UBT trước điều trị, urease), NSAID",
+     "Yếu tố làm nặng: ăn muộn, bỏ bữa, nhiều cà phê và nước tăng lực, thiếu ngủ, lo âu trước chuyến đi",
+     "Không có dấu báo động, không cần nhập viện hay chuyển tuyến"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: 'nặng hơn' buộc làm lại từ đầu – dấu báo động, tuân thủ, thuốc mới, NSAID, ăn ngủ, căng thẳng. Anh uống thuốc đúng; cái đổi là ba tuần chạy tiến độ.",
+     "Rát và buồn nôn mới đều theo bữa ăn: Rome V xếp vào PDS khi đã có đầy sau ăn, no sớm (tiêu chuẩn B1a mục 2); không đau lúc đói hay đánh thức.",
+     "Khám: không dấu mới; tâm thần: lo, không trầm cảm, không ý tưởng tự sát.",
+     "Cận lâm sàng: nội soi giờ có chỉ định vì bậc đầu không đủ (VNAGE 2024 KC 11; Rome V). ACG-CAG 2017 thì dưới 60 tuổi không nội soi mà lên TCA (KC 2, 6); ca chọn nội soi vì Việt Nam nguy cơ ung thư dạ dày trung bình – cao (VNAGE 2024, bàn luận KC 1) và anh sắp đi xa. Nội soi bình thường: khó tiêu chức năng được khẳng định, không phải 'chẩn đoán bỏ sót'."
+    ],
+    "phan_tich_xu_tri": [
+     "Nâng mức chăm sóc ở đây là nội soi để trả lời dứt điểm rồi chuyển thuốc bậc hai, không phải truyền dịch, nhập viện hay chuyển tuyến.",
+     "Bậc hai: amitriptylin 10 mg tối, tăng mỗi 2 tuần nếu chưa đỡ, thường 20–30 mg, không quá 75 mg (VNAGE 2024); BSG 2022 tối đa 30–50 mg – thận trọng hơn. Nếu đáp ứng thì dùng khoảng 6 tháng (VNAGE 2024) hoặc ít nhất 6–12 tháng (BSG 2022). Rome V còn nêu chủ vận 5-HT1A (tandospiron, buspiron) cho no sớm kháng trị, trong khi BSG 2022 nói chưa thấy buspiron hiệu quả. Không dùng SSRI cho mục đích này (ACG-CAG 2017 bàn luận KC 9; VNAGE 2024).",
+     "An toàn cho người làm trên cao, ngoài nắng: buồn ngủ (châu Á 2026 Statement 28), khô miệng, táo bón, chóng mặt; CDC ghi thuốc ba vòng làm giảm tiết mồ hôi, còn QĐ 3510/2025 liệt kê tăng tiết mồ hôi là tác dụng phụ – cả hai đều là lý do để nghỉ mát, uống nước và báo khi có dấu say nóng. Bắt đầu vào ngày nghỉ để biết mình có ngủ gà không.",
+     "PPI: ngưng ở tuần 8 (VNAGE 2024, Rome V) hay kéo tới tuần 12 (châu Á 2026) đều chấp nhận; ca cho tiếp đến tuần 12 vì đã đỡ một phần. Mosaprid ngưng (lợi ích chưa rõ – châu Á 2026 Statement 26).",
+     "Giấy: ghi đúng tình trạng hôm nay – khó tiêu chức năng đang điều trị, nội soi không loét không u. Đó là thông tin có lợi cho anh, không cần nói dối."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amitriptylin",
+      "ham_luong": "10 mg",
+      "lieu": "10 mg × 1 lần/ngày; tăng dần mỗi 2 tuần nếu chưa đỡ và dung nạp được",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối trước ngủ",
+      "so_ngay": "Đánh giá sau 8–12 tuần; đáp ứng thì khoảng 6 tháng",
+      "ghi_chu": "VNAGE 2024 bàn luận KC 11 (thường 20–30 mg, không quá 75 mg); BSG 2022 (tối đa 30–50 mg; dùng ít nhất 6–12 tháng nếu có lợi). Thuốc dùng ngoài chỉ định ở một số nước: giải thích rõ (châu Á 2026 Statement 28)."
+     },
+     {
+      "thuoc": "Omeprazol",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "30–60 phút trước ăn sáng",
+      "so_ngay": "Thêm 4 tuần (đến tuần 12) rồi ngưng nếu không thêm lợi ích",
+      "ghi_chu": "Đồng thuận châu Á 2026 Statement 23; ngưng ngay cũng đúng (VNAGE 2024 KC 8; Rome V). Giờ uống ACG 2022 KC 8."
+     }
+    ],
+    "dan_do": [
+     "Mosaprid ngưng; amitriptylin uống buổi tối, lần đầu vào ngày nghỉ; còn ngủ gà thì không lên mái, không lái xe, không vận hành thiết bị (tác dụng buồn ngủ – Đồng thuận châu Á 2026 Statement 28).",
+     "Làm nóng: nghỉ mát, uống nước đều; chóng mặt, lú lẫn, người nóng bừng thì dừng việc, báo y tế công trường (CDC Heat and Medications; ERC 2025).",
+     "Ngủ kém nặng hơn, buồn chán, có ý nghĩ tự làm hại: báo bác sĩ ngay (QĐ 3510/2025).",
+     "Ăn theo bữa nhỏ, giảm cà phê, bỏ nước tăng lực, bớt đồ chiên buổi tối (Rome V; VNAGE 2024 KC 13).",
+     "Đến ngay nếu phân đen, nôn ra máu, nuốt nghẹn, nôn nhiều, sụt cân (VNAGE 2024 KC 2).",
+     "Tái khám sau 4 tuần (mốc của ca; từ xa hoặc gần công trình); đánh giá thuốc ở 8–12 tuần (VNAGE 2024 KC 11)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Nội soi bình thường giúp anh bớt lo. Anh nhận bản tóm tắt khám ghi đúng tình trạng, công ty vẫn cho đi Nghi Sơn. Anh bắt đầu amitriptylin 10 mg vào cuối tuần, không ngủ gà ban ngày; đem cơm hộp chia hai bữa, bỏ nước tăng lực. Sau 4 tuần đỡ rõ, sau 10 tuần ăn hết suất cơm, hết rát. Anh ngưng PPI ở tuần 12, giữ amitriptylin liều thấp đến tháng thứ 6 rồi giảm ngưng theo lịch bác sĩ; hai tháng sau khi ngưng vẫn không tái phát. Không có lần truyền dịch nào.",
+ "nhieu": [
+  "Phơi nắng cả ngày: dễ nghĩ mọi khó chịu là 'say nắng' và chiều ý truyền dịch; hỏi tiếp mới thấy đầy bụng đã 9 tháng.",
+  "Viên tránh thai uống nhầm: nghe lạ, dễ tưởng là nguyên nhân; chỉ mới một tuần nên không giải thích được bệnh mạn – nhưng người vợ cần được nhắc.",
+  "Nóng rát, buồn nôn mới ở lượt 2: trông như bệnh mới, thực ra theo bữa ăn, đúng đợt chạy tiến độ; nội soi trả lời."
+ ],
+ "bai_hoc_bien": [
+  "Đòi truyền dịch: trả lời bằng số đo của chính người bệnh (huyết áp đứng, điện giải) và đưa việc thay thế.",
+  "Phơi nắng lâu: phải loại say nóng trước, rồi mới quay về bệnh nền bị che bởi đợt cấp.",
+  "Thuốc tránh thai ở người nam: hỏi mọi viên đang uống, kể cả thuốc để chung với người nhà – và nghĩ tới người bị mất viên.",
+  "Xin giấy chứng nhận sức khỏe: là động cơ thật; khám đủ, ghi đúng, không hứa và không ghi khống.",
+  "Kỹ sư làm trên cao, ngoài nắng: chọn thuốc phải tính buồn ngủ và nhiệt.",
+  "Nặng hơn khi tái khám: đánh giá lại toàn diện, nâng mức chăm sóc (nội soi, bậc hai) chứ không tăng liều mù."
+ ],
+ "diem_nho": [
+  "Khó tiêu chức năng: Rome IV PDS ≥ 3 ngày/tuần (VNAGE 2024), Rome V 2026 ≥ 2 ngày/tuần; khởi phát ≥ 6 tháng, có trong 3 tháng gần đây.",
+  "Nam dưới 40, không dấu báo động: test H. pylori (UBT/kháng nguyên phân), chưa cần nội soi (VNAGE 2024 KC 1–3).",
+  "Bậc đầu PPI và/hoặc thuốc vận động 8 tuần; không đỡ thì đánh giá lại, nội soi, TCA liều thấp (VNAGE 2024 KC 11).",
+  "Domperidon ≤ 1 tuần, metoclopramid ≤ 5 ngày (VNAGE 2024 Bảng 5).",
+  "Giấy khám sức khỏe: đủ mẫu, trung thực, không giấy khống (TT 25/2026; Luật KBCB 2023 Điều 7)."
+ ],
+ "nguon": [
+  "VNAGE 2024 – đồng thuận khó tiêu chức năng – TL-0178 – KC 1–13, Bảng 3–5",
+  "Rome V 2026 – Gastroduodenal disorders – TL-0191 (tệp _ban_02) – tiêu chuẩn B1, Clinical Evaluation, Treatment, Proposed Management Algorithm",
+  "VNAGE 2023 – H. pylori – TL-0179 – Statement 1, 3, 5, 6, Bảng 2",
+  "ACG-CAG 2017 – khó tiêu – TL-0232 – KC 2, 4, 6, 9",
+  "BSG 2022 – khó tiêu chức năng – TL-0213 – khuyến cáo bậc đầu, bậc hai, Figure 2",
+  "Đồng thuận châu Á (ANMA/APAGE) 2026 – TL-0193 – Statement 3, 7, 23, 26, 28, 29, bảng thuốc",
+  "ACG 2022 – GERD – TL-0212 – khuyến cáo 8 (giờ uống PPI)",
+  "BYT QĐ 1493/QĐ-BYT 2015 – Hồi sức tích cực – TL-0034 – Sốc giảm thể tích",
+  "ERC 2025 – First aid – TL-0143 – Heat stroke",
+  "BYT QĐ 3510/QĐ-BYT 2025 – bệnh thần kinh đái tháo đường – TL-0279 – thuốc chống trầm cảm, Bảng 2 (tác dụng phụ amitriptylin)",
+  "BYT QĐ 1359/QĐ-BYT 2026 – Hướng dẫn quốc gia SKSS, nội dung KHHGĐ – TL-0604 – viên tránh thai kết hợp, mục 4.1.1, 4.4.2",
+  "TT 32/2023/TT-BYT – TL-0669 – Điều 30, 37, 38; TT 25/2026/TT-BYT – TL-0668 – Điều 36, Mẫu số 03",
+  "Luật Khám bệnh, chữa bệnh 15/2023/QH15 – TL-0007 – Điều 7, 10, 12, 69",
+  "CDC – Heat and Medications: Guidance for Clinicians (nguồn bổ sung tự tìm) https://www.cdc.gov/heat-health/hcp/clinical-guidance/heat-and-medications-guidance-for-clinicians.html",
+  "Không có trong tài liệu đã tải: khuyến cáo riêng cho nam uống nhầm viên tránh thai, giờ uống mosaprid so với bữa ăn, mốc tái khám 4 tuần, tiêu chuẩn phân loại sức khỏe khi có khó tiêu."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 28/12/2026. Đã đọc: TL-0178, TL-0191 (ban_02), TL-0179, TL-0193, TL-0213, TL-0232, TL-0212, TL-0034, TL-0143, TL-0279, TL-0604, TL-0668, TL-0669, TL-0007, TT 25/2026 (kho cũ).",
+  "'Thuốc tránh thai đang dùng' ở bệnh nhân nam: dựng thành uống nhầm vỉ dự phòng của vợ để chung ngăn kéo với vỉ vitamin (khoảng một tuần), không phải nguyên nhân; kèm nhắc vợ thay vỉ và quy tắc bắt đầu vỉ chậm.",
+  "'Nặng hơn': do đợt chạy tiến độ (ăn, ngủ, chất kích thích, lo âu), không do sai ở lượt 1; chẩn đoán vẫn là khó tiêu chức năng sau nội soi bình thường.",
+  "Phòng khám được coi là đủ điều kiện khám sức khỏe (nguồn lực đầy đủ)."
+ ]
+}
