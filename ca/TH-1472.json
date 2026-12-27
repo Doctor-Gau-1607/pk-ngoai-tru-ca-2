@@ -1,0 +1,828 @@
+{
+ "ma_ca": "TH-1472",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TH_ung_thu_dai_truc_trang_phat_hien",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Ung thư đại trực tràng (phát hiện)",
+  "chan_doan_phai_loai_tru": [
+   "Trĩ",
+   "IBS"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Sợ hãi quá mức",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Nông dân",
+  "yeu_to_khoi_phat": "Khiêng vật nặng",
+  "thuoc_dang_dung": "Thuốc xịt hen đang dùng",
+  "ly_do_that_su_den_kham": "Muốn được kê kháng sinh"
+ },
+ "benh_nhan": {
+  "ten": "Bạch Văn Sum",
+  "tuoi": 78,
+  "gioi": "Nam",
+  "nghe": "Nông dân: ba sào ruộng và vườn nhà, còn tự vác lúa giống, phân bón",
+  "can_nang": 50,
+  "chieu_cao": 162,
+  "xung_ho": "Bác sĩ gọi ông là 'ông'. Ông xưng 'tui', gọi bác sĩ là 'bác sĩ'. Con dâu gọi ông là 'ba'.",
+  "tinh_cach": "Chất phác, nói giọng miền quê, tiếc tiền, tin lời hàng xóm, quen mua thuốc ở tiệm. Bình thường ít nói; đụng tới bệnh viện, mổ, ung thư thì hoảng, nắm chặt cái nón, hỏi dồn.",
+  "kieu_nhieu": "Sợ hãi quá mức: nghe chữ 'soi', 'u', 'mổ' là cắt lời, hỏi 'có phải ung thư không, tui còn sống được bao lâu', có lúc đòi về. Được hỏi nhẹ nỗi sợ, giải thích từng bước và có con dâu bên cạnh thì bình tĩnh lại và chịu đi. Không tự nói chuyện muốn xin thuốc trụ sinh khi chưa được hỏi.",
+  "nguoi_nha": "Con dâu, chị Hiên, 46 tuổi, làm công nhân may, chở ông đến. Lo cho ba chồng, nói rõ ràng. Chỉ nói khi được hỏi hoặc khi ông hoảng, lúng túng (nguoi_noi = nguoi_nha).",
+  "ten_nguoi_nha": "Chị Hiên (con dâu)",
+  "ngoai_hinh": {
+   "da": "#b9845f",
+   "toc": "#d9d5ce",
+   "kieuToc": "hoi",
+   "ao": "#6d5a43",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#d8a983",
+    "toc": "#231a15",
+    "kieuToc": "bui",
+    "ao": "#4f7f66",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Đi cầu ra máu từ sau đợt vác lúa giống",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Khám ngoài giờ cuối tuần, kỹ thuật viên đã về: phòng khám không làm được xét nghiệm máu, phân, không X-quang, siêu âm (nên cũng không CT, nội soi). Còn làm được điện tim, SpO₂, lưu lượng đỉnh, soi hậu môn. Bệnh viện tỉnh (nội soi đại tràng, CT, ngoại tiêu hóa) cách khoảng 35 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Ông Bạch Văn Sum, 78 tuổi, làm ruộng, được con dâu chở đến chiều Chủ nhật, 17 giờ 30. Kỹ thuật viên đã về. Ông bị hen, đang dùng thuốc xịt. Đến vì đi cầu ra máu. Sinh hiệu: mạch 96 l/p, HA 128/74 mmHg, nhiệt độ 36,7 °C, nhịp thở 20 l/p, SpO₂ 96%. Cân nặng 50 kg.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Cho thuốc trĩ, kháng sinh rồi về: máu trộn trong phân, phân dẹt, sụt 5 kg và da niêm nhợt không phải chuyện của búi trĩ độ II; đổ chảy máu cho trĩ là cơ hội bỏ sót ung thư hay gặp nhất (ASCRS 2024, khuyến cáo 2). Ông đang sợ soi nên dễ không quay lại. Khối u tiếp tục rỉ máu, hẹp dần lòng ruột; nếu đến lúc tắc ruột mới đi thì phải mổ cấp cứu kiểu Hartmann hoặc làm hậu môn nhân tạo (QĐ 2549/2018 mục 4.1.2.3e), đúng điều ông sợ nhất.",
+    "theo_doi": "Giữ ông nằm lại phòng khám qua đêm chờ xét nghiệm sáng mai không giải quyết được gì: công thức máu không tìm ra nguồn chảy máu, mà phòng khám không có nội soi để chẩn đoán (nội soi và sinh thiết mới xác định được, QĐ 2549/2018 mục 3.2.1, 3.3). Ông 78 tuổi, đang hoảng, có hen, thức trắng một đêm chỉ để sáng mai vẫn phải đi tỉnh. Việc cần làm tối nay là khám kỹ, viết giấy chuyển và dặn dấu hiệu nguy hiểm.",
+    "cap_cuu": "Gọi xe cấp cứu chuyển ông đi ngay trong đêm là quá mức: ông tỉnh, HA 128/74, mạch 96, không chảy máu ồ ạt, còn trung tiện, bụng mềm, chưa có bán tắc hay thủng (biến chứng theo QĐ 2549/2018 mục 3.1.1). Ông sẽ càng tin mình \"sắp chết\", tốn tiền xe, nằm chờ ở khoa cấp cứu rồi vẫn phải đợi lịch soi, và dễ bỏ về. Chuyển khẩn có kế hoạch sáng thứ Hai với giấy chuyển đầy đủ là đúng mức."
+   },
+   "loi_mo": "Bác sĩ ơi, tui đi cầu ra máu từ bữa vác lúa giống. Chắc lòi trĩ thôi mà... mà tui sợ quá, mấy bữa nay ngủ không được.",
+   "sinh_hieu": {
+    "mach": 96,
+    "ha": "128/74",
+    "nhiet": "36,7",
+    "nhip_tho": 20,
+    "spo2": 96,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đi cầu thấy máu rõ từ sau bữa vác lúa giống 10 ngày trước. Tự cho là vác nặng, rặn nhiều nên lòi trĩ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, khởi phát sau khiêng nặng"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Hỏi kỹ mốc: trước bữa vác hơn một tháng đã thỉnh thoảng thấy vệt máu trong phân, ông bỏ qua. Bữa đó vác gần hai chục bao lúa giống, phân bón làm vụ đông xuân, tối đi cầu ra máu nhiều hơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Máu đã có trước khi vác nặng"
+    },
+    {
+     "id": "mau",
+     "noi_dung": "Máu đỏ sẫm, trộn lẫn trong phân, có khi kèm nhớt. Không phải máu tươi nhỏ giọt sau khi đi xong. Không đau rát hậu môn, không thấy búi gì lòi ra phải đẩy vào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tính chất máu: lẫn trong phân, có nhầy"
+    },
+    {
+     "id": "thoi_quen",
+     "noi_dung": "Ba tháng nay đi cầu khác hẳn: táo 2–3 ngày, rồi đi lắt nhắt 4–5 lần phân lỏng; phân dẹt, nhỏ cỡ ngón tay; mót rặn, đi xong thấy chưa hết. Trước đó mấy chục năm sáng nào cũng đi một lần, phân thành khuôn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thay đổi thói quen đại tiện mới"
+    },
+    {
+     "id": "sut_can",
+     "noi_dung": "Cân ở trạm y tế ba tháng trước 55 kg, giờ 50 kg. Quần phải cột thêm dây. Ăn mau no.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sụt cân"
+    },
+    {
+     "id": "met",
+     "noi_dung": "Hơn một tháng nay cuốc một luống phải ngồi nghỉ, đi ra ruộng cũng thở dốc, tim đập thình thịch. Ông tưởng hen lên nên xịt nhiều hơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mệt, khó thở gắng sức (thiếu máu che dưới hen)"
+    },
+    {
+     "id": "hen",
+     "noi_dung": "Bị hen hơn ba chục năm. Trạm y tế từng cho ống hít có hai thuốc (budesonide–formoterol) nhưng ông thấy lâu nên bỏ từ năm ngoái; giờ chỉ xịt salbutamol mua ngoài tiệm. Dạo này xịt 4–5 lần mỗi ngày, mỗi tuần thức giấc vì khò khè 1–2 đêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc xịt đang dùng: SABA đơn trị, hen chưa kiểm soát"
+    },
+    {
+     "id": "cort",
+     "noi_dung": "Hai năm nay không nhập viện vì hen, 6 tháng nay không uống thuốc hen dạng viên hay chích. Không dị ứng thuốc. Chưa gây mê lần nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử corticoid toàn thân, gây mê"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không uống aspirin, thuốc chống đông, thuốc giảm đau xương khớp. Không tăng huyết áp, không đái tháo đường đã biết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại thuốc gây chảy máu"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Ông muốn được kê trụ sinh loại mạnh cho \"cái trĩ lở\" mau lành, khỏi phải đi đâu. Ba hôm trước đã mua mấy viên trụ sinh ở tiệm (không rõ tên) uống 3 ngày, không bớt máu.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi ông mong bác sĩ giúp gì, muốn được cho thuốc gì, hoặc đã uống thuốc gì thêm cho chuyện đi cầu ra máu.",
+     "k": 1,
+     "y": "Động cơ thật: muốn được kê kháng sinh; đã tự uống"
+    },
+    {
+     "id": "so",
+     "noi_dung": "Ông Tư hàng xóm soi ruột ra ung thư, mổ đeo túi phân, chưa đầy năm thì mất. Ông sợ soi ra \"cái bệnh đó\", sợ cắt ruột đeo túi, sợ hen rồi lên bàn mổ không tỉnh lại. Nói tới bệnh viện là run tay, hỏi dồn \"có phải ung thư không bác sĩ\".",
+     "che_do": "giau",
+     "dieu_kien_lo": "Lộ khi bác sĩ hỏi ông lo nhất điều gì, hoặc khi nhắc đến soi ruột, đi bệnh viện, ung thư, mổ.",
+     "k": 1,
+     "y": "Sợ hãi quá mức: nỗi sợ cụ thể"
+    },
+    {
+     "id": "am_tinh",
+     "noi_dung": "Không đau bụng dữ dội, không nôn, vẫn trung tiện được, bụng không chướng. Không sốt. Không đi phân đen như hắc ín, không choáng ngất.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa có tắc ruột, thủng, mất máu cấp"
+    },
+    {
+     "id": "bung_quan",
+     "noi_dung": "Lâu lâu quặn nhẹ bụng dưới bên trái, đi cầu xong đỡ chút. Trước ba tháng nay chưa từng bị như vậy.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Đau quặn (dễ quy là ruột kích thích)"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Trong nhà chưa ai ung thư ruột. Chưa từng soi ruột hay thử phân.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "Vẫn tự đạp xe, làm ba sào ruộng và vườn, tự tắm rửa, đi chợ; đầu óc tỉnh táo. Không hút thuốc, mỗi tối uống một ly rượu nhỏ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thể trạng, chức năng ở người 78 tuổi"
+    },
+    {
+     "id": "nguoi_nha",
+     "noi_dung": "Chị Hiên (con dâu): ba chồng giấu, chị giặt quần thấy dính máu mới ép đi. Con trai ông chạy xe tải, sáng mai chị chở ông lên bệnh viện tỉnh được.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Người nhà hỗ trợ đi tuyến trên"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, lo lắng, hỏi dồn. Da xanh, niêm mạc mắt và lòng bàn tay nhợt rõ. Không vàng da. Không hạch thượng đòn. Gầy, cân 50 kg, cao 162 cm (BMI 19). Không phù.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không phản ứng thành bụng. Ấn hố chậu trái hơi tức, không sờ thấy u rõ. Gan lách không to, không dịch ổ bụng. Nhu động ruột bình thường.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Không nứt, không khối lòi ngoài hậu môn, cơ thắt tốt. Trong tầm ngón tay không sờ thấy khối. Rút găng: phân lỏng lẫn máu đỏ sẫm và nhầy.",
+     "k": 1
+    },
+    "soi_hau_mon": {
+     "a": "Trĩ nội độ II hai búi (sa khi rặn, tự co lên), niêm mạc búi trĩ nguyên vẹn, không điểm đang chảy. Phân lẫn máu nhầy từ phía trên đổ xuống lòng ống soi.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 128/74 mmHg, mạch 96 l/p; đứng 1 phút 120/70 mmHg, mạch 106 l/p, không choáng.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Không co kéo, nói trọn câu; rì rào phế nang êm, lúc này không ran rít. Thở dốc khi gắng sức nhiều khả năng có phần do thiếu máu, không chỉ do hen.",
+     "k": 1,
+     "hien": "Lồng ngực cân đối, không co kéo, nói trọn câu, nhịp thở 20 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "ky_thuat_hit": {
+     "a": "Ông làm mẫu với bình salbutamol: không lắc bình, bấm xong mới hít, hít gấp, không nín thở.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 96 l/p, không âm thổi, không tiếng ngựa phi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 96 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân mềm không đau.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "noi_soi_dt": {
+     "v": "e",
+     "r": "(Phòng khám không có nội soi đại tràng; làm ở bệnh viện tỉnh, có sinh thiết.)",
+     "n": "Nội soi đại trực tràng cho biết vị trí, đặc điểm u và lấy sinh thiết (QĐ 2549/2018 mục 3.2.1). Trĩ không giải thích được máu từ trên đổ xuống; táo bón mới là chỉ định soi (ASCRS 2024, khuyến cáo 2)."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "(Tối nay không làm được. Lấy ở bệnh viện sáng mai.)",
+     "n": "Thiếu máu đã thấy trên lâm sàng; không chờ kết quả mới quyết định chuyển. Đổi thói quen đại tiện ở người từ 60 tuổi đã đủ tiêu chí chuyển chắc chắn (BSG IBS 2021, Box 1)."
+    },
+    "ferritin_sat": {
+     "v": "u",
+     "r": "(Làm ở bệnh viện tỉnh.)",
+     "n": "Thiếu sắt cần được xác nhận bằng xét nghiệm sắt trước khi thăm dò, ferritin hữu ích nhất (BSG IDA 2021, khuyến cáo 4)."
+    },
+    "noi_soi": {
+     "v": "u",
+     "r": "(Làm ở bệnh viện tỉnh, cùng đợt với nội soi đại tràng.)",
+     "n": "Thiếu máu thiếu sắt mới ở nam: soi cả dạ dày và đại tràng (BSG IDA 2021, khuyến cáo 11)."
+    },
+    "ct_bung": {
+     "v": "u",
+     "r": "(Làm ở bệnh viện tỉnh sau nội soi.)",
+     "n": "Đánh giá tổn thương u và di căn xa; CT nhạy hơn siêu âm (QĐ 2549/2018 mục 3.2.2)."
+    },
+    "creat": {
+     "v": "u",
+     "r": "(Làm ở bệnh viện tỉnh.)",
+     "n": "Xét nghiệm sinh hóa máu đánh giá toàn trạng (QĐ 2549/2018 mục 3.2.4), cần trước CT cản quang và gây mê ở người 78 tuổi."
+    },
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang 96 l/p, không biến đổi ST–T, không ngoại tâm thu.",
+     "n": "Làm được tối nay; mốc nền trước gây mê ở người 78 tuổi đang thiếu máu, mạch nhanh."
+    },
+    "pef": {
+     "v": "a",
+     "r": "280 L/phút (chưa có số tốt nhất cá nhân để so).",
+     "n": "Mốc nền để theo dõi hen; không thay hô hấp ký."
+    },
+    "fit": {
+     "v": "a",
+     "r": "(Phòng xét nghiệm đóng.)",
+     "n": "Đã thấy máu trong phân, không cần FIT để quyết định. FIT chỉ để phân loại, không dùng một mình để loại khỏi chuyển tuyến (ACPGBI/BSG 2022, khuyến cáo 3, 11)."
+    },
+    "cea": {
+     "v": "n",
+     "r": "(Làm ở tuyến trên.)",
+     "n": "CEA phối hợp để theo dõi, phát hiện tái phát, di căn sau điều trị (QĐ 2549/2018 mục 3.2.4); không dùng để chẩn đoán tối nay."
+    },
+    "soi_phan": {
+     "v": "n",
+     "r": "(Phòng xét nghiệm đóng.)",
+     "n": "Bệnh cảnh ba tháng, không sốt, không giống lỵ cấp."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nghi cao ung thư đại trực tràng (nhiều khả năng đại tràng trái, sigma) ở nam 78 tuổi, kèm thiếu máu trên lâm sàng; chưa nội soi và mô bệnh học. Kèm trĩ nội độ II và hen chưa kiểm soát",
+     "ok": 1,
+     "n": "Máu sẫm lẫn phân kèm nhầy, đổi thói quen đại tiện 3 tháng, phân dẹt, mót rặn, sụt 5 kg, da niêm nhợt (QĐ 2549/2018 mục 3.1.1, 3.1.3). U đại tràng sigma: đau hạ vị, đi ngoài nhiều lần (mục 3.1.1). Khẳng định bằng mô bệnh học (mục 3.3)."
+    },
+    {
+     "t": "Trĩ (chảy máu do trĩ đơn thuần)",
+     "n": "Trĩ nội độ II có thật (AGA 2026, Bảng 1) nhưng búi trĩ không chảy, máu từ trên đổ xuống; trĩ không giải thích đổi thói quen, sụt cân, thiếu máu (ASCRS 2024, khuyến cáo 2)."
+    },
+    {
+     "t": "Hội chứng ruột kích thích (IBS)",
+     "n": "Táo xen lỏng và quặn bụng đỡ sau đi cầu dễ gợi IBS, nhưng khởi phát mới ở 78 tuổi, mới 3 tháng, có chảy máu, sụt cân: đủ tiêu chí chuyển nghi ung thư (BSG IBS 2021, Box 1). BSG IBS 2021 dẫn định nghĩa thực hành của NICE: nghĩ IBS khi triệu chứng từ ít nhất 6 tháng và không có dấu báo động."
+    },
+    {
+     "t": "Viêm đại tràng nhiễm khuẩn / lỵ",
+     "n": "Kéo dài ba tháng, không sốt, không đau quặn dữ dội; không có chỉ định kháng sinh khi không có nhiễm khuẩn (QĐ 708/2015)."
+    },
+    {
+     "t": "Viêm loét đại trực tràng, Crohn, lao manh tràng, u lành đại trực tràng",
+     "n": "Là chẩn đoán phân biệt của ung thư đại trực tràng (QĐ 2549/2018 mục 3.4); nội soi có sinh thiết sẽ phân biệt."
+    },
+    {
+     "t": "Đợt cấp hen phế quản",
+     "n": "Phổi không ran lúc khám, SpO₂ 96%, nói trọn câu; khó thở tăng dần khi gắng sức đi cùng da xanh, gợi ý thiếu máu trên nền hen chưa kiểm soát."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Viết giấy chuyển bệnh viện tỉnh (tiêu hóa, ngoại tiêu hóa) nội soi đại tràng có sinh thiết theo đường khẩn, đi ngay sáng thứ Hai; con dâu chở",
+     "v": "c",
+     "n": "Đủ tiêu chí chuyển chắc chắn nghi ung thư đại trực tràng: trên 50 tuổi chảy máu trực tràng chưa rõ nguyên nhân, trên 60 tuổi đổi thói quen đại tiện (BSG IBS 2021, Box 1); nội soi sinh thiết để chẩn đoán (QĐ 2549/2018 mục 3.2.1, 3.3). Thời hạn chuyển cụ thể: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ghi trong giấy chuyển: diễn biến, sụt cân, soi hậu môn, ECG, hen (thuốc xịt, mức kiểm soát, 6 tháng nay không dùng corticoid uống), chưa gây mê lần nào, thuốc kháng sinh tự uống",
+     "v": "c",
+     "n": "Hen cần được kiểm soát tốt trước phẫu thuật; đã dùng corticoid uống trên 2 tuần trong 6 tháng hoặc ICS liều cao kéo dài thì cần hydrocortisone chu phẫu (GINA 2026, mục Surgery and asthma; QĐ 1851/2020, mục Phẫu thuật ở bệnh nhân hen)."
+    },
+    {
+     "t": "Trấn an có cấu trúc: hỏi nỗi sợ trước, công nhận; nói thẳng cần loại trừ khối u, phát hiện sớm thì mổ được; mổ đại tràng thường nối lại ruột ngay; hẹn từng bước, có con dâu nghe cùng",
+     "v": "c",
+     "n": "Tiên lượng phụ thuộc giai đoạn, ung thư đại tràng được coi là bệnh ưu tiên chữa khỏi (QĐ 2549/2018 mục 5.2). Phẫu thuật triệt căn lập lại lưu thông tiêu hóa; hậu môn nhân tạo đặt ra khi tắc, thủng (mục 4.1.2.1, 4.1.2.3e) hoặc u trực tràng rất thấp (mục 4.2.2.1). Không hứa chắc kết quả."
+    },
+    {
+     "t": "Không kê kháng sinh; giải thích vì sao và dặn ngưng viên trụ sinh tự mua",
+     "v": "c",
+     "n": "Không điều trị kháng sinh khi không có bệnh nhiễm khuẩn, ngay cả khi người bệnh yêu cầu; dùng bừa còn gây loạn khuẩn, có thể viêm đại tràng giả mạc (QĐ 708/2015, nguyên tắc sử dụng kháng sinh)."
+    },
+    {
+     "t": "Đổi salbutamol đơn trị sang budesonide–formoterol vừa duy trì vừa cắt cơn (MART), hoặc ICS–LABA hằng ngày kèm SABA khi cần; dạy lại kỹ thuật hít",
+     "v": "c",
+     "n": "Không khuyến cáo SABA đơn thuần; triệu chứng hầu hết các ngày hoặc thức giấc ≥ 1 lần/tuần: ICS liều thấp/formoterol MART, hoặc ICS/LABA + SABA (QĐ 1851/2020, Bảng 5); GINA 2026 ưu tiên MART (Box 4-4). Kiểm tra kỹ thuật hít (GINA 2026, Box 5-2)."
+    },
+    {
+     "t": "Dặn đi cấp cứu ngay (trước giờ hẹn cũng đi) khi: máu ra nhiều hoặc cục, chóng mặt ngất, đau bụng dữ dội, bụng chướng, bí trung đại tiện, nôn, sốt, khó thở không đỡ sau xịt",
+     "v": "c",
+     "n": "Biến chứng của u: bán tắc, tắc ruột, thủng gây viêm phúc mạc (QĐ 2549/2018 mục 3.1.1); lưới an toàn khi chuyển (ACPGBI/BSG 2022, khuyến cáo 10)."
+    },
+    {
+     "t": "Gọi điện chiều thứ Hai xác nhận ông đã đi; ghi số con dâu",
+     "v": "c",
+     "n": "Cần có lưới an toàn theo dõi người bệnh đã chuyển (ACPGBI/BSG 2022, khuyến cáo 10)."
+    },
+    {
+     "t": "Uống viên sắt ngay tối nay trong khi chờ đi soi",
+     "v": "a",
+     "n": "Nên xác nhận thiếu sắt trước (BSG IDA 2021, khuyến cáo 4). Không hoãn sắt trừ khi nội soi đại tràng sắp tới (khuyến cáo 17); ở đây đi soi trong vài ngày nên chưa cần, sắt làm sẫm phân và cản trở chuẩn bị ruột (mục Oral IRT)."
+    },
+    {
+     "t": "Kê kháng sinh và thuốc trĩ, cho về, hẹn tái khám sau 2 tuần",
+     "v": "h",
+     "n": "Bỏ sót ung thư, củng cố niềm tin \"trĩ lở\" (ASCRS 2024, khuyến cáo 2; QĐ 708/2015)."
+    },
+    {
+     "t": "Giữ lại phòng khám qua đêm chờ xét nghiệm sáng mai rồi mới quyết",
+     "v": "w",
+     "n": "Kết quả máu không đổi hướng xử trí; chẩn đoán cần nội soi, sinh thiết ở tuyến trên (QĐ 2549/2018 mục 3.3)."
+    },
+    {
+     "t": "Gọi xe cấp cứu chuyển ngay trong đêm",
+     "v": "w",
+     "n": "Sinh hiệu ổn, chưa tắc ruột, thủng hay chảy máu nặng (QĐ 2549/2018 mục 3.1.1): chuyển khẩn có kế hoạch là đủ."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nghi cao ung thư đại trực tràng, nhiều khả năng đại tràng trái (sigma); chưa có nội soi, mô bệnh học, giai đoạn",
+     "Thiếu máu trên lâm sàng (chưa có xét nghiệm), huyết động ổn",
+     "Trĩ nội độ II đi kèm, không phải nguồn chảy máu; không chẩn đoán IBS",
+     "Hen phế quản chưa kiểm soát, đang dùng salbutamol đơn trị",
+     "Chưa có biến chứng cấp: không tắc ruột, thủng, chảy máu nặng",
+     "Sụt 5 kg trong 3 tháng (hơn 5% trong 6 tháng), BMI 19: đạt tiêu chí suy dinh dưỡng (QĐ 1514/2020, Bài 16)"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh theo dòng thời gian: máu có từ trước bữa vác lúa, vác nặng chỉ làm ông để ý. Hỏi màu máu, máu có lẫn trong phân không, số lần đi cầu so với trước, hình dạng phân, cân nặng, sức làm việc ngoài ruộng.",
+     "Khám đủ: da niêm nhợt, sờ bụng, thăm trực tràng, soi hậu môn. Thấy trĩ chưa được dừng: máu từ phía trên đổ xuống là dấu quyết định. Chảy máu trực tràng thì nên cân nhắc soi đại tràng toàn bộ để loại bệnh nặng hơn (AGA 2026, BPA 1 phần bàn luận; BPA 4 về soi hậu môn).",
+     "Dừng lại trước khi chốt: dữ kiện nào \"trĩ\" không giải thích? Máu lẫn phân, đổi thói quen 3 tháng, phân dẹt, sụt 5 kg, thiếu máu. Dữ kiện nào \"IBS\" không giải thích? Chảy máu, sụt cân, khởi phát ở 78 tuổi (BSG IBS 2021, Box 1).",
+     "Không có cờ đỏ cấp cứu, nhưng có đủ dấu báo động ung thư: chuyển khẩn, không phải chuyển cấp cứu.",
+     "Lưu ý áp dụng cho người ≥ 75 tuổi: cân kỹ lợi ích–nguy cơ của thăm dò xâm lấn, nhất là người suy yếu, nhiều bệnh nặng kèm hay kỳ vọng sống ngắn, và bàn với người bệnh, gia đình (BSG IDA 2021, mục người cao tuổi). Ông còn làm ruộng, tự phục vụ: tuổi không phải lý do bỏ soi. Đây là thăm dò vì triệu chứng, không phải tầm soát theo tuổi.",
+     "Khó thở gắng sức nhiều khả năng do thiếu máu chồng lên hen: phổi không ran lúc khám."
+    ],
+    "phan_tich_xu_tri": [
+     "Ngoài giờ, không kỹ thuật viên: quyết định bằng hỏi và khám. Xét nghiệm không đổi hướng đi nên không chờ.",
+     "Chuyển khẩn để nội soi sinh thiết; CT và CEA làm ở tuyến trên (QĐ 2549/2018 mục 3.2, 3.3).",
+     "Sợ hãi quá mức: không trấn an sai (\"chắc trĩ thôi\"), cũng không dọa. Hỏi sợ gì, trả lời đúng từng nỗi sợ (túi phân, gây mê khi bị hen), nói bước kế tiếp cụ thể, ai đưa đi.",
+     "Kháng sinh: không có nhiễm khuẩn thì không kê, dù người bệnh đòi (QĐ 708/2015). Nói rõ thứ ông cần là tìm chỗ chảy máu.",
+     "Thuốc xịt hen: ảnh hưởng gây mê. Sửa điều trị ngay (bỏ SABA đơn trị), ghi vào giấy chuyển để tuyến trên đánh giá trước mổ (GINA 2026; QĐ 1851/2020).",
+     "Sai lầm hay gặp: cho thuốc trĩ, kháng sinh rồi hẹn; hoặc hoảng theo người bệnh mà chuyển cấp cứu trong đêm."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Budesonide–formoterol (bột hít hoặc xịt định liều kèm buồng đệm)",
+      "ham_luong": "160/4,5 mcg/liều (liều phóng thích)",
+      "lieu": "1 hít × 2 lần/ngày, thêm 1 hít khi khó thở; không quá 12 hít/24 giờ",
+      "duong": "Hít",
+      "thoi_diem": "Sáng, tối và khi có triệu chứng",
+      "so_ngay": "Dùng liên tục; đánh giá lại sau 2–3 tháng hoặc sớm hơn",
+      "ghi_chu": "GINA 2026 Box 4-8B (MART bước 3, người ≥ 18 tuổi; trên 12 hít/24 giờ phải đi khám); Box 4-4; QĐ 1851/2020 Bảng 5. Thay salbutamol đơn trị. Súc miệng rồi nhổ sau hít (GINA 2026)."
+     }
+    ],
+    "dan_do": [
+     "Sáng thứ Hai lên bệnh viện tỉnh với giấy chuyển, mang theo ống xịt cũ và thuốc đang uống; nhịn ăn hay uống thuốc xổ chỉ khi bác sĩ nội soi dặn.",
+     "Máu trong phân lần này chưa phải chắc là trĩ; phải soi mới biết.",
+     "Không uống thêm trụ sinh, thuốc cầm tiêu chảy, thuốc nam.",
+     "Xịt thuốc mới sáng tối, khó thở thì thêm 1 hít; quá 12 hít/ngày phải đi khám ngay (GINA 2026, Box 4-8B). Súc miệng sau xịt.",
+     "Đến bệnh viện ngay, không chờ sáng, nếu: máu ra nhiều, chóng mặt ngất, đau bụng dữ dội, bụng chướng, không đi cầu và không trung tiện được, nôn, sốt, khó thở tăng.",
+     "Chiều thứ Hai phòng khám sẽ gọi cho chị Hiên."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 6 tuần (sau mổ)",
+   "tiep_don": "Sáu tuần sau, chiều thứ Bảy, ông Sum được con dâu chở đến, mang theo giấy ra viện. Ở bệnh viện tỉnh ông đã được soi và mổ cắt đại tràng, về nhà được hơn ba tuần. Sinh hiệu: mạch 82 l/p, HA 122/74 mmHg, nhiệt độ 36,8 °C, nhịp thở 18 l/p, SpO₂ 97%. Cân nặng 48 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Cho ông nhập viện vì đi cầu 3–4 lần/ngày và vì ông sợ là quá tay: không sốt, bụng mềm, vết mổ khô, phân đã thành khuôn, số lần đang bớt, mạch 82. Ông vừa nằm viện dài ngày, 78 tuổi, nằm thêm dễ mất sức, lo \"bệnh trở lại\" càng nặng. Theo dõi sau mổ là khám định kỳ và xét nghiệm CEA, CT theo lịch (QĐ 2549/2018 mục 5.1), làm ngoại trú được.",
+    "chuyen_tuyen": "Gửi ông quay lại khoa ngoại ngay hôm nay hoặc xin CT, soi lại cho yên tâm: ông không có dấu rò, tắc hay tái phát, CT theo lịch 3–6 tháng và soi sau 1 năm (QĐ 2549/2018 mục 5.1). Làm sớm vì sợ chỉ thêm tia xạ, thuốc cản quang, một lần chuẩn bị ruột mệt nhọc, và dạy ông rằng mỗi lần lo là phải xét nghiệm."
+   },
+   "loi_mo": "Bác sĩ ơi, tui mổ xong về rồi. Máu hết, mà đi cầu vẫn lỏng ngày mấy bận. Tui sợ trong ruột còn độc quá.",
+   "sinh_hieu": {
+    "mach": 82,
+    "ha": "122/74",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hết đi cầu ra máu, không còn thở dốc khi đi trong nhà, ngủ được hơn. Nhưng còn đi cầu nhiều lần, còn mệt, sợ ruột còn nhiễm trùng.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đỡ một phần"
+    },
+    {
+     "id": "giay_ra_vien",
+     "noi_dung": "Giấy ra viện: nội soi u sùi loét đại tràng sigma, cách rìa hậu môn 28 cm, chiếm 2/3 chu vi, soi hết được đại tràng, không tổn thương khác; soi dạ dày viêm nhẹ. Sinh thiết: ung thư biểu mô tuyến biệt hóa vừa. CT ngực–bụng–tiểu khung: không di căn. Lúc vào Hb 91 g/L, MCV 73 fL, ferritin 7 ng/mL, CEA 6,8 ng/mL. Mổ nội soi cắt đại tràng sigma, nối ngay, không hậu môn nhân tạo.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chẩn đoán, phẫu thuật"
+    },
+    {
+     "id": "giai_phau_benh",
+     "noi_dung": "Trang sau giấy ra viện: pT3N0M0 (giai đoạn IIA), 0/18 hạch, diện cắt âm, không xâm lấn mạch máu, bạch huyết, thần kinh; không mất protein sửa ghép cặp (pMMR). Hội chẩn: không hóa trị bổ trợ, theo dõi định kỳ. Ra viện Hb 101 g/L; tiêm phòng huyết khối đủ 4 tuần, mũi cuối 3 hôm trước.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Giai đoạn, kế hoạch"
+    },
+    {
+     "id": "di_cau",
+     "noi_dung": "Đi cầu 3–4 lần/ngày, phân mềm đã thành khuôn, không nước, không máu, không mót rặn nhiều. Lúc mới về 6–7 lần, hai tuần nay bớt dần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phân đang cải thiện, không phải tiêu chảy nước"
+    },
+    {
+     "id": "sat",
+     "noi_dung": "Bệnh viện cho viên sắt ngày một viên. Uống vô đi phân đen, ông tưởng máu chảy lại nên bỏ 10 ngày nay, không nói ai.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Lộ khi bác sĩ hỏi đang uống thuốc gì, có uống viên sắt đều không, hoặc hỏi về màu phân.",
+     "k": 1,
+     "y": "Bỏ sắt vì sợ phân đen"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Định ra tiệm mua trụ sinh uống \"cho ruột sạch\", con dâu cản nên mới đến xin bác sĩ kê.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Lộ khi bác sĩ hỏi ông mong được cho thuốc gì, hoặc khi nói về nguyên nhân đi cầu lỏng.",
+     "k": 1,
+     "y": "Vẫn muốn được kê kháng sinh"
+    },
+    {
+     "id": "so",
+     "noi_dung": "Đêm nằm cứ sờ bụng tìm cục. Sợ u mọc lại, ăn lan qua gan; nghe người ta nói \"đụng dao kéo là chạy\". Muốn chụp CT, soi lại ngay cho chắc.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Lộ khi bác sĩ hỏi ông đang lo nhất điều gì, hoặc khi nói đến kết quả mổ và theo dõi.",
+     "k": 1,
+     "y": "Sợ tái phát"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Kiêng thịt, cá, trứng vì sợ \"nuôi u\", chỉ ăn cháo rau, mỗi bữa nửa chén.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kiêng khem, sụt 2 kg"
+    },
+    {
+     "id": "hen",
+     "noi_dung": "Hít thuốc mới sáng tối, cả tuần chỉ thêm một lần, không thức giấc. Ống salbutamol cũ cất tủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hen kiểm soát tốt"
+    },
+    {
+     "id": "am_tinh",
+     "noi_dung": "Không sốt, không đau bụng tăng, không chướng, trung tiện bình thường, không nôn; vết mổ không chảy dịch; chân không sưng đau; không đau ngực, không khó thở đột ngột.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không biến chứng sau mổ"
+    },
+    {
+     "id": "vac_nang",
+     "noi_dung": "Ra giêng tới mùa, ông hỏi bao giờ vác lúa lại được.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "con",
+     "noi_dung": "Chị Hiên hỏi: chồng chị 50 tuổi, chưa soi lần nào, có cần đi không.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tầm soát người thân bậc một"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, niêm mạc còn hơi nhợt, đỡ hơn trước. Không vàng da, không hạch thượng đòn. Cân 48 kg.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng; các vết mổ nội soi và vết lấy bệnh phẩm trên xương mu khô, liền tốt, không đỏ nóng, không chảy dịch. Không phản ứng, không đau khu trú. Gan không to, không dịch ổ bụng.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Phân nâu mềm, không máu.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù; bắp chân hai bên mềm, không đau, chu vi bằng nhau.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm, không ran.",
+     "k": 1,
+     "hien": "Lồng ngực cân đối, không co kéo, nói trọn câu, nhịp thở 18 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "ky_thuat_hit": {
+     "a": "Lắc bình, thở ra, hít chậm sâu, nín thở đúng; chưa súc miệng sau hít.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 82 l/p, không âm thổi, không tiếng ngựa phi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 82 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "(Tối thứ Bảy không làm được; lấy sáng thứ Hai.)",
+     "n": "Xem thiếu máu hồi phục sau 10 ngày bỏ sắt; theo dõi đáp ứng Hb khi uống sắt (BSG IDA 2021, khuyến cáo 20)."
+    },
+    "ferritin_sat": {
+     "v": "u",
+     "r": "(Lấy sáng thứ Hai cùng công thức máu.)",
+     "n": "Đánh giá dự trữ sắt, thiếu máu thiếu sắt khi ferritin < 30 ng/mL và/hoặc bão hòa transferrin < 30% (QĐ 1832/2022, bài Thiếu máu thiếu sắt, mục 4.1)."
+    },
+    "cea": {
+     "v": "e",
+     "r": "(Lấy sáng thứ Hai, gửi về khoa ngoại.)",
+     "n": "Mốc CEA sau mổ, theo dõi 3–6 tháng/lần trong 2 năm đầu (QĐ 2549/2018 mục 5.1)."
+    },
+    "ct_bung": {
+     "v": "n",
+     "r": "(Theo lịch của bệnh viện tỉnh.)",
+     "n": "CT ngực–bụng–tiểu khung 3–6 tháng/lần trong 2 năm đầu (QĐ 2549/2018 mục 5.1); chưa đến hẹn, không có triệu chứng gợi ý."
+    },
+    "noi_soi_dt": {
+     "v": "n",
+     "r": "(Theo hẹn sau 1 năm.)",
+     "n": "Đã soi hết đại tràng trước mổ; nội soi lại sau 1 năm (QĐ 2549/2018 mục 5.1)."
+    },
+    "cdiff": {
+     "v": "n",
+     "r": "(Không làm.)",
+     "n": "Phân mềm đã thành khuôn, số lần đang bớt, không sốt, không đau bụng: chưa gợi ý nhiễm trùng ruột."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Ung thư biểu mô tuyến đại tràng sigma pT3N0M0 (giai đoạn IIA), đã cắt triệt căn, hồi phục một phần: còn đi cầu nhiều, thiếu máu chưa hồi phục (bỏ sắt), ăn kém do kiêng khem; hen kiểm soát tốt",
+     "ok": 1,
+     "n": "Giai đoạn IIA là T3N0M0 (QĐ 2549/2018 Bảng 1); không yếu tố nguy cơ cao (đủ ≥ 12 hạch, diện cắt âm, không xâm lấn mạch, thần kinh, không tắc thủng) và pMMR: hóa trị bổ trợ chỉ cân nhắc (mục 4.1.4.1)."
+    },
+    {
+     "t": "Rò miệng nối, áp xe trong ổ bụng, nhiễm trùng vết mổ",
+     "n": "Không sốt, mạch 82, bụng mềm, vết mổ khô, không đau khu trú."
+    },
+    {
+     "t": "Nhiễm trùng ruột sau mổ cần kháng sinh",
+     "n": "Phân mềm đã thành khuôn, số lần bớt dần, không sốt, không đau: không có bằng chứng nhiễm khuẩn (QĐ 708/2015)."
+    },
+    {
+     "t": "Tái phát hoặc di căn",
+     "n": "Mới mổ khoảng một tháng, CT trước mổ không di căn, không triệu chứng mới; theo dõi theo lịch (QĐ 2549/2018 mục 5.1)."
+    },
+    {
+     "t": "Trĩ gây triệu chứng",
+     "n": "Hết chảy máu sau cắt u: thêm bằng chứng máu trước đó không do trĩ."
+    },
+    {
+     "t": "Hội chứng ruột kích thích",
+     "n": "Đi cầu nhiều xuất hiện sau cắt đại tràng, đang cải thiện; không đặt chẩn đoán IBS."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Đọc giấy ra viện cùng ông và con dâu: u đã cắt hết, hạch sạch, chưa thấy di căn; nói rõ vẫn phải theo dõi đúng hẹn; hỏi và trả lời từng nỗi sợ",
+     "v": "c",
+     "n": "Tiên lượng phụ thuộc giai đoạn (QĐ 2549/2018 mục 5.2). Không hứa \"chắc chắn không tái phát\"; lịch theo dõi chính là cách để phát hiện sớm (mục 5.1)."
+    },
+    {
+     "t": "Không kê kháng sinh; giải thích đi cầu nhiều sau cắt đoạn ruột đang đỡ dần, không phải nhiễm trùng",
+     "v": "c",
+     "n": "Không điều trị kháng sinh khi không có bệnh nhiễm khuẩn, ngay cả khi người bệnh yêu cầu (QĐ 708/2015). Thời gian ruột thích nghi sau cắt sigma: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Uống sắt lại: sắt sulfat 200 mg (65 mg sắt) mỗi ngày, khó chịu thì cách ngày; hoặc 100–200 mg sắt/ngày hay 2 mg/kg/ngày theo BYT; kéo dài thêm khoảng 3 tháng sau khi Hb bình thường",
+     "v": "c",
+     "n": "BSG IDA 2021, khuyến cáo 18, 20; QĐ 1832/2022, bài Thiếu máu mục 4.2.1a (100–200 mg/ngày); bài Thiếu máu thiếu sắt mục 5.2 (2 mg sắt/kg/ngày) và 5.1 (thêm 3 tháng). Ghi cả hai. Phân đen, táo do sắt không phải xuất huyết (bài Thiếu máu thiếu sắt, mục 5.2)."
+    },
+    {
+     "t": "Hẹn sáng thứ Hai lấy công thức máu, ferritin, CEA; 4 tuần sau xem lại Hb",
+     "v": "c",
+     "n": "Theo dõi đáp ứng Hb trong 4 tuần đầu (BSG IDA 2021, khuyến cáo 20); CEA theo dõi sau mổ (QĐ 2549/2018 mục 5.1)."
+    },
+    {
+     "t": "Lập lịch theo dõi với khoa ngoại: khám và CEA 3–6 tháng/lần trong 2 năm đầu, rồi 6 tháng/lần; CT ngực–bụng–tiểu khung 3–6 tháng/lần trong 2 năm, sau đó 6–12 tháng/lần đến 5 năm; nội soi sau 1 năm",
+     "v": "c",
+     "n": "QĐ 2549/2018 mục 5.1. Nội soi định kỳ về sau mục này chỉ nêu đến 75 tuổi: ở ông 78 tuổi cân theo thể trạng và ý muốn."
+    },
+    {
+     "t": "Ăn lại đủ chất: khoảng 1.450–1.700 kcal/ngày, có thịt cá trứng, uống đủ nước (khoảng 1,7 lít/ngày), chia nhiều bữa cho dễ ăn; bỏ kiêng \"sợ nuôi u\"",
+     "v": "c",
+     "n": "QĐ 1514/2020 Bài 16: 30–35 kcal/kg/ngày, protein 15–20% năng lượng, nước 35 ml/kg ở người cao tuổi (cân 48 kg)."
+    },
+    {
+     "t": "Tiếp tục budesonide–formoterol, súc miệng sau hít; không quay lại salbutamol đơn trị",
+     "v": "c",
+     "n": "Hen đang kiểm soát tốt; không khuyến cáo SABA đơn thuần (QĐ 1851/2020 Bảng 5; GINA 2026)."
+    },
+    {
+     "t": "Dặn đi khám ngay: sốt, đau bụng tăng, chướng bụng, bí trung đại tiện, nôn, ra máu, vết mổ đỏ sưng chảy dịch, bắp chân sưng đau, khó thở đột ngột",
+     "v": "c",
+     "n": "Tắc ruột, thủng là biến chứng cần xử trí (QĐ 2549/2018 mục 3.1.1); phẫu thuật ung thư ổ bụng là nguy cơ cao thuyên tắc huyết khối, dự phòng 4 tuần (QĐ 1514/2020, Bài 14)."
+    },
+    {
+     "t": "Con trai ông (50 tuổi) nên đi tầm soát ung thư đại trực tràng ngay",
+     "v": "c",
+     "n": "Đã đến tuổi tầm soát (USPSTF 2021 từ 45; Asia-Pacific 2022 Statement 6: hạ dưới 50 chưa chứng minh chi phí–hiệu quả ở châu Á); có 1 người thân bậc 1 mắc sau 60 tuổi: US MSTF đề nghị bắt đầu sàng lọc từ 40 tuổi (Asia-Pacific 2022, Bảng 3)."
+    },
+    {
+     "t": "Chưa vác nặng; hỏi phẫu thuật viên mốc được lao động lại ở lần tái khám",
+     "v": "a",
+     "n": "Thời điểm được vác nặng sau cắt đại tràng nội soi: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kê một đợt kháng sinh \"cho chắc\" để ông yên tâm",
+     "v": "w",
+     "n": "Không có nhiễm khuẩn (QĐ 708/2015); nguy cơ loạn khuẩn, viêm đại tràng giả mạc ở người vừa mổ."
+    },
+    {
+     "t": "Cho chụp CT và nội soi lại ngay vì ông lo tái phát",
+     "v": "w",
+     "n": "Không triệu chứng gợi ý, chưa đến lịch (QĐ 2549/2018 mục 5.1): xét nghiệm chiều lòng."
+    },
+    {
+     "t": "Nói đã khỏi hẳn, không cần tái khám hay xét nghiệm gì nữa",
+     "v": "h",
+     "n": "Bỏ theo dõi tái phát, di căn sau phẫu thuật triệt căn (QĐ 2549/2018 mục 5.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Ung thư biểu mô tuyến đại tràng sigma, biệt hóa vừa, pT3N0M0 (IIA), pMMR, đã cắt triệt căn nối ngay, không hóa trị bổ trợ",
+     "Hồi phục một phần: hết chảy máu, đi cầu 3–4 lần/ngày đang bớt, còn thiếu máu (bỏ sắt), sụt 2 kg do kiêng khem",
+     "Suy dinh dưỡng: 48 kg, BMI 18,3, sụt hơn 5% trong 6 tháng (QĐ 1514/2020, Bài 16)",
+     "Không dấu rò, nhiễm trùng, tắc ruột, huyết khối",
+     "Hen phế quản kiểm soát tốt với budesonide–formoterol",
+     "Lo sợ tái phát nhiều, còn đòi kháng sinh"
+    ],
+    "phan_tich_chan_doan": [
+     "Đọc giấy ra viện trước khi trả lời bất cứ điều gì: vị trí, giai đoạn, hạch, diện cắt, MMR, quyết định hội chẩn.",
+     "Giai đoạn IIA (T3N0M0) theo QĐ 2549/2018 Bảng 1. Hạch vét đủ ≥ 12 (mục 4.1.2.3c, 3.2.5), không yếu tố nguy cơ cao: hóa trị bổ trợ chỉ \"cân nhắc\" (mục 4.1.4.1); ở ông 78 tuổi tuyến trên chọn theo dõi.",
+     "Phân biệt hồi phục chậm bình thường với biến chứng: chậm bình thường là phân mềm, số lần bớt dần từng tuần, không sốt, bụng mềm. Sốt, đau tăng, phân nước tăng, vết mổ đỏ chảy dịch mới là thất bại, biến chứng.",
+     "Đỡ một phần còn do bỏ sắt vì sợ phân đen: phải hỏi mới ra. Phân đen do sắt khác phân đen dính như hắc ín kèm chóng mặt, mệt lả."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về, hẹn tái khám: không biến chứng, việc cần làm là sửa sắt, ăn uống, trấn an đúng sự thật, giữ lịch theo dõi.",
+     "Kháng sinh: vẫn không kê; nói nguyên nhân thật của đi cầu nhiều và đường cải thiện.",
+     "Sợ hãi: đưa lịch theo dõi bằng giấy, mỗi mốc kiểm tra gì; không làm CT, soi sớm chỉ để trấn an (QĐ 2549/2018 mục 5.1).",
+     "Sắt: ghi cả hai cách (BSG 2021 một viên/ngày hoặc cách ngày; QĐ 1832/2022 100–200 mg/ngày hoặc 2 mg/kg). Không dung nạp, không đáp ứng hoặc không hấp thu được sắt uống thì chuyển sắt tĩnh mạch (BSG IDA 2021, khuyến cáo 21; QĐ 1832/2022, bài Thiếu máu thiếu sắt, mục 5.1).",
+     "Người thân bậc một: con trai 50 tuổi cần tầm soát (USPSTF 2021; Asia-Pacific 2022)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Sắt sulfat (hoặc sắt fumarat, gluconat)",
+      "ham_luong": "200 mg (65 mg sắt nguyên tố)",
+      "lieu": "1 viên/ngày; khó chịu thì cách ngày (BYT: 100–200 mg sắt/ngày hoặc 2 mg/kg/ngày)",
+      "duong": "Uống",
+      "thoi_diem": "Lúc đói; kích ứng dạ dày thì uống trong bữa ăn",
+      "so_ngay": "Đến khi Hb bình thường, thêm khoảng 3 tháng",
+      "ghi_chu": "BSG IDA 2021 khuyến cáo 18, 20, Bảng 3; QĐ 1832/2022, bài Thiếu máu mục 4.2.1a; bài Thiếu máu thiếu sắt mục 5.1, 5.2 (lúc đói, có thể thêm nước cam)."
+     },
+     {
+      "thuoc": "Budesonide–formoterol (đang dùng)",
+      "ham_luong": "160/4,5 mcg/liều",
+      "lieu": "1 hít × 2 lần/ngày, thêm 1 hít khi cần; không quá 12 hít/24 giờ",
+      "duong": "Hít",
+      "thoi_diem": "Sáng, tối, khi có triệu chứng",
+      "so_ngay": "Dùng tiếp; xét giảm bậc khi kiểm soát tốt 3 tháng",
+      "ghi_chu": "Giữ nguyên. GINA 2026 Box 4-8B; giảm bậc sau 3 tháng kiểm soát tốt (Box 4-4). Súc miệng rồi nhổ sau hít."
+     }
+    ],
+    "dan_do": [
+     "Khối u đã được cắt, hạch không có tế bào ung thư; vẫn cần khám, thử máu (CEA), chụp và soi đúng hẹn để phát hiện sớm nếu trở lại.",
+     "Đi cầu nhiều đang đỡ dần; không tự mua trụ sinh.",
+     "Uống lại sắt; phân đen do sắt là bình thường; phân đen dính như hắc ín kèm choáng váng, mệt lả thì đi ngay.",
+     "Ăn lại thịt, cá, trứng, sữa, chia nhiều bữa cho dễ ăn. Uống khoảng 1,7 lít nước mỗi ngày (QĐ 1514/2020, Bài 16).",
+     "Sáng thứ Hai lấy máu; mang kết quả đến tái khám.",
+     "Đi khám ngay khi sốt, đau bụng tăng, chướng, bí trung tiện, nôn, ra máu, vết mổ sưng đỏ chảy dịch, chân sưng đau, khó thở đột ngột.",
+     "Chưa vác lúa, phân; hỏi phẫu thuật viên mốc được làm lại. Con trai ông đi tầm soát đại trực tràng."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Sáng thứ Hai chị Hiên chở ông lên bệnh viện tỉnh. Nội soi thấy u đại tràng sigma, sinh thiết là ung thư biểu mô tuyến; CT không di căn. Sau khi hen được giữ ổn bằng thuốc hít mới, ông được mổ nội soi cắt đại tràng sigma, nối ngay, không phải đeo túi; giải phẫu bệnh giai đoạn IIA. Sau lượt khám thứ hai ông uống sắt đều, ăn lại đủ: một tháng sau Hb 121 g/L, đi cầu 1–2 lần/ngày; ba tháng sau Hb 132 g/L, CEA 2,3 ng/mL; nội soi sau 1 năm sạch. Năm năm sau, 83 tuổi, ông vẫn không tái phát và vẫn chăm vườn.",
+ "nhieu": [
+  "Vác lúa nặng rồi đi cầu ra máu: khiến ông (và người khám vội) nghĩ ngay tới trĩ. Máu đã có từ trước, lẫn trong phân và đổ từ trên xuống.",
+  "Trĩ nội độ II thấy thật khi soi hậu môn: dễ dừng ở đó. Trĩ không giải thích đổi thói quen đại tiện, sụt cân, thiếu máu.",
+  "Khó thở gắng sức ở người hen: ông tưởng hen lên. Phổi không ran, da xanh: thiếu máu chồng lên hen chưa kiểm soát.",
+  "Lượt 2, phân đen rồi bỏ sắt và đi cầu nhiều sau mổ làm ông tưởng chảy máu, nhiễm trùng."
+ ],
+ "bai_hoc_bien": [
+  "Người ≥ 75 tuổi còn làm ruộng: tuổi không phải lý do bỏ soi; cân lợi ích–nguy cơ theo thể trạng và ý muốn (BSG IDA 2021).",
+  "Ngoài giờ không kỹ thuật viên: đủ tiêu chí lâm sàng thì viết giấy chuyển luôn, không giữ lại chờ công thức máu.",
+  "Sợ hãi quá mức: hỏi trúng nỗi sợ (túi phân, gây mê khi bị hen, \"đụng dao kéo là lan\"), trả lời từng cái, hẹn từng bước, có người nhà.",
+  "Đòi kháng sinh: tìm điều người bệnh thật sự muốn (mau hết, khỏi đi viện) rồi trả lời điều đó; không kê khi không có nhiễm khuẩn (QĐ 708/2015).",
+  "Thuốc xịt hen đang dùng là thông tin trước mổ: SABA đơn trị phải đổi, ghi corticoid toàn thân trong 6 tháng (GINA 2026; QĐ 1851/2020)."
+ ],
+ "diem_nho": [
+  "Chảy máu quy cho trĩ là cơ hội bỏ sót ung thư hay gặp nhất; soi đại tràng khi không thấy nguồn rõ hoặc có táo bón mới (ASCRS 2024, khuyến cáo 2).",
+  "Tiêu chí chuyển chắc chắn: ≥ 50 tuổi chảy máu trực tràng chưa rõ; ≥ 60 tuổi thiếu máu thiếu sắt hoặc đổi thói quen đại tiện (BSG IBS 2021, Box 1).",
+  "Chẩn đoán xác định bằng mô bệnh học; vét ≥ 12 hạch mới xếp giai đoạn đúng (QĐ 2549/2018 mục 3.3, 3.2.5).",
+  "Sau mổ triệt căn: khám, CEA 3–6 tháng trong 2 năm; CT 3–6 tháng trong 2 năm; soi sau 1 năm (QĐ 2549/2018 mục 5.1).",
+  "Hen trước mổ: kiểm soát tốt, giữ ICS; corticoid uống > 2 tuần trong 6 tháng thì cần hydrocortisone chu phẫu (GINA 2026; QĐ 1851/2020)."
+ ],
+ "nguon": [
+  "BYT 2018 – QĐ 2549/QĐ-BYT – Ung thư đại – trực tràng (tltk-10000-ca, bản .doc) – mục 3.1–3.5, Bảng 1, 4.1.2.1, 4.1.2.3, 4.1.4.1, 4.2.2.1, 5.1, 5.2",
+  "BYT 2020 – QĐ 1514 – Một số bệnh ung bướu (tltk-10000-ca) – Bài 14 (dự phòng huyết khối), Bài 16 (dinh dưỡng)",
+  "BYT 2022 – QĐ 1832 – Bệnh lý huyết học (tltk-10000-ca) – Thiếu máu mục 4.2.1a; Thiếu máu thiếu sắt mục 4.1, 5.1, 5.2",
+  "BYT 2020 – QĐ 1851 – Hen phế quản người lớn – TL-0127 – Bảng 5; mục Phẫu thuật ở bệnh nhân hen",
+  "BYT 2015 – QĐ 708 – Hướng dẫn sử dụng kháng sinh – TL-0015 – nguyên tắc sử dụng kháng sinh",
+  "GINA 2026 – TL-0137 – Box 4-4, 4-8B, 5-2; mục Surgery and asthma",
+  "BSG IBS 2021 – TL-0220 – Box 1; tiêu chuẩn chẩn đoán IBS",
+  "BSG 2021 – Thiếu máu thiếu sắt – TL-0219 – khuyến cáo 4, 11, 17, 18, 20, 21; mục Oral IRT; mục người cao tuổi; Bảng 3",
+  "ACPGBI/BSG 2022 – FIT ở người có triệu chứng – TL-0214 – khuyến cáo 3, 10, 11",
+  "ASCRS 2024 – Hemorrhoids – TL-0205 – khuyến cáo 2; AGA 2026 – Hemorrhoids – TL-0183 – Bảng 1, BPA 1, 4",
+  "Asia-Pacific 2022 – TL-0217 – Statement 6, Bảng 3; USPSTF 2021 – TL-0221",
+  "Không có trong tài liệu đã tải: thời hạn chuyển khẩn ở Việt Nam, thời gian ruột thích nghi sau cắt đại tràng sigma, thời điểm được vác nặng sau mổ."
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-28: viết bản 1. Ca hai lượt: ngoại trú phát hiện và chuyển (lượt 1), theo dõi sau mổ triệt căn (lượt 2).",
+  "Thiết kế: đại tràng sigma pT3N0M0 (IIA) để có đủ triệu chứng điển hình mà vẫn chữa khỏi; không hóa trị theo QĐ 2549 mục 4.1.4.1 (chỉ cân nhắc) và quyết định hội chẩn.",
+  "Biến: khiêng nặng là mốc người bệnh tự gán; thuốc xịt hen = salbutamol đơn trị, liên quan gây mê; đòi kháng sinh (ẩn) cả hai lượt; ngoài giờ cả hai lượt. Không dùng ảnh da (không có tổn thương da then chốt).",
+  "Tài liệu đã mở: QĐ 2549/2018 (chuyển từ .doc bằng LibreOffice vì bản chữ kho mất dấu), TL-0214, TL-0219, TL-0220, TL-0205, TL-0183, TL-0137, TL-0127, TL-0015, TL-0217, TL-0221, QĐ 1514, QĐ 1832.",
+  "Mâu thuẫn: không mục mới; dùng lại TH-0970 (soi hậu môn, nội soi đại tràng khi nghi trĩ), NH-1243 (liều sắt uống, ghi cả hai)."
+ ]
+}
