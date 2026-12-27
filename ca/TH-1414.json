@@ -1,0 +1,977 @@
+{
+ "ma_ca": "TH-1414",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết mới (2026-12-27)",
+ "benh": "TH_xhth_nhe_ngoai_tru_tu_choi_xet_nghiem",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Xuất huyết tiêu hóa (nhẹ/ngoại trú)",
+  "chan_doan_phai_loai_tru": [
+   "Ung thư tiêu hóa",
+   "Vỡ giãn TM thực quản"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Phủ nhận triệu chứng nặng",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "nghe_nghiep": "Buôn bán nhỏ",
+  "yeu_to_khoi_phat": "Sau đợt không khí lạnh",
+  "thuoc_dang_dung": "Không rõ loại thuốc đang dùng",
+  "ly_do_that_su_den_kham": "Muốn kiểm tra tổng quát",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Vũ Thị Nhài",
+  "tuoi": 67,
+  "gioi": "Nữ",
+  "nghe": "Bán bánh đa cua buổi sáng ở đầu ngõ",
+  "can_nang": 50,
+  "chieu_cao": 152,
+  "xung_ho": "Bác sĩ gọi bà là 'bác'. Bà xưng 'tôi'. Ông Khang gọi vợ là 'bà ấy', xưng 'tôi'.",
+  "tinh_cach": "Nhanh mồm, hay cười xòa, tiết kiệm, tham việc. Sợ lấy máu, sợ tốn tiền, sợ con cái lo. Thương cháu, mong được vào Sài Gòn.",
+  "kieu_nhieu": "Phủ nhận triệu chứng nặng: hỏi 'có mệt không' thì đáp 'già thì ai chả mệt', hỏi 'đi ngoài được không' thì 'bình thường', nói phân 'hơi sẫm' và đổ cho bát tiết luộc. Kể đúng mức khi hỏi bằng việc làm cụ thể và hình ảnh cụ thể.",
+  "nguoi_nha": "Ông Khang, chồng, 71 tuổi, chở bà đến. Ít nói; được hỏi thì kể điều ông thấy ở nhà. Không biết tên thuốc.",
+  "ten_nguoi_nha": "Ông Khang (chồng)",
+  "ngoai_hinh": {
+   "da": "#d6a882",
+   "toc": "#77706a",
+   "kieuToc": "bui",
+   "ao": "#7b4f58",
+   "aoKieu": "khoac",
+   "kinh": false,
+   "nep": 2,
+   "bieuCam": "binh",
+   "nguoiNha": {
+    "da": "#c99a74",
+    "toc": "#a9a49c",
+    "kieuToc": "ngan",
+    "ao": "#4d5b6b",
+    "aoKieu": "khoac",
+    "kinh": true,
+    "nep": 3,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Đau gối sau đợt rét, người hơi mệt, cồn cào",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bà Vũ Thị Nhài, 67 tuổi, bán bánh đa cua buổi sáng ở đầu ngõ, chồng chở đến. Khai trời rét khớp gối đau, mấy hôm nay người hơi mệt, bụng cồn cào. Tăng huyết áp đang theo ở trạm y tế. Sinh hiệu: HA 128/76 mmHg, mạch 88 l/p, nhiệt 36,6 °C, nhịp thở 18 l/p, SpO₂ 97%. Cân nặng 50 kg, cao 152 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bà Nhài phân đen ba lần nhưng mạch 88, HA 128/76, không ngất, Hb 122 g/L, ure 6,1 mmol/L: Glasgow-Blatchford 1 điểm, nhóm rất thấp nguy cơ, nên ngoại trú kèm nội soi ngoại trú (ESGE 2026, mục 1.3; ACG 2021, khuyến cáo 1). Giữ bà nằm viện thì bà mất hàng, tốn tiền, càng sợ \"đi khám là bị giữ\" và khó chịu quay lại.",
+    "chuyen_tuyen": "Gửi bà đi cấp cứu, nội soi ngay trong ngày là quá mức với người huyết động ổn, Glasgow-Blatchford 1 điểm (Hội nghị đồng thuận quốc tế 2019, A2a). Bà vốn đã ngại xét nghiệm và ngại tốn kém, nên dễ bỏ về, không lên viện mà cũng không quay lại. Khi đó gói thuốc khớp vẫn được uống tiếp. Việc cần làm là giấy giới thiệu nội soi theo hẹn, không phải chuyển cấp cứu."
+   },
+   "loi_mo": "Chào bác sĩ. Đợt rét này hai đầu gối tôi nhức quá, người cũng hơi mệt, bụng cứ cồn cào. Bác sĩ nghe tim phổi, xem cho tôi có sao không.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "128/76",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đợt gió mùa mười ngày trước, hai gối đau nhức, đau nhiều buổi sáng ngồi bán ngoài đầu ngõ từ 5 giờ. Mấy hôm nay người hơi mệt, bụng cồn cào.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám, khởi phát sau đợt rét"
+    },
+    {
+     "id": "goi_thuoc",
+     "noi_dung": "Bảy ngày nay uống \"gói thuốc khớp\" mua ở quầy thuốc đầu chợ, ngày hai gói sáng và tối, lúc no lúc đói. Sáng nay vẫn uống một gói vì gối đau. Không biết thuốc gì.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'đang dùng thuốc gì' thì chỉ nói 'thuốc huyết áp của trạm'. Kể gói thuốc khi bác sĩ hỏi thuốc giảm đau, thuốc khớp, thuốc mua ngoài quầy, hoặc đau gối thì uống gì.",
+     "k": 1,
+     "y": "Thuốc không rõ loại: nguyên nhân nghi ngờ"
+    },
+    {
+     "id": "thanh_phan",
+     "noi_dung": "Trong túi áo còn 2 gói (mua 15 gói), mỗi gói 3 viên không còn vỉ. Gọi điện, người bán cho biết: diclofenac 50 mg, paracetamol 500 mg và một viên vitamin nhóm B. Không kèm thuốc dạ dày.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ có khi bác sĩ xin xem gói thuốc, hỏi tên quầy, hoặc đề nghị gọi hỏi người bán.",
+     "k": 1,
+     "y": "Làm rõ thuốc: NSAID (diclofenac), không bảo vệ dạ dày"
+    },
+    {
+     "id": "phan",
+     "noi_dung": "Ba ngày nay đi ngoài phân đen sì như hắc ín, sệt, dính bồn, thối khác thường; mỗi ngày một lần, sáng nay vẫn đen.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'đi ngoài có bình thường không' thì nói 'bình thường'. Hỏi màu phân thì nói 'hơi sẫm, chắc tại hôm đám cỗ ăn bát tiết luộc'. Chỉ kể đúng mức khi hỏi cụ thể: có đen như hắc ín, dính, thối không, mấy lần, từ bao giờ.",
+     "k": 1,
+     "y": "Phân đen: xuất huyết tiêu hóa"
+    },
+    {
+     "id": "tiet",
+     "noi_dung": "Năm hôm trước ăn cỗ có bát tiết luộc. Sau hôm đó phân vẫn vàng, ba ngày sau mới đen.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi ăn gì làm phân sẫm, hoặc hỏi phân bắt đầu đen từ hôm nào.",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "Mọi khi bưng nồi nước dùng từ bếp ra đầu ngõ một mạch, hai hôm nay phải đặt xuống nghỉ một lần. Đang ngồi ghế thấp đứng phắt dậy thì xây xẩm vài giây. Chưa ngất, chưa ngã.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'có mệt, chóng mặt không' thì cười: 'già thì ai chả mệt'. Chỉ kể khi hỏi theo việc cụ thể: bưng bê có phải dừng không, đứng dậy có xây xẩm không, có lần nào ngất hay ngã không.",
+     "k": 1,
+     "y": "Mệt, xây xẩm (hỏi theo việc làm)"
+    },
+    {
+     "id": "thuong_vi",
+     "noi_dung": "Bốn ngày nay cồn cào, nóng rát trên rốn lúc đói, ăn vào đỡ. Không đau đột ngột dữ dội.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi về bụng, ăn uống, đau dạ dày.",
+     "k": 1,
+     "y": "Đau rát thượng vị"
+    },
+    {
+     "id": "khong_non",
+     "noi_dung": "Không nôn ra máu, không nôn ra thứ như bã cà phê, chỉ lợm giọng buổi sáng. Không đại tiện ra máu đỏ.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi nôn, nôn ra máu, đại tiện ra máu.",
+     "k": 1,
+     "y": "Không có dấu chảy máu nặng"
+    },
+    {
+     "id": "bao_dong_am",
+     "noi_dung": "Không sụt cân (vẫn 50 kg), không nuốt nghẹn, không nôn kéo dài, không sờ thấy khối. Trước đợt này đi ngoài đều, phân vàng. Trong nhà không ai ung thư dạ dày hay đại tràng.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi cân nặng, nuốt, nôn, thói quen đi ngoài, gia đình.",
+     "k": 1,
+     "y": "Sàng lọc ung thư tiêu hóa"
+    },
+    {
+     "id": "gan_am",
+     "noi_dung": "Không uống rượu. Chưa từng được bảo có viêm gan, xơ gan. Không vàng da, không chướng bụng, không phù.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi rượu, bệnh gan, viêm gan, vàng da, bụng to.",
+     "k": 1,
+     "y": "Không có bệnh gan (vỡ giãn tĩnh mạch thực quản, điểm Blatchford)"
+    },
+    {
+     "id": "tim_am",
+     "noi_dung": "Không đau ngực khi gắng sức, nằm đầu thấp ngủ được, chưa ai nói bị suy tim.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi đau ngực, khó thở, bệnh tim.",
+     "k": 1,
+     "y": "Không suy tim, không đau ngực gắng sức"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Chỉ uống amlodipine 5 mg mỗi sáng của trạm y tế. Không aspirin, không thuốc chống đông hay 'thuốc loãng máu', không viên sắt hay thuốc bổ máu, không thuốc dạ dày, không thuốc nam, không kháng sinh trong một tháng.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi từng loại: aspirin, chống đông, viên sắt, thuốc dạ dày, thuốc nam, kháng sinh.",
+     "k": 1,
+     "y": "Rà aspirin, chống đông, sắt, kháng sinh, PPI"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Tăng huyết áp 5 năm. Gối đau khi trở trời vài năm nay. Chưa từng loét dạ dày, chưa nội soi, chưa thử vi khuẩn HP.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi bệnh cũ, đã nội soi hay thử HP chưa.",
+     "k": 1,
+     "y": "Tiền sử: chưa loét, chưa nội soi"
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "Nghe nói lấy máu thì xua tay: 'Già rồi, rút ra là mất, lại tốn tiền'. Nội soi thì 'nuốt cái ống khiếp lắm, hàng xóm kể rồi'. Được hỏi vì sao ngại, nghe giải thích một lần chích máu để biết có an toàn ở nhà không, thì chịu lấy máu. Nội soi vẫn xin 'để tôi nghĩ'.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi bác sĩ đề nghị xét nghiệm hoặc nội soi.",
+     "k": 1,
+     "y": "Từ chối xét nghiệm, chịu lấy máu sau khi được giải thích"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Con gái ở Sài Gòn mới sinh, hẹn ra Giêng mẹ vào trông cháu. Bà muốn được khám tổng quát một lượt cho chắc là còn đủ sức. Bà giấu chuyện mệt và phân sẫm với con, sợ con bảo ở nhà.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi bà mong gì ở lần khám này, lo điều gì, hoặc vì sao đi khám lúc này.",
+     "k": 1,
+     "y": "Lý do thật: muốn kiểm tra tổng quát trước khi đi trông cháu"
+    },
+    {
+     "id": "chong_ke",
+     "noi_dung": "(Ông Khang kể) Hai hôm nay bà ấy ngồi nghỉ giữa chừng lúc dọn hàng, mặt kém sắc. Tôi dọn nhà vệ sinh thấy mùi thối lạ. Bà ấy cứ gạt đi.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi bác sĩ hỏi ông chồng.",
+     "k": 0,
+     "nguoi_noi": "nguoi_nha"
+    },
+    {
+     "id": "hoan_canh",
+     "noi_dung": "Ở với chồng, con trai ở sát vách; cách bệnh viện huyện 2 km, có xe máy và điện thoại. Ông chồng ngủ cùng phòng, gọi là chở đi được ngay.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi ở với ai, nhà cách bệnh viện bao xa, ai đưa đi khi cần.",
+     "k": 1,
+     "y": "Điều kiện ngoại trú an toàn"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, nhanh nhẹn. Niêm mạc hồng hơi nhạt. Không vàng da, không sao mạch, không lòng bàn tay son. BMI 21,6.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn tức nhẹ thượng vị, không phản ứng thành bụng, không sờ thấy khối. Gan lách không to, không có dịch cổ trướng, không tuần hoàn bàng hệ.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Găng dính phân đen nhánh, sệt, mùi khẳm (phân hắc ín). Không máu đỏ, không sờ thấy khối.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 128/76 mmHg, mạch 88 l/p. Đứng 1 phút 122/74 mmHg, mạch 96 l/p, thoáng xây xẩm. Đứng 3 phút 124/74 mmHg, mạch 94 l/p. Chưa đạt tiêu chuẩn hạ huyết áp tư thế.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 88 l/p, không âm thổi, không ngựa phi T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 88 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 18 l/p. Phổi trong, rì rào phế nang êm dịu, không ran ở hai đáy.",
+     "k": 0,
+     "hien": "Nhịp thở 18 l/p. Lồng ngực cân đối, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "dau_mat_co": {
+     "a": "Không hạch thượng đòn, không hạch cổ.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân mềm.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Hai gối lạo xạo khi gấp duỗi, ấn đau nhẹ khe khớp trong, không sưng nóng đỏ, không tràn dịch, gấp duỗi gần hết tầm.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "(Bà chịu lấy máu sau khi được giải thích.) Hb 122 g/L · MCV 90 fL · bạch cầu 7,8 G/L · tiểu cầu 236 G/L",
+     "n": "Cần Hb để tính Glasgow-Blatchford (ACG 2021, Bảng 2). Nữ Hb 122 g/L (≥ 120) được 0 điểm. Tiểu cầu bình thường, không gợi ý bệnh gan.",
+     "bang": {
+      "wbc": 7.8,
+      "neu_pct": 64.0,
+      "neu": 4.99,
+      "lym_pct": 27.0,
+      "lym": 2.11,
+      "mono_pct": 6.0,
+      "mono": 0.47,
+      "eos_pct": 2.5,
+      "eos": 0.2,
+      "baso_pct": 0.5,
+      "baso": 0.04,
+      "rbc": 4.1,
+      "hgb": 122,
+      "hct": 0.37,
+      "mcv": 90.2,
+      "mch": 29.8,
+      "mchc": 330,
+      "rdw": 13.4,
+      "plt": 236
+     },
+     "ghi_chu_mau": "Một lần chích, làm chung cả sinh hóa."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 6,1 mmol/L · Creatinin 72 µmol/L · eGFR 79 mL/ph/1,73m²",
+     "n": "Ure < 6,5 mmol/L và Hb nữ ≥ 120 g/L, HA tâm thu ≥ 110, mạch < 100: đạt sàng lọc nguy cơ thấp của Blatchford 2000. Ure còn cần cho điểm số.",
+     "bang": {
+      "ure": 6.1,
+      "creat": 72,
+      "egfr": 79
+     }
+    },
+    "liver": {
+     "v": "u",
+     "r": "AST 24 · ALT 19 U/L",
+     "n": "Cùng ống máu; men bình thường, ủng hộ không có bệnh gan (một thành phần của Glasgow-Blatchford)."
+    },
+    "noi_soi": {
+     "v": "e",
+     "r": "(Phòng khám không làm nội soi; bệnh viện huyện cách 2 km làm được.) Bà chưa chịu làm hôm nay: 'để tôi nghĩ'. Đã giải thích, ghi hồ sơ, đưa giấy giới thiệu.",
+     "n": "Xuất huyết tiêu hóa trên ở người 67 tuổi phải nội soi, ngoại trú được khi GBS ≤ 1 (ESGE 2026, mục 1.3; VNAGE 2023, Statement 3, Bảng 2)."
+    },
+    "hp_ubt": {
+     "v": "a",
+     "r": "Âm tính.",
+     "n": "Không chích, không nuốt ống; chưa uống PPI, không kháng sinh 4 tuần (VNAGE 2023, Statement 6). Đang đợt chảy máu nên âm tính vẫn phải xác nhận lại sau (Statement 7; ESGE 2026, mục 3.5)."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 86 l/p, không ST chênh, không sóng Q, không đổi ST–T.",
+     "n": "Người già đau thượng vị: ESC 2023 (mục 3.1.1) xếp đau thượng vị là triệu chứng tương đương đau ngực."
+    },
+    "glu": {
+     "v": "a",
+     "r": "Glucose máu 5,4 mmol/L (ăn sáng nhẹ).",
+     "n": "Thuộc khám tổng quát bà muốn (ADA 2026, mục 2: tầm soát từ 35 tuổi), không quyết định xử trí hôm nay; lấy cùng lần chích."
+    },
+    "lipid": {
+     "v": "a",
+     "r": "Cholesterol TP 5,1 · LDL-C 3,1 · HDL-C 1,3 · TG 1,6 mmol/L.",
+     "n": "Gộp vào lần lấy máu cho khám tổng quát, không liên quan chảy máu."
+    },
+    "virus_mau": {
+     "v": "a",
+     "r": "HBsAg âm tính · anti-HCV âm tính.",
+     "n": "Chưa từng biết tình trạng viêm gan; không bắt buộc hôm nay."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Gan bờ đều, không to; lách không to; không dịch ổ bụng. Túi mật, tụy, thận bình thường.",
+     "n": "Không dùng để tìm chỗ chảy máu dạ dày; chỉ góp phần khám tổng quát và loại dấu tăng áp cửa."
+    },
+    "ferritin_sat": {
+     "v": "a",
+     "r": "Ferritin 42 µg/L.",
+     "n": "Chưa thiếu máu, chưa phải quyết định hôm nay."
+    },
+    "xq_khop": {
+     "v": "a",
+     "r": "Hai gối: gai xương nhỏ, khe khớp trong hẹp nhẹ.",
+     "n": "Gợi ý thoái hóa gối; không đổi cách giảm đau hôm nay."
+    },
+    "inr": {
+     "v": "n",
+     "n": "Không dùng thuốc chống đông, không bệnh gan."
+    },
+    "trop": {
+     "v": "n",
+     "n": "Không đau ngực cấp; đau rát theo bữa ăn."
+    },
+    "fit": {
+     "v": "n",
+     "n": "Đang chảy máu lộ rõ. FIT là xét nghiệm tầm soát cho người không triệu chứng (USPSTF 2021)."
+    },
+    "noi_soi_dt": {
+     "v": "n",
+     "n": "Phân hắc ín, đau thượng vị, dùng diclofenac: tìm đường tiêu hóa trên trước."
+    },
+    "ct_bung": {
+     "v": "n",
+     "n": "Không đau cấp, bụng mềm, không khối."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Xuất huyết tiêu hóa trên mức nhẹ (phân đen), huyết động ổn, Glasgow-Blatchford 1 điểm; nghĩ nhiều do loét hoặc viêm trợt dạ dày – tá tràng vì gói thuốc khớp có diclofenac; chưa nội soi",
+     "ok": 1,
+     "n": "Phân hắc ín 3 ngày, rát thượng vị sau 7 ngày diclofenac, nữ trên 60 tuổi là nguy cơ cao (QĐ 361/2014, Phụ lục NSAID mục 3.3). Điểm 1 chỉ do phân đen."
+    },
+    {
+     "t": "Ung thư tiêu hóa (dạ dày, đại tràng phải)",
+     "n": "Không sụt cân, không nuốt nghẹn, không khối, không hạch, không thiếu máu. Lâm sàng không loại trừ được, nhất là khi giai đoạn sớm nghèo triệu chứng (QĐ 3127/2020, mục 3.1): phải nội soi."
+    },
+    {
+     "t": "Vỡ giãn tĩnh mạch thực quản",
+     "n": "Không rượu, không bệnh gan đã biết, gan lách không to, không cổ trướng, tiểu cầu và men gan bình thường, không nôn máu. Giãn tĩnh mạch là hậu quả của tăng áp cửa (AASLD 2024); khó xảy ra, nội soi xác nhận."
+    },
+    {
+     "t": "Phân sẫm do thức ăn hoặc thuốc (tiết luộc, viên sắt), không chảy máu",
+     "n": "Không uống sắt; bữa tiết cách ba ngày trước khi phân đen mà phân đen kéo dài 3 ngày; thăm trực tràng phân hắc ín, kèm mệt, xây xẩm."
+    },
+    {
+     "t": "Thủng ổ loét",
+     "n": "Không đau đột ngột dữ dội, bụng mềm, không phản ứng thành bụng."
+    },
+    {
+     "t": "Đau thượng vị do tim (hội chứng vành cấp)",
+     "n": "Đau rát theo lúc đói, ăn vào đỡ, không theo gắng sức; phân đen giải thích được mệt."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi vì sao bà ngại và bà mong gì; giải thích một lần chích máu (công thức máu, ure, creatinin) là cách duy nhất để biết bà được về nhà hay không, gắn với việc đủ sức đi trông cháu; tôn trọng quyết định",
+     "v": "c",
+     "n": "Được lựa chọn sau khi được giải thích đầy đủ, không bị ép (Luật KBCB 15/2023, Điều 10 khoản 4, Điều 11 khoản 1). Thang Glasgow-Blatchford cần ure và Hb (ACG 2021, Bảng 2)."
+    },
+    {
+     "t": "Tính Glasgow-Blatchford = 1 (chỉ phân đen); cho ngoại trú có điều kiện, hẹn nội soi ngoại trú",
+     "v": "c",
+     "n": "GBS ≤ 1 quản lý ngoại trú được (ESGE 2026, mục 1.3; ACG 2021, khuyến cáo 1; đồng thuận quốc tế 2019, A2a)."
+    },
+    {
+     "t": "Kiểm điều kiện an toàn: có người ở cùng, gần bệnh viện, có xe và điện thoại, hiểu dấu hiệu nặng, chịu tái khám",
+     "v": "c",
+     "n": "ESGE 2026 (mục 1.3): ngoại trú cần được theo dõi sớm, quay lại được, biết dấu hiệu tái chảy máu, hiểu kế hoạch. ACG 2021: cân theo tuổi, bệnh kèm, độ tin cậy, người hỗ trợ, khả năng tiếp cận."
+    },
+    {
+     "t": "Ngưng ngay gói thuốc khớp (diclofenac) và mọi thuốc giảm đau kháng viêm, aspirin; giữ 2 gói còn lại, ghi thành phần vào sổ",
+     "v": "c",
+     "n": "Loét do NSAID: ngưng NSAID và điều trị kháng tiết (JSGE 2026, Hình 7). Nữ trên 60 tuổi là nguy cơ cao (QĐ 361/2014, Phụ lục NSAID mục 3.3)."
+    },
+    {
+     "t": "Omeprazol 20 mg uống ngày 1 lần, từ hôm nay đến khi có kết quả nội soi",
+     "v": "c",
+     "n": "Liều chuẩn (VNAGE 2024 khó tiêu, Bảng 4); PPI đường uống 1 lần/ngày, thời gian theo nguyên nhân (đồng thuận quốc tế 2019, C5); JSGE 2026, Hình 7. Uống 30–60 phút trước ăn sáng (ACG 2022 GERD, khuyến cáo 8)."
+    },
+    {
+     "t": "Đề nghị nội soi dạ dày – tá tràng sớm trong tuần, viết giấy giới thiệu; bà chưa chịu thì ghi hồ sơ nội dung đã tư vấn, mời ký cam kết, hẹn bàn lại",
+     "v": "c",
+     "n": "ESGE 2026, mục 1.3 (nội soi ngoại trú); VNAGE 2023, Statement 3 và Bảng 2 (nữ ≥ 35 tuổi, có bằng chứng xuất huyết tiêu hóa trên). Mốc 'trong tuần' là lựa chọn của ca. Cam kết từ chối: Luật KBCB 15/2023, Điều 13 khoản 1."
+    },
+    {
+     "t": "Dặn bà và ông Khang bằng lời và giấy: nôn máu hay bã cà phê, đi ngoài ra máu hoặc phân đen nhiều lần hơn, ngất, choáng, vã mồ hôi, đau bụng dữ dội thì đến bệnh viện hoặc gọi 115 ngay",
+     "v": "c",
+     "n": "Phải biết dấu hiệu tái chảy máu và quay lại được cấp cứu (ESGE 2026, mục 1.3)."
+    },
+    {
+     "t": "Hẹn gọi điện sau 2 ngày (màu phân, choáng, hỏi lại chuyện nội soi), tái khám sau 2 tuần hoặc sớm hơn nếu có dấu hiệu",
+     "v": "c",
+     "n": "ESGE 2026 (mục 1.3) yêu cầu theo dõi sớm. Mốc 2 ngày, 2 tuần là lựa chọn của ca, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Đau gối: paracetamol 500 mg khi đau, tổng dưới 3 g/ngày; giữ ấm, chườm nóng",
+     "v": "c",
+     "n": "Người cao tuổi, tăng huyết áp: acetaminophen < 3 g/ngày, tránh NSAID (QĐ 361/2014, Phụ lục NSAID mục 3.3). Thoái hóa gối: chườm nóng, paracetamol 1–2 g/ngày (QĐ 361/2014, mục 4.2.1, 4.2.2). Đến 4 g/ngày là giới hạn chung (Phụ lục giảm đau 3.1), không chọn cho bà."
+    },
+    {
+     "t": "Gel kháng viêm bôi tại gối",
+     "v": "a",
+     "n": "Thuốc bôi ít vào toàn thân, nên cân nhắc trước thuốc uống (ACR 2019, thoái hóa gối; QĐ 361/2014, mục 4.2.2). Hàm lượng gel: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Thử H. pylori bằng test thở trước khi uống viên PPI đầu tiên",
+     "v": "a",
+     "n": "Bệnh loét, từng xuất huyết là chỉ định tìm H. pylori (ESGE 2026, mục 3.5; VNAGE 2023, Statement 5, 6). Sinh thiết khi soi cũng được."
+    },
+    {
+     "t": "Đổi sang meloxicam hoặc celecoxib cho đỡ hại dạ dày",
+     "v": "w",
+     "n": "Đang chảy máu, chưa nội soi: ngưng NSAID (JSGE 2026, Hình 7). COX-2 kèm PPI chỉ đặt ra khi sau này buộc phải dùng NSAID (CQ-14)."
+    },
+    {
+     "t": "Cho viên sắt ngay vì đi ngoài đen",
+     "v": "w",
+     "n": "Hb 122 g/L, chưa có thiếu máu hay thiếu sắt (ESGE 2026, mục 3.6 chỉ bổ sung khi có). Sắt còn làm phân đen, che mất dấu chảy tiếp."
+    },
+    {
+     "t": "Kê tranexamic acid cầm máu",
+     "v": "w",
+     "n": "ESGE 2026 không dùng tranexamic acid trong xuất huyết tiêu hóa trên không do giãn tĩnh mạch."
+    },
+    {
+     "t": "Nhập viện hoặc chuyển cấp cứu ngay",
+     "v": "w",
+     "n": "GBS 1, huyết động ổn: ngoại trú được (ESGE 2026, mục 1.3)."
+    },
+    {
+     "t": "Chỉ kê thuốc dạ dày rồi cho về vì bà không chịu xét nghiệm, không hỏi kỹ màu phân, không tính nguy cơ",
+     "v": "h",
+     "n": "Không có Hb, ure thì không biết GBS ≤ 1 hay không (ACG 2021, Bảng 2); bỏ sót chảy máu đang tiếp diễn."
+    },
+    {
+     "t": "Cho uống tiếp gói thuốc khớp, thêm omeprazol",
+     "v": "h",
+     "n": "NSAID vẫn là nguyên nhân đang gây chảy máu; PPI giảm chứ không xóa nguy cơ (Beers 2023, Bảng 2)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Xuất huyết tiêu hóa trên mức nhẹ, biểu hiện phân đen 3 ngày",
+     "Huyết động ổn: mạch 88, HA 128/76, chưa đạt hạ huyết áp tư thế",
+     "Glasgow-Blatchford 1 điểm (nhóm rất thấp nguy cơ)",
+     "Nguyên nhân nghĩ nhiều: diclofenac trong gói thuốc khớp, không có thuốc bảo vệ dạ dày",
+     "Còn phải nội soi: loét, ung thư, giãn tĩnh mạch",
+     "Bệnh kèm: tăng huyết áp đang điều trị, đau gối nghĩ thoái hóa"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: bà phủ nhận mức độ. Hỏi \"có mệt không\" sẽ được \"già thì ai chả mệt\". Hỏi theo việc làm (bưng nồi, đứng dậy) và theo hình ảnh (đen như hắc ín, dính, thối) mới ra.",
+     "Thuốc không rõ loại phải làm rõ tận tên: xem gói, gọi người bán. Ra diclofenac. Rà thêm aspirin, chống đông, sắt, kháng sinh, PPI.",
+     "Khám: thăm trực tràng thấy phân hắc ín là chứng cứ khách quan, không dựa lời kể. Đo mạch, HA nằm rồi đứng: tâm thu giảm 6, tâm trương 2 mmHg, dưới ngưỡng ≥ 20/10 (ESC 2024 huyết áp).",
+     "Điểm dừng suy nghĩ: \"tại ăn tiết\" và \"rét đau khớp, già thì mệt\" đều nghe hợp lý. Bát tiết ăn ba ngày trước khi phân bắt đầu đen, không giải thích được phân hắc ín kéo dài.",
+     "Glasgow-Blatchford: phân đen 1; Hb nữ 122 g/L (mốc 120) 0; ure 6,1 mmol/L (mốc 6,5) 0; HA tâm thu 128 0; mạch 88 0; không ngất 0; không bệnh gan, không suy tim 0. Tổng 1 (ACG 2021, Bảng 2; Blatchford 2000).",
+     "Không có máu thì chỉ có 1 điểm \"tối thiểu\" từ phân đen; chưa chứng minh được ≤ 1. Đó là lý do phải thuyết phục lấy máu.",
+     "Ung thư: chưa có dấu báo động khác nhưng tuổi 67 và đã chảy máu thì phải nội soi (VNAGE 2023, Statement 3). Giãn tĩnh mạch thực quản: không dấu bệnh gan, tăng áp cửa."
+    ],
+    "phan_tich_xu_tri": [
+     "Thuyết phục: nghe lý do ngại (mất máu, tốn tiền, sợ ống), rồi nối với điều bà muốn: \"Bác muốn biết có đủ sức vào trông cháu thì phải có một lần lấy máu\". Ghi nhận cả phần bà từ chối.",
+     "Nếu bà vẫn không chịu lấy máu: không đủ dữ kiện để cho ngoại trú. Khuyên đi bệnh viện ngay; bà vẫn từ chối thì tư vấn, ký cam kết (Luật KBCB 15/2023, Điều 13), dặn dấu hiệu nặng và hẹn gặp lại sớm.",
+     "Ngoại trú vì GBS 1 (ESGE 2026, mục 1.3; ACG 2021, khuyến cáo 1; đồng thuận quốc tế 2019, A2a) và nhà gần, có người chở.",
+     "PPI uống trước nội soi: đồng thuận quốc tế 2019 (A9) nói có thể cân nhắc nhưng không được trì hoãn nội soi; ACG 2021 (khuyến cáo 4) chưa khuyến cáo ủng hộ hay chống. Ở đây PPI còn để điều trị tổn thương do diclofenac (JSGE 2026).",
+     "Giờ uống: ACG 2022 khuyên 30–60 phút trước ăn; QĐ 361/2014 (dự phòng cho người đang dùng NSAID) ghi uống tối trước ngủ. Khác bối cảnh; bà đang điều trị nên chọn trước ăn sáng.",
+     "Nội soi: bà chưa chịu không có nghĩa là bỏ. Đưa giấy giới thiệu ghi NSAID, ngày phân đen, Hb, ure. ESGE 2026 đòi nội soi ngoại trú sớm; khi bà còn chần chừ, điều kiện này chưa trọn, nên gọi lại sau 2 ngày để bàn tiếp.",
+     "Gối: không quay lại NSAID uống; paracetamol dưới 3 g/ngày, giữ ấm (QĐ 361/2014, Phụ lục NSAID mục 3.3)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Omeprazol",
+      "ham_luong": "20 mg",
+      "lieu": "1 viên × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "30–60 phút trước ăn sáng (viên đầu uống ngay hôm nay)",
+      "so_ngay": "Cấp 28 ngày; tiếp đến khi có kết quả nội soi, dự kiến tổng 6–8 tuần",
+      "ghi_chu": "VNAGE 2024 Bảng 4; ACG 2022 GERD KC 8. Mốc 6–8 tuần: WSES 2020 viết cho loét chảy máu sau can thiệp nội soi, áp cho ca chưa soi là suy rộng."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên mỗi lần, cách ít nhất 6 giờ, tối đa 4 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau gối",
+      "so_ngay": "Khi cần; tổng mọi nguồn dưới 3 g/ngày",
+      "ghi_chu": "QĐ 361/2014, Phụ lục NSAID mục 3.3 (< 3 g/ngày); mục 4.2.2 thoái hóa gối 1–2 g/ngày."
+     },
+     {
+      "thuoc": "Amlodipine (đang dùng)",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên/ngày như cũ",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "Thuốc đang dùng, không đổi; HA 128/76, không tụt."
+     }
+    ],
+    "dan_do": [
+     "Không uống nốt 2 gói thuốc khớp; không mua gói thuốc không tên, không tự uống aspirin hay thuốc giảm đau kháng viêm.",
+     "Uống omeprazol đều mỗi sáng trước ăn, kể cả khi hết cồn cào.",
+     "Đến bệnh viện hoặc gọi 115 ngay nếu nôn máu hay bã cà phê, đại tiện ra máu, phân đen nhiều lần hơn, ngất, choáng, vã mồ hôi, đau bụng dữ dội.",
+     "Mấy hôm này không bưng nồi nặng một mình; đứng dậy từ từ. Ăn thành nhiều bữa nhỏ.",
+     "Cầm giấy giới thiệu nội soi ở bệnh viện huyện; phòng khám sẽ gọi sau 2 ngày, hẹn khám lại sau 2 tuần (mốc hẹn không có trong tài liệu đã tải)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 2 tuần",
+   "tiep_don": "Bà Vũ Thị Nhài tái khám sau 2 tuần, ông Khang chở đến. Bà nói đã khỏi, đã đi bán lại. Lần trước được cấp omeprazol. Sinh hiệu: HA 126/76 mmHg, mạch 76 l/p, nhiệt 36,6 °C, nhịp thở 18 l/p, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Bà đã hết triệu chứng, phân vàng, mạch 76, Hb 128 g/L: chuyển cấp cứu để nội soi ngay là không cần, Glasgow-Blatchford lúc đầu đã ở nhóm ngoại trú (ESGE 2026, mục 1.3). Bà vừa mới chịu nội soi theo hẹn; bị đẩy đi gấp, bà dễ đổi ý và bỏ luôn. Một giấy giới thiệu có ngày hẹn là đủ.",
+    "nhap_vien": "Nhập viện để \"làm cho đủ xét nghiệm\" với người đã hồi phục là quá tay: không có chảy máu tái phát, không thiếu máu. Bà tốn tiền, mất hàng và ông Khang phải ở lại trông, trong khi nội soi ngoại trú trả lời được cùng câu hỏi (ESGE 2026, mục 1.3). Lần sau bà sẽ càng ngại đến khám."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi khỏi rồi, ăn ngon, ngủ được, đi bán lại rồi. Bác sĩ xem cho một lượt để ra Giêng tôi yên tâm vào với cháu.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "126/76",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hết mệt, bán hàng lại. Muốn bác sĩ xác nhận đã khỏi hẳn và xem tổng thể một lượt trước khi đi xa.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đến tái khám, muốn kiểm tra tổng quát"
+    },
+    {
+     "id": "phan",
+     "noi_dung": "Phân vàng lại từ ngày thứ năm sau lần khám, từ đó không đen lần nào.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi màu phân.",
+     "k": 1,
+     "y": "Phân hết đen"
+    },
+    {
+     "id": "het_dau",
+     "noi_dung": "Hết cồn cào, nóng rát từ ngày thứ tư.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi bụng, ăn uống.",
+     "k": 1,
+     "y": "Hết đau thượng vị"
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "Bưng nồi nước dùng một mạch ra ngõ, đứng dậy không xây xẩm.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi bưng bê, đứng dậy, làm việc.",
+     "k": 1,
+     "y": "Sức đã về như cũ (hỏi theo việc làm)"
+    },
+    {
+     "id": "ppi",
+     "noi_dung": "Uống omeprazol đều mỗi sáng, trong túi còn 14 viên.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi uống thuốc ra sao, còn mấy viên.",
+     "k": 1,
+     "y": "Tuân thủ PPI"
+    },
+    {
+     "id": "dinh_ngung",
+     "noi_dung": "Định thôi thuốc từ mai, cất chỗ còn lại phòng khi đau, vì \"khỏi rồi uống thuốc tây nhiều hại người\".",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi định uống đến bao giờ, hết đau thì thế nào.",
+     "k": 1,
+     "y": "Định tự ngưng PPI sớm"
+    },
+    {
+     "id": "goi_lai",
+     "noi_dung": "Tuần trước trở rét, gối đau, định ra quầy mua lại gói cũ nhưng ông nhà cản. Uống paracetamol, ngày 2 viên.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'gối còn đau không, đau thì uống gì', hoặc hỏi ông Khang.",
+     "k": 1,
+     "y": "Nguy cơ dùng lại NSAID"
+    },
+    {
+     "id": "chua_soi",
+     "noi_dung": "Chưa đi nội soi: \"đỡ rồi soi làm gì\", sợ nuốt ống, và sợ soi ra bệnh thì con không cho vào.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi đã đi nội soi chưa, vì sao.",
+     "k": 1,
+     "y": "Lý do chưa nội soi"
+    },
+    {
+     "id": "dong_y",
+     "noi_dung": "Nghe giải thích là hết triệu chứng chưa biết vết loét đã liền hay còn gì khác, và nên biết trước khi đi xa, bà hỏi: \"Thế soi ngay tuần này được không?\". Chịu lấy máu thêm một lần.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi bác sĩ giải thích vì sao vẫn cần nội soi và gắn với chuyến đi.",
+     "k": 1,
+     "y": "Đồng ý nội soi sau khi được giải thích"
+    },
+    {
+     "id": "bao_dong_am",
+     "noi_dung": "Không sụt cân, không nuốt nghẹn, không nôn, không đau bụng lại.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi cân nặng, nuốt, nôn, đau.",
+     "k": 1,
+     "y": "Không có dấu báo động mới"
+    },
+    {
+     "id": "tong_quat",
+     "noi_dung": "Muốn biết đường máu, mỡ máu; hỏi có cần thử phân tìm ung thư ruột không, vì xem ti vi thấy nói.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi bà còn muốn kiểm tra gì.",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, sắc mặt khá hơn, niêm mạc hồng. Cân nặng 50 kg.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không điểm đau, gan lách không to, không sờ thấy khối.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Phân vàng theo găng, không đen, không máu.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 126/76 mmHg, mạch 76 l/p; đứng 1 phút 124/76 mmHg, mạch 82 l/p, không choáng.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, không âm thổi, không ngựa phi T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 18 l/p. Phổi trong, rì rào phế nang êm dịu, không ran ở hai đáy.",
+     "k": 0,
+     "hien": "Nhịp thở 18 l/p. Lồng ngực cân đối, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "co_xuong_khop": {
+     "a": "Hai gối lạo xạo, không sưng nóng, đi lại bình thường.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "u",
+     "r": "Hb 128 g/L (lần trước 122) · MCV 90 fL · tiểu cầu 248 G/L",
+     "n": "Hb tăng lại, không còn mất máu. Là bằng chứng khách quan của hồi phục.",
+     "bang": {
+      "wbc": 6.9,
+      "neu_pct": 60.0,
+      "neu": 4.14,
+      "lym_pct": 31.0,
+      "lym": 2.14,
+      "mono_pct": 6.0,
+      "mono": 0.41,
+      "eos_pct": 2.5,
+      "eos": 0.17,
+      "baso_pct": 0.5,
+      "baso": 0.03,
+      "rbc": 4.27,
+      "hgb": 128,
+      "hct": 0.385,
+      "mcv": 90.2,
+      "mch": 30.0,
+      "mchc": 332,
+      "rdw": 13.9,
+      "plt": 248
+     }
+    },
+    "noi_soi": {
+     "v": "e",
+     "r": "(Phòng khám không làm nội soi.) Bà đồng ý; đã đặt lịch ở bệnh viện huyện ngày thứ Tư tới. Hôm nay chưa có kết quả.",
+     "n": "Hết triệu chứng không nói được tổn thương là gì. Sau xuất huyết ở người 67 tuổi vẫn phải soi (VNAGE 2023, Statement 3, Bảng 2; ESGE 2026, mục 1.3)."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Ure 4,8 mmol/L · Creatinin 70 µmol/L.",
+     "n": "Ure giảm, hợp với hết chảy máu; không bắt buộc.",
+     "bang": {
+      "ure": 4.8,
+      "creat": 70
+     }
+    },
+    "ferritin_sat": {
+     "v": "a",
+     "r": "Ferritin 38 µg/L.",
+     "n": "Không thiếu sắt, không thiếu máu: chưa có lý do bổ sung sắt (ESGE 2026, mục 3.6)."
+    },
+    "glu": {
+     "v": "a",
+     "r": "Glucose máu đói 5,2 mmol/L.",
+     "n": "Khám tổng quát (ADA 2026, mục 2)."
+    },
+    "lipid": {
+     "v": "a",
+     "r": "Cholesterol TP 5,0 · LDL-C 3,0 · HDL-C 1,3 · TG 1,5 mmol/L.",
+     "n": "Khám tổng quát; làm nếu lần trước chưa làm."
+    },
+    "fit": {
+     "v": "a",
+     "r": "Đã phát ống lấy mẫu, làm sau khi soi xong, phân vẫn vàng.",
+     "n": "Tầm soát đại trực tràng cho người 45–75 tuổi không triệu chứng, FIT mỗi năm (USPSTF 2021). Không thay nội soi dạ dày."
+    },
+    "hp_ubt": {
+     "v": "n",
+     "n": "Đang uống omeprazol nên dễ âm tính giả; phải ngưng PPI ít nhất 2 tuần (VNAGE 2023, Statement 6)."
+    },
+    "abdus": {
+     "v": "n",
+     "n": "Không triệu chứng mới; không trả lời được câu hỏi về dạ dày."
+    },
+    "ecg": {
+     "v": "n",
+     "n": "Không đau ngực, mạch đều."
+    },
+    "noi_soi_dt": {
+     "v": "n",
+     "n": "Chưa có chỉ định; phụ thuộc kết quả FIT và triệu chứng."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Xuất huyết tiêu hóa trên mức nhẹ liên quan diclofenac, đã hồi phục về lâm sàng; còn chờ nội soi để biết tổn thương và loại trừ ung thư",
+     "ok": 1,
+     "n": "Hết rát, phân vàng, sức như cũ, Hb 122 → 128 g/L, không dấu báo động."
+    },
+    {
+     "t": "Ung thư tiêu hóa",
+     "n": "Ít khả năng nhưng đỡ triệu chứng không loại trừ được: PPI làm đỡ đau, giai đoạn sớm nghèo triệu chứng (QĐ 3127/2020, mục 3.1). Chỉ nội soi, sinh thiết trả lời."
+    },
+    {
+     "t": "Vỡ giãn tĩnh mạch thực quản",
+     "n": "Không dấu bệnh gan, tiểu cầu bình thường, tự ngừng và hồi phục; nội soi xác nhận."
+    },
+    {
+     "t": "Xuất huyết tái phát",
+     "n": "Phân vàng, Hb tăng, mạch 76."
+    },
+    {
+     "t": "Thiếu máu thiếu sắt sau chảy máu",
+     "n": "Hb 128 g/L, không thiếu máu."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xác nhận hồi phục bằng việc cụ thể: phân, đau, bưng bê, đứng dậy, mạch, HA, Hb so với lần trước",
+     "v": "c",
+     "n": "Bà hay nói giảm, nên hỏi theo chức năng. Xử trí ngoại trú đi kèm theo dõi sớm (ESGE 2026, mục 1.3)."
+    },
+    {
+     "t": "Giải thích khỏi triệu chứng chưa phải khỏi tổn thương; thống nhất ngày nội soi, giấy giới thiệu ghi diclofenac, ngày phân đen, Hb, đang uống PPI, dặn làm test H. pylori khi soi",
+     "v": "c",
+     "n": "Nội soi ngoại trú (ESGE 2026, mục 1.3); VNAGE 2023, Statement 3. Test urease khi soi có thể âm tính giả sau chảy máu hay đang uống PPI, âm tính thì thử lại (Statement 6, 7; ESGE 2026, mục 3.5)."
+    },
+    {
+     "t": "Tiếp tục omeprazol 20 mg mỗi sáng, không tự ngưng; mốc dừng theo kết quả nội soi, dự kiến đủ 6–8 tuần",
+     "v": "c",
+     "n": "WSES 2020 (6–8 tuần, loét chảy máu sau can thiệp; ở đây là suy rộng). Người cao tuổi không dùng PPI đều đặn quá 8 tuần nếu không có lý do (Beers 2023, Bảng 2)."
+    },
+    {
+     "t": "Dặn không quay lại gói thuốc khớp; đau gối dùng paracetamol, giữ ấm; khai với mọi nơi bán thuốc, khám bệnh rằng từng chảy máu do thuốc giảm đau",
+     "v": "c",
+     "n": "QĐ 361/2014, Phụ lục NSAID mục 3.3 (< 3 g/ngày, tránh NSAID). Buộc phải dùng NSAID thì do bác sĩ kê, chọn lọc COX-2 kèm PPI (JSGE 2026, CQ-14)."
+    },
+    {
+     "t": "Dặn lại dấu hiệu phải đến viện ngay; hẹn gặp sau nội soi, trước khi đi xa",
+     "v": "c",
+     "n": "ESGE 2026, mục 1.3. Mốc hẹn không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Khám tổng quát theo mong muốn: đường máu, mỡ máu, thử phân FIT sau khi soi",
+     "v": "a",
+     "n": "ADA 2026, mục 2; USPSTF 2021 (45–75 tuổi). Không bắt buộc cho đợt chảy máu."
+    },
+    {
+     "t": "Đồng ý bỏ nội soi vì bà đã khỏi hẳn",
+     "v": "w",
+     "n": "Bỏ sót loét hoặc ung thư ở người 67 tuổi vừa chảy máu (VNAGE 2023, Statement 3; QĐ 3127/2020, mục 3.1)."
+    },
+    {
+     "t": "Ngưng omeprazol hôm nay vì hết đau",
+     "v": "w",
+     "n": "Chưa biết tổn thương là gì, chưa đủ thời gian liền loét (WSES 2020: 6–8 tuần)."
+    },
+    {
+     "t": "Thử H. pylori bằng test thở ngay hôm nay, âm tính thì coi như không nhiễm",
+     "v": "w",
+     "n": "Đang uống PPI, dễ âm tính giả (VNAGE 2023, Statement 6)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Xuất huyết tiêu hóa trên mức nhẹ do diclofenac: đã ngừng, hồi phục lâm sàng",
+     "Không thiếu máu (Hb 128 g/L)",
+     "Chưa nội soi: chưa biết tổn thương, chưa loại trừ ung thư, H. pylori chưa chắc",
+     "Đau gối, tăng huyết áp ổn"
+    ],
+    "phan_tich_chan_doan": [
+     "Tiêu chí hồi phục lâm sàng: hết đau rát, phân vàng liên tục, sức làm việc về như cũ, mạch và HA ổn, Hb tăng so với lần trước, không dấu báo động. (Cách gộp tiêu chí là của ca, không có bảng tiêu chí trong tài liệu đã tải.)",
+     "Hồi phục lâm sàng khác với đã rõ chẩn đoán. Vẫn thiếu hình ảnh tổn thương: loét hay trợt, có giãn tĩnh mạch, có u không.",
+     "H. pylori: chưa kết luận được. Test làm lúc đang chảy máu (nếu đã làm) cần xác nhận, mà nay đang uống PPI. Sinh thiết khi soi; âm tính thì thử lại sau ngưng PPI ≥ 2 tuần (VNAGE 2023, Statement 6, 7)."
+    ],
+    "phan_tich_xu_tri": [
+     "\"Đỡ hoàn toàn\" là lúc dễ buông nhất: bỏ soi, bỏ thuốc, mua lại gói cũ. Ba câu phải hỏi: đã soi chưa, hết thuốc thì làm gì, gối đau thì uống gì.",
+     "Thuyết phục nội soi bằng điều bà quan tâm: muốn đi trông cháu cả mấy tháng thì nên biết trước khi đi. Hỏi nơi soi về cách làm ít khó chịu để bà bớt sợ.",
+     "Nội soi vẫn cần dù đã khỏi vì tuổi và vì đã có xuất huyết (VNAGE 2023, Statement 3, Bảng 2; ESGE 2026, mục 1.3). Chưa soi bao giờ ở tuổi này: QĐ 3127/2020 (mục 3.6) cũng khuyên soi kiểm tra từ 45–50 tuổi nếu có điều kiện. Nếu là loét dạ dày, cần soi đánh giá thêm về sau (VNAGE 2023, Statement 20, nằm trong phần theo dõi sau tiệt trừ H. pylori).",
+     "Ngưng PPI: theo kết quả soi. Không có lý do dùng tiếp thì ngưng sau đợt 6–8 tuần (WSES 2020; Beers 2023, Bảng 2).",
+     "Khám tổng quát làm sau việc chính; thử phân FIT là tầm soát đại trực tràng, không thay nội soi dạ dày."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Omeprazol",
+      "ham_luong": "20 mg",
+      "lieu": "1 viên × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "30–60 phút trước ăn sáng",
+      "so_ngay": "Dùng nốt 14 viên, cấp thêm 14 viên (tổng 6 tuần); kéo đến 8 tuần hay đổi phác đồ theo kết quả soi",
+      "ghi_chu": "VNAGE 2024 Bảng 4; ACG 2022 GERD KC 8; WSES 2020 (6–8 tuần)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên mỗi lần, cách ít nhất 6 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau gối",
+      "so_ngay": "Khi cần; dưới 3 g/ngày",
+      "ghi_chu": "QĐ 361/2014, Phụ lục NSAID mục 3.3."
+     },
+     {
+      "thuoc": "Amlodipine (đang dùng)",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng tiếp; mang đủ thuốc khi đi xa",
+      "ghi_chu": "Thuốc đang dùng, không đổi."
+     }
+    ],
+    "dan_do": [
+     "Thứ Tư đi nội soi; nhịn ăn theo hướng dẫn của bệnh viện, mang giấy giới thiệu và vỏ thuốc đang uống.",
+     "Uống omeprazol đều, không tự ngưng khi chưa có kết quả.",
+     "Không mua gói thuốc khớp; đau thì paracetamol, không quá 4 viên 500 mg mỗi ngày (dưới 3 g/ngày, QĐ 361/2014).",
+     "Phân đen lại, nôn máu, choáng, ngất: đến viện ngay, ở Sài Gòn cũng vậy.",
+     "Mang theo kết quả nội soi khi đi; hỏi ở đó việc thử lại H. pylori nếu lần soi âm tính."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Thứ Tư bà đi nội soi ở bệnh viện huyện: vài vết trợt hang vị và một ổ loét nhỏ 5 mm đáy sạch, không giãn tĩnh mạch thực quản, không u; sinh thiết lành tính, test urease âm tính (đang uống PPI). Bà uống omeprazol đủ 8 tuần. Vào Sài Gòn, bà soi lại theo hẹn: ổ loét đã liền sẹo. Hai tuần sau ngưng PPI, test thở urê âm tính. Phân vàng, Hb 131 g/L, không dùng lại gói thuốc khớp, bà bế cháu khỏe.",
+ "nhieu": [
+  "Bát tiết luộc hôm ăn cỗ: nghe như lời giải thích cho phân sẫm; bị bác bỏ bằng mốc thời gian và thăm trực tràng.",
+  "Trời rét, đau khớp, \"già thì mệt\": che mất triệu chứng mất máu.",
+  "Mạch, huyết áp bình thường: không có nghĩa là không chảy máu; chỉ góp một phần vào điểm nguy cơ.",
+  "Amlodipine là thuốc bà nhớ tên; gói thuốc không tên mới là thủ phạm."
+ ],
+ "bai_hoc_bien": [
+  "Phủ nhận triệu chứng nặng: hỏi việc làm và hình ảnh cụ thể thay cho \"có mệt không\".",
+  "Thuốc không rõ loại: xem tận gói, gọi người bán; không chấp nhận chữ \"thuốc khớp\".",
+  "Đợt không khí lạnh làm đau khớp và đưa người già ra quầy thuốc mua NSAID.",
+  "Từ chối xét nghiệm: tìm lý do, gắn với mong muốn thật, xin phần tối thiểu cần cho quyết định, ghi phần còn từ chối và có phương án B.",
+  "Muốn khám tổng quát: là cửa để thuyết phục, không phải việc phụ.",
+  "Đỡ hoàn toàn vẫn phải hoàn tất nội soi và quyết định mốc ngưng PPI."
+ ],
+ "diem_nho": [
+  "Glasgow-Blatchford ≤ 1 mới ngoại trú (ESGE 2026, mục 1.3; ACG 2021, khuyến cáo 1); thiếu Hb, ure thì chưa tính được.",
+  "Mốc 0 điểm ở nữ: Hb ≥ 120 g/L, ure < 6,5 mmol/L, HA tâm thu ≥ 110 mmHg, mạch < 100 (ACG 2021, Bảng 2; Blatchford 2000); phân đen tính 1.",
+  "Ngoại trú cần nội soi ngoại trú, quay lại được, biết dấu hiệu tái chảy máu (ESGE 2026).",
+  "Test H. pylori: ngưng kháng sinh 4 tuần, PPI 2 tuần; đang chảy máu mà âm tính thì thử lại (VNAGE 2023, Statement 6, 7).",
+  "Nữ trên 60 tuổi là nguy cơ cao biến chứng tiêu hóa do NSAID (QĐ 361/2014, Phụ lục NSAID mục 3.3)."
+ ],
+ "nguon": [
+  "ESGE 2026 – xuất huyết do loét dạ dày tá tràng – TL-0189 – mục 1.3, 3.5, 3.6, bảng khuyến cáo (tranexamic)",
+  "ACG 2021 – xuất huyết tiêu hóa trên và do loét – TL-0076 – Bảng 2, khuyến cáo 1, 4",
+  "Đồng thuận quốc tế 2019 – xuất huyết tiêu hóa trên không do giãn – TL-0226 – A2a, A9, C5",
+  "Blatchford 2000 – TL-0116 – sàng lọc nhanh nguy cơ thấp",
+  "WSES 2020 – loét thủng và chảy máu – TL-0088 – PPI 6–8 tuần",
+  "JSGE 2026 – loét dạ dày tá tràng – TL-0190 – CQ-14, Hình 7",
+  "VNAGE 2023 – H. pylori – TL-0179 – Statement 3, 5, 6, 7, 20, Bảng 2",
+  "VNAGE 2024 – khó tiêu chức năng – TL-0178 – Bảng 4",
+  "ACG 2022 – GERD – TL-0212 – khuyến cáo 8",
+  "BYT QĐ 361/2014 – TL-0286 – Thoái hóa khớp gối 4.2; Phụ lục NSAID 3.3; Phụ lục giảm đau 3.1",
+  "ACR 2019 – thoái hóa khớp – TL-0374",
+  "AGS Beers 2023 – TL-0022 – Bảng 2",
+  "BYT QĐ 3127/2020 – ung thư dạ dày – TL-0170 – mục 3.1, 3.6",
+  "AASLD 2024 – tăng áp cửa – TL-0059",
+  "ESC 2023 – hội chứng vành cấp – TL-0069 – mục 3.1.1",
+  "ESC 2024 – tăng huyết áp – TL-0305 – hạ huyết áp tư thế",
+  "USPSTF 2021 – tầm soát ung thư đại trực tràng – TL-0221",
+  "ADA 2026 – TL-0674 – mục 2",
+  "Luật Khám bệnh, chữa bệnh 15/2023/QH15 – TL-0007 – Điều 10, 11, 13",
+  "Không có trong tài liệu đã tải: mốc gọi lại 2 ngày và tái khám 2 tuần; thời gian PPI riêng cho xuất huyết nhẹ chưa nội soi; bảng tiêu chí xác nhận hồi phục; hàm lượng gel bôi."
+ ],
+ "ghi_chu_bien_tap": [
+  "27/12/2026: viết mới theo CLAUDE.md mục 3.",
+  "Đã đọc: TL-0189 mục 1.3, 3.5, 3.6; TL-0076 Bảng 2, KC 1; TL-0226 Bảng 1; TL-0116 Bảng 1 và sàng lọc nhanh; TL-0179; TL-0178 Bảng 4; TL-0190 CQ-13 đến 18, Hình 7; TL-0088; TL-0286; TL-0022; TL-0007 Điều 9–13.",
+  "Thiếu tài liệu: chưa thấy hướng dẫn Bộ Y tế riêng cho xuất huyết tiêu hóa trên trong kho; mốc hẹn và tiêu chí hồi phục là lựa chọn của ca; mốc PPI 6–8 tuần là suy rộng từ WSES 2020.",
+  "PPI trước ăn (ACG 2022) và uống tối (QĐ 361/2014, dự phòng NSAID) khác bối cảnh, ghi cả hai trong phiếu nhận xét."
+ ]
+}
