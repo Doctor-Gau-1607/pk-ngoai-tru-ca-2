@@ -1,0 +1,596 @@
+{
+ "ma_ca": "TH-0890",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết mới, đối chiếu kho tài liệu (2026-12-28)",
+ "benh": "TH_tao_bon_chuc_nang",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Táo bón chức năng",
+  "chan_doan_phai_loai_tru": [
+   "Ung thư đại trực tràng",
+   "Tắc ruột"
+  ],
+  "nhom_tuoi": "Học sinh (6–15 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Giấu tiền sử",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "loai_ket_cuc": "Biến chứng do bỏ sót",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Học sinh",
+  "yeu_to_khoi_phat": "Sau ăn hải sản",
+  "thuoc_dang_dung": "Không",
+  "ly_do_that_su_den_kham": "Khó khăn tài chính, ngại xét nghiệm"
+ },
+ "benh_nhan": {
+  "ten": "Lương Kiên Trung",
+  "tuoi": 8,
+  "gioi": "Nam",
+  "nghe": "Học sinh lớp 3",
+  "can_nang": 25,
+  "chieu_cao": 127,
+  "xung_ho": "Bé 8 tuổi xưng “con”, gọi “bác sĩ”. Mẹ kể chính: bác sĩ gọi mẹ là “chị”, mẹ xưng “em”.",
+  "tinh_cach": "Bé ít nói, xấu hổ chuyện dơ quần, mê đá banh, sợ đau. Mẹ (chị Tạ Thị Mẫn, 34 tuổi, bán cá ở chợ) nói nhanh, thẳng, tính toán từng đồng, thương con nhưng hay rầy khi bé làm dơ quần.",
+  "kieu_nhieu": "Giấu tiền sử: mẹ không kể đã khám phòng mạch tư và bỏ xét nghiệm, không kể ông nội bị ung thư ruột, vì sợ bị trách và sợ tốn tiền; bé giấu són phân và nín nhịn vì sợ mẹ la. Hỏi nhẹ nhàng, không phán xét, hỏi riêng bé thì ra dần.",
+  "nguoi_nha": "Mẹ bé, chị Mẫn, đi cùng và trả lời phần lớn (nguoi_noi = nguoi_nha). Khi bác sĩ hỏi thẳng bé thì bé trả lời nhỏ, ngắn (nguoi_noi = benh_nhan).",
+  "ten_nguoi_nha": "Mẹ bé (chị Mẫn)",
+  "ngoai_hinh": {
+   "da": "#c99a72",
+   "toc": "#14100d",
+   "kieuToc": "ngan",
+   "ao": "#e4e8ee",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#c28f66",
+    "toc": "#231812",
+    "kieuToc": "dai",
+    "ao": "#7d9a7a",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Đau bụng, “đi chảy ra quần” từ sau bữa ăn hải sản",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé Lương Kiên Trung, 8 tuổi, học sinh lớp 3, mẹ đưa đến vì đau bụng từng cơn và “đi chảy ra quần” nhiều tuần nay. Sinh hiệu: nhiệt 36,7 °C, mạch 88 l/p, HA 100/64 mmHg, nhịp thở 20 l/p, SpO₂ 99%. Cân nặng 25 kg. Bé tỉnh, ngồi nép bên mẹ.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Cho Trung nằm viện để thụt tháo và làm xét nghiệm là quá tay: bé tỉnh, ăn được, không ói, bụng mềm. PEG uống là cách làm sạch đầu tay, hiệu quả ngang thụt và làm ở nhà được (ESPGHAN 2014 khuyến cáo 31, phần 7.1). Mẹ phải bỏ sạp cá, tốn tiền giữa mùa biển động; bé thêm một lần sợ thủ thuật qua hậu môn đang nứt, và gia đình dễ xin về giữa chừng.",
+    "chuyen_tuyen": "Chuyển Trung lên tỉnh để soi ruột, sinh thiết hay chụp là sớm: phân su ngày đầu, đi cầu đều tới 8 tuổi, lớn đều, không dấu báo động (ESPGHAN 2014 Bảng 4–5) và bé chưa được điều trị táo bón ngày nào. Mẹ đã bỏ một lần chỉ định xét nghiệm vì tiền, nhiều khả năng sẽ không đi. Khối phân còn nằm đó thì đau, són phân, són tiểu tiếp diễn.",
+    "theo_doi": "Giữ Trung lại phòng khám nhiều giờ để thụt và chờ đi cầu “cho chắc” là không cần: không có dấu tắc ruột để canh, PEG uống tại nhà đủ làm sạch (QĐ 3312 mục 5.2b). Bé đang đau vết nứt, thêm thủ thuật dễ làm nín nhịn nặng hơn; mẹ mất buổi chợ mà phần quyết định vẫn là uống thuốc đúng liều nhiều tuần."
+   },
+   "loi_mo": "Bác sĩ ơi, thằng nhỏ nhà em đau bụng hoài, dạo này còn đi chảy ra quần. Chắc bữa ăn đồ biển tới giờ chưa hết. Bác sĩ coi rồi cho ít thuốc cầm thôi nghen, đừng bắt làm xét nghiệm này kia.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "100/64",
+    "nhiet": "36,7",
+    "nhip_tho": 20,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đau bụng từng cơn, hơn một tháng nay đau nhiều hơn. Quần lót hay dính phân lỏng, mẹ cho là đi chảy do ăn hải sản từ bữa trước chưa dứt. Mẹ chỉ muốn khám rồi lấy thuốc cầm.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Khoảng đầu tháng 10, gần 3 tháng trước, ba đi biển về, cả nhà ăn cua ghẹ, ốc. Tối đó bé đau bụng, ói một lần, đi lỏng hai lần, hôm sau hết. Hai ba ngày sau bé ăn uống ít. Lần đi cầu đầu tiên sau đó phân to cứng, rát, chùi thấy chút máu đỏ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hoàn cảnh khởi phát: sau bữa hải sản, rồi một lần đi cầu đau"
+    },
+    {
+     "id": "so_lan_di",
+     "noi_dung": "Bé kể: 4–5 ngày con mới đi cầu được một lần, cục to, cứng, rặn lâu, rát lắm, hai lần to quá dội không trôi. Trước hồi ăn hải sản ngày nào con cũng đi, phân mềm.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi mẹ thì mẹ nói 'ngày nào nó chẳng đi, đi chảy mà'. Chỉ lộ khi bác sĩ hỏi thẳng bé mấy ngày đi một lần, phân cứng hay mềm, đi có đau không, hoặc cho bé chỉ vào hình dạng phân.",
+     "k": 1,
+     "y": "Đi cầu ít, phân to cứng, đau"
+    },
+    {
+     "id": "nin_nhin",
+     "noi_dung": "Mót là bé khép chặt chân, đứng nhón, bấu vào ghế cho qua cơn. Ở trường không vào nhà vệ sinh vì hôi, sợ đau, sợ bạn đập cửa.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Lộ khi bác sĩ hỏi bé nhẹ nhàng: lúc mót con làm gì, ở trường con đi cầu ở đâu, con sợ gì.",
+     "k": 1,
+     "y": "Nín nhịn đi cầu"
+    },
+    {
+     "id": "son_phan",
+     "noi_dung": "Khoảng 5 tuần nay ngày nào quần cũng dính phân nhão một hai lần, bé không biết nó ra lúc nào. Bé giấu mấy cái quần dơ dưới gầm giường vì sợ mẹ la.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ chỉ biết 'thỉnh thoảng dính quần'. Bé chịu kể khi bác sĩ nói chuyện này nhiều bạn gặp, không phải lỗi của con, rồi mới hỏi tiếp.",
+     "k": 1,
+     "y": "Són phân mỗi ngày (bé giấu)"
+    },
+    {
+     "id": "tieu",
+     "noi_dung": "Hơn 3 tuần nay mót tiểu gấp, vài lần són ít nước tiểu ra quần ban ngày, hai đêm đái dầm (bé hết đái dầm từ lúc 5 tuổi). Không tiểu buốt, không sốt, không khát nhiều, không sụt cân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiểu gấp, són tiểu, đái dầm trở lại"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Từ bữa đó mẹ cấm đồ biển, cấm luôn rau sống, trái cây vì sợ 'lạnh bụng'; bé ăn cơm với chà bông, trứng chiên, mì gói. Ở trường bé cố uống ít nước để khỏi đi vệ sinh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kiêng rau quả, uống ít"
+    },
+    {
+     "id": "hai_san",
+     "noi_dung": "Trước bữa đó bé ăn tôm, cá, cua thường xuyên không sao. Mẹ cấm ở nhà, nhưng sau đó hai lần bà ngoại vẫn cho ăn tôm, bé không nổi mẩn, không ngứa, không ói, không đau thêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có kiểu phản ứng lặp lại với hải sản"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Không sốt, không ói ra dịch xanh vàng, vẫn xì hơi được, bụng không to dần. Không máu lẫn trong phân, không phân đen, phân không dẹt như sợi. Vẫn chạy nhảy, không sụt cân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu báo động, không dấu tắc ruột"
+    },
+    {
+     "id": "tu_nho",
+     "noi_dung": "Sinh đủ tháng, đi phân su ngay ngày đầu. Từ nhỏ đến trước đợt này đi cầu đều, phân mềm. Chưa mổ bụng, không bệnh mạn tính. Lớn đều theo sổ sức khỏe của trường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử: phân su, tăng trưởng, chưa mổ bụng"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Hiện không uống thuốc gì. Không uống sắt, canxi hay thuốc ho.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng: không"
+    },
+    {
+     "id": "kham_truoc",
+     "noi_dung": "Hơn một tháng trước, mới dính quần, mẹ đưa đi phòng mạch tư. Ở đó cho men vi sinh với berberin 5 ngày vì 'tiêu chảy', dặn làm siêu âm, xét nghiệm máu, thử dị ứng hải sản. Mẹ lấy thuốc rồi về, không làm vì tốn. Trước nữa, ngay sau bữa hải sản, có mua men tiêu hóa ở tiệm thuốc. Cả hai chỗ không ai hỏi bé mấy ngày đi một lần, không ai sờ bụng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ không tự kể vì ngại bị trách đã bỏ xét nghiệm. Lộ khi bác sĩ hỏi đã khám, mua thuốc ở đâu, được dặn gì, với giọng không trách, hoặc sau khi nói rõ sẽ chỉ làm cái thật cần.",
+     "k": 1,
+     "y": "Đã khám chỗ khác, bị nghĩ là tiêu chảy; bỏ xét nghiệm vì tiền"
+    },
+    {
+     "id": "ong_noi",
+     "noi_dung": "Ông nội bé mổ ung thư ruột già năm ngoái, lúc 68 tuổi. Cả nhà sợ lắm. Ba mẹ bé khỏe, anh chị em không ai bị bệnh ruột, không ai khác bị ung thư ruột hay polyp.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ không tự nói vì sợ bác sĩ bắt cho cháu soi ruột tốn tiền. Lộ khi bác sĩ hỏi cụ thể trong nhà có ai bị bệnh đường ruột hay ung thư, nhất là ông bà.",
+     "k": 1,
+     "y": "Tiền sử gia đình: ông nội ung thư đại tràng"
+    },
+    {
+     "id": "kinh_te",
+     "noi_dung": "Ba đi bạn ghe, mùa này biển động nằm bờ gần cả tháng; mẹ bán cá ở chợ, ngày được ngày không. Mẹ sợ tờ phiếu xét nghiệm vài trăm ngàn tới cả triệu, sợ soi ruột phải lên tỉnh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lý do thật: khó khăn tiền bạc, ngại xét nghiệm"
+    },
+    {
+     "id": "truong",
+     "noi_dung": "Ở lớp có bạn kêu 'thằng Trung hôi', cô giáo nhắn mẹ. Bé xin nghỉ học hai buổi, không chịu đi đá banh với bạn.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Ảnh hưởng ở trường"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, hơi ngại, ngồi khép chân, thỉnh thoảng cựa quậy. Da niêm hồng, môi hơi khô, nếp véo da mất ngay, mắt không trũng: chưa mất nước. Không sốt, không vàng da.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân nặng 25 kg, chiều cao 127 cm. Sổ sức khỏe đầu năm học (tháng 9): 24,6 kg, 126 cm: không sụt cân, vẫn lớn.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng hơi đầy vùng dưới, di động theo nhịp thở, không sẹo mổ. Mềm; sờ thấy khối chắc, ấn lõm, nằm ở hố chậu trái lan lên trên xương mu (khối phân). Ấn quanh đó hơi tức, không phản ứng thành bụng, không đau hố chậu phải. Gan lách không to, nghe nhu động ruột bình thường. Hai lỗ bẹn không có khối.",
+     "k": 1
+    },
+    "quan_sat_hau_mon": {
+     "a": "Quần lót dính phân nhão. Hậu môn đúng vị trí. Một vết nứt nông ở mép sau (6 giờ), da quanh hơi đỏ. Không lỗ dò, không sẹo, không thấy giun. Vùng cùng cụt không lõm da, không búi lông, rãnh liên mông thẳng. Bé không quá sợ hãi khi khám.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Đã giải thích, có mẹ bên cạnh, bôi trơn, làm thật nhẹ: bé đau ở vết nứt. Ngay trên cơ thắt là khối phân to cứng lấp đầy bóng trực tràng giãn. Cơ thắt bình thường, không hẹp; rút ngón tay không có phân hay hơi phụt ra; găng không dính máu trộn phân.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Dáng đi bình thường, đi gót và đi mũi chân được. Trương lực, sức cơ hai chân bình thường; phản xạ gân gối, gân gót đều hai bên. Phản xạ co hậu môn còn.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to. Không hạch cổ, hạch thượng đòn.",
+     "k": 0
+    },
+    "tiet_nieu": {
+     "a": "Không sờ thấy cầu bàng quang sau khi bé đi tiểu. Chạm thận âm tính.",
+     "k": 0
+    },
+    "da": {
+     "a": "Da không nổi mề đay, không chàm, không ban, không vàng.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 88 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 88 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, đều, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 20 l/p, không co lõm. Rì rào phế nang rõ hai bên, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 20 l/p. Không co lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "co_xuong_khop": {
+     "a": "Cột sống thẳng, không điểm đau vùng thắt lưng – cùng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ua": {
+     "v": "u",
+     "r": "Tỷ trọng 1,020; bạch cầu âm, nitrit âm, máu âm, protein âm, đường âm.",
+     "n": "Nên làm, rẻ: bé mới tiểu gấp, són tiểu, đái dầm lại. EAU Paediatric Urology 2026 mục 13.2.2: xét nghiệm và cấy nước tiểu là cần để loại nhiễm khuẩn tiết niệu ở trẻ có triệu chứng đường tiểu dưới. Đường âm cũng giúp gạt đái tháo đường."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Bạch cầu âm, nitrit âm, máu âm, đường âm.",
+     "n": "Chấp nhận thay tổng phân tích nước tiểu khi cần tiết kiệm."
+    },
+    "cay_nuoc_tieu": {
+     "v": "a",
+     "r": "Không mọc vi khuẩn.",
+     "n": "Chấp nhận: EAU 2026 mục 13.2.2 có nêu cấy. Tổng phân tích âm, không sốt, không buốt nên có thể chờ, đỡ tốn cho gia đình (cân nhắc của người viết ca)."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Hb 128 g/L · BC 7,4 G/L · TC 300 G/L",
+     "n": "Không cần: táo bón chức năng chẩn đoán bằng hỏi bệnh và khám (QĐ 3312 Táo bón mục 4, tr. 332; ESPGHAN 2014 khuyến cáo 2, tr. 262). Da niêm hồng, không sụt cân, không máu lẫn phân nên không cần tìm thiếu máu."
+    },
+    "crp": {
+     "v": "n",
+     "r": "CRP 2 mg/L",
+     "n": "Không cần: không sốt, không dấu báo động (ESPGHAN 2014 Bảng 5, tr. 265)."
+    },
+    "lyte": {
+     "v": "n",
+     "r": "Na 139 · K 4,0 · Cl 103 mmol/L",
+     "n": "Không cần: đợt ói, đi lỏng đã qua gần 3 tháng, hiện không mất nước; tài liệu đã tải không nêu điện giải đồ trong táo bón chức năng."
+    },
+    "tsh": {
+     "v": "n",
+     "r": "TSH 2,1 mUI/L · FT4 15 pmol/L",
+     "n": "Không làm thường quy khi không có dấu báo động (ESPGHAN 2014 khuyến cáo 13, tr. 266); QĐ 3312 mục 3.2.4: chỉ khi nghi táo bón thực thể."
+    },
+    "celiac": {
+     "v": "n",
+     "r": "Anti-tTG IgA âm tính",
+     "n": "Không cần: ESPGHAN 2014 khuyến cáo 13 (tr. 266); bé lớn đều."
+    },
+    "canxi": {
+     "v": "n",
+     "r": "Canxi toàn phần 2,40 mmol/L",
+     "n": "Không cần: ESPGHAN 2014 khuyến cáo 13 (tr. 266)."
+    },
+    "glu": {
+     "v": "n",
+     "r": "5,1 mmol/L",
+     "n": "Không cần: không khát nhiều, không sụt cân; nước tiểu không có đường thì đủ."
+    },
+    "xq_bung": {
+     "v": "n",
+     "r": "Ứ phân nhiều ở đại tràng trái và trực tràng; không mức nước – hơi.",
+     "n": "Không cần: đã sờ rõ khối phân, vẫn xì hơi, không nôn. X-quang không dùng thường quy để chẩn đoán táo bón, chỉ khi nghi ứ phân mà không khám được (ESPGHAN 2014 khuyến cáo 6–7, tr. 265; QĐ 3312 mục 3.2.1)."
+    },
+    "abdus": {
+     "v": "n",
+     "r": "Trực tràng giãn chứa đầy phân; gan, mật, lách, hai thận bình thường.",
+     "n": "Không cần: ESPGHAN 2014 khuyến cáo 10 (tr. 265) không dùng siêu âm trực tràng để chẩn đoán táo bón; kết quả không đổi điều trị, mà gia đình đang khó."
+    },
+    "soi_phan": {
+     "v": "n",
+     "r": "Phân cứng; không hồng cầu, không bạch cầu, không thấy trứng hay ký sinh trùng.",
+     "n": "Không cần: phân nhão dính quần là phân tràn quanh khối ứ (QĐ 3312 mục 3.1.1), không phải tiêu chảy còn sót sau bữa hải sản."
+    },
+    "cay_phan": {
+     "v": "n",
+     "r": "Không mọc vi khuẩn gây bệnh.",
+     "n": "Không cần: đợt đau bụng sau bữa ăn hết trong một ngày, từ đó không sốt, không tiêu chảy thật."
+    },
+    "test_lay_da": {
+     "v": "n",
+     "r": "Âm tính với dị nguyên hải sản; chứng dương, chứng âm đúng.",
+     "n": "Không cần: không có phản ứng lặp lại mỗi lần ăn (QĐ 3312 Dị ứng thức ăn ở trẻ em, mục 3.2, 4). ESPGHAN 2014 khuyến cáo 11 (tr. 266) không xét nghiệm dị ứng thường quy (nói về đạm sữa bò)."
+    },
+    "ige_tong": {
+     "v": "n",
+     "r": "IgE toàn phần trong giới hạn bình thường.",
+     "n": "Không cần: không giúp gì cho câu hỏi hải sản ở bé này; QĐ 3312 mục 3.3 nêu IgE đặc hiệu với thức ăn nghi ngờ, không phải IgE toàn phần."
+    },
+    "calprotectin": {
+     "v": "n",
+     "r": "Calprotectin phân dưới 50 µg/g.",
+     "n": "Không cần: không tiêu chảy thật, không máu lẫn phân, không sụt cân."
+    },
+    "fit": {
+     "v": "n",
+     "r": "Dương tính nhẹ (dính máu từ vết nứt hậu môn).",
+     "n": "Không làm: FIT là công cụ tầm soát người lớn (Asia-Pacific 2022), không có ở trẻ 8 tuổi trong tài liệu đã tải; bé đang có vết nứt nên kết quả chỉ gây nhiễu."
+    },
+    "noi_soi_dt": {
+     "v": "n",
+     "r": "Niêm mạc đại tràng, trực tràng bình thường, không polyp, không khối.",
+     "n": "Không chỉ định: 8 tuổi, không dấu báo động; một ông nội mắc ung thư lúc 68 tuổi không thuộc các tiêu chí soi sớm ở người thân (Asia-Pacific 2022 Bảng 3, viết cho người lớn)."
+    },
+    "ct_bung": {
+     "v": "n",
+     "r": "Ứ phân đại tràng trái và trực tràng; không tắc ruột, không khối.",
+     "n": "Không cần: lâm sàng không có tắc ruột, thêm tia xạ và chi phí."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Táo bón chức năng có ứ phân và són phân, nứt kẽ hậu môn, nín nhịn; kèm tiểu gấp, són tiểu, đái dầm trở lại; khởi phát sau đợt đau bụng – ói sau bữa hải sản gần 3 tháng trước, chưa được nhận ra",
+     "ok": 1,
+     "n": "Đi cầu 4–5 ngày một lần, phân to cứng, đau, tắc bồn cầu, nín nhịn, són phân hằng ngày, khối phân lớn: đủ ≥ 2 tiêu chuẩn Rome III trên 2 tháng ở trẻ trên 4 tuổi (QĐ 3312 mục 4.1; ESPGHAN 2014 Bảng 2, tr. 261). Táo bón và triệu chứng đường tiểu dưới hay đi cùng nhau (EAU Paediatric Urology 2026 mục 13.1)."
+    },
+    {
+     "t": "Tắc ruột",
+     "n": "Không: vẫn xì hơi, không ói, bụng không chướng căng, nhu động bình thường, chưa mổ bụng, lỗ bẹn không có khối. Tắc ruột ở trẻ lớn thường đau quặn, chướng, không trung tiện, nôn (WHO Pocket book 2013 mục 9.4.3); nôn mật, chướng nặng là dấu báo động (ESPGHAN 2014 Bảng 5)."
+    },
+    {
+     "t": "Ung thư đại trực tràng",
+     "n": "Rất khó xảy ra: 8 tuổi, máu chỉ dính giấy kèm vết nứt, không lẫn trong phân, không sụt cân, da niêm hồng. Ông nội mắc lúc 68 tuổi là người thân bậc hai, không đủ tiêu chí tầm soát sớm (Asia-Pacific 2022 Bảng 3). Tài liệu đã tải không có hướng dẫn tầm soát cho trẻ em; dặn khi lớn khai tiền sử này."
+    },
+    {
+     "t": "Tiêu chảy kéo dài, nhiễm khuẩn hoặc ký sinh trùng sau ăn hải sản",
+     "n": "Không: đợt đi lỏng hết trong một ngày. Phân dính quần bây giờ là phân tràn quanh khối ứ, mẹ hay nhầm với tiêu chảy (QĐ 3312 mục 3.1.1); bé thực ra 4–5 ngày mới đi một lần."
+    },
+    {
+     "t": "Dị ứng hải sản",
+     "n": "Không nghĩ: ăn hải sản trước và sau đợt đó không sao. Dị ứng qua IgE thường xuất hiện trong vòng 1 giờ, tái diễn mỗi lần ăn (QĐ 3312 Dị ứng thức ăn mục 3.2). Táo bón mạn có được kể ở thể không qua IgE (cùng bài, Bảng 1) nhưng ở bé này táo bón nối với một lần đi đau, không theo bữa ăn."
+    },
+    {
+     "t": "Phình đại tràng bẩm sinh (Hirschsprung)",
+     "n": "Không: phân su ngày đầu, đi cầu đều đến 8 tuổi, có nín nhịn và són, lớn đều, rút tay không phụt phân (ESPGHAN 2014 Bảng 4–5, tr. 264–265; QĐ 3312 mục 4.3). Không cần sinh thiết."
+    },
+    {
+     "t": "Nhiễm khuẩn tiết niệu hoặc đái tháo đường gây són tiểu, đái dầm",
+     "n": "Không: không sốt, không buốt, không khát nhiều, không sụt cân; nước tiểu không bạch cầu, nitrit, đường. Xử lý ruột trước, theo dõi đường tiểu (EAU 2026 mục 13.3.1)."
+    },
+    {
+     "t": "Suy giáp",
+     "n": "Không nghĩ: lớn đều, tuyến giáp không to, khởi phát rõ sau một sự kiện (ESPGHAN 2014 Bảng 4–5)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích cho mẹ và bé: đau bụng, “đi chảy”, són tiểu đều do phân ứ; không phải tiêu chảy hay ngộ độc hải sản còn sót nên không cho thuốc cầm, berberin, kháng sinh; bé không cố ý, không la, không trêu",
+     "v": "c",
+     "n": "QĐ 3312 mục 5.2a: giải thích cho cha mẹ và trẻ; mục 3.1.1: són phân hay bị nhầm tiêu chảy. ESPGHAN 2014 khuyến cáo 27 (tr. 268). WHO 2013 Pocket book, mục 5 (Tiêu chảy): không cho trẻ nhỏ thuốc cầm tiêu chảy; kháng sinh chỉ cho vài chỉ định."
+    },
+    {
+     "t": "Làm sạch phân ứ bằng PEG (macrogol) uống 1–1,5 g/kg/ngày, bé 25 kg dùng 30 g/ngày, trong 3 ngày hoặc 3–6 ngày cho tới khi sạch, tối đa 6 ngày",
+     "v": "c",
+     "n": "QĐ 3312 mục 5.2b: 3 ngày. ESPGHAN 2014 khuyến cáo 31 và Bảng 6 (tr. 269): 3–6 ngày, tối đa 6 ngày. Hai cách đều đúng. Đường uống đỡ đụng tới vết nứt."
+    },
+    {
+     "t": "Duy trì ngay sau đó bằng PEG 0,4 g/kg/ngày (10 g/ngày, chỉnh trong 5–20 g) hoặc 1 g/kg/ngày (25 g/ngày)",
+     "v": "c",
+     "n": "ESPGHAN 2014 khuyến cáo 33 (tr. 270), Bảng 6: khởi đầu 0,4 g/kg/ngày, khoảng 0,2–0,8. QĐ 3312 mục 5.2c: PEG 3350 1 g/kg/ngày. Ghi cả hai; 0,4 thận trọng hơn."
+    },
+    {
+     "t": "Uống đều ít nhất 2 tháng, hết triệu chứng ít nhất 1 tháng mới giảm dần; không ngưng khi thấy bé đi được",
+     "v": "c",
+     "n": "ESPGHAN 2014 khuyến cáo 37 (tr. 270). QĐ 3312 mục 5.1: mục tiêu gồm ngừa tái phát."
+    },
+    {
+     "t": "Tập ngồi bồn cầu đều mỗi ngày sau bữa ăn, không ép; ghi nhật ký đi cầu, tiểu; xin cô giáo cho bé đi vệ sinh khi cần",
+     "v": "c",
+     "n": "QĐ 3312 mục 5.2c: huấn luyện đi ngoài; ESPGHAN 2014 khuyến cáo 27 (tr. 268), Hình 2 (nhật ký). Giờ ngồi sau bữa ăn và phối hợp nhà trường: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Bỏ kiêng: ăn lại rau, trái cây, hải sản như trước; uống đủ nước kể cả ở trường; chơi, vận động bình thường; không mua viên chất xơ",
+     "v": "c",
+     "n": "ESPGHAN 2014 khuyến cáo 21–23 (tr. 268): xơ, dịch, vận động mức bình thường; QĐ 3312 mục 5.2c: tăng dịch, chất xơ. Không có kiểu dị ứng để phải kiêng hải sản (QĐ 3312 Dị ứng thức ăn mục 4)."
+    },
+    {
+     "t": "Không làm xét nghiệm máu, X-quang, siêu âm, thử dị ứng, soi ruột; nói rõ vì sao và khi nào mới cần; kê thuốc vừa túi tiền",
+     "v": "c",
+     "n": "ESPGHAN 2014 khuyến cáo 2, 6, 10, 13; QĐ 3312 mục 4: hỏi bệnh và khám là đủ. Gỡ được đúng nỗi lo làm gia đình bỏ dở lần trước."
+    },
+    {
+     "t": "Trấn an về ông nội: bé không cần soi ruột vì chuyện này; khi lớn nhớ khai tiền sử; khám lại nếu máu lẫn trong phân, sụt cân, xanh xao",
+     "v": "c",
+     "n": "Asia-Pacific 2022 Statement 9 (hỏi tiền sử gia đình), Bảng 3; ESPGHAN 2014 Bảng 5 (máu khi không có nứt kẽ, chậm lớn)."
+    },
+    {
+     "t": "Hẹn tái khám sau 2 tuần, mang nhật ký; đến ngay nếu đau bụng dữ dội, ói (nhất là dịch xanh vàng), bụng chướng căng, không xì hơi, sốt, tiểu buốt, máu lẫn trong phân",
+     "v": "c",
+     "n": "ESPGHAN 2014 Hình 2 (tr. 261): đánh giá lại sau 2 tuần; Bảng 5 (tr. 265). WHO 2013 mục 9.4.3 (dấu tắc ruột)."
+    },
+    {
+     "t": "Lactulose 1–3 mL/kg/ngày chia 2, hoặc 1–2 g/kg 1–2 lần/ngày, khi không mua được PEG",
+     "v": "a",
+     "n": "ESPGHAN 2014 khuyến cáo 35 (tr. 270), Bảng 6; QĐ 3312 mục 5.2c. PEG hiệu quả hơn lactulose (ESPGHAN phần 7.2) nên không là đầu tay khi có PEG."
+    },
+    {
+     "t": "Thụt natri phosphat 2,5 mL/kg (khoảng 60 mL, tối đa 133 mL), ngày 1 lần trong 3–6 ngày, thay PEG để làm sạch khi không có PEG",
+     "v": "a",
+     "n": "ESPGHAN 2014 khuyến cáo 32 (tr. 269), Bảng 6; QĐ 3312 mục 5.2b: trẻ trên 2 tuổi. Bé đang đau vết nứt nên đường uống hơn."
+    },
+    {
+     "t": "Thêm bisacodyl khi đã dùng PEG đúng liều mà vẫn chưa đủ",
+     "v": "a",
+     "n": "Thuốc kích thích là thuốc thêm hoặc bậc hai (ESPGHAN 2014 khuyến cáo 36). Liều ghi khác nhau: 5 mg/ngày ở 3–10 tuổi (ESPGHAN Bảng 6) hoặc 1–3 viên 5 mg/lần từ 2 tuổi (QĐ 3312 mục 5.2c); 5 mg/ngày thận trọng hơn."
+    },
+    {
+     "t": "Cho thuốc cầm tiêu chảy (loperamid, berberin) theo lời mẹ xin",
+     "v": "w",
+     "n": "Không lấy được khối phân, kéo dài ứ. Loperamid gây táo bón là tác dụng phụ hay gặp (BSG IBS 2021, dữ liệu người lớn); WHO 2013 mục 5 không dùng thuốc cầm tiêu chảy cho trẻ nhỏ."
+    },
+    {
+     "t": "Dặn tiếp tục kiêng hải sản, rau, trái cây cho “lành bụng”",
+     "v": "w",
+     "n": "Trái với khuyến cáo ăn đủ xơ, đủ nước (ESPGHAN 2014 khuyến cáo 21–22; QĐ 3312 mục 5.2c); không có dị ứng để kiêng."
+    },
+    {
+     "t": "Cho PEG vài ngày, bé đi được thì ngưng",
+     "v": "w",
+     "n": "Phải duy trì ít nhất 2 tháng, giảm dần (ESPGHAN 2014 khuyến cáo 37); khoảng một nửa trẻ đã khỏi vẫn tái phát ít nhất một lần trong 5 năm (tr. 271)."
+    },
+    {
+     "t": "Chuyển lên tỉnh soi ruột, siêu âm, xét nghiệm “cho chắc” trước khi điều trị",
+     "v": "w",
+     "n": "Không có dấu báo động (ESPGHAN 2014 Bảng 5); không xét nghiệm thường quy (khuyến cáo 2, 13). Gia đình dễ bỏ luôn việc điều trị vì tiền, như lần trước."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Táo bón chức năng ở trẻ 8 tuổi (Rome III), diễn ra gần 3 tháng",
+     "Ứ phân (khối phân hố chậu trái, trên xương mu) và són phân do ứ",
+     "Nứt kẽ hậu môn mép sau, nín nhịn vì đau và ngại nhà vệ sinh trường",
+     "Tiểu gấp, són tiểu, đái dầm trở lại đi cùng ứ phân; nước tiểu bình thường",
+     "Khởi phát: đợt đau bụng – ói sau bữa hải sản, ăn uống ít, một lần đi cầu đau, rồi kiêng rau quả",
+     "Biến chứng do bỏ sót: hai nơi trước nghĩ là rối loạn tiêu hóa, tiêu chảy",
+     "Đã loại trên lâm sàng: tắc ruột, ung thư đại trực tràng, dị ứng hải sản, Hirschsprung",
+     "Hoàn cảnh: gia đình khó khăn, sợ xét nghiệm nên giấu lần khám trước và tiền sử ông nội"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi bệnh: đau bụng → hỏi chính bé: mấy ngày đi một lần, cứng, to, đau, máu, nín nhịn → phân dính quần từ khi nào → mốc khởi phát → tiểu → ăn uống, hải sản trước và sau → sốt, ói, xì hơi, sụt cân, phân su → đã khám đâu, uống gì → trong nhà ai bệnh ruột → mẹ lo nhất điều gì.",
+     "“Đi chảy” là cái bẫy của lời kể: hỏi ra thì 4–5 ngày mới đi một lần, còn phân nhão là phân tràn quanh khối ứ (QĐ 3312 mục 3.1.1). Muốn nghe được phải hỏi chính bé, nói trước rằng chuyện này không phải lỗi của con.",
+     "Giấu tiền sử: mẹ không kể lần khám trước và ông nội vì sợ kéo theo xét nghiệm tốn tiền. Hỏi lại không trách (“lần trước người ta dặn gì, có gì khó làm không chị?”) và nói trước là chỉ làm cái thật cần thì mới ra.",
+     "Khám: cân đo đối chiếu sổ → bụng (sờ thấy khối phân, không dấu tắc) → nhìn hậu môn, cùng cụt (vết nứt, không bất thường) → phản xạ, sức cơ hai chân. Thăm trực tràng: QĐ 3312 mục 3.1.2 đưa vào khám thực thể; ESPGHAN 2014 khuyến cáo 4–5 chỉ khuyên khi chẩn đoán còn ngờ (mới 1 tiêu chuẩn), có báo động hoặc khó chữa. Bé đã đủ tiêu chuẩn và đang đau nên làm hay hoãn đều được.",
+     "Chẩn đoán dựa hỏi và khám (QĐ 3312 mục 4; ESPGHAN khuyến cáo 2). Ít nhất 2 tiêu chuẩn Rome III trong ≥ 2 tháng ở trẻ trên 4 tuổi (QĐ 3312 mục 4.1). Tiêu chuẩn Rome V chi tiết cho trẻ: không có trong tài liệu đã tải.",
+     "Tắc ruột: phải loại đầu tiên khi trẻ đau bụng và ít đi cầu. Không ói, vẫn xì hơi, bụng mềm, nhu động bình thường, chưa mổ, không thoát vị (WHO 2013 mục 9.4.3; ESPGHAN Bảng 5).",
+     "Ung thư đại trực tràng: nỗi sợ ngầm của gia đình. Trẻ 8 tuổi, máu chỉ dính giấy có vết nứt, không sụt cân, một người thân bậc hai mắc ở tuổi 68: không tầm soát sớm (Asia-Pacific 2022 Bảng 3; tầm soát người nguy cơ trung bình bắt đầu từ 45 tuổi theo USPSTF 2021 hoặc 50 tuổi theo Asia-Pacific 2022).",
+     "Són tiểu, đái dầm lại: hỏi và thử nước tiểu để gạt nhiễm khuẩn, đái tháo đường; táo bón đi cùng rối loạn đường tiểu dưới, xử lý ruột trước (EAU Paediatric Urology 2026 mục 13.3.1; mục 14.2 về đái dầm).",
+     "Điểm gãy: bữa hải sản được coi là thủ phạm suốt gần 3 tháng; hai nơi trước nhận lời “rối loạn tiêu hóa”, “tiêu chảy” mà không hỏi số lần đi, không sờ bụng; lời dặn xét nghiệm tốn tiền làm mẹ bỏ luôn việc tái khám. Phát hiện muộn làm hồi phục kém hơn (ESPGHAN 2014 tr. 271)."
+    ],
+    "phan_tich_xu_tri": [
+     "Ba bước: làm sạch → duy trì → giảm dần. Làm sạch PEG 1–1,5 g/kg/ngày, 3 ngày (QĐ 3312 mục 5.2b) hoặc 3–6 ngày, tối đa 6 (ESPGHAN khuyến cáo 31): bé 25 kg là 25–37,5 g/ngày. Dặn trước: mấy ngày đầu són có thể nhiều hơn (ESPGHAN phần 7.1: PEG liều cao gây són nhiều hơn thụt), không ngưng.",
+     "Duy trì PEG 0,4 g/kg/ngày chỉnh 0,2–0,8 (ESPGHAN khuyến cáo 33) hoặc 1 g/kg/ngày (QĐ 3312 mục 5.2c). Hai mức khác nhau do nguồn và năm, không nguồn nào nói mức kia có hại; 0,4 thận trọng và đỡ tốn hơn. Ít nhất 2 tháng, hết triệu chứng 1 tháng mới giảm (khuyến cáo 37).",
+     "Không có PEG: thụt để làm sạch, lactulose để duy trì (khuyến cáo 32, 35). Thuốc kích thích như bisacodyl là thuốc thêm (khuyến cáo 36).",
+     "Trả lời đúng nỗi lo tiền: nói thẳng là không cần làm xét nghiệm tốn kém, chỉ một que hoặc tổng phân tích nước tiểu; kê PEG theo gam để mẹ chọn chế phẩm rẻ; tái khám một lần sau 2 tuần (ESPGHAN 2014 Hình 2). Đừng để việc điều trị đứt vì tiền.",
+     "Bỏ kiêng hải sản, rau quả (ESPGHAN khuyến cáo 21–22). Ở trường: xin cô cho đi vệ sinh, mang quần thay, không để bạn trêu (phần phối hợp nhà trường không có trong tài liệu đã tải).",
+     "Không chuyển tuyến lúc này. Chuyển nhi tiêu hóa nếu đã đánh giá lại tuân thủ, liều, ứ phân mà vẫn không đáp ứng, hoặc có dấu báo động (ESPGHAN Hình 2, Bảng 5); “khó chữa” là không đáp ứng điều trị tối ưu ≥ 3 tháng (ESPGHAN 2014 tr. 262).",
+     "Tiên lượng nói thật: bé đã chậm gần 3 tháng. Trẻ được điều trị đúng từ sớm khoảng 80% khỏi không cần thuốc sau 6 tháng, điều trị muộn chỉ 32% (ESPGHAN 2014 tr. 271, số liệu nghiên cứu, không phải của riêng bé). Theo dõi lâu, tái phát thì dùng lại sớm."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "PEG (macrogol) – làm sạch phân ứ",
+      "ham_luong": "Gói bột theo chế phẩm có sẵn (hàm lượng gói: không có trong tài liệu đã tải), tính theo gam",
+      "lieu": "30 g/ngày (1,2 g/kg; khoảng cho phép 25–37,5 g/ngày), chia 2 lần",
+      "duong": "Uống, pha nước theo hướng dẫn trên gói",
+      "thoi_diem": "Sáng và chiều (cách chia lần: chọn cho dễ uống, không có trong tài liệu đã tải)",
+      "so_ngay": "3 ngày (QĐ 3312) hoặc 3–6 ngày tới khi sạch ứ, tối đa 6 ngày (ESPGHAN)",
+      "ghi_chu": "QĐ 3312 mục 5.2b; ESPGHAN 2014 khuyến cáo 31, Bảng 6. Báo trước: són phân có thể tăng vài ngày đầu."
+     },
+     {
+      "thuoc": "PEG (macrogol) – duy trì",
+      "ham_luong": "Gói bột, tính theo gam",
+      "lieu": "10 g/ngày (0,4 g/kg), chỉnh 5–20 g cho phân mềm; hoặc 25 g/ngày (1 g/kg)",
+      "duong": "Uống",
+      "thoi_diem": "Mỗi sáng, bắt đầu ngay sau đợt làm sạch",
+      "so_ngay": "Ít nhất 2 tháng; hết triệu chứng ≥ 1 tháng thì giảm dần",
+      "ghi_chu": "ESPGHAN 2014 khuyến cáo 33, 37; QĐ 3312 mục 5.2c. Phân lỏng nước thì giảm liều, phân cứng lại thì tăng (chỉnh theo đáp ứng)."
+     },
+     {
+      "thuoc": "Lactulose – chỉ khi không mua được PEG",
+      "ham_luong": "Dung dịch uống",
+      "lieu": "25–75 mL/ngày chia 2 (1–3 mL/kg) hoặc 25–50 g mỗi lần, 1–2 lần/ngày (1–2 g/kg)",
+      "duong": "Uống",
+      "thoi_diem": "Sáng, chiều",
+      "so_ngay": "Theo thời gian duy trì",
+      "ghi_chu": "Thay PEG duy trì, không uống cùng. QĐ 3312 mục 5.2c; ESPGHAN 2014 khuyến cáo 35, Bảng 6. Quy đổi mL – g: không có trong tài liệu đã tải; bắt đầu mức thấp."
+     }
+    ],
+    "dan_do": [
+     "Ba ngày đầu (có thể tới 6 ngày) uống PEG liều làm sạch; phân ra nhiều và lỏng là đang tống khối ứ, đừng ngưng, chuẩn bị quần thay, nghỉ ở nhà nếu cần (ESPGHAN 2014 khuyến cáo 31, phần 7.1).",
+     "Sau đó uống liều duy trì mỗi ngày ít nhất 2 tháng, kể cả khi bé đã đi bình thường; muốn giảm thì hỏi bác sĩ (ESPGHAN 2014 khuyến cáo 37).",
+     "Sau bữa ăn cho bé ngồi bồn cầu, có ghế kê chân, không ép, đi được thì khen (cách ngồi và ghế kê không có trong tài liệu đã tải).",
+     "Ghi sổ: ngày đi cầu, phân cứng hay mềm, lần dính quần, lần tiểu dầm.",
+     "Ăn lại rau, trái cây, cá tôm như trước; mang bình nước đi học.",
+     "Không mua thuốc cầm tiêu chảy, kháng sinh. Không la bé vì dơ quần, đái dầm.",
+     "Đến ngay nếu đau bụng dữ dội, ói (nhất là dịch xanh vàng), bụng chướng căng, không xì hơi, sốt, tiểu buốt, máu lẫn trong phân hoặc nhiều; mề đay, sưng môi, khó thở sau ăn thì đi cấp cứu.",
+     "Tái khám sau 2 tuần, mang sổ (ESPGHAN 2014 Hình 2). Khó khăn mua thuốc thì nói, đừng tự ngưng."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Trung uống PEG liều làm sạch 5 ngày; ba ngày đầu són nhiều hơn như đã dặn, ngày thứ năm ra hết khối phân. Hai tuần sau bé đi cầu gần như mỗi ngày, phân mềm, hết đau bụng; tiểu gấp và đái dầm hết sau khoảng một tháng, vết nứt lành. Nhưng gần 3 tháng bị bỏ sót để lại hậu quả: bé còn són vài lần trong hai tháng đầu, vẫn bị bạn gọi biệt danh và ngại vào nhà vệ sinh trường; tháng thứ tư thử giảm liều thì phân cứng lại, phải quay về liều cũ. Gãy ở chỗ: bữa hải sản bị coi là thủ phạm, hai nơi trước không hỏi số lần đi và không sờ bụng, còn lời dặn xét nghiệm tốn kém làm mẹ bỏ tái khám. (Diễn tiến là thiết kế của ca; ESPGHAN 2014 tr. 271: điều trị muộn thì hồi phục kém hơn.)",
+ "nhieu": [
+  "“Đi chảy ra quần”: là són phân do ứ, không phải tiêu chảy; đừng kê thuốc cầm.",
+  "Bữa hải sản: là mốc khởi phát, không phải dị ứng hay nhiễm khuẩn còn sót; không cần thử dị ứng, không cần kiêng.",
+  "Ông nội ung thư ruột: hỏi ra để trấn an đúng chỗ, không phải lý do soi ruột cho trẻ 8 tuổi.",
+  "Són tiểu, đái dầm: dễ kéo sang thận hay đái tháo đường; thử nước tiểu rồi xử lý ruột trước."
+ ],
+ "bai_hoc_bien": [
+  "Giấu tiền sử: phụ huynh giấu lần khám trước vì sợ bị trách bỏ xét nghiệm. Hỏi “lần đó người ta dặn gì, chỗ nào khó làm?” thay vì “sao chị không làm”.",
+  "Biến chứng do bỏ sót: trẻ đau bụng hay “tiêu chảy dính quần” phải được hỏi mấy ngày đi một lần, phân thế nào, có đau, có nhịn không, rồi sờ bụng.",
+  "Khó khăn tiền bạc: chẩn đoán lâm sàng giúp bỏ được xét nghiệm; nói rõ không cần làm gì và vì sao để gia đình yên tâm ở lại điều trị.",
+  "Học sinh 8 tuổi tự khai được: hỏi chính bé, hỏi cả chuyện nhà vệ sinh trường.",
+  "Sau ăn hải sản: mốc thời gian không chứng minh nhân quả; một đợt ói, ăn uống ít rồi một lần đi đau đủ mở vòng nhịn – đau – nhịn.",
+  "Nguồn lực đầy đủ: có máy siêu âm, X-quang không có nghĩa là phải dùng."
+ ],
+ "diem_nho": [
+  "Rome III, trẻ > 4 tuổi: ≥ 2 trong các tiêu chuẩn (đi < 3 lần/tuần; són ≥ 1 lần/tuần; nín nhịn/ứ phân; đi đau, khó; khối phân lớn ở trực tràng; phân to tắc bồn cầu) trong 2 tháng (QĐ 3312 mục 4.1).",
+  "Són phân ở trẻ lớn gợi ý ứ phân, hay bị nhầm với tiêu chảy (QĐ 3312 mục 3.1.1).",
+  "Báo động (ESPGHAN Bảng 5): khởi phát < 1 tháng tuổi, phân su > 48 giờ, phân dẹt, máu khi không có nứt kẽ, chậm lớn, sốt, nôn mật, chướng nặng, bất thường giáp, hậu môn, cùng cụt, chân.",
+  "Làm sạch PEG 1–1,5 g/kg/ngày (3 ngày theo QĐ 3312; 3–6 ngày theo ESPGHAN). Duy trì 0,4 g/kg (ESPGHAN) hoặc 1 g/kg (QĐ 3312), ≥ 2 tháng.",
+  "Són tiểu, đái dầm ở trẻ: luôn hỏi đi cầu; xử lý ruột trước (EAU Paediatric Urology 2026).",
+  "Không X-quang, siêu âm, xét nghiệm thường quy (ESPGHAN khuyến cáo 2, 6, 10, 13)."
+ ],
+ "nguon": [
+  "QĐ 3312 – Bộ Y tế, QĐ 3312/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị bệnh thường gặp ở trẻ em – TL-0037 – ĐÃ ĐỌC: Táo bón (mục 1–5, tr. 330–334); Dị ứng thức ăn ở trẻ em (mục 1–4, tr. 710–714)",
+  "ESPGHAN/NASPGHAN 2014 – Tabbers MM et al, Evaluation and treatment of functional constipation in infants and children, J Pediatr Gastroenterol Nutr 2014;58(2):258–274 – TL-0269 – ĐÃ ĐỌC: Bảng 2–6; Hình 2; khuyến cáo 1–13, 21–37; phần 7, 9",
+  "EAU 2026 – EAU Guidelines on Paediatric Urology – TL-0506 – ĐÃ ĐỌC: mục 12.7.4, 13.1–13.3, 13.6, 14.2",
+  "WHO 2013 – Pocket book of hospital care for children, ấn bản 2 – TL-0250 – ĐÃ ĐỌC: mục 5 (tiêu chảy), 9.4.3 (tắc ruột sau sơ sinh)",
+  "Asia-Pacific 2022 – Third Asia-Pacific consensus on colorectal cancer screening, Gut 2022;71:2152 – TL-0217 – ĐÃ ĐỌC: Statement 9–10, Bảng 3",
+  "USPSTF 2021 – Colorectal Cancer: Screening – TL-0221 – ĐÃ ĐỌC: phạm vi áp dụng",
+  "BSG 2021 – British Society of Gastroenterology guidelines on IBS – TL-0220 – ĐÃ ĐỌC: loperamid (người lớn)",
+  "CHƯA CÓ TRONG TÀI LIỆU ĐÃ TẢI: tiêu chuẩn Rome V chi tiết cho trẻ; hàm lượng gói PEG tại Việt Nam; thuốc bôi nứt kẽ ở trẻ; tư thế, giờ ngồi bồn cầu; phối hợp nhà trường; lịch giảm liều PEG; tầm soát ung thư đại trực tràng cho trẻ có ông bà mắc bệnh; giá thuốc"
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-28: viết mới. Tài liệu: TL-0037, TL-0269, TL-0506, TL-0250, TL-0217, TL-0221, TL-0220.",
+  "Sổ mâu thuẫn đã áp dụng: liều PEG duy trì, nước/xơ, Rome V nhi (NH-1091); lactulose (NH-1074); thời gian làm sạch (NH-1095); thăm trực tràng (NH-1090); tuổi tầm soát ung thư đại trực tràng (HH-0459).",
+  "Thiết kế (không từ tài liệu): bữa hải sản, hai lần khám trước, nghề cha mẹ, ông nội, diễn tiến trong kết cục. Kết cục “biến chứng do bỏ sót”: biến chứng đã có lúc đến khám vì hai nơi trước bỏ sót, không mâu thuẫn đáp án cho về.",
+  "Trẻ em: yếu tố khởi phát giữ “sau ăn hải sản” vì hợp tuổi."
+ ]
+}
