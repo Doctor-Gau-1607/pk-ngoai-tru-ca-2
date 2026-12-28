@@ -1,0 +1,943 @@
+{
+ "ma_ca": "TH-1154",
+ "phien_ban_kho": "0.3",
+ "benh": "TH_benh_gan_do_ruou",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Bệnh gan do rượu",
+  "chan_doan_phai_loai_tru": [
+   "Xơ gan",
+   "Viêm gan virus"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "nghe_nghiep": "Nông dân",
+  "yeu_to_khoi_phat": "Đổi thuốc điều trị",
+  "thuoc_dang_dung": "Thuốc kháng đông đang dùng",
+  "ly_do_that_su_den_kham": "Xin giấy chứng nhận sức khỏe",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Huỳnh Văn Sang",
+  "tuoi": 67,
+  "gioi": "Nam",
+  "nghe": "Làm ruộng, nuôi vịt",
+  "can_nang": 61,
+  "chieu_cao": 165,
+  "xung_ho": "Bác sĩ gọi ông là 'chú'. Ông xưng 'tui', gọi 'bác sĩ'.",
+  "tinh_cach": "Thẳng tính, nói nhanh, ngại đi viện. Tin lời hàng xóm. Nghe giải thích có lý thì chịu làm.",
+  "kieu_nhieu": "Tự uống thuốc 5 ngày trước khi đến nhưng không coi đó là thuốc; hỏi 'đang uống gì' chỉ đưa toa tim. Rượu thì nói giảm 'lai rai vài ly'.",
+  "nguoi_nha": "Vợ đi cùng, xác nhận rượu và thuốc khi được hỏi.",
+  "ten_nguoi_nha": "Trần Thị Lệ",
+  "ngoai_hinh": {
+   "da": "#a9714e",
+   "toc": "#8b857e",
+   "kieuToc": "ngan",
+   "ao": "#5b6b4a",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 2,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#bd8663",
+    "toc": "#4a423c",
+    "kieuToc": "bui",
+    "ao": "#6d5a7e",
+    "aoKieu": "co_tron",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Mệt, ăn kém mấy tuần nay",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Phòng khám không có CT; cần chụp phải gửi bệnh viện tỉnh."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Ông Huỳnh Văn Sang, 67 tuổi, làm ruộng, vợ chở đến vì mệt, ăn kém. Đang theo dõi rung nhĩ, có uống thuốc chống đông. Sinh hiệu: HA 144/88 mmHg, mạch 88 l/p (không đều), nhiệt 36,7 °C, SpO₂ 97%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Ông Sang chưa vàng da, không lú lẫn, không chảy máu, sinh hiệu ổn: giữ lại viện chỉ vì men gan tăng hay vì sợ thuốc mới hại gan là quá tay. Riêng việc cai rượu thì QĐ 2058/2020 (mục 4.3.1) yêu cầu nội trú, còn Canada 2023 (khuyến cáo 5–6) cho làm ngoại trú khi nguy cơ thấp; ông được 3/10 điểm PAWSS và có vợ trông. Đang vướng việc ruộng, bị ép nằm viện ông dễ bỏ về, mất luôn cơ hội chỉnh rượu và thuốc.",
+    "chuyen_tuyen": "Đẩy ông lên tỉnh ngay để 'làm cho ra xơ gan' mà chưa xử trí gì tại chỗ: ông chưa vàng da, chưa có dấu mất bù. Đo đàn hồi gan giữa lúc đang uống nặng dễ cho số cao giả (EASL 2018 tr. 161; ACG 2024 tr. 39), dễ bị gắn nhãn xơ gan oan. Việc gấp hơn là cai an toàn, uống thuốc chống đông cho đều, ngưng thuốc tự mua; đi xa mất ngày công, ông có thể vừa không đi vừa không quay lại."
+   },
+   "loi_mo": "Bác sĩ coi giùm, mấy tuần nay trong người uể oải, ăn không thấy ngon. Coi có thuốc bổ gì cho tui xin ít.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "144/88",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Khoảng ba tuần nay mệt, ăn không ngon, muốn xin thuốc bổ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "trieu_chung",
+     "noi_dung": "Buồn nôn buổi sáng, nặng tức dưới sườn phải âm ỉ, sụt chừng 2 kg. Không sốt, không đau quặn, không ngứa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng gan – tiêu hóa"
+    },
+    {
+     "id": "doi_thuoc",
+     "noi_dung": "Trước uống acenocoumarol, thử INR hằng tháng nhưng mùa gặt bỏ mấy lần, số lên xuống. Năm tuần trước bác sĩ tim ở bệnh viện huyện đổi sang apixaban 5 mg ngày 2 lần. Kèm bisoprolol 2,5 mg và amlodipine 5 mg buổi sáng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đổi thuốc kháng đông 5 tuần trước"
+    },
+    {
+     "id": "tim",
+     "noi_dung": "Rung nhĩ 2 năm, tăng huyết áp 8 năm. Siêu âm tim năm ngoái: van không hẹp, chưa mổ tim. Không đau ngực, không khó thở, không ngất, chưa đột quỵ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chỉ định kháng đông: rung nhĩ không do van"
+    },
+    {
+     "id": "ruou",
+     "noi_dung": "Uống rượu đế chừng 40 độ, chén 30 mL, đã 30 năm. Trước đổi thuốc ngày chừng 5 chén; từ khi đổi thuốc lên chừng 10 chén, ngày nào cũng uống. Chén gần nhất tối qua.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung chỉ nói 'lai rai vài ly'. Chỉ ra số khi bác sĩ hỏi loại rượu, cỡ chén, mấy chén mỗi bữa, mấy ngày một tuần, hoặc hỏi vợ.",
+     "k": 1,
+     "y": "Lượng rượu thật"
+    },
+    {
+     "id": "vi_sao",
+     "noi_dung": "Ông hàng xóm bảo thuốc mới khỏi thử máu là khỏi kiêng cữ. Nghĩ 'thuốc hiện đại rồi', cộng thêm đám tiệc sau gặt nên uống thả.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi từ hồi đổi thuốc ăn uống, rượu chè có gì khác, hoặc bác sĩ dặn gì khi đổi.",
+     "k": 1,
+     "y": "Đổi thuốc làm uống tăng"
+    },
+    {
+     "id": "cai",
+     "noi_dung": "Sáng dậy tay run, vã mồ hôi. Hai năm trước nằm viện vì rung nhĩ, nghỉ rượu 3 ngày cũng run, mất ngủ. Chưa từng co giật, nói sảng, quên chuyện tối trước. Chưa đi cai lần nào, không dùng thuốc ngủ hay chất gì khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng cai, nguy cơ cai nặng"
+    },
+    {
+     "id": "le_thuoc",
+     "noi_dung": "Cứ chiều là thèm; định bớt mấy lần không được; vô bàn là uống quá mức định; phải 10 chén mới 'đã' như 5 chén hồi trước; mấy bữa bỏ thăm ruộng; vợ giận vẫn uống; nhậu xong vẫn chạy xe máy ra đồng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rối loạn sử dụng rượu"
+    },
+    {
+     "id": "tu_uong",
+     "noi_dung": "Năm ngày nay tự mua paracetamol 500 mg uống 2 viên × 3 lần/ngày vì đau nhức, nặng đầu, thêm một gói bột 'giải độc gan' không nhãn thành phần mỗi tối. Không uống diclofenac, aspirin hay thuốc khớp.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'đang uống thuốc gì' chỉ đưa toa tim. Chỉ kể khi hỏi cụ thể thuốc tự mua, thuốc giảm đau, thuốc nam, thực phẩm chức năng, uống mấy ngày.",
+     "k": 1,
+     "y": "Tự uống thuốc 5 ngày"
+    },
+    {
+     "id": "quen_thuoc",
+     "noi_dung": "Hai bữa đi đám đã bỏ cữ apixaban tối vì 'sợ thuốc đụng rượu chảy máu'. Đang tính bỏ luôn vì nghi thuốc mới làm hại gan, gây mệt.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi có quên hay bỏ cữ nào không, nghĩ sao về thuốc mới.",
+     "k": 1,
+     "y": "Tuân thủ kháng đông"
+    },
+    {
+     "id": "am_tinh",
+     "noi_dung": "Không vàng da, bụng không to, không phù, không nôn ra máu, không đi cầu phân đen, không tiểu đỏ, không lú lẫn. Có vài vết bầm nhỏ ở cẳng tay chỗ va chạm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc mất bù và chảy máu"
+    },
+    {
+     "id": "viem_gan",
+     "noi_dung": "Chưa bao giờ thử viêm gan, chưa tiêm ngừa. Không truyền máu, không xăm. Trong nhà không ai bị viêm gan.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguy cơ viêm gan virus"
+    },
+    {
+     "id": "nen",
+     "noi_dung": "Hút thuốc rê hơn 30 năm. Không tiểu đường.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "giay",
+     "noi_dung": "Thật ra đi khám còn để xin giấy khám sức khỏe: hợp tác xã nhận vô tổ trực trạm bơm, hạn nộp cuối tuần. Muốn bác sĩ ghi 'khỏe', đừng ghi bệnh tim hay chuyện rượu, sợ người ta không nhận.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi lần này đi khám còn mong gì, có cần giấy tờ gì không, hoặc đang lo điều gì.",
+     "k": 1,
+     "y": "Lý do thật: xin giấy chứng nhận sức khỏe"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt. Mặt đỏ, giãn mao mạch hai má. Củng mạc không vàng, không phù, không sao mạch, không vú to; lòng bàn tay hơi đỏ. Cân 61 kg, cao 165 cm (BMI 22,4).",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm. Gan dưới bờ sườn phải 3 cm, mật độ hơi chắc, bờ tù, mặt nhẵn, ấn tức nhẹ. Lách không sờ thấy, không gõ đục vùng thấp, không tuần hoàn bàng hệ.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Định hướng đúng, không run vỗ cánh, không thất điều, vận nhãn bình thường, không yếu liệt.",
+     "k": 1
+    },
+    "run_nghi": {
+     "a": "Run nhanh biên độ nhỏ đầu ngón khi duỗi hai tay; lòng bàn tay ẩm.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Loạn nhịp hoàn toàn, tần số tim khoảng 88 l/p, không nghe âm thổi.",
+     "k": 1,
+     "hien": "Nhịp tim không đều, tần số khoảng 88 l/p, không nghe âm thổi."
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "dau_mat_co": {
+     "a": "Tĩnh mạch cổ không nổi. Tuyến mang tai hai bên hơi to. Tuyến giáp không to.",
+     "k": 0
+    },
+    "da": {
+     "a": "Vài vết bầm 1–2 cm ở mặt duỗi cẳng tay. Không chấm xuất huyết, không sao mạch.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân mềm.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Khí sắc hơi lo, tư duy mạch lạc, không ý tưởng tự hại.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Rung nhĩ, tần số thất trung bình 88 l/p, không ST chênh, không sóng Q, QT trong giới hạn.",
+     "ab": 1,
+     "n": "Mọi người bệnh rung nhĩ cần điện tim 12 chuyển đạo xác nhận nhịp và tần số thất (ESC 2024, mục 3.4)."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Hb 138 g/L · MCV 102 fL (to) · tiểu cầu 176 G/L · bạch cầu 6,6 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 6.6,
+      "neu_pct": 58,
+      "neu": 3.83,
+      "lym_pct": 30,
+      "lym": 1.98,
+      "mono_pct": 8,
+      "mono": 0.53,
+      "eos_pct": 3,
+      "eos": 0.2,
+      "baso_pct": 1,
+      "baso": 0.07,
+      "rbc": 4.1,
+      "hgb": 138,
+      "hct": 0.42,
+      "mcv": 102.4,
+      "mch": 33.7,
+      "mchc": 329,
+      "rdw": 13.9,
+      "plt": 176
+     },
+     "n": "Đang dùng kháng đông: cần Hb, tiểu cầu. MCV to hợp uống rượu mạn (EASL 2018, Bảng 5); tiểu cầu để tính FIB-4."
+    },
+    "liver": {
+     "v": "e",
+     "r": "AST 92 U/L (tăng) · ALT 54 U/L (tăng) · AST/ALT 1,7",
+     "ab": 1,
+     "n": "Nghi bệnh gan do rượu (EASL 2018 tr. 159). AST > ALT, hiếm khi quá 300 U/L, hợp rượu (ACG 2017, mục Alcoholic liver disease)."
+    },
+    "chuc_nang_gan": {
+     "v": "e",
+     "r": "GGT 286 U/L (tăng) · bilirubin toàn phần 19 µmol/L · ALP 102 U/L · albumin 39 g/L · PT/INR 1,2",
+     "ab": 1,
+     "n": "Bilirubin, albumin, INR để đánh giá chức năng gan khi nghi xơ hóa nặng (EASL 2018 tr. 159–160) và tính Child-Pugh (QĐ HCC 2020, Phụ lục 4)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 4,6 mmol/L · creatinin 88 µmol/L · eGFR 83",
+     "bang": {
+      "ure": 4.6,
+      "creat": 88,
+      "egfr": 83
+     },
+     "n": "Cần cho liều apixaban (ESC 2024, Bảng 11) và acamprosate (ACG 2024 tr. 37). ClCr Cockcroft-Gault ≈ 62 mL/ph."
+    },
+    "virus_mau": {
+     "v": "e",
+     "r": "HBsAg âm tính · anti-HCV âm tính · anti-HIV âm tính",
+     "n": "Loại viêm gan virus và nguyên nhân phối hợp (EASL 2018 tr. 159)."
+    },
+    "abdus": {
+     "v": "e",
+     "r": "Gan to nhẹ, nhu mô tăng âm lan tỏa mức vừa, bờ đều, không khối. Tĩnh mạch cửa 11 mm, lách 11 cm, không dịch ổ bụng. Tĩnh mạch trên gan và chủ dưới không giãn. Túi mật không sỏi.",
+     "ab": 1,
+     "n": "Có bất thường thì siêu âm (EASL 2018 tr. 159). Thấy nhiễm mỡ, khối, dịch nhưng không xác định được do rượu (tr. 162)."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 137 · K 3,6 · Cl 100 mmol/L",
+     "bang": {
+      "na": 137,
+      "k": 3.6,
+      "cl": 100
+     },
+     "n": "Điện giải trong đánh giá rung nhĩ (ESC 2024, mục 3.4) và trước cai."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH 1,7 mIU/L, FT4 bình thường.",
+     "n": "Xét nghiệm tuyến giáp thuộc đánh giá rung nhĩ (ESC 2024, mục 3.4)."
+    },
+    "glu": {
+     "v": "a",
+     "r": "5,6 mmol/L (đói)",
+     "bang": {
+      "glu": 5.6
+     },
+     "n": "Loại đái tháo đường đi kèm."
+    },
+    "anti_hbs_hbc": {
+     "v": "a",
+     "r": "Anti-HBs < 10 IU/L · anti-HBc toàn phần âm tính",
+     "n": "Người bệnh gan mạn nên tiêm vắc xin viêm gan B (ACG 2024, mục Vaccinations)."
+    },
+    "ferritin_sat": {
+     "v": "a",
+     "r": "Ferritin 280 µg/L · độ bão hòa transferrin 31%",
+     "n": "Loại ứ sắt khi men gan bất thường (EASL 2018 tr. 159; ACG 2017)."
+    },
+    "fibroscan": {
+     "v": "a",
+     "r": "Phải đo ở bệnh viện tỉnh. Hôm nay chưa đo.",
+     "n": "Công cụ đánh giá xơ hóa ở bệnh gan do rượu (ACG 2024, khái niệm 13). Đang uống nặng, AST tăng dễ làm số cao giả: nên hẹn đo sau khi kiêng."
+    },
+    "inr": {
+     "v": "n",
+     "n": "Không dùng INR để theo dõi apixaban: thuốc làm kéo dài PT/INR nhưng xét nghiệm này không giúp đo tác dụng (nhãn Eliquis FDA 2021, mục 12.2 – nguồn bổ sung tự tìm); xét nghiệm đặc hiệu là anti-Xa (ESC 2024, mục 6.7.2)."
+    },
+    "paracetamol_mau": {
+     "v": "n",
+     "n": "Uống liều điều trị, ALT chưa tới 15 lần giới hạn trên; khuyến cáo đánh giá ngộ độc paracetamol đặt ra ở mức men > 15 lần (ACG 2017, khuyến cáo 18)."
+    },
+    "afp": {
+     "v": "n",
+     "n": "Tầm soát ung thư gan dành cho xơ gan do rượu (ACG 2024, mục HCC screening); chưa xác định xơ gan."
+    },
+    "noi_soi": {
+     "v": "n",
+     "n": "Nội soi tìm giãn tĩnh mạch thực quản khi có bằng chứng xơ gan (EASL 2018 tr. 160); không có dấu xuất huyết."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Bệnh gan do rượu, chưa loại xơ gan; rối loạn sử dụng rượu mức nặng, uống tăng sau khi đổi thuốc kháng đông, có triệu chứng cai; rung nhĩ không do van đang dùng apixaban chưa đều; tăng huyết áp; tự uống paracetamol và bột không rõ 5 ngày",
+     "ok": 1,
+     "n": "Uống khoảng 95 g cồn/ngày, gan to, AST > ALT, GGT cao, MCV to, siêu âm nhiễm mỡ; HBsAg, anti-HCV âm."
+    },
+    {
+     "t": "Xơ gan",
+     "n": "Chưa kết luận, chưa loại. FIB-4 ≈ 4,8 cao nhưng đang uống làm AST tăng, tiểu cầu giảm (ACG 2024 tr. 39). Siêu âm bờ đều, lách không to, albumin và bilirubin bình thường. Cần đo đàn hồi gan sau kiêng."
+    },
+    {
+     "t": "Viêm gan virus",
+     "n": "HBsAg âm, anti-HCV âm: không ủng hộ."
+    },
+    {
+     "t": "Tổn thương gan do thuốc (apixaban mới đổi, paracetamol, bột 'giải độc gan')",
+     "n": "Mệt có từ 3 tuần, trước đợt tự uống 5 ngày. Apixaban mới 5 tuần nên chưa loại hẳn. Rượu giải thích được kiểu men; theo dõi men sau khi ngưng rượu và thuốc tự mua, vẫn giữ apixaban."
+    },
+    {
+     "t": "Viêm gan do rượu cấp",
+     "n": "Không vàng da mới, bilirubin 19 µmol/L: không đạt tiêu chuẩn (ACG 2024, Bảng 5)."
+    },
+    {
+     "t": "Gan ứ huyết do suy tim trên nền rung nhĩ",
+     "n": "Không khó thở, không phù, tĩnh mạch cổ không nổi, tĩnh mạch trên gan không giãn."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Can thiệp ngắn kiểu phỏng vấn tạo động lực: phản hồi số gam cồn, men gan, siêu âm; đích bỏ rượu hẳn; nói rõ 'đổi thuốc' không có nghĩa là hết kiêng",
+     "v": "c",
+     "n": "ACG 2024, khuyến cáo 8. Kiêng là đích quan trọng vì cải thiện kết cục ở mọi giai đoạn (EASL 2018 tr. 158); rượu làm tăng nguy cơ chảy máu khi dùng kháng đông (ESC 2024, mục 5.7)."
+    },
+    {
+     "t": "Cai rượu có theo dõi: vợ trông tại nhà, khám lại trong vài ngày, chấm CIWA-Ar, có triệu chứng nặng hoặc CIWA-Ar > 8 thì dùng thuốc dưới theo dõi HOẶC nhập viện cai nội trú",
+     "v": "c",
+     "n": "PAWSS 3 (< 4): cân nhắc cai ngoại trú (Canada 2023, khuyến cáo 5–6); CIWA-Ar > 8 cần thuốc, benzodiazepin ngắn an toàn hơn ở người già, không quá 10–14 ngày (EASL 2018 tr. 158); QĐ 2058/2020 mục 4.3.1 yêu cầu nội trú. Người già dễ sảng run hơn (ACG 2024 tr. 38). Mốc khám lại không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Vitamin B1 (thiamin) uống 200 mg/ngày trước và trong cai; nếu nhập viện thì liều cao 1 g/ngày, nên tiêm",
+     "v": "c",
+     "n": "Canada 2023, Hình 3 (ngoại trú); QĐ 2058/2020, mục 4.3.1 (nội trú)."
+    },
+    {
+     "t": "Tiếp tục apixaban 5 mg × 2 lần/ngày, uống đủ cả hôm có đám; không tự ngưng; dặn dấu hiệu chảy máu",
+     "v": "c",
+     "n": "CHA2DS2-VA 2: kháng đông được khuyến cáo (ESC 2024, mục 6.1). Rối loạn gan nhẹ không chỉnh liều (nhãn Eliquis FDA 2021, 8.7 – nguồn bổ sung). Ngưng sớm làm tăng nguy cơ huyết khối (cùng nhãn, cảnh báo đóng khung)."
+    },
+    {
+     "t": "Ngưng paracetamol 3 g/ngày và bột 'giải độc gan', mang gói đến; tuyệt đối không tự mua thuốc giảm đau chống viêm",
+     "v": "c",
+     "n": "Hỏi thuốc không kê đơn, thảo dược khi men gan bất thường (ACG 2017, khuyến cáo 11). NSAID cùng kháng đông: tìm thuốc giảm đau khác (ESC 2024, Hình 10)."
+    },
+    {
+     "t": "Nếu đau: paracetamol liều thấp, ngắn ngày, dưới 3 g/ngày HOẶC chưa dùng khi men gan đang tăng",
+     "v": "c",
+     "n": "QĐ 361/2014: < 3 g/ngày khi cao tuổi, có bệnh gan (Phụ lục NSAID mục 3.3) hoặc chống chỉ định khi đang tăng men gan (Phụ lục thuốc giảm đau mục 3.1). EASL 2018 tr. 170: thận trọng ở người uống rượu mạn."
+    },
+    {
+     "t": "Thuốc chống tái uống kèm tư vấn: acamprosate HOẶC baclofen HOẶC naltrexone",
+     "v": "c",
+     "n": "ALD còn bù: baclofen (khuyến cáo mạnh), acamprosate/naltrexone (có điều kiện) (ACG 2024, khuyến cáo 9–10). Canada 2023 (khuyến cáo 10): naltrexone, acamprosate bậc 1; EASL 2018 tr. 158 chưa khuyến cáo naltrexone ở ALD."
+    },
+    {
+     "t": "Giấy sức khỏe: nói thẳng hôm nay chưa kết luận vì còn thiếu kết quả; sẽ khám đủ và ghi đúng bệnh, không ghi khống",
+     "v": "c",
+     "n": "Khám đủ chuyên khoa, làm thêm cận lâm sàng khi cần (TT 32/2023, Điều 36.5; 38.3a); cấm lập giấy tờ khống về kết quả khám (Luật KBCB 2023, Điều 7.10). Người có bệnh được tư vấn điều trị (TT 32/2023, Điều 37.3b)."
+    },
+    {
+     "t": "Viết giấy giới thiệu khám gan mật và đo đàn hồi gan ở tỉnh, hẹn đi sau vài tuần kiêng (không khẩn)",
+     "v": "c",
+     "n": "ACG 2024, khái niệm 13–14; EASL 2018 tr. 161 (độ cứng gan giảm khi kiêng). Khoảng chờ cụ thể không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tư vấn bỏ thuốc rê",
+     "v": "c",
+     "n": "Người uống nhiều nên bỏ mọi dạng thuốc lá vì tăng nguy cơ xơ gan (ACG 2024, khuyến cáo 1)."
+    },
+    {
+     "t": "Silymarin kèm theo",
+     "v": "a",
+     "n": "QĐ 2058/2020 mục 4.2 và 4.3.1 có nêu thuốc hỗ trợ gan; bảng khuyến cáo ACG 2024 không có. Không thay được kiêng rượu."
+    },
+    {
+     "t": "Ngưng hoặc tạm ngưng apixaban vì sợ hại gan, chờ men gan về",
+     "v": "h",
+     "n": "Rung nhĩ còn chỉ định; yếu tố nguy cơ chảy máu hiếm khi là lý do ngưng (ESC 2024, mục 6.7.1); ngưng sớm tăng nguy cơ đột quỵ (nhãn Eliquis FDA 2021)."
+    },
+    {
+     "t": "Giảm apixaban còn 2,5 mg × 2 cho 'an toàn gan'",
+     "v": "w",
+     "n": "Không giảm liều khi không đủ tiêu chuẩn: 2/3 gồm tuổi ≥ 80, cân ≤ 60 kg, creatinin ≥ 133 µmol/L (ESC 2024, Bảng 11)."
+    },
+    {
+     "t": "Đổi lại acenocoumarol ngay",
+     "v": "w",
+     "n": "TTR kém trên kháng vitamin K là lý do chuyển sang DOAC (ESC 2024, mục 6.2); ông lại đang uống nhiều và hay bỏ thử INR."
+    },
+    {
+     "t": "Cho carbamazepine để cai rượu ngoại trú",
+     "v": "h",
+     "n": "Canada 2023 (khuyến cáo 6) có nêu cho nguy cơ thấp, nhưng carbamazepine phải tránh khi dùng apixaban (ESC 2024, Hình 9)."
+    },
+    {
+     "t": "Kê diazepam mang về tự uống",
+     "v": "w",
+     "n": "Người cao tuổi tránh benzodiazepin, trừ vài chỉ định như cai rượu (AGS Beers 2023, Bảng 2). Khi cai thì cho theo triệu chứng, có theo dõi (EASL 2018 tr. 158), không kê mang về tự uống."
+    },
+    {
+     "t": "Kê disulfiram cho 'sợ rượu'",
+     "v": "h",
+     "n": "Không dùng ở mọi giai đoạn bệnh gan do rượu (ACG 2024, khuyến cáo 12). QĐ 2058/2020 mục 4.3.1 nêu disulfiram ngoại trú cho nghiện rượu nói chung, không dành riêng cho người có bệnh gan."
+    },
+    {
+     "t": "Kê diclofenac hoặc aspirin cho đỡ đau nhức",
+     "v": "h",
+     "n": "Chống viêm, chống kết tập cộng kháng đông làm tăng chảy máu (ESC 2024, Hình 10; mục 6.3)."
+    },
+    {
+     "t": "Ký ngay giấy 'đủ sức khỏe, không bệnh' cho kịp hạn",
+     "v": "h",
+     "n": "Giấy khống bị cấm (Luật KBCB 2023, Điều 7.10); che rung nhĩ, rượu còn nguy hiểm khi ông trực máy bơm."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Bệnh gan do rượu (gan nhiễm mỡ, AST 92, GGT 286), chưa phân giai đoạn: chưa loại xơ gan",
+     "Rối loạn sử dụng rượu mức nặng (DSM-5), có triệu chứng cai; uống tăng sau đổi thuốc",
+     "Rung nhĩ không do van, CHA2DS2-VA 2, đang dùng apixaban chưa đều; tăng huyết áp",
+     "Tự dùng paracetamol 3 g/ngày và bột không rõ 5 ngày",
+     "Viêm gan B, C: âm tính"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: mốc đổi thuốc (acenocoumarol → apixaban, 5 tuần); đếm chén trước và sau đổi; run buổi sáng, lần nghỉ rượu trước; thuốc tự mua: tên, liều, số ngày (ACG 2017, khuyến cáo 11); có bỏ cữ kháng đông không; còn mong gì ở lần khám này.",
+     "10 chén × 30 mL × 40% × 0,79 ≈ 95 g cồn/ngày (trước đổi thuốc ≈ 47 g) – phép tính của người soạn. Cả hai mức đều vượt 30 g/ngày (EASL 2018 tr. 159) và ngưỡng uống có hại từ 3 ly chuẩn 14 g/ngày (ACG 2024, mục Introduction).",
+     "DSM-5 đạt 8 tiêu chuẩn (≥ 6: mức nặng; EASL 2018, Bảng 2). AUDIT-C ít nhất 11/12 (uống ≥ 4 lần/tuần, ngày thường ≥ 7 ly, ≥ 5 ly hằng ngày; câu hỏi ở EASL 2018, Bảng 3): ≥ 8 là nguy cơ cao (Canada 2023).",
+     "PAWSS = 3/10: có uống trong 30 ngày, từng có hội chứng cai, đang run và vã mồ hôi (Wood và cs., JAMA 2018, Box 2 – nguồn bổ sung). Ngưỡng cao ≥ 4; thang được xây dựng cho người nội trú nên áp dụng ngoại trú phải dè dặt (Wood 2018; Canada 2023).",
+     "Xơ gan: FIB-4 = (67 × 92)/(176 × √54) ≈ 4,8, trên cả ngưỡng cao 2,67 (EASL-EASD-EASO 2024, viết cho MASLD) và 1,45 của EASL 2018 (Bảng 4). Nhưng rượu đang uống làm sai cả AST lẫn tiểu cầu (ACG 2024 tr. 39): chỉ ghi 'chưa loại'.",
+     "Child-Pugh (chỉ có nghĩa nếu đã xơ gan): bilirubin 19 µmol/L, albumin 39 g/L, INR 1,2, không cổ trướng, không bệnh não gan = 5 điểm, nhóm A (QĐ HCC 2020, Phụ lục 4). INR đọc dè dặt vì apixaban làm kéo dài PT/INR. DOAC ở xơ gan Child-Pugh A/B an toàn, hiệu quả như người không xơ gan; không dùng ở Child-Pugh C (Baveno VII, 4.12).",
+     "Tổn thương gan do thuốc: gần như thuốc nào cũng có thể làm tăng men (ACG 2017, mục Drug and supplement-induced liver injury). Không vội đổ cho apixaban: rượu tăng gấp đôi đúng lúc đổi thuốc."
+    ],
+    "phan_tich_xu_tri": [
+     "Thứ tự: an toàn (cai, kháng đông, thuốc tự mua) → đổi hành vi uống → phân giai đoạn gan → giấy sức khỏe.",
+     "Kháng đông: giữ apixaban đủ liều; tương tác phải nhớ là NSAID, aspirin và thuốc cảm ứng men như carbamazepine, rifampicin, phenytoin (ESC 2024, Hình 9, 10). Rượu làm tăng chảy máu qua quên thuốc, tương tác và bệnh gan (ESC 2024, mục 5.7).",
+     "Chọn acamprosate vì không chuyển hóa ở gan (ACG 2024 tr. 37) và hợp đích kiêng hẳn (Canada 2023, khuyến cáo 10B); baclofen, naltrexone cũng đúng.",
+     "Giấy sức khỏe: trả lời trung thực ngay từ đầu, không hứa loại sức khỏe. Nói rõ bệnh đang điều trị được và giấy sẽ ghi theo kết quả khám."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Apixaban (đang dùng, giữ nguyên)",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng, tối",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "Giữ nguyên: ESC 2024, Bảng 11; không đủ tiêu chuẩn giảm liều."
+     },
+     {
+      "thuoc": "Thiamin (vitamin B1)",
+      "ham_luong": "100 mg",
+      "lieu": "2 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn sáng",
+      "so_ngay": "Suốt đợt cai, xem lại mỗi lần hẹn",
+      "ghi_chu": "Canada 2023, Hình 3; nội trú: 1 g/ngày, nên tiêm (QĐ 2058/2020, mục 4.3.1)."
+     },
+     {
+      "thuoc": "Acamprosate",
+      "ham_luong": "333 mg",
+      "lieu": "2 viên × 3 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng, trưa, tối",
+      "so_ngay": "Từ 6 tháng trở lên",
+      "ghi_chu": "Canada 2023, Bảng 3 (liều, thời gian); trên 65 tuổi theo dõi sát (cùng bảng). Chỉnh liều khi ClCr 30–50, tránh khi < 30 (ACG 2024 tr. 37). Thay thế: baclofen 5 mg × 3, tăng mỗi 3–5 ngày tới tối đa 15 mg × 3 (ACG 2024 tr. 37; EASL 2018 tr. 159 ghi trần 80 mg/ngày, số 45 mg thận trọng hơn)."
+     },
+     {
+      "thuoc": "Bisoprolol và amlodipine (đang dùng)",
+      "ham_luong": "2,5 mg và 5 mg",
+      "lieu": "Mỗi thứ 1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "Đang dùng, không đổi; đo lại huyết áp khi đã bỏ rượu (AHA/ACC 2025, mục 5.1)."
+     }
+    ],
+    "dan_do": [
+     "Đặt ngày bỏ rượu, mấy ngày đầu có vợ ở bên; run dữ, vã mồ hôi nhiều, thấy hình lạ, nói lẫn, co giật: vào viện ngay (cai nặng – ACG 2024 tr. 38).",
+     "Uống apixaban đúng hai cữ mỗi ngày, hôm có đám cũng uống; đừng tự bỏ.",
+     "Phân đen, nôn ra máu, tiểu đỏ, đập đầu, chảy máu không cầm; méo miệng, yếu tay chân, nói khó: đi cấp cứu, nói mình đang uống apixaban (dấu đột quỵ FAST – AHA/ASA 2026; xử trí chảy máu – ESC 2024, mục 6.7.2).",
+     "Vàng da, bụng to, phù, lơ mơ: vào viện ngay (dấu mất bù – ACG 2024, mục Introduction).",
+     "Ngưng paracetamol tự uống và gói bột; đem hết thuốc đang có ở nhà tới lần hẹn.",
+     "Chưa bỏ được rượu thì đừng chạy xe máy, đừng đứng máy bơm.",
+     "Hẹn lại trong vài ngày để xem cai, rồi đi tỉnh đo đàn hồi gan theo giấy giới thiệu."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 8 tuần",
+   "tiep_don": "Ông Sang tái khám, vợ đi cùng. Đã lên bệnh viện tỉnh đo đàn hồi gan theo giấy giới thiệu, có mang phiếu. Sinh hiệu: HA 132/80 mmHg, mạch 76 l/p (không đều), nhiệt 36,6 °C, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Gửi ông lên tỉnh sinh thiết gan hay nội soi dù men gan đã bình thường, đàn hồi gan 7,9 kPa và không có dấu tăng áp cửa là không cần: sinh thiết không khuyến cáo cho mọi người nghi bệnh gan do rượu vì xâm lấn, biến chứng nặng như chảy máu trong gan, tràn khí màng phổi khoảng 2% (EASL 2018 tr. 160), mà ông đang dùng kháng đông. Ông tốn tiền, lỡ hạn giấy và mất niềm tin vào việc mình đã làm được.",
+    "nhap_vien": "Ông đang kiêng được 8 tuần, không run, ăn ngủ tốt, men gan về bình thường: không có gì để nằm viện. Nhập viện 'cho chắc' làm ông nghỉ việc, tốn kém, trong khi phần còn lại là giữ kiêng rượu và uống thuốc đều, làm ở nhà và phòng khám."
+   },
+   "loi_mo": "Bác sĩ coi giùm, tui nghỉ rượu rồi, ăn ngủ được lại. Bữa nay ký giấy cho tui được chưa?",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "132/80",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "do",
+     "noi_dung": "Hết mệt, hết buồn nôn, hết tức sườn; ăn ba bữa, lên lại 2 kg, làm ruộng bình thường.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đỡ hoàn toàn"
+    },
+    {
+     "id": "ruou",
+     "noi_dung": "Không uống giọt nào từ sau lần khám đầu; vợ xác nhận. Tuần đầu run, khó ngủ rồi hết; không co giật, không nói sảng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kiêng 8 tuần"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Apixaban đủ hai cữ, vợ chia hộp theo ngày. Acamprosate đều, tuần đầu đi cầu lỏng nhẹ rồi hết. Uống vitamin B1. Không dùng thêm paracetamol hay bột gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ, thuốc tự mua đã ngưng"
+    },
+    {
+     "id": "chay_mau",
+     "noi_dung": "Không phân đen, không chảy máu chân răng, không vết bầm mới; không yếu liệt, không đau ngực, không khó thở.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "An toàn kháng đông"
+    },
+    {
+     "id": "nguy_co",
+     "noi_dung": "Sắp Tết, mấy ông bạn đã hẹn 'nhậu bù'; chiều chiều còn thèm. Ngại từ chối.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguy cơ tái uống"
+    },
+    {
+     "id": "giay",
+     "noi_dung": "Hợp tác xã gia hạn, chờ tờ giấy. Vẫn hỏi: 'Gan hết bệnh rồi thì ghi khỏe được chứ? Còn bệnh tim bác sĩ bỏ giùm được không?'",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Xin giấy chứng nhận sức khỏe"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, da niêm hồng, không vàng, không phù, mặt bớt đỏ. Cân 63 kg.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, gan không sờ thấy dưới bờ sườn, không đau. Lách không to, không dịch.",
+     "k": 1
+    },
+    "run_nghi": {
+     "a": "Không run khi duỗi tay, lòng bàn tay khô.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh táo, định hướng đúng, đi đứng vững, không yếu liệt.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Loạn nhịp hoàn toàn, tần số khoảng 76 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Nhịp tim không đều, tần số khoảng 76 l/p, không nghe âm thổi."
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "mat": {
+     "a": "Kết mạc không vàng, đồng tử đều, thị lực đọc bảng đạt khi đeo kính lão.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "liver": {
+     "v": "e",
+     "r": "AST 30 U/L · ALT 26 U/L (bình thường)",
+     "n": "Xác nhận men gan đã về bình thường sau kiêng rượu, trong khi vẫn dùng apixaban."
+    },
+    "chuc_nang_gan": {
+     "v": "e",
+     "r": "GGT 48 U/L · bilirubin toàn phần 12 µmol/L · ALP 90 U/L · albumin 42 g/L · PT/INR 1,2",
+     "n": "GGT giảm theo kiêng rượu; chức năng gan cần cho kết luận giấy. INR còn dưới ảnh hưởng của apixaban."
+    },
+    "fibroscan": {
+     "v": "e",
+     "r": "Đàn hồi gan 7,9 kPa (đo tuần trước ở tỉnh, sau 7 tuần kiêng, AST lúc đo bình thường).",
+     "n": "Dưới ngưỡng 12,1 kPa của xơ hóa tiến triển ở bệnh gan do rượu (ACG 2024 tr. 39). Ngưỡng này loại trừ tốt hơn là khẳng định (EASL 2018 tr. 161)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Hb 141 g/L · MCV 97 fL · tiểu cầu 214 G/L · bạch cầu 6,4 G/L",
+     "bang": {
+      "wbc": 6.4,
+      "neu_pct": 58,
+      "neu": 3.71,
+      "lym_pct": 31,
+      "lym": 1.98,
+      "mono_pct": 7,
+      "mono": 0.45,
+      "eos_pct": 3,
+      "eos": 0.19,
+      "baso_pct": 1,
+      "baso": 0.06,
+      "rbc": 4.33,
+      "hgb": 141,
+      "hct": 0.42,
+      "mcv": 97.0,
+      "mch": 32.6,
+      "mchc": 336,
+      "rdw": 13.4,
+      "plt": 214
+     },
+     "n": "Hb để theo dõi khi dùng kháng đông; tiểu cầu để tính lại FIB-4."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Creatinin 86 µmol/L · eGFR 85",
+     "bang": {
+      "creat": 86,
+      "egfr": 85
+     },
+     "n": "Theo dõi thận khi dùng apixaban, acamprosate."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Gan không to, còn tăng âm nhẹ, bờ đều, không khối, lách không to, không dịch.",
+     "ab": 1,
+     "n": "Gan nhiễm mỡ do rượu có thể hồi phục sau nhiều tuần kiêng (EASL 2018 tr. 167); không bắt buộc siêu âm lại."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Rung nhĩ, tần số thất 76 l/p, không biến đổi mới.",
+     "ab": 1,
+     "n": "Mạch không đều đã biết; làm khi hồ sơ khám sức khỏe cần."
+    },
+    "virus_mau": {
+     "v": "n",
+     "n": "HBsAg, anti-HCV âm 8 tuần trước, men gan đã bình thường."
+    },
+    "inr": {
+     "v": "n",
+     "n": "Không dùng INR theo dõi apixaban (nhãn Eliquis FDA 2021, mục 12.2)."
+    },
+    "afp": {
+     "v": "n",
+     "n": "Không xơ gan hay xơ hóa tiến triển: không tầm soát ung thư gan (ACG 2024, mục HCC screening)."
+    },
+    "noi_soi": {
+     "v": "n",
+     "n": "Không có bằng chứng xơ gan (EASL 2018 tr. 160)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Bệnh gan do rượu đã hồi phục men gan nhờ ngưng rượu 8 tuần, không bằng chứng xơ hóa tiến triển; rối loạn sử dụng rượu đang kiêng, còn nguy cơ tái uống; rung nhĩ đang dùng apixaban đều; tăng huyết áp ổn hơn",
+     "ok": 1,
+     "n": "AST, ALT, GGT bình thường, đàn hồi gan 7,9 kPa, gan không còn to."
+    },
+    {
+     "t": "Xơ gan",
+     "n": "Không ủng hộ: FIB-4 = (67 × 30)/(214 × √26) ≈ 1,8, đàn hồi gan 7,9 kPa, siêu âm bờ đều, lách không to, albumin và bilirubin bình thường."
+    },
+    {
+     "t": "Viêm gan virus",
+     "n": "HBsAg, anti-HCV âm; men về bình thường khi kiêng."
+    },
+    {
+     "t": "Tổn thương gan do apixaban",
+     "n": "Men gan bình thường dù vẫn uống apixaban đủ liều: không ủng hộ."
+    },
+    {
+     "t": "Đã khỏi hẳn, hết cần theo dõi",
+     "n": "Sai: men gan bình thường không xóa lệ thuộc rượu; uống lại là gan tổn thương lại. Rung nhĩ còn nguyên."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Báo tin rõ ràng: men gan về bình thường nhờ ngưng rượu; chưa phải gan 'như mới', uống lại sẽ bệnh lại; khen cụ thể ông và vợ",
+     "v": "c",
+     "n": "Kiêng rượu kéo dài là cách hiệu quả nhất, có thể đảo ngược tổn thương gan (ACG 2024 tr. 39)."
+    },
+    {
+     "t": "Tiếp tục kiêng hẳn; lập kế hoạch cho Tết và đám tiệc (câu từ chối, nước thay rượu, vợ cùng đi, gọi phòng khám khi muốn uống)",
+     "v": "c",
+     "n": "Đích là kiêng (EASL 2018 tr. 158); với rung nhĩ ESC 2024 (mục 5.7) còn cho tối đa 3 ly chuẩn/tuần, nhưng đã bệnh gan và lệ thuộc thì kiêng hẳn."
+    },
+    {
+     "t": "Tiếp tục thuốc chống tái uống đủ liệu trình (đang dùng acamprosate), phối hợp tư vấn cai nghiện, gia đình",
+     "v": "c",
+     "n": "Canada 2023 (từ 6 tháng); chăm sóc đa chuyên khoa (ACG 2024, khuyến cáo 14)."
+    },
+    {
+     "t": "Giữ apixaban 5 mg × 2 lâu dài, xem lại nguy cơ chảy máu và đột quỵ định kỳ",
+     "v": "c",
+     "n": "ESC 2024, mục 6.1 và 6.7.1."
+    },
+    {
+     "t": "Giấy sức khỏe: khám đủ theo mẫu, ghi đúng rung nhĩ đang dùng kháng đông và bệnh gan do rượu đã về men bình thường; phân loại theo tiêu chuẩn Bộ Y tế; giải thích vì sao không bỏ bệnh tim",
+     "v": "c",
+     "n": "TT 32/2023, Điều 36.5, 37.2–37.3; giấy khống bị cấm (Luật KBCB 2023, Điều 7.10). Giấy có giá trị 12 tháng (Điều 38.4a). Tiêu chuẩn phân loại không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tiêm vắc xin viêm gan B, A, cúm, phế cầu và các vắc xin khác cho người bệnh gan mạn",
+     "v": "a",
+     "n": "ACG 2024, mục Vaccinations."
+    },
+    {
+     "t": "Tiếp tục vận động bỏ thuốc rê",
+     "v": "a",
+     "n": "ACG 2024, khuyến cáo 1."
+    },
+    {
+     "t": "Hẹn 3 tháng: hỏi rượu, men gan, Hb, creatinin; đến sớm nếu uống lại",
+     "v": "c",
+     "n": "Theo dõi tái uống, kháng đông. Mốc 3 tháng do người soạn chọn, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ngưng acamprosate, thôi tái khám vì 'gan khỏi rồi'",
+     "v": "w",
+     "n": "Điều trị rối loạn dùng rượu kéo dài từ 6 tháng (Canada 2023, Bảng 3)."
+    },
+    {
+     "t": "Bảo men gan bình thường thì ngày Tết uống vài ly được",
+     "v": "h",
+     "n": "Đã có bệnh gan và lệ thuộc: uống lại làm tổn thương tiến triển (EASL 2018 tr. 158); thêm nguy cơ chảy máu (ESC 2024, mục 5.7)."
+    },
+    {
+     "t": "Ngưng apixaban vì gan từng tổn thương",
+     "v": "h",
+     "n": "Gan đã ổn, chỉ định kháng đông còn nguyên (ESC 2024, mục 6.1)."
+    },
+    {
+     "t": "Ghi 'không bệnh tim, không bệnh gan' trên giấy theo lời xin",
+     "v": "h",
+     "n": "Luật KBCB 2023, Điều 7.10; người sử dụng lao động giao việc dựa trên giấy, sai là hại chính ông."
+    },
+    {
+     "t": "Chuyển tỉnh sinh thiết gan để 'chắc ăn'",
+     "v": "w",
+     "n": "Sinh thiết không khuyến cáo thường quy (EASL 2018 tr. 160); đang dùng kháng đông."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Bệnh gan do rượu, men gan đã bình thường sau 8 tuần ngưng rượu",
+     "Không bằng chứng xơ hóa tiến triển hay xơ gan (đàn hồi 7,9 kPa, FIB-4 1,8)",
+     "Rối loạn sử dụng rượu đang kiêng, còn thèm, nguy cơ tái uống dịp Tết",
+     "Rung nhĩ, tăng huyết áp: ổn, apixaban đều"
+    ],
+    "phan_tich_chan_doan": [
+     "Đỡ hoàn toàn phải có bằng chứng: hết triệu chứng, gan hết to, AST/ALT/GGT bình thường, có vợ xác nhận kiêng.",
+     "FIB-4 từ 4,8 còn 1,8 khi AST hết cao và tiểu cầu hồi lại: số lúc đang uống bị thổi phồng (ACG 2024 tr. 39). 1,8 dưới ngưỡng thấp 2,0 cho người trên 65 tuổi (EASL-EASD-EASO 2024, viết cho MASLD), còn trên 1,45 của EASL 2018 (Bảng 4), nên kết hợp đàn hồi gan.",
+     "Men giảm trong khi vẫn uống apixaban là bằng chứng thực tế chống lại giả thuyết thuốc mới hại gan; thủ phạm là rượu."
+    ],
+    "phan_tich_xu_tri": [
+     "'Ổn định, khỏi bệnh' ở đây là men gan về bình thường nhờ ngưng rượu. Việc còn lại là giữ: thuốc chống tái uống, kế hoạch Tết, hẹn theo dõi.",
+     "Giấy sức khỏe: xin không ghi bệnh thì trả lời thẳng là không được, kèm lý do và điều làm được: khám đủ, ghi đúng, ghi luôn việc bệnh đang được điều trị ổn.",
+     "Không làm thêm thăm dò xâm lấn khi đã đủ dữ kiện.",
+     "Thiamin: Canada 2023 (Hình 3) nêu dùng trước và trong cai; đã qua cai và ăn đủ thì ngưng cũng được. Thời gian dùng tiếp sau cai không có trong tài liệu đã tải."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Apixaban (đang dùng, giữ nguyên)",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng, tối",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "Giữ nguyên: ESC 2024, Bảng 11."
+     },
+     {
+      "thuoc": "Acamprosate",
+      "ham_luong": "333 mg",
+      "lieu": "2 viên × 3 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng, trưa, tối",
+      "so_ngay": "Đủ ít nhất 6 tháng",
+      "ghi_chu": "Canada 2023, Bảng 3; trên 65 tuổi theo dõi sát; chỉnh theo độ lọc cầu thận (ACG 2024 tr. 37)."
+     },
+     {
+      "thuoc": "Bisoprolol và amlodipine (đang dùng)",
+      "ham_luong": "2,5 mg và 5 mg",
+      "lieu": "Mỗi thứ 1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "Giữ nguyên thuốc đang dùng."
+     }
+    ],
+    "dan_do": [
+     "Giữ kiêng hẳn; dịp Tết đi đám có vợ theo, cầm ly nước ngọt hoặc trà.",
+     "Lỡ uống lại thì đến sớm, đừng bỏ hẹn; đang uống nhiều trở lại thì không tự nghỉ ngang một mình.",
+     "Uống apixaban đều; trước khi nhổ răng, làm thủ thuật hay mua thuốc đau nhức phải nói mình đang dùng kháng đông.",
+     "Phân đen, nôn máu, đập đầu, méo miệng, yếu tay chân: đi cấp cứu.",
+     "Giấy sức khỏe ghi đúng bệnh; đừng xin chỗ khác giấy không khai bệnh.",
+     "Tái khám sau 3 tháng (mốc này không có trong tài liệu đã tải), mang hộp thuốc."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Qua Tết ông vẫn không uống, vợ đi cùng các đám. Sau 3 tháng và 6 tháng men gan vẫn bình thường, apixaban uống đều, không chảy máu, không đột quỵ. Giấy khám sức khỏe ghi đủ rung nhĩ đang dùng kháng đông và bệnh gan do rượu đã ổn men gan; hợp tác xã nhận ông trực trạm bơm ban ngày. Ông nói điều đáng nhất là hỏi lại bác sĩ trước khi tự bỏ thuốc.",
+ "nhieu": [
+  "'Đổi thuốc mới rồi mệt': dễ đổ cho apixaban, trong khi rượu tăng gấp đôi cùng lúc.",
+  "Paracetamol và bột 'giải độc gan' tự uống 5 ngày: chen vào nguyên nhân men gan tăng.",
+  "Lúc đầu chỉ kể mệt; thật ra còn cần giấy khám sức khỏe và muốn đừng ghi bệnh tim, chuyện rượu."
+ ],
+ "bai_hoc_bien": [
+  "Đổi thuốc là mốc phải hỏi: đổi từ gì, vì sao, sau đổi người bệnh đổi thói quen gì.",
+  "Tự uống thuốc trước khi đến: hỏi tên, liều, số ngày, cả thảo dược; đặt lên trục thời gian trước khi quy cho tổn thương gan do thuốc.",
+  "Đang dùng kháng đông: kiểm chỉ định, liều, chức năng gan, thận, tương tác và cữ bỏ; không lấy INR theo dõi apixaban.",
+  "Không CT: siêu âm, FIB-4 và đàn hồi gan đủ cho việc phân giai đoạn.",
+  "Xin giấy sức khỏe: trung thực ngay từ đầu, khám đủ, ghi đúng."
+ ],
+ "diem_nho": [
+  "Nghi bệnh gan do rượu: nam > 30 g/ngày kèm bất thường gan (EASL 2018).",
+  "FIB-4 lúc đang uống dễ cao giả; đo lại sau kiêng, kèm đàn hồi gan.",
+  "DOAC: dùng được Child-Pugh A/B, không dùng Child-Pugh C (Baveno VII 4.12).",
+  "Cai rượu: PAWSS, không ngưng phắt không người trông; thiamin.",
+  "Apixaban: tránh NSAID, carbamazepine, rifampicin, phenytoin.",
+  "Giấy khám sức khỏe không được ghi khống."
+ ],
+ "nguon": [
+  "ACG 2024, Alcohol-Associated Liver Disease (TL-0202): khuyến cáo 1, 8–10, 12, 14; khái niệm 13–14; tr. 37–39; Bảng 5; mục Vaccinations, HCC screening",
+  "EASL 2018, Alcohol-related liver disease (TL-0228): tr. 158–162, 167, 170; Bảng 2–5",
+  "ACG 2017, Abnormal liver chemistries (TL-0231): khuyến cáo 11, 18",
+  "ESC 2024, Atrial fibrillation (TL-0303): mục 3.4, 5.7, 6.1–6.3, 6.7; Bảng 11; Hình 9–10",
+  "Baveno VII 2022 (TL-0074): 4.12",
+  "EASL-EASD-EASO 2024, MASLD (TL-0204): công thức và ngưỡng FIB-4",
+  "Canada 2023, High-risk drinking and AUD (TL-0579): khuyến cáo 5–6, 10; Hình 3; Bảng 3",
+  "QĐ 2058/QĐ-BYT 2020, Bài 7 (TL-0443): mục 4.2, 4.3.1",
+  "QĐ 361/QĐ-BYT 2014 (TL-0286): Phụ lục NSAID mục 3.3; Phụ lục thuốc giảm đau mục 3.1",
+  "Hướng dẫn ung thư biểu mô tế bào gan BYT 2020 (TL-0169): Phụ lục 4 Child-Pugh",
+  "Luật Khám bệnh, chữa bệnh 15/2023/QH15 (TL-0007): Điều 7.10",
+  "TT 32/2023/TT-BYT (TL-0669): Điều 36–38",
+  "AGS Beers 2023 (TL-0022): Bảng 2",
+  "AHA/ACC 2025 tăng huyết áp (TL-0297): mục 5.1",
+  "AHA/ASA 2026, đột quỵ thiếu máu não cấp (TL-0046): công cụ FAST",
+  "Nguồn bổ sung tự tìm: nhãn Eliquis (apixaban) FDA 2021, mục 8.7, 12.2 https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/202155s032lbl.pdf",
+  "Nguồn bổ sung: Wood E và cs., JAMA 2018 (PAWSS, Box 2), https://doi.org/10.1001/jama.2018.10574"
+ ],
+ "phien_ban_ca": "1 – viết mới (2026-12-28)",
+ "ghi_chu_bien_tap": [
+  "Viết 28/12/2026. Gam cồn, AUDIT-C, DSM-5, PAWSS, FIB-4, Child-Pugh, ClCr, eGFR là phép tính của người soạn.",
+  "Mâu thuẫn ghi cả hai theo mục sổ cũ: thiamin, nơi cai rượu, paracetamol khi bệnh gan, naltrexone, trần baclofen, FIB-4 trên 65 tuổi.",
+  "Không có trong tài liệu đã tải: mốc hẹn, khoảng chờ trước khi đo đàn hồi gan, tiêu chuẩn phân loại sức khỏe, thời gian thiamin sau cai.",
+  "Lý do thật (giấy khám sức khỏe) để ẩn: lượt 1 người bệnh chỉ kể mệt, bác sĩ phải hỏi mới ra."
+ ]
+}
