@@ -1,0 +1,801 @@
+{
+ "ma_ca": "TH-0132",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết mới (2027-01-02)",
+ "benh": "TH_kho_tieu_chuc_nang",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Khó tiêu chức năng",
+  "chan_doan_phai_loai_tru": [
+   "Loét dạ dày-tá tràng",
+   "Ung thư dạ dày"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "nghe_nghiep": "Công nhân thủy sản",
+  "yeu_to_khoi_phat": "Đổi thuốc điều trị",
+  "thuoc_dang_dung": "Thuốc kháng đông đang dùng",
+  "ly_do_that_su_den_kham": "Nghi ngờ tác dụng phụ của thuốc",
+  "loai_ket_cuc": "Xử trí đúng nhưng diễn tiến xấu"
+ },
+ "benh_nhan": {
+  "ten": "Tô Thị Hồng Cúc",
+  "tuoi": 47,
+  "gioi": "Nữ",
+  "nghe": "Công nhân phi lê cá ở xưởng chế biến thủy sản",
+  "can_nang": 55,
+  "chieu_cao": 154,
+  "xung_ho": "Bác sĩ gọi là 'chị'. Chị xưng 'em', gọi 'bác sĩ'.",
+  "tinh_cach": "Thẳng tính, nói nhanh kiểu miền Tây, tay còn nứt nẻ vì nước đá. Lo tiền, lo mất ca làm, hay tin lời chị em trong xưởng. Nghe giải thích rõ, có lý thì làm theo.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: ngay đầu buổi đã xin 'đừng cho xét nghiệm nhiều', hỏi giá từng thứ, có thể từ chối nội soi hoặc thử máu nếu không được giải thích cái nào đổi được cách chữa.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#d9a47e",
+   "toc": "#1f1612",
+   "kieuToc": "bui",
+   "ao": "#7a9cc6",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Đầy bụng, no ngang, rát trên rốn; nghĩ thuốc loãng máu mới đổi hại bao tử",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Cơ sở không có máy CT."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Tô Thị Hồng Cúc, 47 tuổi, công nhân phi lê cá, đến một mình trước ca chiều. Chị than đầy bụng, rát trên rốn và nghĩ do thuốc loãng máu mới đổi. Đang dùng thuốc kháng đông. Cân nặng 55 kg, cao 154 cm. Sinh hiệu: HA 118/74 mmHg, mạch 78 l/p, nhiệt 36,6 °C, nhịp thở 16 l/p, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Chị Cúc đầy no, rát sau ăn đã nhiều tháng, không đi cầu phân đen, không nôn máu, không sụt cân, sinh hiệu ổn: cho nhập viện để soi và chỉnh thuốc là quá mức, vì soi kèm sinh thiết không cần ngưng kháng vitamin K khi INR không vượt khoảng điều trị (BSG/ESGE 2021), còn đo và chỉnh INR làm ngoại trú được. Chị ăn lương sản phẩm, nằm viện là mất thu nhập và thêm tiền giường trong lúc đang kẹt tiền. Người vốn sợ tốn kém dễ bỏ về, không quay lại soi.",
+    "chuyen_tuyen": "Chuyển chị lên tỉnh ngay hôm nay để soi cấp cứu và chụp CT là không cần: không có chảy máu tiêu hóa hay dấu báo động khác (VNAGE 2024, khuyến cáo 2), hình ảnh học thường quy không được ủng hộ khi triệu chứng hợp khó tiêu chức năng (Rome V 2026, Clinical Evaluation). Chị tốn tiền xe, mất ngày công, có thể chờ lâu hơn. Việc gấp nhất là nói rõ về thuốc kháng đông và nối lại với bác sĩ theo dõi thì dễ bị bỏ lỡ khi chị chỉ cầm tờ giấy chuyển."
+   },
+   "loi_mo": "Bác sĩ ơi, từ hồi đổi thuốc loãng máu là bao tử em hành hoài. Bác sĩ coi đổi thuốc khác, hay cho em nghỉ thuốc ít bữa được hông? Mà đừng cho xét nghiệm nhiều nghen, em đang kẹt tiền.",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "118/74",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đầy bụng, ăn vô là ngang, rát trên rốn. Nặng hơn từ khi đổi thuốc loãng máu chừng 9 tuần nay. Muốn đổi thuốc hoặc nghỉ thuốc.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "dac_diem",
+     "noi_dung": "Ăn chừng nửa chén đã no ngang, sau ăn đầy ì cả tiếng, giờ là 4–5 ngày một tuần, nhiều bữa bỏ dở. Kèm rát trên rốn trong vòng một, hai giờ sau ăn. Đi cầu xong không đỡ hơn, không đau lan ra lưng hay vai phải, ít khi ợ nóng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khó chịu sau ăn, no sớm, rát thượng vị sau ăn"
+    },
+    {
+     "id": "moc_thoi_gian",
+     "noi_dung": "Nghĩ kỹ thì chừng 8 tháng trước đã hay đầy bụng, ăn ít. Từ khoảng 4 tháng nay tuần nào cũng bị 3 ngày trở lên, tức là trước khi đổi thuốc. Đổi thuốc xong thì nặng thêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng có trước khi đổi thuốc"
+    },
+    {
+     "id": "huyet_khoi",
+     "noi_dung": "14 tháng trước bị huyết khối tĩnh mạch sâu chân trái và thuyên tắc phổi, không rõ vì sao (không mổ, không chấn thương, không dùng thuốc tránh thai). Bác sĩ tỉnh dặn uống thuốc loãng máu lâu dài. Đầu uống rivaroxaban 20 mg mỗi ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chỉ định kháng đông kéo dài"
+    },
+    {
+     "id": "doi_thuoc",
+     "noi_dung": "9 tuần trước xưởng giảm giờ làm, hết kham nổi tiền rivaroxaban, xin đổi sang acenocoumarol: đơn hiện tại viên 4 mg uống nửa viên mỗi tối. Hẹn thử máu mỗi tháng; lần gần nhất cách 5 tuần INR 2,3. Tuần trước tới hẹn mà chưa đi vì hết tiền.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đổi sang kháng vitamin K, trễ hẹn INR"
+    },
+    {
+     "id": "tu_giam_thuoc",
+     "noi_dung": "Chừng 10 ngày nay đau quá nên tự bẻ nhỏ thuốc loãng máu, có bữa uống một phần tư viên, có bữa bỏ luôn. Chưa nói với ai vì sợ bị la.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi cụ thể có uống đủ liều, có bỏ hay bớt cữ nào không, và hỏi nhẹ nhàng, không trách.",
+     "k": 1,
+     "y": "Tự giảm và bỏ liều kháng đông"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Chị chung tổ nói 'thuốc loãng máu ăn lủng bao tử'. Em tin thuốc mới làm hư bao tử, sợ một ngày ói ra máu. Thiệt ra muốn bác sĩ xác nhận đó là tác dụng phụ để được đổi hoặc ngưng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chị nghĩ vì sao bị vậy, chị lo nhất điều gì, hoặc mong bác sĩ làm gì.",
+     "k": 1,
+     "y": "Lý do thật: nghi tác dụng phụ của thuốc"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không uống thuốc giảm đau, thuốc khớp, aspirin, thuốc bắc hay thực phẩm chức năng; nhức mỏi thì xoa dầu. Rát nhiều thì mua gói sữa dạ dày (kháng acid) uống, tuần vài gói. Một tháng nay không uống kháng sinh, không uống thuốc giảm acid dạng viên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc gây khó tiêu, thuốc ảnh hưởng test H. pylori"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Cân không đổi, không nuốt nghẹn, không nuốt đau, không nôn ói, không đi cầu phân đen, không ói ra máu. Không ai trong nhà bị ung thư dạ dày hay thực quản.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu báo động"
+    },
+    {
+     "id": "chay_mau",
+     "noi_dung": "Trước đây đánh răng thỉnh thoảng ra chút máu, không bầm tím lạ. Còn kinh, mấy tháng nay ngày tới hơi thất thường nhưng lượng như mọi khi. Đã thắt ống dẫn trứng sau khi sinh đứa thứ hai.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc chảy máu khi dùng kháng đông; khả năng có thai"
+    },
+    {
+     "id": "chan_phoi",
+     "noi_dung": "Chân trái đứng cả ca thì chiều hơi nặng, y như cả năm nay, không sưng hơn, không nóng đỏ. Không khó thở, không đau ngực, không ho ra máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa có dấu tái phát huyết khối"
+    },
+    {
+     "id": "an_ngu",
+     "noi_dung": "Làm ca 2 giờ chiều đến 10 giờ tối, ăn cơm lúc 11 giờ khuya rồi ngủ, hay ăn cá chiên, thịt mỡ; mỗi ngày 2 ly cà phê sữa để tỉnh. Ngày thường không uống rượu bia, không thuốc lá.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tai_chinh",
+     "noi_dung": "Lương tính theo ký cá, giảm giờ nên tháng còn chừng hai phần ba. Có thẻ BHYT. Xét nghiệm nào thật cần, đổi được cách chữa thì làm; cái khác xin để lại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "nhieu": 1,
+     "y": "Giới hạn chi phí, cần xếp ưu tiên"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Chưa nội soi, chưa thử vi khuẩn dạ dày. Không sỏi mật, không đái tháo đường, không bệnh gan thận.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, niêm mạc hồng, không vàng da, không hạch thượng đòn trái. Không mảng bầm. BMI 23,2, cân không đổi theo sổ khám.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn tức nhẹ vùng thượng vị, không phản ứng thành bụng, không sờ thấy khối, gan lách không to, nghiệm pháp Murphy âm tính.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Cẳng chân trái chu vi lớn hơn bên phải 1 cm, bằng số ghi lúc ra viện; không nóng, không đỏ, ấn bắp chân không đau; da quanh mắt cá hơi sạm.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Phân vàng, không đen, không máu.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 78 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 78 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 16 l/p, phổi không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, nhịp thở 16 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "inr": {
+     "v": "e",
+     "r": "INR 1,4 (khoảng điều trị của chị 2,0–3,0)",
+     "n": "Quyết định an toàn kháng đông hôm nay và điều kiện sinh thiết khi soi: INR đích 2,0–3,0 (ESC 2019 thuyên tắc phổi, mục khuyến cáo điều trị; BYT 2023 dự phòng thuyên tắc huyết khối, bảng liều), không vượt khoảng điều trị trong tuần trước soi (BSG/ESGE 2021).",
+     "ab": 1
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Hb 124 g/L · MCV 86 fL · bạch cầu 7,1 G/L · tiểu cầu 262 G/L",
+     "n": "Rẻ, đổi được quyết định: thiếu máu thì nghĩ chảy máu âm ỉ và soi sớm hơn (VNAGE 2024, khuyến cáo 2 và 4).",
+     "bang": {
+      "wbc": 7.1,
+      "neu_pct": 58.0,
+      "neu": 4.12,
+      "lym_pct": 32.0,
+      "lym": 2.27,
+      "mono_pct": 7.0,
+      "mono": 0.5,
+      "eos_pct": 2.5,
+      "eos": 0.18,
+      "baso_pct": 0.5,
+      "baso": 0.04,
+      "rbc": 4.3,
+      "hgb": 124,
+      "hct": 0.37,
+      "mcv": 86.0,
+      "mch": 28.8,
+      "mchc": 335,
+      "rdw": 13.4,
+      "plt": 262
+     }
+    },
+    "noi_soi": {
+     "v": "e",
+     "r": "Đã đăng ký nội soi dạ dày có thử urease ở bệnh viện huyện, lịch sau 10 ngày, dùng thẻ BHYT. Chưa có kết quả trong lượt này.",
+     "n": "Một lần soi trả lời ba câu: có loét không, có u không, có H. pylori không. Khó tiêu từ 40 tuổi cần soi (VNAGE 2024, khuyến cáo 1; VNAGE 2023, Statement 3); làm test urease nhanh lúc soi (Statement 4)."
+    },
+    "hp_ubt": {
+     "v": "n",
+     "r": "Chưa làm.",
+     "n": "Sẽ thử urease khi soi; làm thêm test thở là trả tiền hai lần. Người cần soi thì chẩn đoán H. pylori bằng sinh thiết (VNAGE 2023, Statement 3)."
+    },
+    "hp_phan": {
+     "v": "n",
+     "r": "Chưa làm.",
+     "n": "Như test thở: thử urease khi soi đã đủ (VNAGE 2023, Statement 3, 4)."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Gan, túi mật, đường mật, tụy, lách bình thường.",
+     "n": "VNAGE 2024 khuyến cáo 4 đưa siêu âm vào xét nghiệm nên làm; Rome V 2026 không ủng hộ hình ảnh thường quy. Đang kẹt tiền, không đau kiểu mật thì có thể để sau."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Ure 4,6 mmol/L · Creatinin 68 µmol/L · eGFR > 90",
+     "n": "VNAGE 2024 khuyến cáo 4 (nên làm); Rome V 2026 (không thường quy). Người dùng kháng đông kéo dài cần đánh giá chức năng gan thận định kỳ (ESC 2019, mục theo dõi)."
+    },
+    "liver": {
+     "v": "a",
+     "r": "AST 22 · ALT 18 U/L",
+     "n": "VNAGE 2024 khuyến cáo 4; ESC 2019 (theo dõi gan thận khi kháng đông kéo dài); Rome V 2026 không thường quy."
+    },
+    "glu": {
+     "v": "a",
+     "r": "5,2 mmol/L",
+     "n": "VNAGE 2024 khuyến cáo 4; không đổi xử trí hôm nay."
+    },
+    "soi_phan": {
+     "v": "a",
+     "r": "Không thấy ký sinh trùng.",
+     "n": "VNAGE 2024 khuyến cáo 4 (nước nhiễm ký sinh trùng nhiều); có thể để sau khi có kết quả soi."
+    },
+    "ct_bung": {
+     "v": "n",
+     "n": "Không dấu báo động, không đau kiểu tụy; Rome V 2026 không ủng hộ hình ảnh thường quy; BSG 2022 chỉ nêu CT bụng gấp ở người từ 60 tuổi đau bụng kèm sụt cân.",
+     "r": "Cơ sở không có máy CT."
+    },
+    "ddimer": {
+     "v": "n",
+     "r": "Không làm.",
+     "n": "Không có triệu chứng hay dấu hiệu huyết khối mới để phải chẩn đoán lại; kết quả không đổi việc phải uống lại đủ liều."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Khó tiêu chưa thăm dò, nhiều khả năng khó tiêu chức năng thể khó chịu sau ăn; cần nội soi loại trừ loét, ung thư. Thuốc kháng đông không giải thích được bệnh cảnh; đang tự giảm liều, INR 1,4",
+     "ok": 1,
+     "n": "No sớm, đầy sau ăn, rát sau ăn; có từ khoảng 8 tháng, trước khi đổi thuốc; không dấu báo động. Chẩn đoán khó tiêu chức năng cần loại trừ tổn thương thực thể (Rome V 2026, B1; VNAGE 2024, khuyến cáo 2, 5)."
+    },
+    {
+     "t": "Loét dạ dày – tá tràng",
+     "n": "Rát thượng vị ở người dùng kháng đông phải nghĩ tới; không dùng NSAID, Hb bình thường, phân vàng, nhưng chỉ nội soi mới loại trừ được."
+    },
+    {
+     "t": "Ung thư dạ dày",
+     "n": "Không sụt cân, không nuốt nghẹn, không thiếu máu; vẫn phải soi vì từ 40 tuổi, ở nước có tỉ lệ ung thư dạ dày trung bình đến cao (VNAGE 2024, khuyến cáo 1 và phần bàn luận)."
+    },
+    {
+     "t": "Tác dụng phụ của acenocoumarol",
+     "n": "Thuốc có ghi buồn nôn, chán ăn hiếm gặp (SmPC Sinthrome 4.8), nhưng đầy no đã có trước khi đổi thuốc; VNAGE 2024 Bảng 3 không liệt kê kháng đông trong nhóm thuốc gây khó tiêu."
+    },
+    {
+     "t": "Xuất huyết tiêu hóa do kháng đông",
+     "n": "Phân vàng, không ói máu, Hb 124 g/L, mạch 78 l/p; INR đang thấp."
+    },
+    {
+     "t": "Bệnh đường mật (sỏi túi mật)",
+     "n": "Không đau quặn hạ sườn phải lan vai, Murphy âm tính (VNAGE 2024, Bảng 2 và phần chẩn đoán)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích bệnh đầy no có trước khi đổi thuốc nên không đổ cho thuốc; không tự ngưng hay bớt kháng đông, uống lại đúng liều trong đơn từ tối nay",
+     "v": "c",
+     "n": "Huyết khối không rõ yếu tố thúc đẩy cần kháng đông kéo dài (ESC 2019 thuyên tắc phổi, khuyến cáo kéo dài điều trị). Mọi người bệnh cần được nói rõ nguy cơ huyết khối khi ngưng thuốc và nguy cơ chảy máu khi tiếp tục (BSG/ESGE 2021)."
+    },
+    {
+     "t": "Liên hệ bác sĩ theo dõi kháng đông ngay trong ngày: báo INR 1,4 và việc bỏ liều để quyết liều và hẹn đo INR lại",
+     "v": "c",
+     "n": "INR đích 2,0–3,0 (ESC 2019). Liều bù, có cần thuốc tiêm bắc cầu hay không: không có trong tài liệu đã tải, để bác sĩ kháng đông quyết."
+    },
+    {
+     "t": "Xếp ưu tiên chi phí cùng chị: hôm nay chỉ INR và công thức máu, một lần nội soi có thử H. pylori, các thứ khác để sau; không làm dấu ấn ung thư",
+     "v": "c",
+     "n": "Chọn thứ đổi được quyết định; dấu ấn ung thư không giúp chẩn đoán khó tiêu. Nội soi từ 40 tuổi (VNAGE 2024, khuyến cáo 1); hình ảnh và xét nghiệm thường quy giá trị thấp (Rome V 2026, Clinical Evaluation)."
+    },
+    {
+     "t": "Hẹn nội soi dạ dày trong 1–2 tuần kèm test urease; vẫn uống kháng đông, đo INR trong tuần trước soi (không vượt khoảng điều trị), báo người soi đang dùng acenocoumarol; tái khám khi có kết quả",
+     "v": "c",
+     "n": "Nội soi chẩn đoán có sinh thiết là thủ thuật nguy cơ chảy máu thấp: nên tiếp tục warfarin, bảo đảm INR không vượt khoảng điều trị trong tuần trước (BSG/ESGE 2021; viết cho warfarin, acenocoumarol cùng nhóm kháng vitamin K)."
+    },
+    {
+     "t": "Thuốc vận động dạ dày (itopride 50 mg, 3 lần/ngày) trong lúc chờ soi",
+     "v": "c",
+     "n": "Thuốc vận động là lựa chọn đầu cho thể sau ăn (VNAGE 2024, khuyến cáo 10, Bảng 5; Rome V 2026, Proposed Management Algorithm, xếp thuốc vận động, PPI hay thảo dược làm bậc đầu tùy nơi). Đồng thuận châu Á 2026 (Statement 26) lưu ý itopride không hơn giả dược ở thử nghiệm giai đoạn 3."
+    },
+    {
+     "t": "Bữa nhỏ, bớt đồ chiên mỡ và cà phê; không tự mua thuốc giảm đau chống viêm (NSAID)",
+     "v": "c",
+     "n": "Bữa nhỏ, tránh nhiều mỡ (Rome V 2026, Treatment; VNAGE 2024, khuyến cáo 13). Tránh NSAID khi dùng kháng đông (ESC AF 2024, Hình 9)."
+    },
+    {
+     "t": "Dặn đi ngay khi phân đen, ói máu, chảy máu không cầm; chân sưng đau mới, khó thở, đau ngực, ho ra máu",
+     "v": "c",
+     "n": "Vừa có nguy cơ chảy máu khi dùng kháng đông, vừa có nguy cơ tái phát huyết khối vì INR đang thấp."
+    },
+    {
+     "t": "Gói kháng acid khi rát nhiều trong lúc chờ soi",
+     "v": "a",
+     "n": "ACG 2022 (trào ngược) cho phép dùng kháng acid giảm triệu chứng trong lúc tạm không dùng PPI trước soi. Giờ uống cách acenocoumarol bao lâu: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kê PPI ngay hôm nay, uống tới ngày soi",
+     "v": "w",
+     "n": "Làm test urease dễ âm tính giả: ngưng PPI ≥ 2 tuần trước xét nghiệm H. pylori (VNAGE 2023, Statement 6). Sau soi và lấy mẫu thì dùng được."
+    },
+    {
+     "t": "Không soi: thử H. pylori không xâm lấn rồi diệt, thuốc loãng máu để nguyên",
+     "v": "w",
+     "n": "Chiến lược thử và diệt của ACG/CAG 2017 là cho người dưới 60 tuổi ở Bắc Mỹ; ở Việt Nam khó tiêu từ 40 tuổi cần nội soi (VNAGE 2024, khuyến cáo 1; VNAGE 2023, Statement 3)."
+    },
+    {
+     "t": "Tự đổi lại rivaroxaban hoặc thuốc khác ngay hôm nay vì nghi thuốc hại bao tử",
+     "v": "w",
+     "n": "Không có bằng chứng thuốc gây ra bệnh cảnh này; chị không kham được tiền. ESC 2019 ưu tiên thuốc kháng đông uống trực tiếp hơn kháng vitamin K, nên việc đổi lại là bàn với bác sĩ kháng đông khi có điều kiện."
+    },
+    {
+     "t": "Cho nghỉ thuốc kháng đông vài tuần cho bao tử yên rồi soi",
+     "v": "h",
+     "n": "Tăng nguy cơ tái phát huyết khối ở người từng thuyên tắc phổi không rõ yếu tố; nội soi sinh thiết không cần ngưng kháng vitamin K (BSG/ESGE 2021)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Khó tiêu chưa thăm dò, kiểu khó chịu sau ăn (no sớm, đầy sau ăn, rát sau ăn), nghi khó tiêu chức năng",
+     "Khởi phát khoảng 8 tháng, trước khi đổi thuốc; nặng lên sau đổi thuốc",
+     "Chưa có dấu báo động; chưa loại trừ loét, ung thư (cần nội soi)",
+     "Tiền sử huyết khối tĩnh mạch sâu và thuyên tắc phổi không rõ yếu tố, kháng đông kéo dài bằng acenocoumarol",
+     "Tự giảm, bỏ liều kháng đông; INR 1,4 dưới khoảng điều trị"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: kiểu khó chịu và liên quan bữa ăn → mốc khởi phát so với ngày đổi thuốc → thuốc đang uống và có uống đủ không → dấu báo động và chảy máu → dấu huyết khối → chị nghĩ gì, lo gì → tiền bạc.",
+     "Tiêu chuẩn khó tiêu chức năng: đầy sau ăn hoặc no sớm khó chịu (thể sau ăn: ≥ 2 ngày/tuần, Rome V 2026, B1a), 3 tháng gần đây, khởi phát ≥ 6 tháng trước chẩn đoán, không có bệnh thực thể giải thích được (Rome V 2026, B1). VNAGE 2024 (theo Rome IV) ghi thể sau ăn ≥ 3 ngày/tuần; chị đạt cả hai mốc.",
+     "'Sau khi đổi thuốc' không đồng nghĩa 'do thuốc': hỏi mốc cho thấy triệu chứng có trước 6 tháng. Rome V 2026 khuyên ngưng thuốc không cần thiết có thể gây khó tiêu; kháng đông ở chị là thuốc cần thiết.",
+     "Nội soi: VNAGE 2024 khuyến cáo 1 (từ 40 tuổi); VNAGE 2023 Statement 3 (nữ từ 35 tuổi). ACG/CAG 2017 lấy mốc 60 tuổi cho Bắc Mỹ, không áp cho vùng nhiều ung thư dạ dày; đồng thuận châu Á 2026 Statement 3 cũng khuyên cân nhắc soi ở vùng này.",
+     "Động cơ thật là sợ thuốc làm thủng, chảy máu dạ dày. Không hỏi thì không biết chị đang tự bỏ liều, mà đó mới là nguy cơ lớn nhất hôm nay."
+    ],
+    "phan_tich_xu_tri": [
+     "Việc đầu tiên: an toàn kháng đông. Nói rõ không ngưng, không bớt; nối lại với bác sĩ theo dõi trong ngày (BSG/ESGE 2021; ESC 2019).",
+     "Tiền ít: INR, công thức máu, nội soi kèm urease là đủ để quyết. Sinh hóa, soi phân, siêu âm: VNAGE 2024 khuyến cáo 4 nên làm, Rome V 2026 không thường quy; cả hai đều chấp nhận, ở đây để sau.",
+     "Không dùng PPI trước soi để không làm sai test urease (VNAGE 2023, Statement 6). PPI và thuốc vận động đều là đầu tay cho khó tiêu chức năng (VNAGE 2024, khuyến cáo 7, 10); chọn thuốc vận động lúc này vì chị chưa được soi. Rome V 2026 coi PPI là bậc đầu cho người H. pylori âm tính hoặc đã diệt mà còn triệu chứng.",
+     "Soi khi dùng kháng vitamin K: tiếp tục thuốc, INR không vượt khoảng điều trị trong tuần trước soi (BSG/ESGE 2021). INR đang thấp không cản việc soi nhưng là lý do phải chỉnh ngay."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Acenocoumarol (đang dùng, giữ)",
+      "ham_luong": "Viên 4 mg",
+      "lieu": "Theo đơn bác sĩ kháng đông (hiện ½ viên/ngày); liều bù do bác sĩ kháng đông quyết",
+      "duong": "Uống",
+      "thoi_diem": "Cùng một giờ mỗi tối",
+      "so_ngay": "Dùng tiếp, không tự ngưng",
+      "ghi_chu": "Chỉnh theo INR, đích 2,0–3,0 (ESC 2019). Uống cùng giờ mỗi ngày (SmPC Sinthrome 4.2)."
+     },
+     {
+      "thuoc": "Itopride",
+      "ham_luong": "Viên 50 mg",
+      "lieu": "50 mg × 3 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng, trưa, chiều theo bữa",
+      "so_ngay": "2 tuần đến khi khám lại; tổng đợt đánh giá ở 8 tuần",
+      "ghi_chu": "VNAGE 2024, Bảng 5 (liều), khuyến cáo 11 (đánh giá sau 8 tuần). Giờ uống so với bữa ăn và tương tác với acenocoumarol: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Tối nay uống lại đúng liều thuốc loãng máu trong đơn; trong ngày gọi bác sĩ theo dõi kháng đông, đi đo INR theo hẹn mới.",
+     "Không tự ngưng, bớt hay đổi thuốc loãng máu; khó chịu thì gọi, đừng tự chỉnh.",
+     "Nội soi theo lịch sau 10 ngày; mang đơn thuốc và sổ INR, đo INR trong tuần trước soi (BSG/ESGE 2021); nhịn ăn theo dặn của nơi soi.",
+     "Ăn bữa nhỏ, bớt đồ chiên mỡ, bớt cà phê; không tự mua thuốc giảm đau.",
+     "Đi cấp cứu ngay khi phân đen, ói máu, chảy máu không cầm; chân sưng đau, khó thở, đau ngực, ho ra máu."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 2 tuần",
+   "tiep_don": "Chị Cúc tái khám theo hẹn, mang tờ kết quả nội soi và sổ theo dõi kháng đông. Chị nói đầy bụng có bớt nhưng chưa hết. Cân nặng 55 kg. Sinh hiệu: HA 116/72 mmHg, mạch 74 l/p, nhiệt 36,5 °C, nhịp thở 16 l/p, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện chỉ để điều trị dạ dày và dò liều kháng đông là quá tay: chị ổn định, thuốc đều là thuốc uống, INR đo ngoại trú hai lần mỗi tuần được (SmPC Sinthrome 4.5). Nằm viện nhiều ngày chị mất lương sản phẩm, có thể mất chỗ trong tổ, trong khi thứ chị cần là lịch uống viết rõ, lịch INR và số điện thoại gọi khi có chuyện.",
+    "chuyen_tuyen": "Chuyển lên tỉnh chỉ vì 'đang uống thuốc loãng máu' là không cần khi kết quả soi không có tổn thương cần can thiệp và đã có bác sĩ kháng đông theo dõi INR; việc cần là hai bên phối hợp. Chị tốn tiền đi lại, mất ngày công, dễ hoãn hoặc bỏ điều trị, còn nỗi sợ thuốc hại bao tử không ai giải thích thì có thể lại tự bớt liều."
+   },
+   "loi_mo": "Em đi soi rồi, bác sĩ coi giùm tờ giấy. Bụng bớt chừng phân nửa à, ăn xong còn rát. Mà nếu uống thêm thuốc thì có đụng thuốc loãng máu hông bác sĩ, em sợ chảy máu lắm.",
+   "sinh_hieu": {
+    "mach": 74,
+    "ha": "116/72",
+    "nhiet": "36,5",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "do_mot_phan",
+     "noi_dung": "Từ khi uống thuốc bao tử mới, no ngang bớt nhiều, ăn được gần hết chén. Rát trên rốn sau ăn vẫn còn 2–3 ngày mỗi tuần.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đỡ một phần"
+    },
+    {
+     "id": "khang_dong",
+     "noi_dung": "Sau lần khám đầu đã gặp bác sĩ kháng đông, uống đủ liều được chỉnh, không bỏ bữa nào; đo INR hai lần, lần trước hôm soi trong khoảng cho phép. Soi xong không chảy máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã uống đủ kháng đông"
+    },
+    {
+     "id": "truoc_test",
+     "noi_dung": "Trong một tháng trước ngày soi không uống kháng sinh, không uống PPI. Chưa bao giờ điều trị vi khuẩn dạ dày. Không dị ứng thuốc nào. Đã thắt ống dẫn trứng từ lâu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Test urease tin được, chưa từng diệt, không dị ứng, không có khả năng mang thai"
+    },
+    {
+     "id": "bia_ruou",
+     "noi_dung": "Chủ nhật này xưởng có tiệc tất niên, thường uống vài lon bia với chị em.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi về rượu bia trong hai tuần tới hoặc tiệc tùng sắp đến.",
+     "k": 1,
+     "y": "Có uống bia (tương tác với metronidazol)"
+    },
+    {
+     "id": "gio_ca",
+     "noi_dung": "Ca chiều cấm mang điện thoại, nghỉ giữa ca 15 phút lúc 6 giờ. Sợ uống 'một nắm thuốc' nhiều lần sẽ quên. Nghe nói uống thuốc vi trùng mệt lắm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khả năng tuân thủ phác đồ nhiều lần/ngày"
+    },
+    {
+     "id": "chay_mau2",
+     "noi_dung": "Không đi cầu phân đen, không ói máu, không bầm tím lạ. Kỳ kinh vừa rồi sạch tuần trước, như mọi khi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa chảy máu"
+    },
+    {
+     "id": "bao_dong2",
+     "noi_dung": "Cân không đổi, không nuốt nghẹn, không nôn. Chân và hơi thở như cũ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu báo động mới, không tái phát huyết khối"
+    },
+    {
+     "id": "tien2",
+     "noi_dung": "Tiền thuốc 14 ngày có BHYT đỡ một phần. Thử lại sau này tốn bao nhiêu thì xin tính trước, cái nào rẻ thì làm.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Chi phí xét nghiệm kiểm tra"
+    },
+    {
+     "id": "lo_ung_thu",
+     "noi_dung": "Đọc tờ soi thấy chữ 'viêm' thì sợ lâu ngày thành ung thư; giờ bớt sợ thuốc loãng máu hơn.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, niêm mạc hồng, không bầm tím, không vàng da.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, còn tức nhẹ thượng vị, không khối, Murphy âm tính.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Chu vi cẳng chân trái như lần trước, không nóng đỏ, không đau.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "noi_soi": {
+     "v": "e",
+     "r": "Thực quản bình thường. Niêm mạc hang vị sung huyết nhẹ, không loét, không u, không thấy teo hay dị sản ruột trên nội soi. Tá tràng bình thường. Sinh thiết thử urease: DƯƠNG TÍNH. Cầm máu tự nhiên.",
+     "n": "Đọc kết quả: loại trừ loét và ung thư trên đại thể; nhiễm H. pylori.",
+     "ab": 1
+    },
+    "inr": {
+     "v": "e",
+     "r": "INR 2,4 (hôm nay)",
+     "n": "Mốc trước khi thêm kháng sinh và PPI: metronidazol, tetracyclin, PPI đều có thể làm tăng tác dụng acenocoumarol (SmPC Sinthrome 4.5)."
+    },
+    "hp_ubt": {
+     "v": "n",
+     "r": "Chưa làm.",
+     "n": "Urease đã dương tính; test lại lúc này không thêm gì. Chỉ thử sau điều trị, đúng mốc."
+    },
+    "hp_phan": {
+     "v": "n",
+     "r": "Chưa làm.",
+     "n": "Chưa phải lúc kiểm tra diệt trừ."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Hb 122 g/L · tiểu cầu 255 G/L",
+     "n": "Không có dấu chảy máu; làm làm mốc trước phác đồ cũng được."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Creatinin 66 µmol/L · eGFR > 90",
+     "n": "Đã đánh giá 2 tuần trước thì không cần lặp."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Không thay đổi so với bình thường.",
+     "n": "Không bắt buộc; triệu chứng đã bớt, không đau kiểu mật."
+    },
+    "ct_bung": {
+     "v": "n",
+     "n": "Nội soi không u, không dấu báo động.",
+     "r": "Cơ sở không có máy CT."
+    },
+    "test_thai": {
+     "v": "a",
+     "r": "Âm tính.",
+     "n": "ACG 2024 nêu phụ nữ còn khả năng sinh đẻ là chống chỉ định tương đối của tetracyclin: phải hỏi khả năng có thai trước khi kê. Chị đã thắt ống dẫn trứng nên thử thêm cũng được, không bắt buộc."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Khó tiêu chức năng thể khó chịu sau ăn (kèm rát thượng vị sau ăn), có nhiễm H. pylori cần diệt trừ; đang kháng đông kéo dài bằng acenocoumarol",
+     "ok": 1,
+     "n": "Nội soi không loét, không u; triệu chứng đúng tiêu chuẩn Rome V 2026. Nếu hết triệu chứng bền ≥ 6 tháng sau diệt mới gọi là khó tiêu liên quan H. pylori (Rome V 2026, Pathophysiology)."
+    },
+    {
+     "t": "Loét dạ dày – tá tràng",
+     "n": "Nội soi không thấy ổ loét."
+    },
+    {
+     "t": "Ung thư dạ dày",
+     "n": "Nội soi không thấy u hay tổn thương nghi ngờ, không dấu báo động."
+    },
+    {
+     "t": "Tác dụng phụ của acenocoumarol",
+     "n": "Uống lại đủ liều mà đầy no vẫn bớt nhờ thuốc dạ dày: không ủng hộ thuốc là nguyên nhân."
+    },
+    {
+     "t": "Khó tiêu do H. pylori (viêm dạ dày là nguyên nhân duy nhất)",
+     "n": "Chưa khẳng định được lúc này; chỉ biết sau khi diệt và theo dõi (Rome V 2026)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Diệt H. pylori bằng 4 thuốc có bismuth đủ 14 ngày (PPI, bismuth, tetracyclin, metronidazol), chỉ bắt đầu sau khi báo bác sĩ kháng đông và có lịch INR",
+     "v": "c",
+     "n": "Khó tiêu chức năng có H. pylori nên diệt (VNAGE 2024, khuyến cáo 6; đồng thuận châu Á 2026, Statement 22). Đầu tay ở Việt Nam, 14 ngày (VNAGE 2023, Statement 13, 14A; ACG 2024, Bảng 5)."
+    },
+    {
+     "t": "Đo INR trước, rồi khoảng 2 lần/tuần trong lúc uống và sau khi ngưng thuốc; bác sĩ kháng đông chỉnh liều acenocoumarol, chị không tự đổi",
+     "v": "c",
+     "n": "Metronidazol, tetracyclin, PPI có thể tăng tác dụng acenocoumarol; khi thêm hoặc ngưng một thuốc dùng cùng cần đo đông máu thường xuyên, vd 2 lần/tuần (SmPC Sinthrome 4.5). Với warfarin, metronidazol thuộc nhóm cần giảm liều (ESC AF 2024, Hình 9)."
+    },
+    {
+     "t": "Viết lịch uống khớp giờ ca, nói trước tác dụng phụ (phân sẫm đen, mệt, buồn nôn, tiêu chảy), kiêng rượu bia trong đợt điều trị",
+     "v": "c",
+     "n": "Không tuân thủ là lý do thất bại chính; giải thích tác dụng phụ giúp tuân thủ (VNAGE 2023, Statement 10). Kiêng rượu bia, thuốc lá (Statement 11; uống rượu khi dùng metronidazol dễ nôn, đỏ mặt). Phân sẫm là tác dụng phụ hay gặp (ACG 2024)."
+    },
+    {
+     "t": "Dặn gọi ngay khi bầm tím, chảy máu răng/mũi, kinh ra nhiều, phân đen hắc ín kèm choáng; đến cấp cứu khi chảy máu không cầm; không tự bỏ thuốc loãng máu",
+     "v": "c",
+     "n": "Phân đen do bismuth dễ lẫn với chảy máu tiêu hóa ở người dùng kháng đông: dặn rõ dấu kèm theo."
+    },
+    {
+     "t": "Hẹn thử lại H. pylori bằng thở urê hoặc kháng nguyên phân ≥ 4 tuần sau hết kháng sinh, ngưng PPI ≥ 2 tuần; hoặc không thử và ghi rõ lý do không thuộc nhóm nguy cơ ung thư cao",
+     "v": "c",
+     "n": "VNAGE 2023 (Statement 6, 19, 21) và ACG 2024 (khái niệm chính 4): thử lại mọi người đã điều trị bằng thở urê, hoặc kháng nguyên phân (ACG), sau ≥ 4 tuần; BSG 2022: chỉ xác nhận ở người nguy cơ ung thư dạ dày tăng. Kháng nguyên phân rẻ hơn test thở, hợp khi kẹt tiền."
+    },
+    {
+     "t": "Nếu còn triệu chứng sau diệt: PPI liều chuẩn hoặc thuốc vận động, đánh giá lại; chưa đỡ thì xét thuốc chống trầm cảm ba vòng liều thấp (vd amitriptylin 10 mg trước ngủ)",
+     "v": "a",
+     "n": "VNAGE 2024 khuyến cáo 7, 9, 11 (liều khởi đầu thấp ở phần bàn luận); Rome V 2026. Mốc xét PPI: 4–8 tuần (Rome V), 8 tuần (VNAGE 2024 khuyến cáo 8), 12 tuần (đồng thuận châu Á 2026 Statement 23)."
+    },
+    {
+     "t": "Phác đồ PPI + amoxicillin + levofloxacin + bismuth 14 ngày",
+     "v": "a",
+     "n": "Đầu tay thay thế (VNAGE 2023, Statement 14B); vẫn phải theo dõi INR vì penicillin và quinolon (ESC AF 2024, Hình 9)."
+    },
+    {
+     "t": "Phác đồ 3 thuốc có clarithromycin",
+     "v": "w",
+     "n": "Không dùng vì tỉ lệ thất bại cao (VNAGE 2023, Statement 14C); macrolid cũng tăng tác dụng kháng đông (SmPC Sinthrome 4.5)."
+    },
+    {
+     "t": "Rút còn 7 ngày hoặc giảm liều metronidazol cho INR khỏi tăng",
+     "v": "w",
+     "n": "Giảm hiệu quả, dễ kháng thuốc: phác đồ 14 ngày (VNAGE 2023, Statement 13); khi có bismuth dùng metronidazol ≥ 1.500 mg/ngày (VNAGE 2023, Statement 14, phần bàn luận). Tương tác xử trí bằng đo INR."
+    },
+    {
+     "t": "Không diệt H. pylori vì sợ đụng thuốc loãng máu",
+     "v": "w",
+     "n": "Tương tác theo dõi được bằng INR; bỏ diệt là bỏ cơ hội hết triệu chứng và giảm nguy cơ ung thư (VNAGE 2024, khuyến cáo 3, 6)."
+    },
+    {
+     "t": "Ngưng acenocoumarol 14 ngày trong lúc diệt H. pylori để khỏi chảy máu",
+     "v": "h",
+     "n": "Bỏ kháng đông ở người từng thuyên tắc phổi không rõ yếu tố; các nguồn đã đọc không yêu cầu ngưng khi diệt H. pylori."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Khó tiêu chức năng thể khó chịu sau ăn, đỡ một phần với thuốc vận động",
+     "Nhiễm H. pylori (urease dương tính), niêm mạc sung huyết nhẹ, không loét, không u",
+     "Huyết khối tĩnh mạch – thuyên tắc phổi đang kháng đông kéo dài (acenocoumarol), INR 2,4"
+    ],
+    "phan_tich_chan_doan": [
+     "Nội soi loại loét và ung thư, đúng yêu cầu loại trừ trước khi chẩn đoán khó tiêu chức năng (VNAGE 2024, khuyến cáo 2, 5; Rome V 2026, B1).",
+     "H. pylori có thể là một phần nguyên nhân: diệt trừ chỉ giúp hết triệu chứng ở một phần người bệnh (NNT 7 theo VNAGE 2024; khoảng 15 theo Rome V 2026). Nói trước để chị không nghĩ 'diệt xong là hết'.",
+     "Đỡ một phần sau 2 tuần chưa phải thất bại; thời gian đánh giá điều trị là 8 tuần (VNAGE 2024, khuyến cáo 11)."
+    ],
+    "phan_tich_xu_tri": [
+     "Diệt ngay chứ không hoãn: tương tác là lý do để theo dõi, không phải lý do bỏ điều trị. Hai phác đồ đầu tay của VNAGE đều có kháng sinh và PPI tác động lên kháng vitamin K. Maastricht VI 2022 (Statement 10): chưa có bằng chứng kháng đông làm tăng chảy máu ở người nhiễm H. pylori.",
+     "Liều khác nhau giữa hai nguồn: tetracyclin 500 mg × 3 (VNAGE 2023, Bảng 3) hoặc × 4 (ACG 2024, Bảng 5); metronidazol 500 mg × 3 (VNAGE) hoặc × 3–4 (ACG); bismuth 120–240 mg × 4 (VNAGE) hoặc 120–300 mg × 4 (ACG). Lịch ít cữ hơn dễ theo hơn khi làm ca.",
+     "Chọn PPI: VNAGE 2023 (Statement 12) ghi esomeprazol, rabeprazol diệt trừ tốt hơn PPI thế hệ đầu; SmPC Sinthrome xếp PPI (vd omeprazol) vào thuốc tăng tác dụng; pantoprazol chỉ ghi vài ca lẻ thay đổi INR (EMA). Dùng loại nào cũng đo INR.",
+     "PPI kéo dài để bảo vệ dạ dày được đề nghị khi nguy cơ chảy máu tiêu hóa cao (JSGE 2026, CQ-21; ESC AF 2024, Hình 10). Hồ sơ chị chưa ghi nhận yếu tố này; có dùng tiếp hay không do bác sĩ kháng đông quyết.",
+     "Kháng đông lâu dài: đánh giá lại dung nạp, tuân thủ, gan thận, nguy cơ chảy máu định kỳ (ESC 2019). ESC 2019 ưu tiên kháng đông uống trực tiếp hơn kháng vitamin K; đổi lại khi chị đủ điều kiện là quyết định của bác sĩ kháng đông."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Rabeprazol",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "30 phút trước ăn sáng và ăn tối",
+      "so_ngay": "14 ngày",
+      "ghi_chu": "VNAGE 2023, Bảng 3; ACG 2024 (PPI trước ăn 30–60 phút). Đo INR vì PPI có thể tăng tác dụng acenocoumarol (SmPC Sinthrome 4.5)."
+     },
+     {
+      "thuoc": "Bismuth subcitrat",
+      "ham_luong": "120 mg",
+      "lieu": "120 mg × 4 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Theo bữa ăn và lúc đi ngủ",
+      "so_ngay": "14 ngày",
+      "ghi_chu": "Khoảng liều 120–240 mg (VNAGE 2023, Bảng 3) hoặc 120–300 mg (ACG 2024, Bảng 5) × 4."
+     },
+     {
+      "thuoc": "Tetracyclin",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg × 3 hoặc × 4 lần/ngày (chọn một, ghi rõ trên đơn)",
+      "duong": "Uống",
+      "thoi_diem": "Cùng bữa ăn; liều thứ tư lúc đi ngủ",
+      "so_ngay": "14 ngày",
+      "ghi_chu": "× 3 (VNAGE 2023, Bảng 3) hoặc × 4 (ACG 2024, Bảng 5); không thay bằng doxycyclin (ACG 2024). Hỏi khả năng có thai trước khi kê (ACG 2024: chống chỉ định tương đối ở phụ nữ còn khả năng sinh đẻ); chị đã thắt ống dẫn trứng."
+     },
+     {
+      "thuoc": "Metronidazol",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg × 3 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Cùng bữa ăn",
+      "so_ngay": "14 ngày",
+      "ghi_chu": "VNAGE 2023, Bảng 3 (× 3 khi có bismuth); ACG 2024 cho phép × 3–4. Không uống rượu bia (VNAGE 2023, Statement 11)."
+     },
+     {
+      "thuoc": "Acenocoumarol (giữ)",
+      "ham_luong": "Viên 4 mg",
+      "lieu": "Liều do bác sĩ kháng đông chỉnh theo INR",
+      "duong": "Uống",
+      "thoi_diem": "Cùng một giờ mỗi tối",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "INR 2,0–3,0 (ESC 2019); đo khoảng 2 lần/tuần khi thêm và khi ngưng thuốc dùng cùng (SmPC Sinthrome 4.5)."
+     },
+     {
+      "thuoc": "Itopride (giữ)",
+      "ham_luong": "50 mg",
+      "lieu": "50 mg × 3 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Theo bữa",
+      "so_ngay": "Đến khi khám lại; đánh giá ở 8 tuần",
+      "ghi_chu": "VNAGE 2024, Bảng 5, khuyến cáo 11."
+     }
+    ],
+    "dan_do": [
+     "Uống đủ 14 ngày theo lịch viết sẵn (VNAGE 2023, Statement 13), quên cữ thì báo, không tự bỏ nửa chừng.",
+     "Đo INR đúng lịch trong lúc uống và sau khi hết thuốc; mang sổ; chỉ đổi liều thuốc loãng máu khi bác sĩ kháng đông bảo.",
+     "Không bia rượu trong đợt thuốc, kể cả tiệc tất niên.",
+     "Phân sẫm đen có thể do bismuth; đen như hắc ín kèm chóng mặt, mệt lả, hoặc ói máu, kinh ra ồ ạt, chảy máu không cầm thì đi ngay.",
+     "Hẹn tái khám khi hết 14 ngày; thử lại H. pylori ≥ 4 tuần sau kháng sinh, ngưng PPI ≥ 2 tuần (VNAGE 2023, Statement 6).",
+     "Khó tiêu chức năng hay tái lại; hết vi trùng chưa chắc hết triệu chứng, còn khó chịu thì quay lại chứ đừng đổ cho thuốc loãng máu rồi tự bỏ."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị Cúc uống đủ phác đồ, đo INR đúng lịch: ngày thứ 4 là 2,9, ngày thứ 8 lên 3,8, bác sĩ kháng đông giảm liều. Ngày thứ 10, kỳ kinh đến sớm, chị ra máu nhiều và chảy máu chân răng; chị gọi ngay như đã dặn, không tự bỏ thuốc. INR 4,4, Hb 109 g/L. Bác sĩ kháng đông cho nghỉ liều đến khi INR về lại rồi dùng liều thấp hơn; khám phụ khoa chưa thấy nguyên nhân khác, máu cầm sau vài ngày. Chị nghỉ làm 5 ngày, mất lương, vẫn uống hết 14 ngày dù buồn nôn. Sáu tuần sau, kháng nguyên H. pylori trong phân âm tính. Nhưng ba tháng sau, đầy no và rát trở lại, nặng hơn lần đầu, chị sụt 2 kg và phải xin bỏ ca khuya. Hết vi trùng mà triệu chứng còn, đúng là khó tiêu chức năng; bác sĩ hỏi lại dấu báo động, chuyển bậc điều trị và hẹn theo dõi. Các quyết định lúc đưa ra đều đúng: giữ kháng đông, soi, diệt H. pylori, theo dõi INR. Kết cục xấu vẫn xảy ra; điều làm nó không nặng hơn là lịch INR và lời dặn gọi ngay.",
+ "nhieu": [
+  "Không đủ tiền xét nghiệm: chị xin bớt xét nghiệm ngay câu đầu. Đừng bỏ cái đổi được quyết định (INR, công thức máu, nội soi có urease), bỏ cái không đổi.",
+  "'Từ hồi đổi thuốc là đau': trùng thời gian làm cả người bệnh lẫn bác sĩ dễ đổ cho thuốc; hỏi mốc khởi phát trước ngày đổi.",
+  "Chân trái nặng buổi chiều của người từng huyết khối: không đổi so với trước, không phải tái phát, nhưng vẫn phải hỏi và khám khi INR thấp."
+ ],
+ "bai_hoc_bien": [
+  "Yếu tố khởi phát là đổi thuốc: 'sau khi đổi' chưa phải 'do thuốc'; dựng trục thời gian trước.",
+  "Đang dùng kháng đông: mỗi thuốc thêm vào (PPI, kháng sinh) và mỗi thủ thuật (sinh thiết) đều phải nghĩ tới INR; không ngưng thuốc để 'cho an toàn'.",
+  "Lý do thật là nghi tác dụng phụ: người bệnh có thể đã tự bớt liều; hỏi thẳng mà không trách.",
+  "Nghề và tiền bạc: lương theo sản phẩm quyết định lịch soi, lịch INR, lịch uống thuốc có theo được không.",
+  "Không có CT: không cần CT cho khó tiêu không báo động; nội soi mới trả lời câu hỏi loét, ung thư.",
+  "Đỡ một phần sau 2 tuần chưa phải thất bại; đánh giá ở mốc 8 tuần.",
+  "Xử trí đúng mà diễn tiến xấu: đừng lấy chảy máu hay triệu chứng quay lại để kết luận quyết định trước đó sai."
+ ],
+ "diem_nho": [
+  "Khó tiêu từ 40 tuổi ở Việt Nam: nội soi (VNAGE 2024, khuyến cáo 1), thử H. pylori bằng urease lúc soi (VNAGE 2023, Statement 3, 4).",
+  "Ngưng PPI ≥ 2 tuần, kháng sinh và bismuth ≥ 4 tuần trước test H. pylori (VNAGE 2023, Statement 6).",
+  "Nội soi sinh thiết khi dùng kháng vitamin K: tiếp tục thuốc, INR không vượt khoảng điều trị (BSG/ESGE 2021).",
+  "Diệt H. pylori khi dùng kháng vitamin K: đo INR sát, vì metronidazol, tetracyclin, PPI, amoxicillin, quinolon, macrolid đều có thể tăng tác dụng (SmPC Sinthrome 4.5; ESC AF 2024, Hình 9).",
+  "Diệt H. pylori hết vi trùng chưa chắc hết khó tiêu (Rome V 2026)."
+ ],
+ "nguon": [
+  "VNAGE 2024 – đồng thuận chẩn đoán và điều trị khó tiêu chức năng (Clin Ter 2024;175:307) – TL-0178 – khuyến cáo 1–13, Bảng 2, 3, 5",
+  "Rome V 2026 – Gastroduodenal Disorders (Gastroenterology 2026;170:1240) – TL-0191 – B1, Pathophysiology, Clinical Evaluation, Treatment",
+  "VNAGE 2023 – đồng thuận xử trí nhiễm H. pylori – TL-0179 – Statement 3, 4, 6, 10–14, 19, 21, Bảng 3",
+  "ACG 2024 – điều trị nhiễm H. pylori – TL-0203 – Bảng 5",
+  "Đồng thuận châu Á 2026 về khó tiêu chức năng (ANMA/APAGE) – TL-0193 – Statement 3, 22, 23, 26",
+  "BSG 2022 – khó tiêu chức năng – TL-0213 – Executive summary",
+  "ACG/CAG 2017 – khó tiêu – TL-0232 (mốc nội soi 60 tuổi ở Bắc Mỹ, thử và diệt)",
+  "ACG 2022 – trào ngược dạ dày thực quản – TL-0212 (kháng acid trong lúc tạm ngưng PPI trước soi)",
+  "ESC 2019 – thuyên tắc phổi cấp – TL-0089 – khuyến cáo NOAC, INR 2–3, kéo dài kháng đông, theo dõi",
+  "ESC 2024 – rung nhĩ – TL-0303 – Hình 9 (tương tác thuốc kháng đông), Hình 10 (PPI khi nguy cơ chảy máu tiêu hóa cao)",
+  "BYT 2023 – hướng dẫn điều trị dự phòng thuyên tắc huyết khối tĩnh mạch – TL-0126 (INR 2–3)",
+  "JSGE 2026 – loét dạ dày tá tràng – TL-0190 – CQ-21",
+  "BSG/ESGE 2021 – nội soi ở người dùng thuốc chống kết tập, chống đông (Gut 2021;70:1611) – nguồn bổ sung tự tìm: https://pmc.ncbi.nlm.nih.gov/articles/PMC8355884/ (doi:10.1136/gutjnl-2021-325184)",
+  "SmPC Sinthrome (acenocoumarol), emc – nguồn bổ sung tự tìm: https://www.medicines.org.uk/emc/product/2058/smpc",
+  "EMA – thông tin thuốc Pantoloc Control (pantoprazol) – nguồn bổ sung tự tìm: https://www.ema.europa.eu/en/documents/product-information/pantoloc-control-epar-product-information_en.pdf"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 2027-01-02. Đọc: TL-0191 (B1, Pathophysiology, Clinical Evaluation, Treatment), TL-0178 (toàn văn), TL-0179 (Bảng 1, 3; Statement 3–14, 19, 21), TL-0203 (Bảng 5), TL-0193 (Statement 1–3, 22–26), TL-0089 (khuyến cáo chống đông), TL-0303 (Hình 9, 10), BSG/ESGE 2021, SmPC Sinthrome.",
+  "Chỗ thiếu tài liệu: liều bù và bắc cầu khi tự bỏ liều kháng vitamin K; giờ uống itopride, kháng acid so với acenocoumarol; tương tác itopride, rabeprazol riêng với acenocoumarol; lịch INR cụ thể sau khi ngưng kháng sinh. Diễn tiến ở kết cục là tình huống hư cấu để dạy.",
+  "Người dùng warfarin được nguồn viết trực tiếp (BSG/ESGE 2021, ESC 2024); ca áp cho acenocoumarol cùng nhóm kháng vitamin K.",
+  "Kết quả CLS không đặc hiệu (ure, men gan, đường) là số bình thường do ca đặt."
+ ]
+}
