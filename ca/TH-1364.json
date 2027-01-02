@@ -1,0 +1,765 @@
+{
+ "ma_ca": "TH-1364",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TH_xo_gan_co_truong_moi_huyet_khoi_cua_sau_doi_thuoc_chong_dong",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Xơ gan (biến chứng ngoại trú)",
+  "chan_doan_phai_loai_tru": [
+   "Ung thư gan",
+   "Suy tim"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "nghe_nghiep": "Thợ sơn",
+  "yeu_to_khoi_phat": "Đổi thuốc điều trị",
+  "thuoc_dang_dung": "Thuốc kháng đông đang dùng",
+  "ly_do_that_su_den_kham": "Xin giấy chứng nhận sức khỏe",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Phan Thị Ngọc Diệp",
+  "tuoi": 47,
+  "gioi": "Nữ",
+  "nghe": "Thợ sơn nước công trình (bả, lăn sơn tường và trần, làm trên giàn giáo)",
+  "can_nang": 58,
+  "chieu_cao": 156,
+  "xung_ho": "Bác sĩ gọi chị là 'chị'. Chị xưng 'em', gọi 'bác sĩ'.",
+  "tinh_cach": "Nhanh nhẹn, nói thẳng, quen chịu đựng. Một mình nuôi con trai học đại học nên rất sợ mất việc. Muốn khám xong sớm để nộp hồ sơ; giải thích rõ và có hướng giữ việc thì hợp tác.",
+  "kieu_nhieu": "Tự uống thuốc trước 5 ngày: mua 'thuốc liều' ở tiệm cho đau lưng và đầy bụng, gọi là 'thuốc tiêu'. Chỉ đưa gói thuốc còn lại ra khi được hỏi cụ thể mấy ngày nay uống gì, mua ở đâu, còn viên không. Vì cần giấy sức khỏe nên nói giảm triệu chứng và không tự kể bệnh gan.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#d6a176",
+   "toc": "#231a15",
+   "kieuToc": "bui",
+   "ao": "#5d7f9c",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Xin khám sức khỏe đi làm; mấy hôm nay đầy bụng",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Phòng khám không có máy CT; cần chụp thì hẹn chuyển lên bệnh viện tỉnh."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Phan Thị Ngọc Diệp, 47 tuổi, thợ sơn công trình, tự đến xin khám sức khỏe nộp hồ sơ đi làm, kèm than đầy bụng mấy hôm. Sinh hiệu: mạch 68 l/p, HA 104/66 mmHg, nhiệt độ 36,8 °C, nhịp thở 18 l/p, SpO₂ 98% khí trời, cân 58 kg, cao 156 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Chị Diệp không sốt, không lơ mơ, không xuất huyết tiêu hóa, huyết áp ổn, creatinin chưa tới mức tổn thương thận cấp: cổ trướng độ 2 như vậy không cần nằm viện (EASL 2018). Nằm viện làm chị mất ngày công, tốn kém, có thể lỡ luôn hợp đồng trong khi chọc dịch, đổi thuốc và lợi tiểu làm được ngay ở phòng khám. Lần sau chị càng ngại khai thật.",
+    "theo_doi": "Giữ chị nằm theo dõi vài giờ không giải quyết được gì: dịch bụng và vấn đề thuốc chống đông không tự hết trong ngày. Nếu chỉ theo dõi mà chưa ngừng diclofenac, chưa đổi rivaroxaban (tránh dùng ở Child-Pugh B – FDA 2026) thì tối nay chị lại uống cả hai. Việc cần làm là chọc dịch, quyết thuốc, dặn dò và hẹn ngày."
+   },
+   "loi_mo": "Bác sĩ khám giùm em cái giấy sức khỏe, thứ Hai em phải nộp cho bên nhà thầu. Mấy bữa nay bụng hơi đầy, chắc ăn cơm hộp, bác sĩ cho em ít thuốc tiêu là được.",
+   "sinh_hieu": {
+    "mach": 68,
+    "ha": "104/66",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đến xin giấy khám sức khỏe để nộp cho nhà thầu mới, hạn thứ Hai. Mấy hôm nay bụng đầy, ăn mau no.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Lý do đến khám"
+    },
+    {
+     "id": "bung_to",
+     "noi_dung": "Khoảng 2 tuần nay quần chật dần, phải nới hai nấc thắt lưng; chiều về hai cổ chân nặng, mang ủng chật; tiểu ít hơn. Đi đâu về cân ở tiệm thuốc được 58 kg, 4 tháng trước ở bệnh viện tỉnh 53 kg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cổ trướng và phù mới, tăng 5 kg"
+    },
+    {
+     "id": "tien_su_gan",
+     "noi_dung": "Bốn năm trước được báo viêm gan C đã xơ gan. Ba năm trước uống thuốc viêm gan C đủ 12 tuần, xét nghiệm lại bác sĩ bảo hết virus. Từ đó siêu âm và thử máu định kỳ ở bệnh viện huyện. Chưa lần nào bụng có nước, nôn ra máu hay lơ mơ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có bệnh gì không' thì nói 'em khỏe, chỉ đau lưng'. Kể khi hỏi thẳng về viêm gan, bệnh gan, đã từng nằm viện hay uống thuốc dài ngày, hoặc khi bác sĩ giải thích cần biết đúng để bảo vệ chị khi làm trên cao.",
+     "k": 1,
+     "y": "Xơ gan sau viêm gan C đã khỏi virus, trước giờ còn bù"
+    },
+    {
+     "id": "huyet_khoi",
+     "noi_dung": "Bốn tháng trước siêu âm định kỳ thấy cục máu đông trong tĩnh mạch cửa, lên bệnh viện tỉnh chụp CT: huyết khối một phần, không thấy u. Soi dạ dày: giãn tĩnh mạch thực quản nhỏ. Được cho tiêm enoxaparin ngày 2 mũi và uống carvedilol.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Nói khi đã kể bệnh gan, hoặc khi hỏi vì sao phải uống thuốc chống đông.",
+     "k": 1,
+     "y": "Huyết khối tĩnh mạch cửa không do u, giãn TMTQ độ I"
+    },
+    {
+     "id": "giay_ra_vien",
+     "noi_dung": "Giấy ra viện trong giỏ xe (4 tháng trước): cân 53 kg; bilirubin 24 µmol/L, albumin 36 g/L, INR 1,3 (trước khi dùng chống đông), tiểu cầu 88 G/L, creatinin 62 µmol/L, Hb 121 g/L; không cổ trướng; enoxaparin 50 mg × 2 lần/ngày, carvedilol 6,25 mg/ngày.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Đưa ra khi hỏi có giấy ra viện, toa thuốc, kết quả xét nghiệm cũ không.",
+     "k": 1,
+     "y": "Mốc so sánh: Child-Pugh A 5 điểm"
+    },
+    {
+     "id": "thuoc_dang_dung",
+     "noi_dung": "Đang uống 'thuốc loãng máu' rivaroxaban 20 mg mỗi tối (liều cuối 20 giờ tối qua) và carvedilol 6,25 mg mỗi sáng. Không quên liều.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi đang uống thuốc gì hằng ngày, có thuốc chống đông không.",
+     "k": 1,
+     "y": "Thuốc chống đông đang dùng, giờ uống liều cuối"
+    },
+    {
+     "id": "doi_thuoc",
+     "noi_dung": "Bốn tuần trước, vì tiêm ngày 2 mũi đau, bầm bụng và theo công trình xa không tiện, chị ghé phòng mạch tư; ở đó đổi sang viên rivaroxaban uống ngày 1 lần. Không thử máu lại. Từ ngày đổi thuốc trong người khác hẳn.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi có đổi thuốc, thêm bớt thuốc gì gần đây, hoặc hỏi các triệu chứng bắt đầu sau việc gì.",
+     "k": 1,
+     "y": "Đổi enoxaparin sang rivaroxaban, không đánh giá lại chức năng gan"
+    },
+    {
+     "id": "chay_mau",
+     "noi_dung": "Từ sau đổi thuốc khoảng một tuần: đánh răng là chảy máu, cẳng tay và đùi bầm tím không nhớ va vào đâu. Không chảy máu mũi, không tiểu đỏ.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi chảy máu chân răng, bầm da, chảy máu bất thường.",
+     "k": 1,
+     "y": "Chảy máu mức nhẹ khi dùng chống đông"
+    },
+    {
+     "id": "kinh_nguyet",
+     "noi_dung": "Kinh vẫn đều. Kỳ vừa rồi (bắt đầu 12 ngày trước) ra nhiều gấp đôi, có cục, 9 ngày mới sạch; trước đây 4–5 ngày. Không ra máu giữa kỳ.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi kinh nguyệt: lượng, số ngày, kỳ cuối.",
+     "k": 1,
+     "y": "Rong kinh, cường kinh sau đổi thuốc"
+    },
+    {
+     "id": "thuoc_lieu",
+     "noi_dung": "Năm ngày nay đau vai lưng do sơn trần và đầy bụng, ra tiệm thuốc mua 'liều' ngày 2 lần, mỗi lần 1 viên diclofenac 50 mg, 1 viên ciprofloxacin 500 mg, 1 viên men tiêu hóa. Còn 2 gói trong túi. Uống vào lưng đỡ nhưng bụng càng to, tiểu càng ít.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi hỏi mấy ngày nay tự uống thêm thuốc gì, mua ở đâu, uống mấy ngày, còn gói hay vỉ không. Hỏi 'có uống gì thêm không' chung chung thì đáp 'có ít thuốc tiêu'.",
+     "k": 1,
+     "y": "NSAID và kháng sinh tự mua 5 ngày"
+    },
+    {
+     "id": "tieu_hoa_canh_bao",
+     "noi_dung": "Không nôn ra máu, không đi cầu phân đen; phân vàng nâu, ngày 1 lần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa có xuất huyết tiêu hóa"
+    },
+    {
+     "id": "nhiem_trung",
+     "noi_dung": "Không sốt, không ớn lạnh, không đau bụng (chỉ căng tức), không tiểu buốt, không ho.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu nhiễm khuẩn dịch bụng"
+    },
+    {
+     "id": "nao_gan",
+     "noi_dung": "Ngủ đúng giờ, không lẫn, không quên, chạy xe máy bình thường; tổ thợ không thấy gì khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không bệnh não gan"
+    },
+    {
+     "id": "tim_mach",
+     "noi_dung": "Leo giàn 3–4 tầng không mệt hơn trước, nằm đầu bằng ngủ được, không khó thở về đêm, không đau ngực, không hồi hộp. Chưa ai nói bị bệnh tim, thấp tim hay tăng huyết áp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không triệu chứng suy tim"
+    },
+    {
+     "id": "sut_can",
+     "noi_dung": "Không sụt cân (còn tăng), ăn ít hơn vì mau no, không đau hạ sườn phải, không vàng da rõ, không ngứa.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Hỏi dấu hiệu gợi ý u gan"
+    },
+    {
+     "id": "ruou",
+     "noi_dung": "Cuối tuần uống 2–3 lon bia với tổ thợ. Không uống rượu đế.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Còn uống bia trên nền xơ gan"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Ăn cơm hộp công trường, canh mặn, nước mắm, tối hay ăn mì gói. Từ khi bụng to kiêng thịt vì sợ 'nóng gan'.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Ăn mặn, kiêng đạm sai"
+    },
+    {
+     "id": "nghe",
+     "noi_dung": "Chủ yếu sơn nước, thỉnh thoảng sơn dầu pha xăng thơm. Công trình mới là sơn mặt ngoài chung cư, đứng giàn treo.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Làm trên cao trong khi dùng chống đông"
+    },
+    {
+     "id": "son_gan",
+     "noi_dung": "Em nghĩ hít sơn nhiều nên gan yếu lại; hay là do viên thuốc mới mà bụng to.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "dau_vai",
+     "noi_dung": "Đau mỏi hai vai và thắt lưng sau mấy ngày ngửa cổ lăn sơn trần, nghỉ thì đỡ, không lan xuống chân.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "di_ung",
+     "noi_dung": "Không dị ứng thuốc, thức ăn.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "hoan_canh",
+     "noi_dung": "Ở trọ một mình, con trai học đại học ở thành phố. Có thẻ BHYT, nhà cách phòng khám 4 km, tái khám được. Chưa tiêm vắc xin cúm, viêm gan A.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Có giấy 'đủ sức khỏe' mới được ký hợp đồng 8 tháng, tiền công đủ đóng học phí cho con. Chị sợ khai bệnh gan, thuốc chống đông thì người ta không nhận, nên chỉ định xin giấy và ít thuốc tiêu.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi chị cần giấy để làm gì, lo điều gì nhất, hoặc trấn an rằng sẽ cùng tìm cách giữ việc mà vẫn an toàn.",
+     "k": 1,
+     "y": "Lý do thật: xin giấy chứng nhận sức khỏe để ký hợp đồng"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt. Cân 58 kg, cao 156 cm (BMI 23,8, gồm cả dịch). Củng mạc vàng nhẹ, niêm mạc hơi nhạt. Vài sao mạch ở ngực trên, lòng bàn tay son. Khối cơ cánh tay còn khá.",
+     "k": 1
+    },
+    "rang_ham_mat": {
+     "a": "Nướu viền răng cửa rỉ máu khi ấn nhẹ. Không loét, không chấm xuất huyết vòm miệng.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Tĩnh mạch cổ không nổi ở tư thế nửa ngồi 45°, phản hồi gan – tĩnh mạch cổ âm tính. Không hạch cổ, hạch thượng đòn.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Mỏm tim đúng vị trí. Tim đều 68 l/p, T1 T2 rõ, không T3, không âm thổi, không tiếng cọ.",
+     "k": 1,
+     "hien": "Mỏm tim liên sườn V đường trung đòn trái. Tim đều, tần số 68 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang rõ hai bên, không ran, không hội chứng ba giảm (chưa tràn dịch màng phổi).",
+     "k": 1,
+     "hien": "Lồng ngực di động đều, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Cổ trướng mức vừa (độ 2): bụng bè hai bên, gõ đục vùng thấp di chuyển theo tư thế. Không đau, không phản ứng thành bụng. Lách mấp mé 3 cm dưới bờ sườn trái, gan không sờ rõ. Tuần hoàn bàng hệ nhẹ.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Phù ấn lõm nhẹ (1+) hai cổ chân, đối xứng. Bắp chân mềm, không đau, không chênh chu vi.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng, nói mạch lạc, đếm ngược đúng. Không run vẫy (asterixis). Không dấu khu trú.",
+     "k": 1
+    },
+    "da": {
+     "a": "Vài mảng bầm 2–4 cm ở cẳng tay và đùi, tuổi khác nhau; không chấm xuất huyết. Sao mạch ở ngực trên.",
+     "k": 0
+    },
+    "truc_trang": {
+     "a": "Phân vàng nâu, không đen, không máu.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 106/66 mmHg, mạch 66. Đứng 1 phút 102/68 mmHg, mạch 72. Không hạ huyết áp tư thế.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Co cứng nhẹ cơ thang và cơ cạnh sống thắt lưng, vận động đủ tầm, không dấu chèn ép rễ.",
+     "k": 0
+    },
+    "phu_khoa": {
+     "a": "Không còn máu đang chảy, cổ tử cung trơn láng, tử cung không to; phần phụ khó đánh giá vì dịch ổ bụng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "abdus": {
+     "v": "e",
+     "r": "Siêu âm bụng kèm Doppler: gan teo nhẹ, bờ không đều, nhu mô thô, không thấy khối khu trú. Tĩnh mạch cửa 13 mm, huyết khối bám thành hẹp khoảng 30% khẩu kính (4 tháng trước khoảng 50%), dòng chảy hướng gan. Lách 15 cm. Dịch tự do ổ bụng lượng vừa. Tĩnh mạch gan và tĩnh mạch chủ dưới không giãn. Đường mật không giãn, thận bình thường.",
+     "ab": 1,
+     "n": "Đánh giá ban đầu cổ trướng gồm siêu âm bụng có Doppler (AASLD 2021, Bảng 2); tầm soát huyết khối tĩnh mạch cửa cùng lúc tầm soát ung thư gan (Baveno VIII 2026, khuyến cáo 9.16). Huyết khối thu nhỏ: không phải nguyên nhân làm mất bù."
+    },
+    "choc_dich_co_truong": {
+     "v": "e",
+     "r": "Dịch vàng trong. Bạch cầu 110/mm³, đa nhân trung tính 15% (khoảng 17/mm³). Protein dịch 12 g/L, albumin dịch 8 g/L (albumin máu 27 g/L: SAAG 19 g/L). Cấy bằng chai cấy máu: chưa mọc, chờ kết quả cuối.",
+     "ab": 1,
+     "n": "Mọi cổ trướng mới phải chọc dò chẩn đoán (AASLD 2021; EASL 2018). SAAG ≥ 11 g/L: do tăng áp cửa; protein dịch > 25 g/L mới ủng hộ nguồn gốc tim (AASLD 2021). Đa nhân < 250/mm³: chưa viêm phúc mạc (EASL 2018). Lưu ý chị đã uống ciprofloxacin 5 ngày nên cấy và đếm tế bào có thể thấp giả (nhận định lâm sàng, không có trong tài liệu đã tải); đau bụng, sốt, lơ mơ thì chọc lại (EASL 2018, mục viêm phúc mạc nhiễm khuẩn). Thiếu tiểu cầu, INR tăng không phải lý do hoãn hay truyền huyết tương (EASL 2018, mục chọc tháo)."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "BC 4,4 G/L · Hb 108 g/L (4 tháng trước 121) · MCV 80 fL · TC 84 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 4.4,
+      "neu_pct": 60.0,
+      "neu": 2.6,
+      "lym_pct": 28.0,
+      "lym": 1.2,
+      "mono_pct": 9.0,
+      "mono": 0.4,
+      "eos_pct": 2.5,
+      "eos": 0.11,
+      "baso_pct": 0.5,
+      "baso": 0.02,
+      "rbc": 4.0,
+      "hgb": 108,
+      "hct": 0.32,
+      "mcv": 80.0,
+      "mch": 27.0,
+      "mchc": 338,
+      "rdw": 15.8,
+      "plt": 84
+     },
+     "n": "Thiếu máu mới nặng thêm ở người đang chảy máu (rong kinh, nướu); mọi phụ nữ cường kinh cần công thức máu (NICE NG88, khuyến cáo 1.2.6). Tiểu cầu > 50 G/L: chưa vào nhóm nguy cơ chảy máu cao do giảm tiểu cầu (Baveno VIII, khuyến cáo 9.23)."
+    },
+    "chuc_nang_gan": {
+     "v": "e",
+     "r": "Bilirubin toàn phần 38 µmol/L · trực tiếp 14 · ALP 110 U/L · GGT 48 U/L · Albumin 27 g/L · PT 21 giây · INR 1,9 (lấy khi đang dùng rivaroxaban, liều cuối 20 giờ tối qua)",
+     "ab": 1,
+     "n": "Đủ ba biến xét nghiệm của Child-Pugh (QĐ 3129/2020, Phụ lục 4). INR đang bị rivaroxaban kéo dài (FDA Xarelto 2026) nên không đại diện chức năng tổng hợp của gan."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 5,4 mmol/L · Creatinin 74 µmol/L (4 tháng trước 62) · eGFR 87 mL/ph/1,73m²",
+     "ab": 0,
+     "bang": {
+      "ure": 5.4,
+      "creat": 74,
+      "egfr": 87
+     },
+     "n": "Cần trước khi dùng lợi tiểu và chỉnh liều chống đông; theo dõi creatinin, natri khi dùng lợi tiểu (AASLD 2021). Tăng 12 µmol/L so mốc cũ, chưa đủ tiêu chuẩn tổn thương thận cấp. ClCr Cockcroft–Gault khoảng 70 mL/ph theo cân khô 53 kg."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 135 · K 4,0 · Cl 101 mmol/L",
+     "bang": {
+      "na": 135,
+      "k": 4.0,
+      "cl": 101
+     },
+     "n": "Nền trước spironolactone; natri ≤ 125 mmol/L mới phải hạn chế nước (AASLD 2021), dưới 125 phải ngưng lợi tiểu (EASL 2018)."
+    },
+    "afp": {
+     "v": "e",
+     "r": "AFP 6 ng/mL",
+     "n": "Tầm soát ung thư gan bằng siêu âm kèm AFP (QĐ 3129/2020, mục 3.2; ACG 2026, khuyến cáo 7); xơ gan mất bù mới càng phải loại trừ u."
+    },
+    "nt_probnp": {
+     "v": "u",
+     "r": "NT-proBNP 85 pg/mL",
+     "n": "Loại trừ suy tim: dưới 125 pg/mL thì suy tim ít khả năng ở người ngoại trú dưới 50 tuổi; bệnh gan nặng có thể làm tăng chỉ số này nên giá trị thấp càng yên tâm (ESC 2026 suy tim, mục chẩn đoán)."
+    },
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang 68 l/p, trục trung gian, không dày thất, không sóng Q, QT bình thường.",
+     "n": "Một phần đánh giá loại trừ suy tim: nghi suy tim thì ghi ECG 12 chuyển đạo (ESC 2026 suy tim, khuyến cáo I C)."
+    },
+    "echo": {
+     "v": "a",
+     "r": "EF 65%, buồng tim không giãn, van tim bình thường, tĩnh mạch chủ dưới không giãn, áp lực động mạch phổi không tăng.",
+     "n": "Không bắt buộc khi NT-proBNP < 125 pg/mL, ECG và khám bình thường (ESC 2026 suy tim); hữu ích nếu chuyên khoa đánh giá ghép gan."
+    },
+    "test_thai": {
+     "v": "u",
+     "r": "Âm tính",
+     "n": "Phụ nữ 47 tuổi còn kinh, sắp đổi thuốc chống đông và thêm lợi tiểu: nên loại trừ thai trước."
+    },
+    "virus_mau": {
+     "v": "a",
+     "r": "Anti-HCV dương tính (đã biết, vẫn còn sau khi khỏi) · HBsAg âm tính · HIV âm tính",
+     "n": "Anti-HCV không cho biết còn virus; đã đạt đáp ứng virus bền vững từ 3 năm trước."
+    },
+    "test_nhanh_virus": {
+     "v": "n",
+     "r": "Anti-HCV dương tính (đã biết). HBsAg âm tính. Anti-HIV âm tính.",
+     "n": "Không đổi quyết định."
+    },
+    "ferritin_sat": {
+     "v": "u",
+     "r": "Ferritin 12 ng/mL · sắt huyết thanh 6 µmol/L · độ bão hòa transferrin 9%",
+     "ab": 1,
+     "n": "Hb giảm, MCV thấp dần, mất máu qua rong kinh: xác định thiếu sắt để bù (QĐ 1832/2022, thiếu máu thiếu sắt)."
+    },
+    "inr": {
+     "v": "a",
+     "r": "INR 1,9",
+     "n": "Cùng mẫu với bộ chức năng gan; đang dùng rivaroxaban nên không dùng để theo dõi hay chấm điểm (FDA Xarelto 2026). Đo lại khi đã ngưng rivaroxaban."
+    },
+    "liver": {
+     "v": "u",
+     "r": "AST 52 U/L · ALT 34 U/L",
+     "ab": 1,
+     "n": "Không thay cho bilirubin, albumin, INR."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Tỷ trọng 1,025 · protein âm · hồng cầu âm · nitrit âm · bạch cầu âm · bilirubin 1+",
+     "n": "Đánh giá ban đầu cổ trướng cần tổng phân tích nước tiểu, protein niệu (AASLD 2021, Bảng 2): không protein niệu nên không nghĩ hội chứng thận hư."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Bilirubin 1+ · urobilinogen tăng · protein âm · máu âm · nitrit âm · bạch cầu âm · tỷ trọng 1,025",
+     "n": "Thay tạm cho tổng phân tích nước tiểu."
+    },
+    "na_k_nieu": {
+     "v": "a",
+     "r": "Natri niệu 18 mmol/L · kali niệu 42 mmol/L (mẫu bất kỳ)",
+     "n": "Na/K niệu ≤ 1 cho thấy thải natri kém; dùng theo dõi đáp ứng lợi tiểu (AASLD 2021)."
+    },
+    "noi_soi": {
+     "v": "a",
+     "r": "Giãn tĩnh mạch thực quản độ I, không dấu đỏ; bệnh dạ dày tăng áp cửa nhẹ. Không đổi so với 4 tháng trước.",
+     "n": "Đã soi 4 tháng trước, đang uống carvedilol (Baveno VIII 2026, khuyến cáo 4.4), không xuất huyết: không cần soi lại hôm nay."
+    },
+    "sa_chau": {
+     "v": "a",
+     "r": "Tử cung kích thước bình thường, nội mạc 8 mm, không u xơ, không polyp; hai buồng trứng không thấy khối. Dịch ổ bụng.",
+     "n": "Tìm nguyên nhân cấu trúc của cường kinh (FIGO 2018, siêu âm ngả âm đạo nên làm sớm); không thấy thì hợp với chảy máu do thuốc chống đông (AUB-I)."
+    },
+    "fibroscan": {
+     "v": "n",
+     "r": "Không đo được giá trị tin cậy do dịch ổ bụng.",
+     "n": "Đã chẩn đoán xơ gan từ trước, đã mất bù: đo độ đàn hồi không đổi xử trí."
+    },
+    "ca125": {
+     "v": "n",
+     "r": "CA-125 190 U/mL (tăng)",
+     "n": "Không chỉ định: tăng không đặc hiệu khi có dịch ổ bụng, dễ dẫn đi lạc hướng (ngưỡng và cơ chế không có trong tài liệu đã tải)."
+    },
+    "ct_bung": {
+     "v": "n",
+     "r": "(Nếu chụp ở tuyến có CT) Huyết khối bám thành tĩnh mạch cửa thu nhỏ so với lần trước, không ngấm thuốc thì động mạch; không khối gan.",
+     "thay_the": "abdus",
+     "n": "Phòng khám không có CT. Hôm nay siêu âm Doppler, AFP đủ để quyết định: không có nhân gan, huyết khối thu nhỏ. Có nhân hoặc AFP tăng thì mới phải CT/MRI có thuốc (QĐ 3129/2020, mục 3.2); CT/MRI đánh giá lại huyết khối làm theo hẹn ở chuyên khoa."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Xơ gan sau viêm gan C (đã khỏi virus) mất bù lần đầu: cổ trướng độ 2 do tăng áp cửa, Child-Pugh B 9 điểm; huyết khối một phần tĩnh mạch cửa đang điều trị; giãn tĩnh mạch thực quản độ I; chảy máu nhẹ và cường kinh do rivaroxaban (nên tránh ở Child-Pugh B); thiếu máu thiếu sắt; cổ trướng nặng thêm do diclofenac",
+     "ok": 1,
+     "n": "Cổ trướng thấy được trên lâm sàng là biến cố mất bù đầu tiên (Baveno VIII, khuyến cáo 3.3). SAAG 19 g/L, protein dịch thấp. Child-Pugh: bilirubin 38 (2) + albumin 27 (3) + INR thật < 1,7 (1) + báng bụng chưa phải khó kiểm soát (2) + không bệnh não gan (1) = 9. Nếu chép INR 1,9 đo khi đang uống rivaroxaban sẽ thành 10 điểm (C) – sai do thuốc."
+    },
+    {
+     "t": "Ung thư biểu mô tế bào gan gây mất bù",
+     "n": "Phải loại trừ ở mọi xơ gan mới mất bù, nhất là có huyết khối tĩnh mạch cửa. Siêu âm không khối, AFP 6, huyết khối thu nhỏ khi dùng chống đông, CT 4 tháng trước không u: hiện không có bằng chứng. Vẫn tầm soát tiếp: viêm gan C đã ngưng thuốc và xơ gan vẫn là nhóm nguy cơ (QĐ 3129/2020, mục 3.1)."
+    },
+    {
+     "t": "Suy tim (cổ trướng, phù do tim)",
+     "n": "Không khó thở khi nằm hay gắng sức, tĩnh mạch cổ không nổi, không T3, ECG bình thường, NT-proBNP 85, tĩnh mạch gan và chủ dưới không giãn, protein dịch 12 g/L (> 25 g/L mới gợi ý do tim – AASLD 2021)."
+    },
+    {
+     "t": "Viêm phúc mạc nhiễm khuẩn nguyên phát",
+     "n": "Đa nhân dịch bụng 17/mm³ (< 250 – EASL 2018), không sốt, không đau. Kết quả đã bị ciprofloxacin che một phần nên dặn chọc lại khi có triệu chứng."
+    },
+    {
+     "t": "Huyết khối tĩnh mạch cửa lan rộng làm xuất hiện cổ trướng",
+     "n": "Doppler: huyết khối thu nhỏ từ khoảng 50% còn 30%, dòng chảy hướng gan."
+    },
+    {
+     "t": "Đầy bụng do rối loạn tiêu hóa / do hơi sơn hại gan",
+     "n": "Gõ đục vùng thấp và siêu âm cho thấy là dịch, không phải hơi; nguyên nhân gan đã rõ."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Không cấp giấy “đủ sức khỏe” hôm nay; nói thật lý do, ghi đúng bệnh đang có, cấp tóm tắt khám và hẹn hoàn thiện sau khi ổn định; tạm không làm trên giàn giáo, giàn treo",
+     "v": "c",
+     "n": "Lượt khám chữa bệnh ngoại trú không phải khám sức khỏe cấp giấy (TT 32/2023, Điều 30 khoản 2a); khám sức khỏe phát hiện bệnh thì tư vấn điều trị, giới thiệu (Điều 37 khoản 3b); mẫu giấy ghi rõ bệnh, tật đang mắc, người khám khai cam đoan đúng sự thật (TT 25/2026, Mẫu số 03). Tránh trên cao: nguy cơ ngã, chảy máu khi đang dùng chống đông (phán đoán lâm sàng; tiêu chuẩn sức khỏe làm việc trên cao không có trong tài liệu đã tải)."
+    },
+    {
+     "t": "Ngừng ngay gói thuốc mua ở tiệm (diclofenac, ciprofloxacin); từ nay không dùng thuốc giảm đau kháng viêm (NSAID) và không mua “thuốc liều”",
+     "v": "c",
+     "n": "NSAID gây giữ muối, hạ natri, tổn thương thận cấp, kháng lợi tiểu ở người cổ trướng (AASLD 2021; EASL 2018), lại tăng chảy máu khi đang dùng chống đông. Ciprofloxacin không có chỉ định."
+    },
+    {
+     "t": "Ngừng rivaroxaban, chuyển sang enoxaparin tiêm dưới da liều điều trị (hoặc apixaban với thận trọng), tiêm liều đầu đúng giờ lẽ ra uống rivaroxaban tối nay; không bỏ chống đông",
+     "v": "c",
+     "n": "Rivaroxaban: tránh dùng ở Child-Pugh B, C và bệnh gan có rối loạn đông máu (FDA Xarelto 2026, mục 8.7; ACC/AHA 2023 rung nhĩ). LMWH, kháng vitamin K, thuốc uống trực tiếp đều được chấp nhận ở xơ gan có huyết khối cửa; thuốc uống trực tiếp thận trọng ở Child-Pugh B (Baveno VIII 2026, khuyến cáo 9.23–9.24). Thời điểm chuyển: FDA mục 2.3. Duy trì ít nhất 6 tháng (9.20)."
+    },
+    {
+     "t": "Hạn muối vừa phải: khoảng 2 g natri (khoảng 5 g muối ăn)/ngày; bỏ mì gói, nước chấm mặn; không kiêng đạm; không cần hạn chế nước",
+     "v": "c",
+     "n": "AASLD 2021: 2 g (90 mmol) natri/ngày; EASL 2018: 80–120 mmol (4,6–6,9 g muối). Chỉ hạn chế nước khi natri ≤ 125 mmol/L (AASLD 2021). Đạm 1,2–1,5 g/kg cân lý tưởng/ngày (ACG 2026)."
+    },
+    {
+     "t": "Spironolactone 100 mg uống mỗi sáng; cân mỗi sáng, giảm tối đa 0,5 kg/ngày (1 kg/ngày khi còn phù)",
+     "v": "c",
+     "n": "Cổ trướng độ 2 lần đầu: kháng aldosteron đơn trị, khởi đầu 100 mg, tăng dần mỗi ≥ 72 giờ, tối đa 400 mg (EASL 2018; AASLD 2021). Mức giảm cân: EASL 2018."
+    },
+    {
+     "t": "Giữ carvedilol 6,25 mg/ngày",
+     "v": "c",
+     "n": "Có cổ trướng và giãn tĩnh mạch: dùng carvedilol để ngừa xuất huyết lần đầu (Baveno VIII 2026, khuyến cáo 4.4); chỉ giảm hoặc ngưng khi HA tâm thu < 90, HA trung bình < 65 mmHg hoặc có hội chứng gan thận (khuyến cáo 4.6). HA hiện 104/66."
+    },
+    {
+     "t": "Điều trị ngoại trú, hẹn tái khám sau 1 tuần: cân nặng, huyết áp, creatinin, natri, kali, công thức máu, INR (khi đã ngưng rivaroxaban), kết quả cấy dịch",
+     "v": "c",
+     "n": "Cổ trướng độ 2 không cần nhập viện nếu không có biến chứng khác (EASL 2018); vài tuần đầu dùng lợi tiểu cần theo dõi sát (EASL 2018). Mốc 1 tuần là lựa chọn của ca."
+    },
+    {
+     "t": "Giấy giới thiệu chuyên khoa gan mật ở bệnh viện tỉnh, đi theo hẹn trong 1–2 tuần: đánh giá ghép gan, CT/MRI theo dõi huyết khối, rà lại thuốc chống đông",
+     "v": "c",
+     "n": "Cổ trướng độ 2–3: cân nhắc chuyển đánh giá ghép gan (AASLD 2021; EASL 2018). Lợi ích – nguy cơ chống đông phải xét lại định kỳ (Baveno VIII, khuyến cáo 9.23). Thời hạn 1–2 tuần là lựa chọn của ca."
+    },
+    {
+     "t": "Tiếp tục siêu âm bụng + AFP định kỳ mỗi 3 hoặc 6 tháng dù đã khỏi virus C",
+     "v": "c",
+     "n": "Xơ gan do virus thuộc nhóm nguy cơ rất cao: 3 tháng (QĐ 3129/2020, mục 3.1–3.2); mỗi 6 tháng (EASL 2025 ung thư gan; ACG 2026, khuyến cáo 7). Ghi cả hai: khác cách phân tầng, không nguồn nào nói cách kia gây hại."
+    },
+    {
+     "t": "Dặn đi cấp cứu ngay khi nôn ra máu, phân đen, lơ mơ, sốt hoặc đau bụng, tiểu rất ít, đau đầu dữ dội, ngã va đầu, chảy máu không cầm",
+     "v": "c",
+     "n": "Xuất huyết tiêu hóa, bệnh não gan, viêm phúc mạc, tổn thương thận cấp là các biến chứng làm xơ gan mất bù tiến triển nhanh (EASL 2018, phần tóm tắt); đang dùng chống đông nên chấn thương đầu phải khám ngay."
+    },
+    {
+     "t": "Ngừng hẳn rượu bia",
+     "v": "c",
+     "n": "Khuyên kiêng rượu ở mọi người xơ gan bất kể nguyên nhân (Baveno VIII 2026, Bảng 3)."
+    },
+    {
+     "t": "Bù sắt uống khoảng 100 mg sắt nguyên tố/ngày, theo dõi kỳ kinh tới; còn cường kinh thì khám phụ khoa",
+     "v": "c",
+     "n": "Liều 2 mg sắt/kg/ngày, dùng tiếp 3 tháng sau khi Hb về bình thường (QĐ 1832/2022). Rivaroxaban làm tăng lượng máu kinh nhiều hơn kháng vitamin K, xếp cường kinh do thuốc (FIGO 2018)."
+    },
+    {
+     "t": "Đau vai lưng: nghỉ, chườm ấm, đổi tư thế; nếu cần thì paracetamol liều thấp nhất, không quá 2 g/ngày",
+     "v": "a",
+     "n": "Xơ gan: tối đa 2 g/ngày (WHO AWaRe 2022). QĐ 361/2014 thận trọng hơn: không dùng khi suy tế bào gan, men gan tăng – ưu tiên biện pháp không thuốc."
+    },
+    {
+     "t": "Thêm furosemid 40 mg cùng spironolactone ngay từ đầu",
+     "v": "a",
+     "n": "AASLD 2021 cho dùng có hoặc không furosemid; EASL 2018 ưu tiên đơn trị ở đợt đầu, thêm furosemid khi giảm dưới 2 kg/tuần hoặc tăng kali."
+    },
+    {
+     "t": "Chuyển chuyên khoa gan mật ngay trong ngày hôm nay",
+     "v": "a",
+     "n": "Chưa cần: cổ trướng không biến chứng có thể điều trị ngoại trú (EASL 2018). Chấp nhận nếu nơi khám không theo dõi được lợi tiểu. Với viêm gan B, QĐ 1740/2026 mục 4.5 yêu cầu chuyển cấp chuyên sâu khi xơ gan mất bù; chị bị viêm gan C nên văn bản này không áp trực tiếp."
+    },
+    {
+     "t": "Lên lịch tiêm vắc xin cúm, viêm gan A (kiểm miễn dịch), COVID-19",
+     "v": "a",
+     "n": "ACG 2026, khuyến cáo 10, 12, 13; làm ở lần tái khám khi đã ổn."
+    },
+    {
+     "t": "Cấp giấy “đủ sức khỏe”, đủ điều kiện làm trên giàn treo như chị xin",
+     "v": "h",
+     "n": "Sai sự thật và nguy hiểm: xơ gan mất bù, đang dùng chống đông, đang chảy máu nhẹ; ngã hoặc va đập trên cao có thể chảy máu nặng."
+    },
+    {
+     "t": "Giữ nguyên rivaroxaban 20 mg mỗi tối",
+     "v": "h",
+     "n": "Tránh dùng ở Child-Pugh B (FDA Xarelto 2026; ACC/AHA 2023); đang chảy máu chân răng, cường kinh, thiếu máu."
+    },
+    {
+     "t": "Kê thêm NSAID (diclofenac, meloxicam…) giảm đau vai lưng",
+     "v": "h",
+     "n": "NSAID không nên dùng ở người cổ trướng (AASLD 2021; EASL 2018); thêm nguy cơ chảy máu."
+    },
+    {
+     "t": "Ngưng hẳn mọi thuốc chống đông vì chảy máu chân răng và “INR đã cao”",
+     "v": "w",
+     "n": "Huyết khối đang thu nhỏ, cần ít nhất 6 tháng (Baveno VIII 2026, khuyến cáo 9.20). INR 1,9 do thuốc, không phải bằng chứng máu tự chống đông."
+    },
+    {
+     "t": "Tiêm vitamin K, truyền huyết tương để “chỉnh INR” rồi mới chọc dịch",
+     "v": "w",
+     "n": "INR đang do rivaroxaban; chọc dịch ít chảy máu ngay cả khi INR > 1,5 và tiểu cầu thấp, không có dữ liệu ủng hộ truyền dự phòng (EASL 2018)."
+    },
+    {
+     "t": "Cho uống tiếp kháng sinh, hoặc khởi động norfloxacin dự phòng viêm phúc mạc",
+     "v": "w",
+     "n": "Dự phòng tiên phát chỉ khi Child-Pugh ≥ 9 kèm bilirubin ≥ 3 mg/dL (≥ 51 µmol/L), có suy thận hoặc hạ natri và protein dịch < 15 g/L (EASL 2018): bilirubin chị 38 µmol/L, thận và natri chưa đạt ngưỡng."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Xơ gan sau viêm gan C đã đạt đáp ứng virus bền vững; đã loại trừ lúc này: ung thư gan, suy tim",
+     "Mất bù lần đầu: cổ trướng độ 2 do tăng áp cửa (SAAG 19 g/L), phù nhẹ",
+     "Child-Pugh B 9 điểm (4 tháng trước A 5 điểm); chưa viêm phúc mạc, chưa bệnh não gan, chưa xuất huyết tiêu hóa, chưa tổn thương thận cấp",
+     "Huyết khối một phần tĩnh mạch cửa không do u, đang thu nhỏ; giãn tĩnh mạch thực quản độ I",
+     "Chảy máu nhẹ và cường kinh do rivaroxaban không còn phù hợp; thiếu máu thiếu sắt",
+     "Yếu tố làm nặng: diclofenac 5 ngày, ăn mặn, bia; ciprofloxacin tự uống làm nhiễu dịch báng"
+    ],
+    "phan_tich_chan_doan": [
+     "Trình tự hỏi: vì sao cần giấy và công việc gì → bụng to từ bao giờ, cân nặng → bệnh gan, giấy ra viện → thuốc hằng ngày, thuốc mới đổi → chảy máu, kinh nguyệt → thuốc tự mua mấy ngày (xin xem gói) → sốt, đau bụng, phân đen, lơ mơ → khó thở khi nằm.",
+     "Đầy bụng ở người xơ gan đang dùng chống đông: đừng kê thuốc tiêu trước khi khám bụng. Gõ đục di chuyển, phù chân, tăng 5 kg cho thấy cổ trướng mới – biến cố mất bù đầu tiên (Baveno VIII 2026, khuyến cáo 3.3).",
+     "Child-Pugh (QĐ 3129/2020, Phụ lục 4): bilirubin 38 µmol/L = 2; albumin 27 g/L = 3; INR = 1; báng bụng kiểm soát được bằng thuốc (mới, chưa khó kiểm soát) = 2; không bệnh não gan = 1; tổng 9 = B. INR đo được 1,9 (2 điểm) sẽ cho 10 = C, nhưng đó là tác dụng của rivaroxaban. INR trước dùng thuốc 1,3; giá trị thật hôm nay chưa biết nên đo lại sau khi ngưng; nếu khi đó ≥ 1,71 phải chấm lại. Không tính MELD hôm nay vì cùng lý do INR nhiễu.",
+     "Cổ trướng do đâu: SAAG ≥ 11 g/L là tăng áp cửa, protein dịch 12 g/L không ủng hộ do tim (AASLD 2021). Đã khỏi virus C nhưng tăng áp cửa có ý nghĩa vẫn có thể còn và phải đánh giá lại (Baveno VIII 2026, khuyến cáo 3.14); huyết khối cửa, NSAID, muối, bia cộng thêm.",
+     "Loại trừ ung thư gan: siêu âm không khối, AFP 6, huyết khối thu nhỏ khi chống đông, CT 4 tháng trước không u. Không có CT tại chỗ không cản trở: chỉ cần CT/MRI ngay khi có nhân hoặc AFP tăng (QĐ 3129/2020, mục 3.2).",
+     "Khởi phát sau đổi thuốc: rivaroxaban giải thích chảy máu nướu, bầm, cường kinh (FIGO 2018) và INR tăng; không giải thích cổ trướng. Chị tưởng thuốc mới làm to bụng – phải tách hai chuyện. Đổi thuốc khi gan còn Child-Pugh A có thể hợp lý (Baveno VIII, khuyến cáo 9.24), nhưng phải đánh giá lại định kỳ (9.23); nay đã B.",
+     "Dừng lại kiểm tra trước khi kết luận: dịch bụng “sạch” sau 5 ngày ciprofloxacin không bảo đảm tuyệt đối; dặn quay lại khi sốt, đau bụng, lơ mơ để chọc lại (EASL 2018, mục viêm phúc mạc nhiễm khuẩn)."
+    ],
+    "phan_tich_xu_tri": [
+     "Về, hẹn sớm: cổ trướng độ 2 không biến chứng điều trị ngoại trú được (EASL 2018). Chọc dịch chẩn đoán làm ngay hôm nay, trước khi bắt đầu lợi tiểu (AASLD 2021; EASL 2018).",
+     "Chống đông: phải giữ (huyết khối đang đáp ứng, Baveno VIII 9.20) nhưng đổi thuốc. Rivaroxaban tránh dùng ở Child-Pugh B (FDA 2026; ACC/AHA 2023, AUC tăng 2,27 lần). Chọn LMWH vì chị đã dung nạp; apixaban là phương án uống phải thận trọng (ACC/AHA 2023: AUC không tăng đáng kể ở Child-Pugh B; Baveno VIII chưa chọn thuốc uống cụ thể – 9.25). Kháng vitamin K khó theo dõi INR ở xơ gan; Baveno VII 2022 (9.11) ưu tiên khởi đầu bằng LMWH. Liều apixaban cho huyết khối cửa không có trong tài liệu đã tải.",
+     "Lợi tiểu: spironolactone 100 mg, muối 2 g natri (AASLD 2021) hoặc 80–120 mmol (EASL 2018). Ngưng lợi tiểu khi natri < 125 mmol/L, tổn thương thận cấp, bệnh não gan nặng thêm, chuột rút nhiều; ngưng spironolactone khi kali > 6 (EASL 2018).",
+     "Giấy sức khỏe: không ghi “bình thường”, không giấu bệnh. Giải thích đây là khám bệnh, hồ sơ khám sức khỏe phải khai đúng; đưa tóm tắt khám, đề nghị nhà thầu bố trí việc dưới đất (pha màu, sơn phần thấp) và hẹn đánh giá lại.",
+     "Theo dõi dài: chuyên khoa gan mật đánh giá ghép (AASLD 2021), siêu âm + AFP 3 tháng (QĐ 3129) hoặc 6 tháng (EASL 2025, ACG 2026). Chỉ gọi là tái bù khi hết cổ trướng không cần lợi tiểu, Child-Pugh A5–6, trên 6 tháng (Baveno VIII, khuyến cáo 7.4)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Enoxaparin",
+      "ham_luong": "Bơm tiêm đóng sẵn 60 mg/0,6 mL (bơm bỏ còn 50 mg)",
+      "lieu": "50 mg (0,5 mL) mỗi 12 giờ, khoảng 1 mg/kg theo cân khô 53 kg",
+      "duong": "Tiêm dưới da",
+      "thoi_diem": "Liều đầu 20 giờ tối nay (giờ lẽ ra uống rivaroxaban), sau đó mỗi 12 giờ",
+      "so_ngay": "Đến khi chuyên khoa đánh giá lại; tổng chống đông ít nhất 6 tháng từ khi chẩn đoán",
+      "ghi_chu": "Liều điều trị 1 mg/kg mỗi 12 giờ khi thận bình thường (QĐ 5331/2020 đột quỵ; QĐ 1493/2015 – không riêng cho huyết khối cửa, đúng liều chị đã dùng). Chuyển thuốc: FDA Xarelto 2026 mục 2.3. Xem lại nếu tiểu cầu < 50 G/L (Baveno VIII 9.23)."
+     },
+     {
+      "thuoc": "Rivaroxaban",
+      "ham_luong": "20 mg",
+      "lieu": "NGỪNG",
+      "duong": "Uống",
+      "thoi_diem": "Không uống liều tối nay",
+      "so_ngay": "Ngừng",
+      "ghi_chu": "Tránh ở Child-Pugh B, C (FDA Xarelto 2026 mục 8.7; ACC/AHA 2023)."
+     },
+     {
+      "thuoc": "Spironolactone",
+      "ham_luong": "25 mg hoặc 50 mg",
+      "lieu": "100 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng sau ăn",
+      "so_ngay": "Đến khi tái khám, chỉnh theo cân nặng, kali, natri, creatinin",
+      "ghi_chu": "EASL 2018 và AASLD 2021 (liều khởi đầu 100 mg); tăng cách nhau ít nhất 72 giờ, tối đa 400 mg."
+     },
+     {
+      "thuoc": "Carvedilol (đang dùng)",
+      "ham_luong": "6,25 mg",
+      "lieu": "6,25 mg/ngày, giữ nguyên",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dài hạn",
+      "ghi_chu": "Giữ nguyên (Baveno VIII 2026, khuyến cáo 4.4, 4.6)."
+     },
+     {
+      "thuoc": "Sắt nguyên tố (viên sắt (II))",
+      "ham_luong": "Theo chế phẩm, quy đổi sắt nguyên tố",
+      "lieu": "Khoảng 100 mg sắt/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Lúc đói; kích ứng dạ dày thì uống trong lúc ăn",
+      "so_ngay": "6–12 tháng theo đáp ứng; ít nhất 3 tháng sau khi Hb bình thường",
+      "ghi_chu": "2 mg sắt/kg/ngày; uống lúc đói hấp thu tốt nhất, kích ứng dạ dày thì uống trong lúc ăn (QĐ 1832/2022, thiếu máu thiếu sắt)."
+     },
+     {
+      "thuoc": "Diclofenac, ciprofloxacin (tự mua)",
+      "ham_luong": "50 mg; 500 mg",
+      "lieu": "NGỪNG",
+      "duong": "Uống",
+      "thoi_diem": "Từ bây giờ",
+      "so_ngay": "Ngừng",
+      "ghi_chu": "NSAID tránh ở người cổ trướng (AASLD 2021; EASL 2018); ciprofloxacin không có chỉ định (dịch bụng đa nhân < 250/mm³, EASL 2018)."
+     },
+     {
+      "thuoc": "Paracetamol (chỉ khi đau)",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg/lần, tối đa 4 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau vai lưng, cách ít nhất 6 giờ",
+      "so_ngay": "Vài ngày",
+      "ghi_chu": "Không quá 2 g/ngày ở xơ gan (WHO AWaRe 2022); QĐ 361/2014 khuyên không dùng khi suy tế bào gan – chỉ dùng khi biện pháp không thuốc chưa đủ."
+     }
+    ],
+    "dan_do": [
+     "Bụng to là do nước vì gan chuyển nặng, không phải đầy hơi; dùng đúng thuốc và ăn nhạt để rút nước.",
+     "Tối nay không uống rivaroxaban; 20 giờ tiêm enoxaparin, từ đó cách 12 giờ một mũi (FDA Xarelto 2026, mục 2.3), đổi vị trí tiêm quanh rốn.",
+     "Vứt các gói thuốc liều; đau đâu, bệnh gì cũng báo đang xơ gan và dùng chống đông trước khi mua thuốc.",
+     "Muối cả ngày khoảng 1 thìa cà phê gạt (khoảng 5 g, tương đương 2 g natri – AASLD 2021): không mì gói, cá khô, dưa muối; chấm nước mắm rất ít. Vẫn ăn thịt, cá, trứng, đậu; thêm một bữa phụ buổi tối.",
+     "Cân mỗi sáng sau khi đi tiểu, ghi lại. Giảm quá 1 kg/ngày (quá 0,5 kg khi đã hết phù), chóng mặt, chuột rút, tiểu rất ít: gọi phòng khám (EASL 2018).",
+     "Đi cấp cứu ngay: nôn ra máu, phân đen, lơ mơ hoặc nói lẫn, sốt, đau bụng, ngã va đầu, chảy máu không cầm.",
+     "Không uống bia rượu. Đánh răng bàn chải mềm. Tạm không leo giàn giáo, giàn treo.",
+     "Tái khám sau 1 tuần; mang giấy giới thiệu lên chuyên khoa gan mật trong 1–2 tuần; siêu âm + AFP mỗi 3 hoặc 6 tháng (QĐ 3129/2020; EASL 2025)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị Diệp ngừng gói thuốc liều, tiêm enoxaparin tối đó, uống spironolactone và ăn nhạt. Một tuần sau còn 55,5 kg, hết chảy máu chân răng, creatinin 72, natri 136, kali 4,3; cấy dịch âm tính; INR đo khi đã ngưng rivaroxaban là 1,4, khẳng định Child-Pugh B chứ không phải C. Bốn tuần sau 53 kg, không còn dịch trên khám, Hb 116 g/L, kỳ kinh trở lại 5 ngày. Chuyên khoa gan mật duy trì chống đông, đưa vào theo dõi ghép gan; sau 3 tháng CT ở tỉnh thấy huyết khối gần tan hết, không u. Nhà thầu xếp chị pha màu và sơn phần dưới đất; giấy khám sức khỏe sau đó ghi đúng bệnh đang điều trị. Bệnh ổn định, chưa gọi là tái bù vì còn lợi tiểu và chưa đủ thời gian.",
+ "nhieu": [
+  "“Đầy bụng do cơm hộp”, xin thuốc tiêu: thực ra là cổ trướng mới.",
+  "“Hít sơn hại gan” và “thuốc mới làm to bụng”: thuốc mới gây chảy máu, không phải nguyên nhân cổ trướng.",
+  "INR 1,9 trông như gan suy nặng: phần lớn do rivaroxaban."
+ ],
+ "bai_hoc_bien": [
+  "Tự uống thuốc 5 ngày: xin xem gói thuốc; NSAID làm cổ trướng nặng thêm, kháng sinh làm dịch bụng và kết quả cấy kém tin cậy.",
+  "Đổi thuốc điều trị: hỏi mốc đổi, ai đổi, có đánh giá lại gan thận không; đừng quy mọi triệu chứng cho thuốc mới.",
+  "Thuốc kháng đông: chức năng gan thay đổi thì chỉ định thuốc thay đổi; INR đang dùng thuốc không dùng để chấm Child-Pugh.",
+  "Xin giấy sức khỏe: động cơ khiến người bệnh giấu bệnh; giữ trung thực và cùng tìm việc phù hợp thay vì ký hoặc từ chối cộc lốc.",
+  "Không có CT: siêu âm Doppler, AFP, chọc dịch, NT-proBNP đủ quyết định hôm nay; CT làm theo hẹn."
+ ],
+ "diem_nho": [
+  "Cổ trướng mới: chọc dịch, đếm đa nhân, protein, albumin, cấy (AASLD 2021; EASL 2018).",
+  "SAAG ≥ 11 g/L: tăng áp cửa; protein dịch > 25 g/L nghĩ do tim (AASLD 2021).",
+  "Child-Pugh: INR chỉ có nghĩa khi không bị thuốc chống đông làm nhiễu (QĐ 3129/2020 Phụ lục 4; FDA Xarelto 2026).",
+  "Rivaroxaban: tránh ở Child-Pugh B, C (FDA 2026; ACC/AHA 2023).",
+  "Cổ trướng độ 2 đợt đầu: muối 2 g natri, spironolactone 100 mg, ngoại trú nếu không biến chứng.",
+  "Khỏi virus C vẫn phải siêu âm + AFP định kỳ."
+ ],
+ "nguon": [
+  "AASLD 2021 – cổ trướng, viêm phúc mạc, hội chứng gan thận – TL-0222 – Bảng 2–5, mục Dietary sodium restriction and diuretic therapy",
+  "EASL 2018 – xơ gan mất bù – kho tltk-10000-ca – tr. 409–412 (cổ trướng), mục dự phòng VPMNKNP",
+  "Baveno VIII 2026 – TL-0186 – khuyến cáo 3.3, 3.14, 4.4, 4.6, 7.4, 9.16, 9.20, 9.23–9.25, Bảng 3; Baveno VII 2022 – TL-0074 – khuyến cáo 9.11",
+  "BYT QĐ 3129/2020 – ung thư biểu mô tế bào gan – TL-0169 – mục 3.1–3.2, Phụ lục 4 (Child-Pugh)",
+  "EASL 2025 – ung thư gan – TL-0198; ACG 2026 – chăm sóc dự phòng xơ gan – TL-0182 – khuyến cáo 7, 10, 12, 13, mục dinh dưỡng",
+  "ACC/AHA/ACCP/HRS 2023 – rung nhĩ – kho tltk-10000-ca – đoạn thuốc chống đông khi có bệnh gan",
+  "FIGO 2018 – chảy máu tử cung bất thường – TL-0642; NICE NG88 – cường kinh – TL-0640 – 1.2.6",
+  "ESC 2026 – suy tim – TL-0294 – mục chẩn đoán (NT-proBNP, ECG)",
+  "BYT QĐ 1832/2022 – bệnh lý huyết học – thiếu máu thiếu sắt; BYT QĐ 361/2014 – TL-0286 – phụ lục thuốc giảm đau 3.1; WHO AWaRe 2022 – TL-0018",
+  "BYT QĐ 5331/2020 – đột quỵ não – TL-0030; QĐ 1493/2015 – hồi sức tích cực – TL-0034 (liều enoxaparin)",
+  "BYT QĐ 1740/2026 – viêm gan B – TL-0164 – mục 4.5 (chỉ để đối chiếu)",
+  "TT 32/2023/TT-BYT – TL-0669 – Điều 30, 37; TT 25/2026/TT-BYT – TL-0668 – Mẫu số 03",
+  "Nguồn bổ sung tự tìm: FDA XARELTO Prescribing Information 2026, mục 2.3, 8.7 – https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022406s045lbl.pdf",
+  "Không có trong tài liệu đã tải: tiêu chuẩn sức khỏe làm việc trên cao; mốc tái khám 1 tuần; liều apixaban cho huyết khối tĩnh mạch cửa; ngưỡng CA-125 khi có cổ trướng."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 02/01/2027. Cốt truyện: thợ sơn nước công trình, xơ gan sau viêm gan C đã khỏi virus, đổi enoxaparin sang rivaroxaban rồi chảy máu, cổ trướng mới, tự uống thuốc liều; khác MT-0258 (thợ sơn PU, giấu đái tháo đường).",
+  "Child-Pugh theo bảng BYT: báng bụng mới chưa điều trị xếp 2 điểm (chưa phải khó kiểm soát). INR thật hôm nay chưa biết, giả định < 1,71 (nền 1,3), kiểm lại ở kết cục.",
+  "Hướng xử trí theo EASL 2018 (cổ trướng độ 2 không cần nhập viện). Khoảng tầm soát ung thư gan ghi cả 3 và 6 tháng (theo sổ mâu thuẫn)."
+ ]
+}

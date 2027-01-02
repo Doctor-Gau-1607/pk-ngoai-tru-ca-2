@@ -1,7 +1,7 @@
 {
  "ma_ca": "TH-1429",
  "phien_ban_kho": "0.3",
- "phien_ban_ca": 1,
+ "phien_ban_ca": 2,
  "benh": "TH_xhth_nhe_ngoai_tru_loet_hang_vi_nsaid_sau_cum",
  "so_cai": {
   "chuyen_khoa": "Tiêu hóa - gan mật",
@@ -932,6 +932,11 @@
      "v": "n",
      "r": "Không làm hôm nay.",
      "n": "Nguồn chảy máu đã tìm thấy. Chỉ đặt lại nếu Hb không hồi phục hoặc có triệu chứng đại tràng."
+    },
+    "hp_phan": {
+     "v": "n",
+     "r": "Không làm hôm nay.",
+     "n": "Urease đã dương tính; đang dùng PPI thì test dễ âm giả (VNAGE 2023 Statement 6). Kiểm kết quả diệt sau."
     }
    },
    "chan_doan": [
@@ -1152,6 +1157,7 @@
  "ghi_chu_bien_tap": [
   "Viết 02/01/2027.",
   "Tài liệu đã đọc: TL-0076, TL-0116, TL-0189, TL-0226, TL-0179, TL-0178, TL-0203, TL-0190, TL-0088, TL-0186, TL-0286, TL-0219, QĐ 1832/2022, ACG 2022 GERD.",
-  "Mâu thuẫn: không có mục mới; dùng mục cũ về thời điểm PPI, paracetamol tối đa, phác đồ 4 thuốc, liều sắt, ngưỡng truyền máu."
+  "Mâu thuẫn: không có mục mới; dùng mục cũ về thời điểm PPI, paracetamol tối đa, phác đồ 4 thuốc, liều sắt, ngưỡng truyền máu.",
+  "02/01/2027: khai thêm hp_phan ở lượt 3 để app không trả kết quả mặc định 'âm tính' trái với kết quả H. pylori dương tính trong ca."
  ]
 }
