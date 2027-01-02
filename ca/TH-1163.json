@@ -1,0 +1,725 @@
+{
+ "ma_ca": "TH-1163",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – soạn theo đặc tả sổ cái (2027-01-02)",
+ "benh": "TH_benh_gan_do_ruou",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Bệnh gan do rượu",
+  "chan_doan_phai_loai_tru": [
+   "Xơ gan",
+   "Viêm gan virus"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Đáp án là chuyển tuyến",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Thân nhân trả lời thay",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời",
+  "gioi": "Nữ",
+  "co_co_do": "Có",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Thợ cắt tóc",
+  "yeu_to_khoi_phat": "Sau quan hệ tình dục",
+  "thuoc_dang_dung": "Paracetamol liều cao kéo dài",
+  "ly_do_that_su_den_kham": "Sợ lây bệnh cho người thân"
+ },
+ "benh_nhan": {
+  "ten": "Mai Thị Kiều Oanh",
+  "tuoi": 46,
+  "gioi": "Nữ",
+  "nghe": "Thợ cắt tóc, mở tiệm nhỏ trước nhà (cắt, gội, cạo mặt, lấy ráy tai)",
+  "can_nang": 52,
+  "chieu_cao": 156,
+  "xung_ho": "Bác sĩ gọi chị là 'chị Oanh'. Chị xưng 'em'; chồng xưng 'tôi', gọi vợ là 'bả' hoặc 'vợ tôi'.",
+  "tinh_cach": "Hiền, kín tiếng, hay cười trừ. Rất sợ mang bệnh lây cho chồng con và khách. Xấu hổ chuyện uống rượu, sợ chồng biết. Được hỏi riêng, không bị trách thì kể thật.",
+  "kieu_nhieu": "Chồng trả lời thay gần như mọi câu, nói chắc ('vợ tôi không rượu bia', 'chắc lây từ đêm đó'); chị gật theo, cúi mặt. Chỉ khi bác sĩ mời anh ra ngoài hoặc nói cần hỏi riêng, chị mới kể chuyện rượu và thuốc giảm đau.",
+  "nguoi_nha": "Chồng (anh Hùng, 49 tuổi, lái xe đường dài) về được mười ngày sau hơn một tháng chạy xe; thương vợ, lo, nói nhiều. Không biết vợ tối nào cũng uống rượu.",
+  "ten_nguoi_nha": "Phan Văn Hùng (chồng)",
+  "ngoai_hinh": {
+   "da": "#c49a76",
+   "toc": "#2a1a14",
+   "kieuToc": "dai",
+   "ao": "#8a5a6e",
+   "aoKieu": "blouse",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#a6744f",
+    "toc": "#1a1512",
+    "kieuToc": "ngan",
+    "ao": "#455a72",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Mệt lả, buồn nôn, nước tiểu sậm; sợ bị viêm gan lây cho chồng con, xin thử máu",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám chỉ làm xét nghiệm cơ bản: công thức máu, đường huyết, ure – creatinin, điện giải, AST – ALT, nước tiểu, thử thai, điện tim. Không làm được bilirubin máu, albumin, PT/INR, dấu ấn virus, nồng độ paracetamol; không có X-quang, siêu âm. Bệnh viện tỉnh cách khoảng 30 phút đi xe."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Mai Thị Kiều Oanh, 46 tuổi, thợ cắt tóc, chồng đưa đến. Mệt, ăn vào buồn nôn, nước tiểu sậm khoảng một tuần; chị muốn thử máu xem có bị viêm gan không. Chồng trả lời thay phần lớn câu hỏi. Sinh hiệu: mạch 104 l/p, HA 104/64 mmHg, nhiệt 37,8 °C, nhịp thở 20 l/p, SpO₂ 97%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Cho chị về với chẩn đoán 'theo dõi viêm gan, chờ thử virus' thì tối nay và hai ngày tới đúng là lúc hội chứng cai dễ thành sảng rượu hoặc co giật (ly cuối đã khoảng 36 giờ; sảng run thường xuất hiện 48–72 giờ sau ly cuối, PMC11069634), ở nhà không ai biết phải canh. Chị đau đầu sẽ uống tiếp paracetamol trên 4 g/ngày (QĐ 3610/2015). Viêm gan do rượu thể nặng tử vong 1 tháng khoảng 20–50% (ACG 2024); vài ngày sau anh Hùng có thể đưa vợ quay lại trong tình trạng hôn mê gan, chảy máu hoặc nhiễm khuẩn.",
+    "theo_doi": "Giữ chị lại phòng khám truyền dịch, tiêm thuốc 'mát gan' rồi chiều xem lại: phòng khám không đo được bilirubin, PT/INR, nồng độ paracetamol (ba thứ QĐ 3610/2015 yêu cầu), không siêu âm, không chọc được dịch. Vài giờ chờ là vài giờ chậm thuốc giải độc paracetamol, bụng có thể chướng thêm vì dịch, và cơn cai có thể nặng lên đúng lúc phòng khám đóng cửa.",
+    "nhap_vien": "Cho chị nằm lại một cơ sở cũng không làm được PT/INR, bilirubin, siêu âm thì không phân độ được viêm gan, không biết có chỉ định corticoid kèm N-acetylcystein hay không (ACG 2024 KC 17, 20; EASL 2018 tr. 164), không chọc dịch loại viêm phúc mạc nhiễm khuẩn. Nửa đêm chị mê sảng hoặc nôn ra máu thì vẫn phải chuyển, muộn và nguy hiểm hơn cho chị.",
+    "cap_cuu": "Xử trí ồ ạt (truyền nhanh nhiều lít dịch, tiêm diazepam cho chị ngủ yên để dễ chuyển) khi chị còn tỉnh, HA 104/64: dịch nhiều làm nặng cổ trướng và phù chân; diazepam tác dụng kéo dài trên gan suy dễ làm chị li bì, khởi phát hoặc che bệnh não gan (ACG 2024 mục AWS; EASL 2018 tr. 158), tuyến trên không còn đánh giá được tri giác."
+   },
+   "loi_mo": "Dạ chào bác sĩ. Cả tuần nay em mệt rã người, ăn vô là muốn ói, nước tiểu sậm quá. Bác sĩ thử giùm em coi có bị viêm gan không, em sợ lây cho chồng con.",
+   "sinh_hieu": {
+    "mach": 104,
+    "ha": "104/64",
+    "nhiet": "37,8",
+    "nhip_tho": 20,
+    "spo2": 97,
+    "canh_bao": [
+     "mach",
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Khoảng một tuần nay mệt rã rời, chán ăn, buồn nôn, mỗi ngày ói một hai lần; nước tiểu sậm như nước trà đậm.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Triệu chứng chính"
+    },
+    {
+     "id": "dem_ve",
+     "noi_dung": "Chồng kể: anh chạy xe đường dài hơn một tháng, về cách đây mười ngày. Tối đó vợ chồng ăn uống mừng rồi gần gũi; sáng hôm sau chị mệt lả, ói. Anh đoán chị lây viêm gan B 'từ đêm đó'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Mốc người nhà gắn với bệnh (sau quan hệ tình dục)"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Thật ra chị mệt, ăn kém, sụt cân từ ba, bốn tuần trước khi chồng về, nhưng không nói với ai.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh có trước 'đêm đó'"
+    },
+    {
+     "id": "vang_mat",
+     "noi_dung": "Bốn, năm ngày nay khách khen 'dạo này da vàng hồng', con gái gọi video nói mắt mẹ vàng. Chị đổ tại đèn vàng trong tiệm, thoa phấn nền cho đỡ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vàng da, vàng mắt mới"
+    },
+    {
+     "id": "bung",
+     "noi_dung": "Chừng một tuần nay bụng căng, quần chật, chiều mắt cá hơi phù; tức nặng dưới sườn phải.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cổ trướng, phù, gan to đau"
+    },
+    {
+     "id": "chay_mau",
+     "noi_dung": "Hai tuần nay đánh răng hay chảy máu chân răng, cẳng tay và đùi dễ bầm tím.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu rối loạn đông cầm máu"
+    },
+    {
+     "id": "xh_am",
+     "noi_dung": "Không nôn ra máu, không đi cầu phân đen. Phân vẫn vàng, không bạc màu, không đau quặn bụng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa xuất huyết tiêu hóa; chưa gợi ý tắc mật"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Hai, ba ngày nay người âm ấm, không đo nhiệt. Không ho, không tiểu buốt, không vết thương nhiễm trùng, bụng không đau nhiều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt nhẹ, cần tìm ổ nhiễm khuẩn"
+    },
+    {
+     "id": "nao",
+     "noi_dung": "Ba đêm nay trằn trọc tới sáng, ban ngày lơ mơ; hôm qua thối nhầm tiền khách hai lần, quên lịch hẹn. Chồng nói 'bả dạo này quên trước quên sau'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đảo ngược giấc ngủ, lẫn nhẹ"
+    },
+    {
+     "id": "run",
+     "noi_dung": "Từ sáng hôm qua tay run không cầm nổi kéo, vã mồ hôi, hồi hộp, bứt rứt, nhức đầu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng cai rượu"
+    },
+    {
+     "id": "ruou",
+     "noi_dung": "Tối nào đóng tiệm xong cũng uống soju trái cây 13 độ, thường hai chai 360 ml, chai giấu trong tủ thuốc nhuộm. Uống hằng tối đã hơn sáu năm, trước ít hơn; hai năm nay lên đến hai chai, từ khi chồng chạy xe xa.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chồng còn trong phòng thì chị đáp 'em không uống' hoặc 'lâu lâu một ly'. Chỉ kể khi bác sĩ mời chồng ra ngoài (hoặc hẹn hỏi riêng) rồi hỏi cụ thể loại rượu, số chai, uống lúc nào, không tỏ ý trách.",
+     "k": 1,
+     "y": "Lượng và thời gian uống rượu"
+    },
+    {
+     "id": "ly_cuoi",
+     "noi_dung": "Mười ngày nay chồng ở nhà nên chỉ uống lén ở tiệm, mỗi tối chừng một chai. Ly cuối là khoảng 9 giờ tối hôm kia (chừng 36 giờ trước); từ đó mệt quá không uống nổi và cũng sợ chồng thấy.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi riêng lần uống gần nhất là lúc nào, mấy ngày nay uống ra sao.",
+     "k": 1,
+     "y": "Thời điểm ly rượu cuối"
+    },
+    {
+     "id": "tien_su_cai",
+     "noi_dung": "Chưa từng co giật hay mê sảng khi ngưng rượu. Có lần ngưng vài ngày thì run, mất ngủ, uống lại thì hết; có sáng run quá phải làm một ly mới cầm kéo được. Mấy lần định bỏ mà không được.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi riêng về những lần ngưng rượu trước, co giật, mê sảng, uống buổi sáng.",
+     "k": 1,
+     "y": "Lệ thuộc rượu, tiền sử cai"
+    },
+    {
+     "id": "paracetamol",
+     "noi_dung": "Đứng cắt tóc mỏi cổ vai, sáng dậy hay nhức đầu: mua paracetamol 500 mg ở tiệm thuốc, uống 2 viên, ngày 3 lần, khoảng sáu tháng nay. Mười ngày nay đau nhiều, uống 2 viên, ngày 4 lần, thêm 'thuốc cảm' ngày 2–3 viên (vỉ ghi paracetamol 500 mg). Lần cuối sáng nay lúc 7 giờ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có uống thuốc gì không' thì chồng đáp 'có mấy viên cảm thôi'. Chỉ ra đủ khi bác sĩ hỏi riêng từng thứ: thuốc giảm đau, thuốc cảm, mỗi lần mấy viên, ngày mấy lần, bao lâu, hoặc xem vỉ thuốc trong giỏ xách.",
+     "k": 1,
+     "y": "Paracetamol liều cao kéo dài"
+    },
+    {
+     "id": "khong_tu_hai",
+     "noi_dung": "Uống thuốc chỉ để đỡ đau mà làm, không có ý hại mình. Chồng đi vắng thì buồn, uống cho dễ ngủ.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Quá liều không chủ ý"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không dùng thuốc đau khớp, thuốc nam, thuốc gói, thực phẩm chức năng. Không dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Không thuốc độc gan khác"
+    },
+    {
+     "id": "phoi_nhiem",
+     "noi_dung": "Hai tháng trước bị dao cạo cứa vào ngón tay khi cạo mặt cho một ông khách quen đang uống thuốc viêm gan B; từ đó cứ lo mà chưa đi thử máu. Chưa tiêm ngừa viêm gan B; không truyền máu, không xăm mình.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phơi nhiễm máu trong thời gian ủ bệnh"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Điều chị sợ nhất là mình đã lây cho chồng đêm đó, rồi lây cho con gái, cho khách trong tiệm. Chị định đóng tiệm, mấy hôm nay không dám ăn chung mâm.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'chị lo nhất điều gì', hoặc hỏi riêng khi chồng đã ra ngoài.",
+     "k": 1,
+     "y": "Lý do thật: sợ lây cho người thân"
+    },
+    {
+     "id": "san_phu",
+     "noi_dung": "Kinh không đều cả năm nay, kỳ cuối chừng sáu tuần trước. Hai con, con gái lớn đang học đại học xa nhà.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Khả năng mang thai"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Không tiểu đường, không tăng huyết áp, chưa từng được nói có bệnh gan; khám sức khỏe lần cuối ba năm trước. Cha uống rượu nhiều, mất vì bệnh gan.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, trả lời đúng nhưng chậm. 52 kg, 156 cm (BMI khoảng 21, đang giữ nước). Lau lớp phấn, đứng ở chỗ sáng: da vàng rõ. Mạch 104 l/p, HA 104/64 mmHg, nhiệt 37,8 °C, SpO₂ 97%.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Củng mạc hai mắt vàng rõ (soi dưới đèn trắng), kết mạc hơi nhạt. Hai tuyến mang tai hơi to. Không hạch cổ, cổ mềm. Không ngửi thấy mùi rượu trong hơi thở.",
+     "k": 1
+    },
+    "da": {
+     "a": "Da vàng. Sáu, bảy sao mạch ở ngực trên và cổ, lòng bàn tay son. Vài mảng bầm cũ ở cẳng tay, đùi. Không vết tiêm, không xăm, không vùng da đỏ nóng.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng hơi chướng, gõ đục vùng thấp đổi theo tư thế (dịch lượng ít đến vừa). Gan to khoảng 4 cm dưới bờ sườn phải, mật độ chắc, bờ tù, ấn tức; nghiệm pháp Murphy âm. Lách mấp mé bờ sườn trái. Không đề kháng, không phản ứng dội.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 104 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 104 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 20 l/p, rì rào phế nang đều hai bên, không ran, không hội chứng ba giảm.",
+     "k": 1,
+     "hien": "Lồng ngực cân đối, không co kéo, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Phù mềm, ấn lõm nhẹ quanh hai mắt cá. Bắp chân không sưng đau.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Định hướng đúng người, đúng nơi; trừ dần 100 − 7 chậm, sai một bước; chữ ký nguệch ngoạc hơn mọi khi. Run vẫy nhẹ khi duỗi tay, ngửa cổ tay; kèm run nhanh đầu ngón và run lưỡi. Không dấu thần kinh khu trú, đồng tử đều, gáy mềm. Bệnh não gan độ I (QĐ 1493/2015: hơi lẫn, rối loạn giấc ngủ, run nhẹ). CIWA-Ar 12 điểm: buồn nôn 2, run 3, vã mồ hôi 3, lo âu 2, kích động 1, đau đầu 1, định hướng và ba loại ảo giác 0 — mức trung bình (EASL 2018 tr. 158: > 8 trung bình, ≥ 15 nặng).",
+     "k": 1
+    },
+    "tam_than": {
+     "a": "Lo âu, bồn chồn, mất ngủ; không hoang tưởng, không ảo giác; không ý nghĩ tự hại. Xấu hổ khi nói tới rượu.",
+     "k": 0
+    },
+    "sang_loc_sang": {
+     "a": "Tỉnh, trả lời được tuổi, ngày sinh, nơi đang ở, năm; đọc ngược tháng chỉ được vài tháng rồi lạc. Chưa đến mức sảng, nhưng sức chú ý đã giảm.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 104/64 mmHg, mạch 104; đứng sau 3 phút 100/62 mmHg, mạch 110. Không tụt huyết áp tư thế rõ.",
+     "k": 0
+    },
+    "truc_trang": {
+     "a": "Phân vàng nâu theo găng, không phân đen, không máu.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "Bạch cầu 13,8 G/L (trung tính 78%), Hb 108 g/L, MCV 106 fL, tiểu cầu 98 G/L.",
+     "n": "Hồng cầu to hợp với uống rượu lâu; tiểu cầu thấp gợi ý tăng áp cửa hoặc bệnh gan tiến triển; bạch cầu trung tính tăng gặp trong viêm gan do rượu (EASL 2018 tr. 163) nhưng buộc phải tìm nhiễm khuẩn (ACG 2024).",
+     "ab": 1,
+     "bang": {
+      "wbc": 13.8,
+      "neu_pct": 78,
+      "neu": 10.8,
+      "lym_pct": 13,
+      "lym": 1.8,
+      "mono_pct": 8,
+      "mono": 1.1,
+      "eos_pct": 1,
+      "eos": 0.14,
+      "baso_pct": 0,
+      "rbc": 3.1,
+      "hgb": 108,
+      "hct": 0.33,
+      "mcv": 106,
+      "mch": 34.8,
+      "mchc": 328,
+      "rdw": 16.4,
+      "plt": 98
+     }
+    },
+    "liver": {
+     "v": "e",
+     "r": "AST 186 U/L, ALT 62 U/L (AST/ALT 3,0).",
+     "n": "Men tăng vừa dễ làm yên tâm, nhưng đây là kiểu của viêm gan do rượu: AST > 50, hiếm khi trên 300, AST/ALT > 1,5 (EASL 2018 tr. 163; ACG 2024 Bảng 5). Độ nặng không đo bằng men gan mà bằng bilirubin, INR. Với paracetamol quá liều kéo dài, AST/ALT > 50 U/L đã là nguy cơ cao (QĐ 3610/2015).",
+     "ab": 1
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 3,1 mmol/L, creatinin 64 µmol/L, eGFR > 90.",
+     "n": "Chưa tổn thương thận cấp; gửi theo phiếu để tuyến trên so sánh và tính MELD.",
+     "bang": {
+      "ure": 3.1,
+      "creat": 64,
+      "egfr": 103
+     }
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 131, K 3,2, Cl 95 mmol/L.",
+     "n": "Hạ natri, hạ kali ở người ăn kém, ói, cổ trướng: ghi vào phiếu chuyển, thận trọng dịch nhiều.",
+     "ab": 1,
+     "bang": {
+      "na": 131,
+      "k": 3.2,
+      "cl": 95
+     }
+    },
+    "glu_mm": {
+     "v": "e",
+     "r": "4,1 mmol/L",
+     "n": "Người uống rượu, ăn kém, run, vã mồ hôi: phải loại hạ đường huyết trước khi đổ cho cơn cai. Gần ngưỡng thấp, theo dõi lại; nếu truyền glucose thì kèm vitamin B1.",
+     "ab": 0
+    },
+    "glu": {
+     "v": "a",
+     "r": "4,3 mmol/L",
+     "n": "Thêm vào khi đã có đường mao mạch không đổi quyết định.",
+     "bang": {
+      "glu": 4.3
+     }
+    },
+    "ua": {
+     "v": "e",
+     "r": "Bilirubin 3+, urobilinogen tăng, ceton 1+, protein vết; bạch cầu, nitrit, hồng cầu, glucose âm tính; tỷ trọng 1.025, pH 6.",
+     "n": "Bilirubin niệu giải thích 'nước tiểu sậm' là do gan, không phải uống ít nước; bạch cầu, nitrit âm làm nhiễm khuẩn tiểu ít khả năng.",
+     "ab": 1,
+     "bang": {
+      "u_bil": "Dương tính 3+",
+      "u_ubg": "Tăng",
+      "u_ket": "1+",
+      "u_pro": "Vết",
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_ery": "Âm tính",
+      "u_glu": "Âm tính",
+      "u_sg": 1.025,
+      "u_ph": 6.0
+     }
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Bilirubin 3+, urobilinogen tăng, ceton 1+, protein vết; bạch cầu, nitrit, hồng cầu, glucose âm tính.",
+     "n": "Làm nhanh tại giường, đủ cho câu hỏi bilirubin niệu và nhiễm khuẩn tiểu.",
+     "ab": 1
+    },
+    "test_thai": {
+     "v": "u",
+     "r": "Âm tính.",
+     "n": "Nữ 46 tuổi kinh không đều, buồn nôn sau quan hệ: loại thai trước khi dùng thuốc và trước khi tuyến trên chụp chiếu.",
+     "ab": 0
+    },
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp nhanh xoang 104 l/p, sóng T dẹt nhẹ, QTc 455 ms, không biến đổi ST.",
+     "n": "Kali thấp, đang cai rượu: nên có trước khi chuyển nếu không làm chậm xe.",
+     "ab": 1
+    },
+    "crp": {
+     "v": "a",
+     "r": "34 mg/L",
+     "n": "Tăng vừa; không phân biệt được viêm gan do rượu với nhiễm khuẩn, không thay đổi quyết định chuyển.",
+     "ab": 1
+    },
+    "chuc_nang_gan": {
+     "v": "a",
+     "r": "(Phòng khám không làm được bilirubin máu, albumin, PT/INR; ghi vào phiếu để tuyến trên làm ngay.)",
+     "n": "Đây là bộ số quyết định độ nặng: mDF cần PT và bilirubin, MELD cần bilirubin, INR, creatinin; Child-Pugh cần thêm albumin. Thiếu chúng thì không được kết luận là nhẹ."
+    },
+    "inr": {
+     "v": "a",
+     "r": "(Phòng khám không làm được PT/INR.)",
+     "n": "Chảy máu chân răng, bầm tím: phải coi là có thể rối loạn đông máu; tránh tiêm bắp."
+    },
+    "virus_mau": {
+     "v": "a",
+     "r": "(Phòng khám không làm được HBsAg, anti-HCV, HIV; tuyến trên làm.)",
+     "n": "Vẫn phải loại viêm gan virus (EASL 2018 tr. 159), nhất là sau vết cứa dao cạo hai tháng trước; nhưng kết quả không làm đổi quyết định chuyển hôm nay."
+    },
+    "test_nhanh_virus": {
+     "v": "a",
+     "r": "(Phòng khám không có test nhanh viêm gan.)",
+     "n": "Nếu có, HBsAg âm cũng không loại được nguyên nhân khác và không đổi quyết định chuyển."
+    },
+    "huyet_thanh_hav_hev": {
+     "v": "a",
+     "r": "(Phòng khám không làm được; tuyến trên làm.)",
+     "n": "Loại viêm gan cấp A, E, B ở tuyến trên."
+    },
+    "anti_hbs_hbc": {
+     "v": "a",
+     "r": "(Phòng khám không làm được; tuyến trên làm.)",
+     "n": "Cần để biết có miễn dịch hay phải tiêm ngừa (QĐ 1740/2026)."
+    },
+    "hbv_dna": {
+     "v": "n",
+     "r": "(Phòng khám không làm được.)",
+     "n": "Chỉ cần khi HBsAg dương tính; chưa phải lúc."
+    },
+    "paracetamol_mau": {
+     "v": "a",
+     "r": "(Phòng khám không định lượng được; tuyến trên làm.)",
+     "n": "QĐ 3610/2015: dùng paracetamol quá liều kéo dài cần định lượng nồng độ, AST, ALT, bilirubin, prothrombin và dùng NAC ngay trong khi chờ."
+    },
+    "choc_dich_co_truong": {
+     "v": "a",
+     "r": "(Phòng khám không làm được; tuyến trên chọc dịch.)",
+     "n": "Cổ trướng mới, có sốt và bạch cầu tăng: phải chọc dịch khi nhập viện để loại viêm phúc mạc nhiễm khuẩn tự phát (EASL 2018 xơ gan mất bù)."
+    },
+    "cay": {
+     "v": "a",
+     "r": "(Phòng khám không cấy được.)",
+     "n": "Tuyến trên cấy máu, dịch cổ trướng trước khi cho kháng sinh."
+    },
+    "abdus": {
+     "v": "e",
+     "r": "(Phòng khám không có máy siêu âm.)",
+     "n": "Cần để xác nhận cổ trướng, xem lách, nhu mô gan và loại tắc mật, làm ngay ở tuyến trên."
+    },
+    "fibroscan": {
+     "v": "n",
+     "r": "(Phòng khám không có máy.)",
+     "n": "Đang viêm gan cấp, AST cao thì độ cứng gan tăng giả (EASL 2018 tr. 161): chưa phải lúc đo xơ hóa."
+    },
+    "ct_bung": {
+     "v": "n",
+     "r": "(Phòng khám không có CT.)",
+     "n": "Không phải bước đầu; siêu âm ở tuyến trên trước."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Bệnh gan do rượu: nghi viêm gan do rượu nặng trên bệnh gan tiến triển, mất bù (vàng da, cổ trướng, não gan độ I), kèm hội chứng cai rượu và dùng paracetamol quá liều kéo dài",
+     "ok": 1,
+     "n": "Uống hằng ngày hơn 6 năm, hai năm nay khoảng 74 g cồn/ngày, vàng da mới, gan to đau, AST/ALT 3 với AST dưới 300, MCV to, tiểu cầu thấp. Chưa chắc chắn vì chưa có bilirubin, chưa loại virus và paracetamol."
+    },
+    {
+     "t": "Viêm gan virus cấp (B, C, A, E) hoặc đợt bùng phát viêm gan B mạn",
+     "n": "Chưa loại được: vết cứa dao cạo hai tháng trước nằm trong thời gian ủ bệnh 4–24 tuần (QĐ 1740/2026), chưa tiêm ngừa. Nhưng không phải chẩn đoán chính: mệt có từ trước đêm chồng về, kiểu men gan và hồng cầu to hợp với rượu. Tuyến trên phải thử HBsAg, anti-HCV, IgM anti-HAV/HEV (EASL 2018 tr. 159)."
+    },
+    {
+     "t": "Xơ gan mất bù do rượu",
+     "n": "Sao mạch, lòng bàn tay son, lách to, tiểu cầu thấp, cổ trướng gợi ý mạnh nhưng chưa xác lập được: viêm gan do rượu tự nó cũng gây tăng áp cửa và mất bù cấp (ACG 2024), phòng khám không siêu âm, không INR. Ghi 'nghi xơ gan, cần đánh giá lại', đừng ghi đã xơ gan."
+    },
+    {
+     "t": "Tổn thương gan do paracetamol đơn thuần",
+     "n": "Phải nghĩ tới và xử trí như có (QĐ 3610/2015), nhưng không giải thích hết: ở người nghiện rượu, AST dưới 300 và cao hơn hai lần ALT là kiểu rượu; quá liều kéo dài thường đẩy AST trên 300 (QĐ 3610/2015)."
+    },
+    {
+     "t": "Viêm phúc mạc nhiễm khuẩn tự phát hoặc nhiễm khuẩn khác",
+     "n": "Chưa loại được: nhiệt 37,8, mạch 104, bạch cầu 13,8 (hai tiêu chí SIRS), cổ trướng mới, lẫn nhẹ. Viêm gan do rượu có thể sốt mà không nhiễm khuẩn (ACG 2024; EASL 2018), nên phải chọc dịch, cấy ở tuyến trên."
+    },
+    {
+     "t": "Hội chứng cai rượu hoặc sảng rượu đơn thuần",
+     "n": "Hội chứng cai có thật (run, vã mồ hôi, mạch nhanh, mất ngủ sau ly cuối khoảng 36 giờ; CIWA-Ar 12), nhưng không giải thích vàng da, cổ trướng, tiểu cầu thấp. Chưa ảo giác, chưa mất định hướng: chưa phải sảng."
+    },
+    {
+     "t": "Tắc mật (sỏi ống mật chủ, u đầu tụy)",
+     "n": "Ít khả năng: không đau quặn, phân không bạc màu, Murphy âm, có tiền căn rượu rõ. Siêu âm ở tuyến trên để loại."
+    },
+    {
+     "t": "Nghén (mệt, ói sau quan hệ)",
+     "n": "Que thử thai âm; mang thai không giải thích vàng da, cổ trướng và sao mạch."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển ngay trong ngày đến bệnh viện có khoa tiêu hóa – hồi sức, đi xe cấp cứu có nhân viên y tế theo, chị không tự đi xe",
+     "v": "c",
+     "n": "Vàng da mới trên nền uống rượu nhiều là nghi viêm gan do rượu, thể nặng tử vong cao và nên nằm viện (ACG 2024 ý then chốt 20; EASL 2018 tr. 163–164), kèm mất bù và hội chứng cai cần điều trị nội trú (QĐ 2058/2020 mục 4.3.1). Tình trạng vượt khả năng phòng khám: phải giới thiệu chuyển và theo dõi tới khi được tiếp nhận (Luật 15/2023/QH15 Điều 40 khoản 1, Điều 60 khoản 10)."
+    },
+    {
+     "t": "Ngừng toàn bộ paracetamol và 'thuốc cảm' có paracetamol; không dùng thuốc kháng viêm giảm đau (NSAID)",
+     "v": "c",
+     "n": "Đang uống trên 4 g/ngày ở người uống rượu là quá liều có nguy cơ (QĐ 3610/2015). NSAID không được dùng khi có cổ trướng vì giữ muối, hạ natri, suy thận (EASL 2018, xơ gan mất bù)."
+    },
+    {
+     "t": "Ghi và báo rõ 'nghi quá liều paracetamol kéo dài' (liều, số ngày, giờ uống cuối) để tuyến trên dùng N-acetylcystein ngay và định lượng nồng độ",
+     "v": "c",
+     "n": "QĐ 3610/2015: AST/ALT > 50 U/L là nguy cơ cao cần dùng NAC ngay; người quá liều kéo dài đến viện được làm xét nghiệm nền và dùng ngay NAC trong khi chờ."
+    },
+    {
+     "t": "Tiêm vitamin B1 đường tiêm trước khi chuyển (200–300 mg, hoặc theo mức 1 g/ngày); nếu phải truyền glucose thì kèm B1",
+     "v": "c",
+     "n": "Canada 2023: ngoại trú uống 200 mg/ngày; nội trú tiêm 200–300 mg/ngày khi nghi Wernicke, bệnh gan mất bù hoặc suy dinh dưỡng, ít nhất 5 ngày. QĐ 2058/2020 mục 4.3.1: B1 liều cao 1 g/ngày, nên tiêm. Cả hai cách đều đúng; QĐ 3610/2015 ghi glucose 30% kèm B1 200 mg khi hôn mê."
+    },
+    {
+     "t": "Đánh giá hội chứng cai: giờ ly cuối, CIWA-Ar, mạch, huyết áp, nhiệt, tri giác; theo dõi lặp lại khi chờ xe và trên đường",
+     "v": "c",
+     "n": "Cai rượu bắt đầu 6–24 giờ sau ly cuối; CIWA-Ar > 8 cần thuốc, ≥ 15 là nặng (EASL 2018 tr. 158–159; ACG 2024 ý then chốt 12). Cần phân biệt và theo dõi cùng bệnh não gan."
+    },
+    {
+     "t": "Mời chồng ra ngoài để hỏi riêng; chỉ nói chuyện rượu với chồng khi chị đồng ý",
+     "v": "c",
+     "n": "Người bệnh được giữ bí mật đời tư đã cung cấp, trừ khi đồng ý chia sẻ (Luật 15/2023/QH15 Điều 10 khoản 2, Điều 45 khoản 5). Không hỏi riêng thì mất cả chẩn đoán."
+    },
+    {
+     "t": "Giải đáp nỗi sợ lây: bệnh gan do rượu không lây; virus chưa loại nên tạm dùng bao cao su, không dùng chung dao cạo, bàn chải, khử khuẩn dụng cụ tiệm; chồng con đi xét nghiệm, tiêm ngừa",
+     "v": "c",
+     "n": "Viêm gan B lây qua máu, quan hệ tình dục, mẹ sang con; dự phòng bằng bao cao su, không dùng chung vật dụng dính máu, tiêm vắc xin (QĐ 1740/2026)."
+    },
+    {
+     "t": "Viết phiếu chuyển đủ nội dung và gọi báo trước nơi nhận",
+     "v": "c",
+     "n": "Phiếu chuyển theo Phụ lục VI gồm tóm tắt lâm sàng, kết quả, chẩn đoán, thuốc đã dùng, tình trạng lúc chuyển, lý do, phương tiện, người đi kèm (TT 01/2025/TT-BYT Điều 12)."
+    },
+    {
+     "t": "Nếu phòng khám có sẵn N-acetylcystein: truyền liều đầu 150 mg/kg (khoảng 7,8 g) trước khi đi, không làm chậm xe",
+     "v": "a",
+     "n": "QĐ 3610/2015, phác đồ tĩnh mạch 20 giờ: 150 mg/kg trong 200 ml glucose 5% 30 phút, rồi 50 mg/kg và 100 mg/kg. Theo dõi phản vệ, đỏ da, co thắt phế quản."
+    },
+    {
+     "t": "Nếu phải chờ lâu, CIWA-Ar tăng, kích động hoặc co giật: benzodiazepin tác dụng ngắn (lorazepam) liều thấp, có người theo dõi tri giác, hô hấp",
+     "v": "a",
+     "n": "CIWA-Ar 12 đã quá mức 8 mà EASL 2018 khuyên dùng thuốc theo triệu chứng; đi được ngay thì để tuyến trên cho. Thuốc ngắn hoặc trung bình an toàn hơn khi gan kém (ACG 2024; EASL 2018 tr. 158); benzodiazepin có thể làm nặng bệnh não gan (ACG 2024 KC 13). Liều lorazepam cho cai rượu không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Nếu chuyển bị chậm và nghi nhiễm khuẩn: kháng sinh phổ rộng liều đầu, ghi giờ dùng vào phiếu",
+     "v": "a",
+     "n": "Chưa loại được nhiễm khuẩn; tốt nhất để tuyến trên cấy máu, dịch cổ trướng trước liều đầu (AASLD 2021). ACG 2024 KC 15 khuyên không dùng kháng sinh dự phòng thường quy."
+    },
+    {
+     "t": "Cho lactulose liều đầu nếu có sẵn và chị còn uống được",
+     "v": "a",
+     "n": "Có bệnh não gan thì dùng lactulose (EASL 2018, xơ gan mất bù; EASL 2018 ALD tr. 164); nhưng không quan trọng bằng việc chuyển đi."
+    },
+    {
+     "t": "Tiêm diazepam liều cố định cho ngủ yên rồi mới chuyển",
+     "v": "w",
+     "n": "Tác dụng kéo dài, tích lũy khi gan suy, che và làm nặng bệnh não gan; nên dùng theo triệu chứng, thuốc ngắn hơn (ACG 2024; EASL 2018 tr. 158)."
+    },
+    {
+     "t": "Truyền nhiều dịch (2–4 lít) như phác đồ cai rượu chung",
+     "v": "w",
+     "n": "Mức 2–4 lít/ngày của QĐ 2058/2020 viết cho hội chứng cai ở khoa tâm thần, không tính bệnh gan; chị đang cổ trướng, phù, natri thấp; khi có cổ trướng phải hạn chế muối (EASL 2018, viêm gan do rượu tr. 164; xơ gan mất bù)."
+    },
+    {
+     "t": "Kê prednisolon ngay tại phòng khám vì nghi viêm gan rượu nặng",
+     "v": "w",
+     "n": "Chỉ định cần MELD hoặc mDF và phải loại nhiễm khuẩn, xuất huyết, suy thận trước (ACG 2024; EASL 2018 tr. 164–165)."
+    },
+    {
+     "t": "Kê thuốc hỗ trợ gan (silymarin, thuốc 'mát gan') thay cho chuyển viện",
+     "v": "w",
+     "n": "Không thay được đánh giá độ nặng, giải độc paracetamol và theo dõi cai rượu."
+    },
+    {
+     "t": "Kê disulfiram để chị sợ mà bỏ rượu",
+     "v": "w",
+     "n": "Không dùng disulfiram ở mọi giai đoạn bệnh gan do rượu (ACG 2024 KC 12; EASL 2018 tr. 158)."
+    },
+    {
+     "t": "Cho về nghỉ, uống thuốc, hẹn đi thử virus viêm gan rồi quay lại",
+     "v": "h",
+     "n": "Bỏ lỡ viêm gan do rượu mất bù, quá liều paracetamol và cơn cai sắp tới đỉnh; chậm vài ngày có thể mất cơ hội cứu."
+    },
+    {
+     "t": "Khuyên bỏ rượu ngay tại nhà, cho thuốc ngủ",
+     "v": "h",
+     "n": "Ngưng rượu đột ngột không theo dõi dẫn tới co giật, sảng run (QĐ 2058/2020; PMC11069634); thuốc an thần nhóm benzodiazepin có thể khởi phát hoặc làm nặng bệnh não gan (ACG 2024 KC 13)."
+    },
+    {
+     "t": "Kê NSAID (diclofenac, ibuprofen) thay paracetamol để giảm đau",
+     "v": "h",
+     "n": "Cổ trướng, tiểu cầu thấp: NSAID gây suy thận cấp, hạ natri (EASL 2018, xơ gan mất bù); tiểu cầu thấp nên còn dễ chảy máu."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Bệnh gan do rượu: nghi viêm gan do rượu thể nặng (chưa phân độ được)",
+     "Mất bù: vàng da, cổ trướng ít–vừa, bệnh não gan độ I; nghi xơ gan nền, cần xác định sau",
+     "Rối loạn sử dụng rượu (lệ thuộc: run buổi sáng, không bỏ được) — uống hằng ngày hơn 6 năm, hai năm nay khoảng 74 g cồn/ngày",
+     "Hội chứng cai rượu mức trung bình (CIWA-Ar 12), ly cuối khoảng 36 giờ, nguy cơ sảng và co giật",
+     "Dùng paracetamol quá liều kéo dài (khoảng 5–5,5 g/ngày trong 10 ngày, 3 g/ngày suốt 6 tháng), không chủ ý tự hại",
+     "Chưa loại: viêm gan virus (phơi nhiễm hai tháng trước), nhiễm khuẩn/viêm phúc mạc nhiễm khuẩn tự phát",
+     "Hạ natri, hạ kali máu nhẹ; thiếu máu hồng cầu to, giảm tiểu cầu"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: để chồng nói xong mốc 'đêm đó', rồi xin phép khám và hỏi riêng. Sau đó hỏi mệt từ khi nào (trước đêm ấy), vàng mắt, bụng, chảy máu, sốt, ngủ; rồi rượu (loại, số chai, số năm, ly cuối, lần ngưng trước) và thuốc (từng thứ, số viên, số lần). Hỏi gộp 'uống rượu thuốc gì không' trước mặt chồng là mất cả hai.",
+     "Lối mòn cần tránh: 'quan hệ, rồi mệt, nước tiểu sậm, cứa dao cạo' thành viêm gan siêu vi, men gan chỉ vài trăm nên cho về chờ thử máu. Men gan không đo độ nặng; vàng da, cổ trướng, lẫn và run là mất bù.",
+     "Ước lượng rượu: 2 chai × 360 ml × 13% × 0,789 ≈ 74 g cồn/ngày, vượt ngưỡng > 50 g/ngày trong tiêu chuẩn NIAAA. Viêm gan do rượu có khả năng: vàng da mới trong 60 ngày của đợt uống nhiều (> 50 g/ngày, ≥ 6 tháng), bilirubin > 3 mg/dL, AST 50–400, AST/ALT > 1,5, không nguyên nhân khác (ACG 2024 Bảng 5). Chị có bilirubin chưa đo và còn hai yếu tố gây nhiễu (paracetamol, virus) nên mới dừng ở 'nghi'.",
+     "Người bệnh viêm gan do rượu hay bớt hoặc ngưng uống vài ngày đến vài tuần trước khi tới viện (EASL 2018 tr. 163): 'hai hôm nay không uống' không loại trừ, mà còn giải thích cơn cai.",
+     "Độ nặng: mDF = 4,6 × (PT người bệnh − PT chứng) + bilirubin (mg/dL), ngưỡng nặng ≥ 32 (EASL 2018); MELD = 3,78 ln(bilirubin) + 11,2 ln(INR) + 9,57 ln(creatinin) + 6,43, ngưỡng nặng > 20 (ACG 2024; công thức theo PMC10890054). Phòng khám không có PT, bilirubin nên không tính được — chính vì thế phải chuyển, không được đoán là nhẹ.",
+     "Bệnh não gan độ I: hơi lẫn, đảo ngược giấc ngủ, run nhẹ (QĐ 1493/2015). Run của cai rượu nhanh, nhỏ ở đầu ngón, lưỡi; run vẫy là do não gan (PMC11069634). Hai thứ cùng tồn tại được (ACG 2024 ý then chốt 12).",
+     "Nhiễm khuẩn: mạch > 90 và bạch cầu > 12 G/L đủ hai tiêu chí SIRS; SIRS có thể không do nhiễm khuẩn nhưng đi kèm tử vong cao hơn, phải tìm ổ nhiễm (ACG 2024). Cổ trướng mới: chọc dịch ở tuyến trên, bạch cầu trung tính > 250/mm³ là viêm phúc mạc (AASLD 2021; EASL 2018)."
+    ],
+    "phan_tich_xu_tri": [
+     "Tiêu chí chuyển tuyến ở ca này, chỉ cần một là đủ: (1) vàng da mới trên nền uống rượu nhiều, nghi viêm gan do rượu nặng (ACG 2024; EASL 2018 tr. 163); (2) mất bù: cổ trướng mới, bệnh não gan (EASL 2018, xơ gan mất bù); (3) hội chứng cai trong khoảng nguy cơ sảng (QĐ 2058/2020 ghi nội trú; Canada 2023 cho cai ngoại trú khi nguy cơ thấp; chị đang mất bù, lẫn nhẹ nên không hợp cai ở nhà); (4) quá liều paracetamol kéo dài có men gan > 50 (QĐ 3610/2015); (5) phòng khám không làm được xét nghiệm để phân độ.",
+     "Trước khi xe lăn bánh: ghi sinh hiệu, CIWA-Ar, tri giác và đường huyết mao mạch lần cuối; tiêm B1; lấy đường truyền, chỉ chạy dịch giữ tĩnh mạch; ngừng paracetamol; NAC nếu có sẵn; không cho an thần dự phòng; không tiêm bắp vì nghi rối loạn đông máu; mang theo vỉ thuốc, kết quả vừa làm.",
+     "Bàn giao (gọi điện, rồi ghi phiếu): 'Nữ 46 tuổi, thợ cắt tóc. Uống hằng ngày hơn 6 năm, 2 năm nay soju khoảng 74 g cồn/ngày, ly cuối 21 giờ hôm kia. Paracetamol 3 g/ngày 6 tháng, 10 ngày nay khoảng 5–5,5 g, viên cuối 7 giờ sáng. Vàng da, cổ trướng, gan to đau, não gan độ I, CIWA-Ar 12. Mạch 104, HA 104/64, nhiệt 37,8. AST/ALT 186/62, BC 13,8, tiểu cầu 98, Na 131, K 3,2, creatinin 64. Cần PT/INR, bilirubin, nồng độ paracetamol, NAC, chọc dịch, siêu âm, virus.' Kèm giờ dùng từng thuốc (các mục của phiếu chuyển theo TT 01/2025/TT-BYT).",
+     "Vitamin B1: Canada 2023 tiêm 200–300 mg/ngày ít nhất 5 ngày rồi uống khi nghi Wernicke, bệnh gan mất bù, suy dinh dưỡng; QĐ 2058/2020 ghi 1 g/ngày đường tiêm cho hội chứng cai. Ghi cả hai, tiêm liều đầu trước khi chuyển là đủ phần của phòng khám.",
+     "Paracetamol ở bệnh gan khi cần giảm đau về sau: QĐ 361/2014 chống chỉ định khi đang tăng men gan (phụ lục thuốc giảm đau) hoặc cho dưới 3 g/ngày (phụ lục NSAID); EASL 2018 tr. 170 thận trọng, dữ liệu đến 3 g/ngày. Lúc này ngừng hẳn, để tuyến trên quyết.",
+     "Tuyến trên sẽ làm gì (để giải thích cho gia đình): phân độ bằng MELD > 20 (ACG 2024) hoặc mDF ≥ 32 (EASL 2018), tầm soát nhiễm khuẩn, rồi prednisolon 40 mg/ngày trong 28 ngày ± N-acetylcystein tĩnh mạch, đánh giá Lille ngày 4 hoặc 7 (ACG 2024) hay ngày 7 (EASL 2018); ăn 35 kcal/kg (ACG) hoặc 35–40 kcal/kg (EASL), đạm 1,2–1,5 g/kg, bổ sung vitamin B1, B12, kẽm; hỗ trợ cai rượu lâu dài.",
+     "Nói với chị bằng lời dễ hiểu và không phán xét: 'Gan chị đang viêm nặng, nhiều khả năng do rượu cộng thuốc giảm đau. Bệnh này không lây. Còn viêm gan B bệnh viện sẽ thử. Chị cần đi ngay hôm nay vì hai ba ngày tới cơn cai có thể nguy hiểm.' Hỏi chị muốn tự nói với anh Hùng hay muốn bác sĩ nói cùng."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Thiamin (vitamin B1) tiêm",
+      "ham_luong": "Ống 100 mg",
+      "lieu": "200–300 mg (2–3 ống) liều đầu",
+      "duong": "Tiêm tĩnh mạch chậm hoặc pha truyền (tránh tiêm bắp vì tiểu cầu thấp)",
+      "thoi_diem": "Ngay tại phòng khám, trước mọi glucose",
+      "so_ngay": "Liều đầu; tuyến trên dùng tiếp ít nhất 5 ngày rồi chuyển uống",
+      "ghi_chu": "Canada 2023, lưu đồ cai rượu: 200–300 mg/ngày đường tiêm ở bệnh gan mất bù, ít nhất 5 ngày. QĐ 2058/2020 mục 4.3.1: 1 g/ngày đường tiêm cũng được chấp nhận."
+     },
+     {
+      "thuoc": "N-acetylcystein truyền tĩnh mạch (chỉ khi phòng khám có sẵn)",
+      "ham_luong": "Lọ 5 g/25 ml",
+      "lieu": "Liều đầu 150 mg/kg = khoảng 7,8 g (39 ml)",
+      "duong": "Pha 200 ml glucose 5%, truyền 30 phút",
+      "thoi_diem": "Sau vitamin B1, không làm chậm chuyển viện",
+      "so_ngay": "Tiếp ở tuyến trên: 50 mg/kg (2,6 g) trong 4 giờ, rồi 100 mg/kg (5,2 g) trong 16 giờ",
+      "ghi_chu": "QĐ 3610/2015, quy trình 20 giờ, tổng 300 mg/kg. Theo dõi phản vệ; theo dõi dịch vào ra vì cổ trướng. Không có thuốc thì chuyển ngay."
+     }
+    ],
+    "dan_do": [
+     "Đi bệnh viện ngay hôm nay, có nhân viên y tế và anh Hùng đi cùng; chị không tự chạy xe.",
+     "Từ giờ không uống paracetamol, thuốc cảm, thuốc giảm đau, thuốc nam nào; đem theo tất cả vỉ thuốc đang dùng.",
+     "Không uống rượu để 'đỡ run'; run nhiều, vã mồ hôi, bứt rứt, nhìn thấy hay nghe điều lạ, lơ mơ, co giật, nôn ra máu, phân đen, đau bụng dữ, khó thở thì báo ngay nhân viên đi cùng.",
+     "Chưa có kết quả virus: dùng bao cao su, không chung dao cạo, bàn chải, đồ bấm móng; dụng cụ tiệm khử khuẩn đúng cách, tạm nghỉ làm khi đang nằm viện (QĐ 1740/2026).",
+     "Vẫn ăn chung mâm, ôm con bình thường: bệnh gan do rượu không lây; còn viêm gan B (nếu có) lây qua máu, quan hệ tình dục, mẹ sang con, không phải qua bữa cơm chung (QĐ 1740/2026).",
+     "Chồng và con đi thử viêm gan B, chưa có kháng thể thì tiêm ngừa (QĐ 1740/2026).",
+     "Ra viện: bỏ rượu hoàn toàn, khám chuyên khoa gan và cai rượu theo hẹn, đánh giá lại xơ gan; tiêm ngừa viêm gan A, B, cúm, phế cầu (ACG 2024)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Xe cấp cứu đưa chị lên bệnh viện tỉnh trong buổi sáng. Tại đó: bilirubin 205 µmol/L, albumin 26 g/L, PT 21,5 giây (chứng 12,5), INR 1,9, creatinin 66 µmol/L: mDF khoảng 53, MELD trên 20, Child-Pugh 12 (C). HBsAg, anti-HCV, IgM anti-HAV, anti-HEV đều âm; anti-HBs âm. Siêu âm: gan to thoái hóa mỡ, bờ không đều, lách to nhẹ, dịch ổ bụng lượng ít đến vừa; chọc dịch bạch cầu trung tính dưới 250/mm³. Chị được truyền N-acetylcystein, vitamin B1; đêm đầu run nhiều, CIWA-Ar lên 17, đáp ứng với lorazepam, không co giật. Khi đã loại nhiễm khuẩn, chị dùng prednisolon 40 mg/ngày, ngày thứ 7 Lille 0,31 nên dùng đủ 28 ngày; ra viện sau 19 ngày. Ba tháng sau chị chưa uống lại, bụng hết dịch, mắt gần hết vàng; anh Hùng đổi sang chạy tuyến ngắn. Gan còn phải đo độ cứng lại mới biết đã xơ tới đâu. Chồng con được tiêm ngừa viêm gan B, chị cũng vậy.",
+ "nhieu": [
+  "Chồng trả lời thay: câu nào cũng có sẵn đáp án, chị gật theo. Rượu và thuốc chỉ ra khi hỏi riêng.",
+  "'Lây từ đêm đó': một mốc thời gian gọn gàng che mất ba, bốn tuần mệt trước đó; viêm gan B cấp không thể phát bệnh trong một đêm (ủ bệnh 4–24 tuần, QĐ 1740/2026).",
+  "Vết cứa dao cạo từ khách viêm gan B là nguy cơ thật, khiến chẩn đoán 'siêu vi' càng dễ tin và làm người ta dừng suy nghĩ ở đó.",
+  "Men gan 186/62 trông 'không cao lắm'; da vàng bị phấn nền và đèn vàng che; run tay bị coi là do lo."
+ ],
+ "bai_hoc_bien": [
+  "Thân nhân trả lời thay: cám ơn, ghi nhận, rồi chủ động tách ra. Câu mở đường: 'Có vài câu tôi hỏi riêng người bệnh, anh chờ ngoài một lát'.",
+  "Chỉ có xét nghiệm cơ bản: CTM, AST/ALT, nước tiểu đủ để thấy có bệnh gan nhưng không đủ để nói là nhẹ; không đo được độ nặng thì dựa vào dấu mất bù mà chuyển.",
+  "Yếu tố khởi phát người nhà kể (sau quan hệ tình dục) cần được ghi và trả lời, nhưng phải hỏi xem triệu chứng có từ trước không.",
+  "Thợ cắt tóc: nguy cơ phơi nhiễm máu thật sự cho cả thợ lẫn khách; tư vấn khử khuẩn dụng cụ và tiêm ngừa.",
+  "Paracetamol 'thuốc cảm' cộng paracetamol giảm đau: phải cộng tổng số gam mỗi ngày.",
+  "Sợ lây cho người thân: trả lời thẳng phần nào không lây, phần nào còn phải thử; chị mới yên tâm nghe lời chuyển viện."
+ ],
+ "diem_nho": [
+  "Vàng da mới ở người uống nhiều: nghĩ viêm gan do rượu; AST hiếm khi trên 300, AST/ALT > 1,5 (EASL 2018 tr. 163).",
+  "Men gan chỉ tăng vừa không có nghĩa là nhẹ: độ nặng tính bằng PT, bilirubin, INR (mDF ≥ 32, EASL 2018; MELD > 20, ACG 2024).",
+  "Hội chứng cai: 6–24 giờ sau ly cuối bắt đầu, 48–72 giờ hay gặp sảng run. Luôn hỏi giờ ly cuối.",
+  "Paracetamol quá liều kéo dài ở người uống rượu: dùng NAC sớm, không chờ nồng độ (QĐ 3610/2015).",
+  "Vitamin B1 trước khi chuyển; không an thần dự phòng; không truyền dịch ồ ạt khi có cổ trướng."
+ ],
+ "nguon": [
+  "ACG 2024 – Alcohol-Associated Liver Disease (TL-0202): KC 12, 13, 15, 17, 20; ý then chốt 12, 20, 23–25; mục AWS, mục viêm gan do rượu, Bảng 5.",
+  "EASL 2018 – Alcohol-related liver disease (TL-0228): cai rượu (tr. 158–159), xét nghiệm (tr. 159), viêm gan do rượu (tr. 163–165), Hình 1, paracetamol (tr. 170).",
+  "EASL 2018 – Decompensated cirrhosis: chọc dịch, NSAID, lactulose.",
+  "AASLD 2021 – Ascites, SBP, HRS (TL-0222): chọc dịch và cấy trước kháng sinh.",
+  "QĐ 3610/QĐ-BYT 2015 (TL-0035): ngộ độc paracetamol, N-acetylcystein; xử trí hôn mê.",
+  "QĐ 1493/QĐ-BYT 2015 (TL-0034): phân độ bệnh não gan.",
+  "QĐ 2058/QĐ-BYT 2020 (TL-0443): hội chứng cai rượu mục 3.1, 4.3.1.",
+  "QĐ 1740/QĐ-BYT 2026 (TL-0164): viêm gan B – thời gian ủ bệnh, dự phòng.",
+  "Canada 2023 – High-risk drinking and AUD (TL-0579): vitamin B1 trong cai rượu, KC 5–7.",
+  "QĐ 361/QĐ-BYT 2014 (TL-0286): paracetamol khi tăng men gan.",
+  "Luật Khám bệnh, chữa bệnh 15/2023/QH15 (TL-0007): Điều 10, 40, 45, 60; TT 01/2025/TT-BYT (TL-0003) Điều 12.",
+  "Nguồn bổ sung tự tìm: công thức MELD, mDF — https://doi.org/10.3390/medicina60020311 (PMC10890054); thời điểm sảng run, CIWA-Ar — https://doi.org/10.7759/cureus.57601 (PMC11069634) và https://doi.org/10.1155/2014/745839 (PMC4006624)."
+ ],
+ "ghi_chu_bien_tap": [
+  "Ngày viết 2027-01-02. Ca 1 lượt: bẫy 'viêm gan siêu vi sau quan hệ, men gan vừa phải, cho về chờ thử máu' trong khi đáp án là chuyển tuyến trong ngày.",
+  "Tài liệu đã tải không có: công thức MELD, mDF (lấy từ PMC10890054), liều lorazepam cho cai rượu, ngưỡng và liều bù kali.",
+  "Số liệu tuyến trên tự kiểm: mDF = 4,6 × (21,5 − 12,5) + 205/17,1 = 53,4. MELD với creatinin 66 µmol/L (0,75 mg/dL) ≈ 20,2; nếu theo quy ước nâng creatinin lên 1 mg/dL ≈ 23 (quy ước này không có trong tài liệu đã tải); cả hai đều > 20. Child-Pugh 3+3+2+2+2 = 12 (bảng trong QĐ 1740/2026).",
+  "Mâu thuẫn đã áp dụng theo sổ: vitamin B1 (TH-1167), MELD > 20 / mDF ≥ 32 (TH-1158), paracetamol ở bệnh gan (TH-1158), nơi cai rượu (TH-1167), kcal và Lille (TH-1173), NAC khi chuyển (HH-0484/DL-0302)."
+ ]
+}
