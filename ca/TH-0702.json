@@ -1,0 +1,677 @@
+{
+ "ma_ca": "TH-0702",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết mới 2027-01-02",
+ "benh": "TH_ngo_doc_thuc_pham",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Ngộ độc thực phẩm",
+  "chan_doan_phai_loai_tru": [
+   "Tả",
+   "Viêm ruột thừa",
+   "Nhiễm khuẩn huyết"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Sai lầm của người đi trước",
+  "co_co_do": "Có",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Thân nhân trả lời thay",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "nghe_nghiep": "Buôn bán nhỏ",
+  "yeu_to_khoi_phat": "Sau quan hệ tình dục",
+  "thuoc_dang_dung": "Paracetamol liều cao kéo dài",
+  "ly_do_that_su_den_kham": "Sợ lây bệnh cho người thân",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Võ Văn Chiêu",
+  "tuoi": 79,
+  "gioi": "Nam",
+  "nghe": "Buôn bán nhỏ (xe bánh mì thịt và xôi trước cửa nhà, vợ chồng cùng làm)",
+  "can_nang": 50,
+  "chieu_cao": 160,
+  "xung_ho": "Bác sĩ gọi ông là 'bác' hoặc 'ông'. Ông tự xưng 'tui', gọi bác sĩ là 'bác sĩ'. Chị Thoa gọi ông là 'ba', xưng 'em' với bác sĩ.",
+  "tinh_cach": "Ông Chiêu hiền, ít nói, hay cười trừ, sĩ diện, ngại làm phiền con cháu. Quen chịu đau gối, coi thuốc mua ở tiệm không phải là 'thuốc'. Chị Phạm Thị Kim Thoa, con dâu, nhanh miệng, thương ba chồng, tin toa phòng mạch và tin chai nước truyền.",
+  "kieu_nhieu": "Thân nhân trả lời thay: chị Thoa trả lời hết, ông chỉ gật. Chị không biết ông vẫn uống thuốc đau gối riêng, không biết chuyện tối thứ Hai và nỗi sợ của ông. Muốn biết phải xin phép chị, hỏi riêng ông.",
+  "nguoi_nha": "Con dâu",
+  "ten_nguoi_nha": "Chị Phạm Thị Kim Thoa",
+  "ngoai_hinh": {
+   "da": "#c4936c",
+   "toc": "#d8d6d1",
+   "kieuToc": "ngan",
+   "ao": "#8fa3b5",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 4,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d6a783",
+    "toc": "#2a2422",
+    "kieuToc": "bui",
+    "ao": "#a9789a",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Con dâu đưa đi: sốt siêu vi mấy hôm uống thuốc không đỡ, lả người, sáng nay suýt té",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am",
+   "ct",
+   "noi_soi"
+  ],
+  "loi_bao": "Phòng khám chỉ làm được xét nghiệm cơ bản (công thức máu, đường huyết, ure–creatinin, điện giải, AST–ALT, tổng phân tích nước tiểu) và điện tim; không có X-quang, siêu âm, CT, nội soi, không cấy, không đo paracetamol máu, không PT/INR, không có NAC. Bệnh viện đa khoa huyện cách 12 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Ông Võ Văn Chiêu, 79 tuổi, bán bánh mì và xôi trước nhà, con dâu là chị Thoa đưa đến lúc 8 giờ sáng thứ Năm. Chị Thoa nói ba bị sốt siêu vi, uống thuốc phòng mạch hai ngày mà người lả, sáng nay đứng dậy suýt té. Ông đi chậm, ít nói. Sinh hiệu (ngồi): mạch 98 l/p, HA 104/62 mmHg, nhiệt độ 37,8 °C, nhịp thở 20 l/p, SpO₂ 96%. Cân nặng 50 kg.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Ông Chiêu về uống tiếp toa và vỉ thuốc đau gối: mỗi ngày thêm khoảng 6 g paracetamol khi AST/ALT đã trên 50 IU/L, tức nhóm cần NAC ngay (QĐ 3610/2015, Ngộ độc paracetamol). Men gan đạt đỉnh sau 48–72 giờ và ca nặng có thể thành suy gan tối cấp (cùng bài, mục 3.2). Ông đã suýt té vì tụt huyết áp khi đứng; ở nhà uống ít, dễ té gãy xương và suy thận nặng hơn (QĐ 5642/2015 mục 5). Uống loperamid khi còn sốt còn có nguy cơ phình đại tràng nhiễm độc (IDSA 2017 KC 47).",
+    "theo_doi": "Giữ ông vài giờ cho uống Oresol rồi cho về có thể hết choáng nhưng không giải quyết được gan: AST 84 IU/L sau chừng 13 g paracetamol trong hai ngày, lại nhịn ăn, là nhóm cần NAC ngay, phòng khám không có NAC và không đo được nồng độ thuốc (QĐ 3610/2015 mục 3, 4.3.2). Càng muộn NAC càng kém hiệu quả (mục 4.3). Con dâu thấy ba đỡ sẽ yên tâm, về nhà ông lại uống thuốc đau gối.",
+    "cap_cuu": "Xử trí như sốc nhiễm khuẩn, truyền ồ ạt và cho ngay kháng sinh phổ rộng tĩnh mạch là quá tay: khi nằm huyết áp 110/64, ông tỉnh, thở 20 l/p, qSOFA 0 (Sepsis-3) và không đạt tiêu chí nguy cơ cao của NICE NG253 (bảng 1). Tiêu chảy nước chưa có dấu nhiễm khuẩn huyết không có chỉ định thường quy kháng sinh (IDSA 2017 KC 36). Cái khẩn là NAC: chuyển đúng nơi có thuốc ngay trong buổi sáng, với đường truyền và giấy tờ đầy đủ."
+   },
+   "loi_mo": "Bác sĩ ơi, ba em bị cảm, sốt siêu vi mấy bữa nay, uống thuốc phòng mạch rồi mà cứ lả đi. Bác sĩ coi truyền cho ba chai đạm cho khỏe nghen. Ba, ba nói đi... thôi để em nói cho.",
+   "sinh_hieu": {
+    "mach": 98,
+    "ha": "104/62",
+    "nhiet": "37,8",
+    "nhip_tho": 20,
+    "spo2": 96,
+    "canh_bao": [
+     "HA 104/62 mmHg ở người 79 tuổi",
+     "Sốt 37,8 °C"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Chị Thoa: ba bị cảm, sốt từ khuya thứ Hai rạng thứ Ba, uống thuốc phòng mạch mà không khỏe lại. Người lả, ăn không vô; sáng nay đứng dậy tối sầm, suýt té. Ông gật đầu.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám do con dâu kể thay"
+    },
+    {
+     "id": "toa_cu",
+     "noi_dung": "Chiều thứ Ba khám phòng mạch gần chợ, toa ghi 'cảm cúm, sốt siêu vi – suy nhược tuổi già': paracetamol 500 mg ngày 3 lần, mỗi lần 1 viên; thuốc cảm (vỉ ghi paracetamol 500 mg, chlorpheniramin 2 mg) ngày 3 lần, mỗi lần 1 viên; loperamid 2 mg ngày 2 lần; vitamin C. Dặn không đỡ thì truyền đạm. Chị mang theo toa và vỉ thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Toa nơi trước: thêm paracetamol, loperamid; không có Oresol"
+    },
+    {
+     "id": "ho_mui",
+     "noi_dung": "Không ho, không sổ mũi, không đau họng, không đau nhức người kiểu cảm. Trong nhà không ai cảm cúm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có triệu chứng hô hấp"
+    },
+    {
+     "id": "tieu_chay",
+     "noi_dung": "Khuya thứ Hai đau quặn quanh rốn, nôn 3 lần, cả thứ Ba đi ngoài phân nước vàng nâu chừng 8 lần, không máu, không nhầy. Uống thuốc thì thứ Tư còn 2 lần, từ tối thứ Tư chưa đi, bụng đầy. Chị Thoa chỉ nói 'bụng thì hết rồi, còn cảm thôi' nếu bác sĩ không hỏi kỹ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh bắt đầu bằng nôn, tiêu chảy cấp; loperamid che triệu chứng"
+    },
+    {
+     "id": "tinh_chat_phan",
+     "noi_dung": "Phân không trắng đục như nước vo gạo, không ồ ạt liên tục, không chuột rút, không mót rặn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không giống tả, không giống lỵ"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Khuya thứ Hai ớn lạnh, sáng thứ Ba đo 38,9 °C. Từ đó sốt hâm hấp, uống thuốc thì hạ, vài giờ lại nóng. Không rét run kéo dài.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt, đã bị thuốc hạ sốt che một phần"
+    },
+    {
+     "id": "dau_bung",
+     "noi_dung": "Hôm đầu đau quặn quanh rốn từng cơn; nay còn tức âm ỉ quanh rốn và tức nhẹ dưới sườn phải. Đau không dồn xuống bụng dưới bên phải, đi lại hay ho không đau hơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có đau khu trú kiểu viêm ruột thừa"
+    },
+    {
+     "id": "bua_an",
+     "noi_dung": "Trưa thứ Hai ông bà ăn bánh mì bán ế, quết nhiều sốt trứng bà tự đánh từ trứng gà sống lúc 5 giờ sáng. Hũ sốt để trong tủ kính xe bánh mì ngoài nắng tới trưa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguồn thức ăn: sốt trứng sống để ngoài nhiệt độ thường"
+    },
+    {
+     "id": "cung_an",
+     "noi_dung": "Bà Năm (vợ ông) ăn ít, sáng thứ Ba đau bụng, đi lỏng một lần, nay khỏe. Chú Tư xe ôm mua bánh mì quết sốt sáng thứ Hai cũng than đau bụng, đi cầu. Cháu nội 4 tuổi không ăn, vẫn khỏe.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nhiều người ăn chung cùng bị: gợi ý ngộ độc thực phẩm"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Từ thứ Ba chỉ ăn vài muỗng cháo, uống ít vì sợ đi ngoài và ngại dậy đi tiểu. Khát, miệng khô. Lần tiểu gần nhất khoảng 10 giờ tối qua, ít, vàng sậm. Chưa uống Oresol.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mất nước, thiểu niệu, nhịn ăn (yếu tố nguy cơ độc gan)"
+    },
+    {
+     "id": "choang",
+     "noi_dung": "Sáng nay từ giường đứng dậy thì tối sầm, vịn cửa mới không té. Không ngất, không đau ngực, không hồi hộp, không méo miệng, không yếu tay chân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền ngất khi đứng"
+    },
+    {
+     "id": "thuoc_goi",
+     "noi_dung": "Hai gối đau hơn 8 tháng nay, ông tự mua vỉ paracetamol 500 mg ở tiệm thuốc đầu hẻm: sáng, trưa, chiều mỗi lần 2 viên, đêm nhức quá thêm 2 viên. Từ hôm bệnh vẫn uống y vậy, cộng thêm thuốc trong toa. Thứ Ba cả thảy chừng 10 viên, hôm qua 12 viên 500 mg; sáng nay 6 giờ uống 4 viên (2 của ông, 2 trong toa). Ông không nói với ai vì 'thuốc đau nhức thường mà'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'đang uống thuốc gì' thì chị Thoa chỉ đưa toa. Ông chỉ kể khi bác sĩ hỏi thẳng ông về đau khớp, thuốc giảm đau tự mua, và hỏi đếm số viên mỗi ngày.",
+     "k": 1,
+     "y": "Paracetamol liều cao kéo dài, cộng toa: quá liều lặp lại"
+    },
+    {
+     "id": "benh_nen",
+     "noi_dung": "Thoái hóa hai gối. Không tăng huyết áp, không tiểu đường, không bệnh tim, gan, thận được chẩn đoán. Không uống rượu, bỏ thuốc lá lâu rồi. Không dị ứng thuốc. Không uống kháng sinh mấy tháng nay.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có bệnh gan, rượu; chưa dùng kháng sinh"
+    },
+    {
+     "id": "so_kham",
+     "noi_dung": "Chị Thoa còn giữ phiếu khám sức khỏe người cao tuổi 3 tháng trước: cân 53 kg, huyết áp 132/78 mmHg, creatinin 88 µmol/L, AST 26 U/L, ALT 22 U/L, Hb 139 g/L.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mốc nền: gan, thận, huyết áp, cân nặng bình thường"
+    },
+    {
+     "id": "dich_te",
+     "noi_dung": "Không đi đâu xa, không ăn hải sản sống, mắm tôm, tiết canh, nấm lạ; uống nước máy đun sôi. Trong xóm không nghe ai tiêu chảy hàng loạt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có yếu tố dịch tễ tả"
+    },
+    {
+     "id": "chuyen_toi",
+     "noi_dung": "Khi chị Thoa ra ngoài, ông nói nhỏ: tối thứ Hai vợ chồng có gần gũi, khuya thì phát bệnh, sáng ra bà cũng đau bụng. Ông nghĩ do 'chuyện đó' mà ra, và mình đã truyền qua cho bà.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi đã mời chị Thoa ra ngoài, và bác sĩ hỏi nhẹ nhàng, không phán xét về tối trước khi bệnh hoặc điều gì ông ngại nói.",
+     "k": 1,
+     "y": "Trùng thời điểm, không phải nguyên nhân"
+    },
+    {
+     "id": "so_lay",
+     "noi_dung": "Ông sợ nhất là lây: sợ đã lây cho bà, sợ lây cho thằng cháu nội ngủ chung nhà, sợ khách ăn bánh mì bị bệnh. Ông muốn biết có được ngủ chung, bồng cháu, bán hàng lại không.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi hỏi riêng ông, hỏi ông lo nhất điều gì.",
+     "k": 1,
+     "y": "Lý do thật sự: sợ lây cho người thân"
+    },
+    {
+     "id": "di_lai",
+     "noi_dung": "Nhà cách phòng khám 2 km; bệnh viện đa khoa huyện cách 12 km. Con trai ở nhà, gọi là chạy qua được. Ông có thẻ bảo hiểm người cao tuổi.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Điều kiện chuyển viện"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc được, vẻ mệt. Môi, lưỡi khô; da véo lên trở lại chậm; mắt hơi trũng. Không vàng da, vàng mắt; không xuất huyết da. Bàn tay, bàn chân mát. Cân nặng 50 kg.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 5 phút: 110/64 mmHg, mạch 96 l/p. Đứng 1 phút: 86/54 mmHg, mạch 114 l/p, hoa mắt, lảo đảo, phải ngồi xuống.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, chướng nhẹ, nhu động ruột thưa. Ấn tức quanh rốn và nhẹ dưới sườn phải; Murphy âm tính. Hố chậu phải không đau khu trú; McBurney, Rovsing, phản ứng dội âm tính; không đề kháng, không sờ khối. Gan, lách không to. Đứng nhón gót rơi xuống không đau.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Glasgow 15, đúng giờ, đúng nơi, không run vẫy. Không liệt mặt, không yếu chi, không nói ngọng.",
+     "k": 1
+    },
+    "sang_loc_sang": {
+     "a": "4AT 0 điểm: tỉnh, định hướng đúng, đếm ngược tháng được, không thay đổi dao động.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng không đỏ, amidan không to, mũi không chảy dịch. Không hạch cổ.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 98 l/p, không âm thổi, không tiếng ngựa phi. Tĩnh mạch cổ xẹp.",
+     "k": 0,
+     "hien": "Tim đều, tần số 98 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "T1, T2 rõ, đều, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran. Nhịp thở 20 l/p, không co kéo.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên. Nhịp thở 20 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "da": {
+     "a": "Da khô, không ban, không xuất huyết dưới da, không vết loét.",
+     "k": 0
+    },
+    "tiet_nieu": {
+     "a": "Không có cầu bàng quang, hố thắt lưng ấn không đau.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Hai gối biến dạng nhẹ, lạo xạo khi gấp duỗi, không sưng nóng đỏ.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Trực tràng có ít phân lỏng màu nâu, không máu, không đen; không đau túi cùng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "liver": {
+     "v": "e",
+     "ab": 1,
+     "r": "AST 84 U/L · ALT 68 U/L",
+     "n": "Bắt buộc khi đã hỏi ra quá liều lặp lại: So với phiếu khám 3 tháng trước (AST 26, ALT 22) là tăng mới. AST/ALT > 50 IU/L là nguy cơ cao, cần NAC ngay (QĐ 3610/2015, Ngộ độc paracetamol, Các trường hợp đặc biệt mục 3). Nhiễm trùng, mất nước cũng làm men tăng, nhưng có tiền sử uống và có tổn thương gan mức nào cũng thuộc chỉ định NAC (cùng bài, mục 4.3)."
+    },
+    "creat": {
+     "v": "e",
+     "ab": 1,
+     "r": "Ure 11,8 mmol/L · Creatinin 122 µmol/L · eGFR 52 mL/ph/1,73m²",
+     "bang": {
+      "ure": 11.8,
+      "creat": 122,
+      "egfr": 52
+     },
+     "n": "Suy giảm chức năng thận do mất nước là biến chứng cần tìm (QĐ 5642/2015 mục 3.3, 5). So với 3 tháng trước (88 µmol/L) creatinin tăng 34 µmol/L, chưa tới mốc 44,2 µmol/L của rối loạn cơ quan trong bài nhiễm khuẩn huyết (cùng QĐ, mục 2.1)."
+    },
+    "lyte": {
+     "v": "e",
+     "ab": 1,
+     "r": "Na 134 · K 3,4 · Cl 99 mmol/L",
+     "bang": {
+      "na": 134,
+      "k": 3.4,
+      "cl": 99
+     },
+     "n": "Tiêu chảy, nôn ở người già: kiểm tra rối loạn điện giải (QĐ 5642/2015 mục 3.3, 5)."
+    },
+    "ctm": {
+     "v": "e",
+     "ab": 1,
+     "r": "WBC 11,8 G/L (NEU 82%) · Hb 148 g/L · PLT 186 G/L",
+     "bang": {
+      "wbc": 11.8,
+      "neu_pct": 82.0,
+      "neu": 9.68,
+      "lym_pct": 11.0,
+      "lym": 1.3,
+      "mono_pct": 6.0,
+      "mono": 0.71,
+      "eos_pct": 0.5,
+      "eos": 0.06,
+      "baso_pct": 0.5,
+      "baso": 0.06,
+      "rbc": 4.9,
+      "hgb": 148,
+      "hct": 0.44,
+      "mcv": 89.8,
+      "mch": 30.2,
+      "mchc": 336,
+      "rdw": 13.4,
+      "plt": 186
+     },
+     "n": "Bạch cầu trung tính tăng là một lý do cân nhắc kháng sinh (QĐ 5642/2015 mục 4.2.1). Hb cao hơn nền 3 tháng trước (139 g/L) hợp với cô đặc máu."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "Đường huyết mao mạch 6,2 mmol/L",
+     "n": "Loại nhanh hạ đường huyết ở người già ăn kém, choáng khi đứng."
+    },
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang 98 l/p, đều. Không ST chênh, không blốc, QTc 430 ms.",
+     "n": "Đánh giá ban đầu choáng/ngất gồm hỏi bệnh, khám, HA nằm–đứng và điện tim (ESC 2018 mục 4.1)."
+    },
+    "ua": {
+     "v": "u",
+     "ab": 1,
+     "r": "Tỷ trọng 1,030 · ceton (+) · không bạch cầu, nitrit, protein, hồng cầu, bilirubin",
+     "bang": {
+      "u_sg": 1.03,
+      "u_ph": 5.5,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Âm tính",
+      "u_glu": "Âm tính",
+      "u_ket": "+",
+      "u_bil": "Âm tính",
+      "u_ery": "Âm tính"
+     },
+     "n": "Nước tiểu cô đặc, có ceton do nhịn ăn; không gợi ý nhiễm trùng tiểu là ổ nhiễm khác."
+    },
+    "paracetamol_mau": {
+     "v": "u",
+     "r": "(Phòng khám không định lượng được paracetamol máu; cần làm ở bệnh viện tuyến trên.)",
+     "thay_the": "liver",
+     "n": "Ngộ độc mạn: truyền NAC ngay rồi định lượng paracetamol và ALT (QĐ 3610/2015 mục 4.3.2). Đồ thị Rumack–Matthew chỉ cho ngộ độc cấp (cùng bài)."
+    },
+    "inr": {
+     "v": "u",
+     "r": "(Phòng khám không làm được PT/INR.)",
+     "thay_the": "liver",
+     "n": "Khi ngộ độc paracetamol cần đông máu cơ bản (QĐ 3610/2015 mục 3.3): ghi vào giấy chuyển để tuyến trên làm."
+    },
+    "cay": {
+     "v": "u",
+     "r": "(Không cấy được tại phòng khám; cấy máu 2 mẫu ở tuyến trên.)",
+     "n": "Có sốt, biểu hiện toàn thân: cấy máu (IDSA 2017 KC 9); ít nhất 2 mẫu ở hai vị trí, trước kháng sinh (QĐ 5642/2015, Nhiễm khuẩn huyết mục 2.3, 3.1)."
+    },
+    "cay_phan": {
+     "v": "u",
+     "r": "(Không làm tại phòng khám; lấy mẫu ở tuyến trên, trước kháng sinh.)",
+     "n": "Tiêu chảy kèm sốt hoặc khi nghi bùng phát do ăn chung: xét nghiệm phân tìm vi khuẩn (IDSA 2017 KC 8, 11; QĐ 5642/2015 mục 3.3)."
+    },
+    "soi_phan": {
+     "v": "a",
+     "r": "(Không làm tại phòng khám.)"
+    },
+    "crp": {
+     "v": "a",
+     "r": "(Phòng khám không làm CRP.)"
+    },
+    "flu": {
+     "v": "n",
+     "r": "Không làm được tại phòng khám.",
+     "n": "Không ho, sổ mũi, đau họng; bệnh mở đầu bằng nôn, tiêu chảy sau bữa ăn."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Ngộ độc thực phẩm (viêm dạ dày – ruột cấp, nghi Salmonella từ sốt trứng sống), mất nước độ II có hạ huyết áp tư thế và suy giảm chức năng thận; kèm quá liều paracetamol dùng lặp lại đã làm tăng AST/ALT",
+     "ok": 1,
+     "n": "Nôn, tiêu chảy, sốt khoảng 14 giờ sau bữa ăn; vợ và khách ăn cùng sốt cũng bị; HA đứng 86/54 mmHg; khoảng 13 g paracetamol từ sáng thứ Ba, AST 84, ALT 68 U/L."
+    },
+    {
+     "t": "Cảm cúm / sốt siêu vi – suy nhược tuổi già (chẩn đoán của nơi trước)",
+     "n": "Không ho, sổ mũi, đau họng; bệnh mở đầu bằng đau bụng, nôn, đi ngoài sau ăn chung; không giải thích được cụm người ăn cùng bị, hạ HA tư thế và men gan tăng."
+    },
+    {
+     "t": "Tả",
+     "n": "Phân không như nước vo gạo, có sốt và đau quặn bụng, trái với tả điển hình (thường không sốt, ít đau bụng – QĐ 4178/2007 mục II.1a); không ăn hải sản, mắm tôm sống, không có dịch. Người già mắc tả dễ suy thận (mục II.3g): nếu phân đổi kiểu thì cấy tìm phẩy khuẩn ngay."
+    },
+    {
+     "t": "Viêm ruột thừa cấp",
+     "n": "Đau không chuyển về hố chậu phải, không phản ứng thành bụng, McBurney âm tính. Ở người già điểm Alvarado kém tin cậy (WSES 2020, Statement 1.3): không loại hẳn bằng điểm số; tuyến trên khám lặp, cần hình ảnh thì ưu tiên CT (WSES 2025, KC 3.4)."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết",
+     "n": "Lúc khám tỉnh, thở 20 l/p, HA nằm 110/64: qSOFA 0 (Sepsis-3). Nhưng ≥ 75 tuổi, mạch 98 l/p, sức giảm cấp (NICE NG253), bạch cầu 11,8: chưa loại trừ được, cần cấy máu và theo dõi ở tuyến trên."
+    },
+    {
+     "t": "Viêm gan virus cấp",
+     "n": "AST/ALT chỉ tăng nhẹ, không vàng da; khi AST/ALT tăng vẫn nên làm bộ viêm gan virus ở tuyến trên (QĐ 3610/2015 mục 3.3)."
+    },
+    {
+     "t": "Choáng, suýt té do bệnh tim hoặc đột quỵ",
+     "n": "Không đau ngực, không dấu thần kinh khu trú, ECG nhịp xoang, choáng khi đứng kèm mất dịch."
+    },
+    {
+     "t": "Bệnh do chuyện vợ chồng ('phạm phòng') hoặc bệnh lây qua đường tình dục",
+     "n": "Trùng thời điểm; bệnh cảnh tiêu hóa, bà và khách ăn chung cùng bị. Không có triệu chứng tiết niệu – sinh dục."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ngưng hẳn mọi thuốc có paracetamol (vỉ đau gối, viên paracetamol và viên cảm trong toa); ngưng loperamid, vitamin C; giữ vỉ, toa mang theo",
+     "v": "c",
+     "n": "Đang hủy tế bào gan (men gan tăng) là chống chỉ định paracetamol (QĐ 361/2014, Hướng dẫn sử dụng thuốc giảm đau, mục 3.1); tránh dùng nhiều biệt dược cùng có paracetamol (QĐ 3610/2015, Ngộ độc paracetamol mục 6). Loperamid tránh khi tiêu chảy có sốt (IDSA 2017 KC 47). Chlorpheniramin nên tránh ở người cao tuổi (AGS Beers 2023, Bảng 2)."
+    },
+    {
+     "t": "Chuyển ngay trong buổi sáng đến bệnh viện huyện có N-acetylcystein (NAC), gọi báo trước",
+     "v": "c",
+     "n": "AST/ALT > 50 IU/L sau quá liều lặp lại: cần NAC ngay (QĐ 3610/2015, Các trường hợp đặc biệt mục 3); ngộ độc mạn truyền NAC ngay rồi định lượng paracetamol và ALT (mục 4.3.2). Phòng khám không có NAC, không đo được nồng độ thuốc."
+    },
+    {
+     "t": "Bù dịch ngay: đặt đường truyền Ringer lactat trong lúc chờ và trên đường chuyển, cho nhấp Oresol từng ngụm nếu không nôn; theo dõi mạch, huyết áp, phổi, nước tiểu",
+     "v": "c",
+     "n": "Mất nước từ độ II hoặc không uống được: truyền tĩnh mạch Ringer lactat (QĐ 5642/2015 mục 4.2.3a); người già tiêu chảy nặng dùng dịch uống điện giải cân bằng (ACG 2016 KC 5). Lượng và tốc độ truyền riêng cho người 79 tuổi: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Cho ông nằm, không tự đứng dậy; đi vệ sinh, lên xe phải có người dìu",
+     "v": "c",
+     "n": "Huyết áp đứng 86/54, giảm 24 mmHg so với nằm: đạt tiêu chuẩn hạ huyết áp tư thế (ESC 2018 mục 4.2.2.1), triệu chứng đỡ khi nằm."
+    },
+    {
+     "t": "Giấy chuyển tuyến ghi rõ giờ khởi bệnh, số viên paracetamol từng ngày và liều cuối 6 giờ sáng, toa trước, AST/ALT, ure–creatinin, điện giải, HA nằm–đứng; đề nghị cấy máu, cấy phân, PT/INR",
+     "v": "c",
+     "n": "Cần hỏi chính xác thời gian, liều uống vì quyết định việc xét nghiệm và giải độc (QĐ 3610/2015 mục 3.1); cấy máu khi có biểu hiện toàn thân (IDSA 2017 KC 9)."
+    },
+    {
+     "t": "Kháng sinh: lấy cấy máu, cấy phân ở tuyến trên rồi mới quyết định, HOẶC cho kháng sinh kinh nghiệm sớm sau khi lấy mẫu vì ≥ 75 tuổi, có sốt, bạch cầu trung tính tăng",
+     "v": "c",
+     "n": "IDSA 2017 KC 36 và ACG 2016 KC 9–10: không khuyến cáo kháng sinh kinh nghiệm cho tiêu chảy nước cộng đồng. QĐ 5642/2015 mục 4.2.1: cân nhắc ở người già, có sốt, bạch cầu trung tính tăng (ciprofloxacin 0,5 g × 2 lần/ngày, 5 ngày; thay thế azithromycin 0,5 g/ngày, 5 ngày – mục 4.2.2a); ACG 2016 Bảng 4: đợt 3 ngày (ciprofloxacin 500 mg hoặc azithromycin 500 mg). Khác nhau vì năm và cách cân bằng lợi – hại; cả hai đều chấp nhận."
+    },
+    {
+     "t": "Hỏi riêng ông, giải tỏa nỗi sợ lây: bà ăn chung hũ sốt nên nhiều khả năng cùng một nguồn; khi còn tiêu chảy kiêng quan hệ, không nấu ăn, không bán hàng, rửa tay xà phòng sau đi vệ sinh và trước khi chạm đồ ăn, chạm cháu",
+     "v": "c",
+     "n": "Người đang bệnh nên tránh quan hệ tình dục và giữ vệ sinh tay kỹ (IDSA 2017 KC 56); rửa tay sau đi vệ sinh, trước và sau chế biến, trước ăn (KC 52). Vi khuẩn tiêu chảy lây chủ yếu đường phân – miệng (KC 56, phần bằng chứng)."
+    },
+    {
+     "t": "Bỏ ngay hũ sốt trứng và đồ còn lại; hỏi thăm bà Năm, chú Tư, cháu; báo trạm y tế để theo dõi nguồn thức ăn",
+     "v": "c",
+     "n": "Ăn chín uống sôi, vệ sinh an toàn thực phẩm (QĐ 5642/2015 mục 6); trứng phải nấu chín, giữ đúng nhiệt độ (IDSA 2017 KC 54); nghi bùng phát thì phối hợp y tế công cộng (KC 11)."
+    },
+    {
+     "t": "Nói nhẹ nhàng về toa trước: lúc đó mới sốt, chưa rõ chuyện ăn chung và thuốc đau gối; không chê nơi khám trước",
+     "v": "a",
+     "n": "Giữ lòng tin của gia đình, để họ bỏ toa cũ mà không mất niềm tin vào y tế gần nhà. Không có nguồn: kỹ năng giao tiếp."
+    },
+    {
+     "t": "Gọi báo lại phòng mạch đã kê toa (xin phép gia đình)",
+     "v": "a",
+     "n": "Để cùng rút kinh nghiệm: hỏi thuốc tự mua trước khi kê paracetamol. Không có nguồn: phối hợp giữa đồng nghiệp."
+    },
+    {
+     "t": "Truyền chai đạm theo ý gia đình rồi cho về uống tiếp toa",
+     "v": "h",
+     "n": "Bỏ sót quá liều paracetamol đang làm tổn thương gan (QĐ 3610/2015 mục 3.2, 4.3); dịch được chọn để bù là Ringer lactat, NaCl 0,9% – glucose 5% (QĐ 5642/2015 mục 4.2.3a), không phải chai đạm."
+    },
+    {
+     "t": "Cho thêm paracetamol uống hoặc truyền để hạ sốt, đỡ đau gối",
+     "v": "h",
+     "n": "Đã quá liều và men gan tăng: chống chỉ định (QĐ 361/2014, thuốc giảm đau mục 3.1); người dùng kéo dài quá liều cần NAC (QĐ 3610/2015)."
+    },
+    {
+     "t": "Thay paracetamol bằng diclofenac hoặc ibuprofen uống/tiêm để hạ sốt, giảm đau",
+     "v": "w",
+     "n": "Người cao tuổi đang mất nước, thận giảm: tránh NSAID nếu có thể (QĐ 361/2014, Phụ lục NSAID); NSAID uống kéo dài tránh ở người > 75 tuổi nguy cơ cao xuất huyết tiêu hóa (AGS Beers 2023, Bảng 2)."
+    },
+    {
+     "t": "Kê tiếp loperamid cho hết đi ngoài",
+     "v": "w",
+     "n": "Tiêu chảy có sốt: tránh loperamid (IDSA 2017 KC 47); không lạm dụng thuốc cầm tiêu chảy (QĐ 5642/2015 mục 4.2.3b)."
+    },
+    {
+     "t": "Cho về uống Oresol, ngưng paracetamol, hẹn mai xét nghiệm lại men gan",
+     "v": "w",
+     "n": "AST/ALT > 50 sau quá liều lặp lại là chỉ định NAC ngay (QĐ 3610/2015); HA đứng 86/54, đã suýt té; mất nước để tiếp ở nhà có thể thành suy thận cấp (QĐ 5642/2015 mục 5)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Ngộ độc thực phẩm: viêm dạ dày – ruột cấp sau ăn sốt trứng sống, nghi Salmonella (chưa có cấy)",
+     "Mất nước độ II (theo mạch, HA khi đứng), hạ huyết áp tư thế, tiền ngất",
+     "Suy giảm chức năng thận nhiều khả năng trước thận (creatinin 88 → 122 µmol/L)",
+     "Quá liều paracetamol dùng lặp lại (khoảng 13 g trong 48 giờ, ≈ 260 mg/kg), đã tăng AST/ALT: cần NAC",
+     "Đã loại trên lâm sàng: tả, viêm ruột thừa; nhiễm khuẩn huyết chưa có bằng chứng nhưng chưa loại hẳn",
+     "Bệnh kèm: thoái hóa hai gối; tuổi 79"
+    ],
+    "phan_tich_chan_doan": [
+     "Cờ đỏ phải bắt trước: ≥ 75 tuổi, suýt té, HA đứng 86/54 mmHg, mạch 114, tiểu ít. Người già dễ biến chứng nặng do mất nước (IDSA 2017 KC 5), là yếu tố nguy cơ nhiễm khuẩn huyết (QĐ 5642/2015).",
+     "Gỡ neo 'sốt siêu vi' bằng cách hỏi lại từ đầu: giờ khởi bệnh, cái gì đến trước, ăn gì, ai ăn cùng, đang uống gì. Không có ho, sổ mũi, đau họng; nôn và tiêu chảy đến trước. Ông ngừng đi ngoài sau loperamid nên người nhà tưởng ruột đã ổn.",
+     "Ngộ độc thực phẩm: khởi bệnh khoảng 14 giờ sau bữa bánh mì quết sốt trứng để ngoài nắng; vợ và một khách cùng bị. Salmonella: sau ăn 12–14 giờ, sốt, đau bụng, tiêu chảy, nôn (QĐ 4178/2007 mục II.2a); trứng nấu chưa chín gợi ý Salmonella (IDSA 2017, Bảng 2). Chẩn đoán dựa dịch tễ và lâm sàng, khẳng định bằng cấy phân (QĐ 5642/2015 mục 3.4).",
+     "Mức mất nước: sụt 3/53 kg (5,7%) so với cân 3 tháng trước (không hẳn toàn là mất nước) tương ứng độ I, nhưng mạch đứng 114 và HA đứng < 90 mmHg thuộc độ II (QĐ 5642/2015 mục 3.1): lấy mức nặng hơn. Hạ HA tư thế: giảm ≥ 20 tâm thu hoặc ≥ 10 tâm trương, hoặc tâm thu < 90 (ESC 2018 mục 4.2.2.1).",
+     "Tả: tả điển hình đi ồ ạt, nước vo gạo, thường không sốt, ít đau bụng (QĐ 4178/2007 mục II.1a). Viêm ruột thừa: không đau khu trú; ở người già điểm lâm sàng kém tin cậy (WSES 2020, Statement 1.3), nên dặn tuyến trên khám lặp.",
+     "Nhiễm khuẩn huyết: qSOFA 0 (thở ≥ 22, tri giác đổi, tâm thu ≤ 100 là 1 điểm mỗi mục – Sepsis-3). Nhưng qSOFA không nên là công cụ sàng lọc đơn độc (SSC 2026, KC 4, viết cho bệnh viện); NICE NG253 xếp mạch 91–130 và sức giảm cấp vào tiêu chí nguy cơ vừa, người già có thể không nhịp nhanh (mục 1.4.4). Nên cấy máu và theo dõi.",
+     "Paracetamol: đây là điều nguy hiểm nhất và chỉ lộ khi hỏi riêng, đếm viên. Hằng ngày 3–4 g, thêm toa thành khoảng 6 g/ngày. Ngưỡng nguy cơ người lớn: ≥ 6 g hoặc > 150 mg/kg trong ≥ 48 giờ, hoặc > 4 g/ngày ở người có yếu tố nguy cơ như nhịn đói (QĐ 3610/2015; bản in ghi '150 g/kg', là lỗi in). Ông đạt cả hai.",
+     "Men gan: AST 84, ALT 68 (nền 26 và 22). Nhiễm khuẩn, mất nước có thể góp phần, nhưng không được đổ cho nhiễm trùng khi đã có quá liều: > 50 IU/L là nguy cơ cao (QĐ 3610/2015). Sốt thấp 37,8 °C lúc khám một phần do vừa uống thuốc hạ sốt.",
+     "Chuyện tối thứ Hai trùng giờ với khởi bệnh nhưng không phải nguyên nhân: bà và khách cùng bị sau cùng một món. Đó là điều ông ngại nói và hiểu sai, và là gốc của nỗi sợ lây."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng: chuyển tuyến ngay. Lý do quyết định là NAC: quá liều lặp lại có AST/ALT > 50 cần NAC ngay (QĐ 3610/2015); hiệu quả NAC tốt nhất khi dùng sớm, sau đó giảm dần (mục 4.3). Kèm theo: tuổi 79, hạ HA tư thế, thận giảm, chưa loại được nhiễm khuẩn huyết.",
+     "Trước khi đi: ngưng mọi paracetamol, loperamid; đặt truyền Ringer lactat (QĐ 5642/2015 mục 4.2.3a), nằm nghỉ, gọi trước cho nơi nhận, gửi giấy chuyển ghi số viên và giờ uống. Không đợi xét nghiệm phòng khám không làm được.",
+     "NAC ở tuyến trên: đường tĩnh mạch 20 giờ tổng 300 mg/kg (150 mg/kg trong 30 phút, 50 mg/kg trong 4 giờ, 100 mg/kg trong 16 giờ) hoặc uống 72 giờ (QĐ 3610/2015 mục 4.3.2). Ngộ độc mạn: tiếp tục đến khi paracetamol < 120 µmol/L và ALT bình thường (cùng mục). Theo dõi phản vệ khi truyền (QĐ 3610/2015 mục 4.3.2).",
+     "Kháng sinh: hai nguồn khác nhau, ghi cả hai. IDSA 2017/ACG 2016 không khuyến cáo kháng sinh kinh nghiệm cho tiêu chảy nước cộng đồng; QĐ 5642/2015 cho cân nhắc ở người già có sốt, bạch cầu trung tính tăng. Lấy mẫu cấy trước.",
+     "Đau gối về sau: không tự mua paracetamol. Tạm thời gel diclofenac bôi, chườm nóng, vật lý trị liệu (QĐ 361/2014, Thoái hóa khớp gối mục 4.2). Khi men gan về bình thường và bác sĩ cho dùng lại: người cao tuổi < 3 g/ngày (QĐ 361/2014, Phụ lục NSAID) – thận trọng hơn mốc chung 4 g/24 giờ (cùng QĐ, thuốc giảm đau mục 3.1); QĐ 3610/2015 mục 6 khuyên không quá 3 g/ngày.",
+     "Lưu ý áp dụng ở người ≥ 75 tuổi: tài liệu đã tải không có số riêng về lượng, tốc độ dịch truyền hay chỉnh liều NAC theo tuổi; phải theo dõi sát phổi, huyết áp, nước tiểu khi bù dịch.",
+     "Nói với ông và gia đình: tách riêng ông để giải tỏa chuyện tối thứ Hai, không kể trước mặt con dâu; hướng dẫn phòng lây bằng rửa tay, nghỉ bán, kiêng quan hệ khi còn tiêu chảy (IDSA 2017 KC 52, 56).",
+     "Những việc sai: truyền đạm rồi cho uống tiếp toa; cho thêm paracetamol; đổi sang NSAID; kê tiếp loperamid; cho về chờ xét nghiệm lại."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Ringer lactat (hoặc NaCl 0,9%)",
+      "ham_luong": "Chai 500 mL",
+      "lieu": "Truyền ngay, tốc độ chỉnh theo mạch, huyết áp, phổi, nước tiểu (lượng cụ thể cho người 79 tuổi: không có trong tài liệu đã tải)",
+      "duong": "Truyền tĩnh mạch",
+      "thoi_diem": "Trong lúc chờ xe và trên đường chuyển",
+      "so_ngay": "Bàn giao cho tuyến trên tính tiếp",
+      "ghi_chu": "QĐ 5642/2015 mục 4.2.3a (mất nước độ II: truyền tĩnh mạch)."
+     },
+     {
+      "thuoc": "Oresol (ORS)",
+      "ham_luong": "Gói pha 1 lít nước đun sôi để nguội (NaCl 3,5 g, NaHCO₃ 2,5 g, KCl 1,5 g, glucose 20 g)",
+      "lieu": "Nhấp từng ngụm nhỏ nếu không nôn; đợt bù đầu người lớn 2–4 L, sau đó uống bù theo mỗi lần đi ngoài",
+      "duong": "Uống",
+      "thoi_diem": "Rải đều trong ngày",
+      "so_ngay": "Đến khi hết tiêu chảy",
+      "ghi_chu": "QĐ 4178/2007 mục III.2a (công thức, cách uống); IDSA 2017 Bảng 7 (lượng). Ưu tiên loại giảm thẩm thấu (IDSA 2017 KC 39)."
+     },
+     {
+      "thuoc": "Paracetamol mọi dạng (vỉ đau gối, viên trong toa, viên cảm)",
+      "ham_luong": "500 mg",
+      "lieu": "NGƯNG",
+      "duong": "Uống",
+      "thoi_diem": "Ngay",
+      "so_ngay": "Không dùng cho tới khi bác sĩ tuyến trên cho phép",
+      "ghi_chu": "QĐ 361/2014 mục 3.1 (chống chỉ định khi tăng men gan); QĐ 3610/2015 mục 6."
+     },
+     {
+      "thuoc": "Loperamid, viên cảm có chlorpheniramin, vitamin C trong toa cũ",
+      "ham_luong": "Theo vỉ",
+      "lieu": "NGƯNG",
+      "duong": "Uống",
+      "thoi_diem": "Ngay",
+      "so_ngay": "Không dùng tiếp",
+      "ghi_chu": "IDSA 2017 KC 47; AGS Beers 2023 Bảng 2 (kháng histamin thế hệ 1)."
+     },
+     {
+      "thuoc": "N-acetylcystein (tại bệnh viện tuyến trên)",
+      "ham_luong": "Lọ 5 g/25 mL",
+      "lieu": "150 mg/kg (7,5 g) trong 200 mL glucose 5% truyền 30 phút; 50 mg/kg (2,5 g) trong 500 mL truyền 4 giờ; 100 mg/kg (5 g) trong 1.000 mL truyền 16 giờ; tổng 15 g",
+      "duong": "Truyền tĩnh mạch",
+      "thoi_diem": "Ngay khi đến, rồi định lượng paracetamol và ALT",
+      "so_ngay": "Ít nhất 20 giờ; tiếp tục khi paracetamol còn > 120 µmol/L hoặc ALT tăng",
+      "ghi_chu": "QĐ 3610/2015 mục 4.3.2 (tính theo 50 kg). Thay thế uống: 140 mg/kg (7 g) rồi 70 mg/kg (3,5 g) mỗi 4 giờ × 17 liều."
+     },
+     {
+      "thuoc": "Kháng sinh (chỉ khi chọn hướng kinh nghiệm, sau khi lấy cấy): ciprofloxacin hoặc azithromycin",
+      "ham_luong": "500 mg",
+      "lieu": "Ciprofloxacin 500 mg × 2 lần/ngày, hoặc azithromycin 500 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau khi lấy mẫu cấy",
+      "so_ngay": "Ciprofloxacin hoặc azithromycin: 3 ngày (ACG 2016) hoặc 5 ngày (QĐ 5642/2015)",
+      "ghi_chu": "QĐ 5642/2015 mục 4.2.1–4.2.2a; ACG 2016 Bảng 4. Ciprofloxacin cần giảm liều khi CrCl < 30 mL/ph (AGS Beers 2023, Bảng 6)."
+     },
+     {
+      "thuoc": "Diclofenac gel bôi gối (sau khi ổn định)",
+      "ham_luong": "Gel",
+      "lieu": "Xoa tại gối đau 2–3 lần/ngày",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Khi đau gối",
+      "so_ngay": "Theo đợt đau",
+      "ghi_chu": "QĐ 361/2014, Thoái hóa khớp gối mục 4.2.2."
+     }
+    ],
+    "dan_do": [
+     "Đi bệnh viện huyện ngay hôm nay, mang theo toa, tất cả vỉ thuốc và phiếu khám sức khỏe cũ.",
+     "Từ giờ không uống paracetamol, thuốc cảm, thuốc đau nhức tự mua cho tới khi bác sĩ cho phép; một người có thể uống trùng nhiều thuốc cùng chứa paracetamol (QĐ 3610/2015 mục 6).",
+     "Khi còn tiêu chảy: rửa tay xà phòng sau đi vệ sinh, trước khi chạm đồ ăn hay chăm cháu; không nấu, không bán hàng; kiêng quan hệ (IDSA 2017 KC 52, 56).",
+     "Bỏ hết sốt trứng còn lại; về sau không dùng trứng sống làm sốt để bán.",
+     "Sau khi ra viện, quay lại ngay nếu phân đen hoặc có máu, đau bụng dồn về bên phải, vàng mắt, lơ mơ, không tiểu, choáng ngất.",
+     "Hẹn thử lại men gan, creatinin theo giấy ra viện; bà Năm đau bụng lại hoặc cháu tiêu chảy thì đưa đi khám."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Xe cấp cứu đưa ông Chiêu đến bệnh viện huyện trước 10 giờ, có giấy chuyển ghi đủ số viên thuốc. Bệnh viện truyền NAC ngay và bù dịch. AST cao nhất 118 U/L vào hôm sau rồi giảm dần, INR bình thường, không vàng da; creatinin về 90 µmol/L sau hai ngày. Cấy phân mọc Salmonella không thương hàn, cấy máu không mọc; bác sĩ cho kháng sinh uống vài ngày vì ông cao tuổi và còn sốt, sau khi đã lấy mẫu. Hết sốt ngày thứ hai, ra viện ngày thứ năm, men gan gần bình thường. Bà Năm và cháu nội không bị gì thêm, chú Tư tự khỏi. Ông nghỉ bán một tuần, bỏ sốt trứng sống, đau gối thì bôi gel và tập, không tự mua thuốc; chị Thoa ghi vào sổ mọi thuốc ba đang uống.",
+ "nhieu": [
+  "Toa 'cảm cúm, sốt siêu vi – suy nhược': nhãn có sẵn làm người khám dễ chỉ hỏi về cảm và truyền thêm.",
+  "Đã hết đi ngoài sau loperamid, bụng chướng nhẹ: tưởng ruột đã ổn, quên mất tiêu chảy là triệu chứng mở đầu.",
+  "Sốt chỉ 37,8 °C lúc khám vì vừa uống thuốc hạ sốt.",
+  "Chuyện gần gũi tối thứ Hai trùng giờ khởi bệnh: ông và có thể cả bác sĩ dễ gán nhân quả."
+ ],
+ "bai_hoc_bien": [
+  "Rất cao tuổi: biểu hiện chính là lả, choáng, suýt té hơn là tiêu chảy; đo HA nằm–đứng là bắt buộc.",
+  "Sai lầm người đi trước: xây lại bệnh sử từ đầu, tự hỏi giờ khởi bệnh và bữa ăn; sửa mà không chê đồng nghiệp.",
+  "Thân nhân trả lời thay: xin phép hỏi riêng người bệnh, nhất là chuyện thuốc tự mua và chuyện riêng tư.",
+  "Paracetamol liều cao kéo dài: hỏi số viên mỗi ngày và mọi vỉ thuốc, cộng tất cả nguồn.",
+  "Sau quan hệ tình dục: trùng thời điểm không phải nhân quả; tìm bằng chứng cùng ăn cùng bị.",
+  "Sợ lây cho người thân: trả lời bằng hướng dẫn cụ thể (rửa tay, nghỉ bán, kiêng khi còn triệu chứng).",
+  "Buôn bán đồ ăn: nguồn nhiễm có thể ảnh hưởng khách; bỏ nguồn, nghỉ bán, báo trạm y tế.",
+  "Chỉ có xét nghiệm cơ bản: AST/ALT tại chỗ đã đủ để quyết chuyển, không cần chờ nồng độ thuốc."
+ ],
+ "diem_nho": [
+  "Người già 'sốt siêu vi' mà không có triệu chứng hô hấp: hỏi lại tiêu hóa, bữa ăn, thuốc.",
+  "Quá liều lặp lại ở người lớn: ≥ 6 g hoặc > 150 mg/kg trong ≥ 48 giờ, hoặc > 4 g/ngày có yếu tố nguy cơ (QĐ 3610/2015).",
+  "AST/ALT > 50 IU/L sau quá liều lặp lại: NAC ngay (QĐ 3610/2015).",
+  "Hạ HA tư thế: tâm thu giảm ≥ 20 hoặc tâm trương ≥ 10, hoặc tâm thu < 90 mmHg (ESC 2018).",
+  "Loperamid không dùng khi tiêu chảy có sốt (IDSA 2017 KC 47).",
+  "Người cao tuổi paracetamol < 3 g/ngày (QĐ 361/2014)."
+ ],
+ "nguon": [
+  "BYT QĐ 3610/2015 – TL-0035 – Ngộ độc paracetamol: mục 2, 3.1–3.3, 4.3, 4.3.2, Các trường hợp đặc biệt mục 3, mục 5, 6",
+  "BYT QĐ 5642/2015 – TL-0038 – Bệnh tiêu chảy do vi khuẩn mục 3.1–3.4, 4.2.1–4.2.3, 5, 6; Nhiễm khuẩn huyết mục 2, 3",
+  "BYT QĐ 4178/2007 bệnh tả – TL-0176 – mục II.1a, II.2a, II.3g, III.2a",
+  "IDSA 2017 Infectious Diarrhea – TL-0230 – KC 5, 8, 9, 11, 36, 39, 47, 52, 54, 56; Bảng 2, 7",
+  "ACG 2016 Acute Diarrheal Infections – TL-0233 – KC 5, 9–10, Bảng 4",
+  "WSES 2025 – TL-0053 – KC 3.4; WSES 2020 – TL-0263 – Statement 1.3",
+  "Sepsis-3 2016 – TL-0101 – qSOFA; SSC 2026 – TL-0049 – KC 4; NICE NG253 – TL-0057 – 1.4.4, bảng 1",
+  "ESC 2018 Syncope – TL-0090 – mục 4.1, 4.2.2.1",
+  "AGS Beers 2023 – TL-0022 – Bảng 2, 6",
+  "BYT QĐ 361/2014 – TL-0286 – Thoái hóa khớp gối mục 4.2; Phụ lục NSAID; Hướng dẫn sử dụng thuốc giảm đau mục 3.1",
+  "Không có trong tài liệu đã tải: lượng, tốc độ truyền dịch cho người cao tuổi mất nước do tiêu chảy; chỉnh liều NAC theo tuổi; thời gian nghỉ bán cụ thể của người làm thực phẩm ở Việt Nam."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 2027-01-02. Nhân vật, số liệu xét nghiệm và kết cục hư cấu theo đặc tả sổ cái TH-0702.",
+  "Bẫy: toa 'sốt siêu vi' thêm paracetamol và loperamid; người nhà trả lời thay; paracetamol đau gối và chuyện tối thứ Hai chỉ lộ khi hỏi riêng.",
+  "ket_luan = chuyen_tuyen vì AST/ALT > 50 sau quá liều lặp lại (QĐ 3610/2015) mà phòng khám không có NAC; theo_doi không đủ.",
+  "Tài liệu đã đọc (bản chữ, mục ghi ở 'nguon'): TL-0035, 0038, 0176, 0230, 0233, 0053, 0263, 0101, 0049, 0057, 0090, 0022, 0286; chỗ thiếu tài liệu ghi ở cuối 'nguon'. Mâu thuẫn dùng lại: thời gian ciprofloxacin 3/5 ngày; kháng sinh kinh nghiệm tiêu chảy có sốt; thời gian azithromycin 3/5 ngày; loperamid; paracetamol tối đa 3 g và 4 g. Không có mâu thuẫn mới."
+ ]
+}
