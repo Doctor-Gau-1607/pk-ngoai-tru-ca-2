@@ -1,0 +1,672 @@
+{
+ "ma_ca": "TH-0380",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "Trào ngược dạ dày thực quản (GERD)",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Trào ngược dạ dày thực quản (GERD)",
+  "chan_doan_phai_loai_tru": [
+   "Bệnh mạch vành",
+   "Loét thực quản"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Đáp án là chuyển tuyến",
+  "co_co_do": "Có",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Sợ hãi quá mức",
+  "rang_buoc_nguon_luc": "Không có X-quang",
+  "nghe_nghiep": "Nông dân đã nghỉ hưu",
+  "yeu_to_khoi_phat": "Sau ngồi máy tính lâu",
+  "thuoc_dang_dung": "Insulin đang dùng",
+  "ly_do_that_su_den_kham": "Nghi ngờ tác dụng phụ của thuốc",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời"
+ },
+ "benh_nhan": {
+  "ten": "Lê Văn Bền",
+  "tuoi": 67,
+  "gioi": "Nam",
+  "nghe": "Nông dân đã nghỉ ruộng",
+  "can_nang": 57,
+  "chieu_cao": 162,
+  "xung_ho": "Bác sĩ gọi ông là 'bác'. Ông tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Nông dân thật thà, đã giao ruộng cho con, ở nhà trông vườn và tỉ mẩn gõ lại gia phả dòng họ trên máy tính. Rất sợ chết: tay run, nói gấp, hỏi dồn 'có phải tim không bác sĩ', đòi đo lại huyết áp, sợ soi đau, sợ thuốc 'ăn mòn ruột gan'. Hiểu biết y khoa thấp, tin điều coi trên điện thoại. Hỏi gì đáp nấy, giấu chuyện mình sợ ung thư.",
+  "kieu_nhieu": "Sợ hãi quá mức: cắt ngang câu hỏi để hỏi có nhồi máu không, có chết không; khi được giải thích bình tĩnh, cụ thể thì trả lời rành mạch hơn. Nếu bác sĩ nói 'không sao đâu' thì càng nghi, nếu dọa nặng thì hoảng, đòi đi cấp cứu.",
+  "nguoi_nha": "Bà Nhàn, vợ, 63 tuổi, đi cùng. Nấu ăn cho ông nên thấy mấy tháng nay ông ăn chậm, hay uống nước giữa bữa, bỏ xôi và thịt, quần rộng ra. Không biết ông tự uống aspirin. Hay chen 'ổng ăn cái gì cũng lâu lắm bác sĩ ơi' khi bác sĩ hỏi tới ăn uống.",
+  "ten_nguoi_nha": "bà Nhàn (vợ)",
+  "ngoai_hinh": {
+   "da": "#c89268",
+   "toc": "#c9c6c0",
+   "kieuToc": "ngan",
+   "ao": "#6e7f5c",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#d2a079",
+    "toc": "#6b625c",
+    "kieuToc": "bui",
+    "ao": "#7a4b5c",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 2,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Nóng rát sau xương ức, đêm qua rát dữ, sợ bị bệnh tim.",
+ "khoa_cls": {
+  "nhom": [
+   "xquang"
+  ],
+  "loi_bao": "Phòng khám không có máy X-quang (kéo theo không có CT và nội soi tiêu hóa); nội soi làm ở bệnh viện đa khoa tỉnh."
+ },
+ "luot": [
+  {
+   "ten": "Lượt khám 1",
+   "tiep_don": "Ông Lê Văn Bền, 67 tuổi, nông dân đã nghỉ ruộng, được vợ là bà Nhàn đưa đến vì nóng rát sau xương ức, đêm qua rát dữ, gần như không ngủ. Sổ khám ghi: đái tháo đường típ 2 khoảng 10 năm, đang tiêm insulin; tăng huyết áp 8 năm. Điều dưỡng Linh đo sinh hiệu, dặn nhỏ: ông rất lo, hỏi liên tục có phải bị tim không.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Nếu trấn an chuyện tim rồi kê PPI và hẹn khám lại: thuốc có thể làm ông đỡ rát trong khi tổn thương vẫn còn (PPI làm lành niêm mạc, che hình ảnh nội soi – ACG 2022), còn nghẹn, sụt cân và thiếu máu bị bỏ qua. Hẹp, loét và chảy máu là biến chứng đã biết của GERD (VNAGE 2026); nếu là u thì cơ hội phát hiện sớm bị trễ, và ông vẫn tự bớt insulin.",
+    "theo_doi": "Giữ ông lại theo dõi, làm lại troponin: mẫu hs-TnT 4 ng/L lấy khoảng 10 giờ sau cơn đã dưới ngưỡng loại trừ (QĐ 2187/2019, Hình 3; ESC 2023, Hình 6), nên thêm vài giờ không trả lời được vì sao ông nghẹn và thiếu máu. Phòng khám không có nội soi, ông mệt, sợ thêm và về nhà vẫn chưa có hẹn soi.",
+    "cap_cuu": "Gọi xe cấp cứu đưa đi ngay khi ông không nôn máu, không phân đen, mạch 88, ECG và hs-TnT bình thường: không đủ tiêu chí cần nội soi trong 24 giờ như xuất huyết tiêu hóa trên (ESGE 2026). Người đang sợ càng tin mình nhồi máu cơ tim; khoa cấp cứu loại trừ tim xong dễ cho về mà không có hẹn nội soi."
+   },
+   "loi_mo": "Bác sĩ ơi, đêm qua ngực tôi nóng rát như lửa đốt, tưởng đi luôn rồi! Có phải tôi bị tim không bác sĩ? Bác sĩ đo lại huyết áp giùm tôi với!",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "146/88",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Nóng rát sau xương ức, đêm qua bị một trận dữ quá. Sợ mình bị nhồi máu cơ tim.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "dac_diem",
+     "noi_dung": "Rát từ trên bụng chạy lên giữa ngực tới cổ, hay ợ nước chua lên miệng. Bị sau bữa ăn, lúc nằm, lúc cúi. Lai rai mấy năm nay (chừng 6–7 năm), còn 3 tháng nay gần như đêm nào cũng bị, có đêm sặc ho phải ngồi dậy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng trào ngược điển hình, kéo dài, về đêm"
+    },
+    {
+     "id": "dem_qua",
+     "noi_dung": "Tối qua ăn chén chè rồi nằm liền, chừng 11 giờ đêm rát xộc lên cổ, nước chua trào lên miệng, sặc ho. Ngồi dậy uống nước, khoảng 40 phút thì dịu, còn âm ỉ tới sáng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh cảnh và thời điểm cơn đêm qua (cần để đọc troponin)"
+    },
+    {
+     "id": "gang_suc",
+     "noi_dung": "Không liên quan làm lụng: vẫn cuốc vườn, xách nước tưới cây mà không đau ngực, không khó thở. Không lan ra tay hay hàm, không vã mồ hôi, không ngất.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phân biệt đau tim"
+    },
+    {
+     "id": "may_tinh",
+     "noi_dung": "Ăn cơm tối xong là ngồi vô máy tính của con trai mua cho để gõ lại gia phả dòng họ, cắm cúi tới khuya, dây lưng thắt chặt. Hay ăn thêm chén chè, chén cháo lúc khuya rồi đi nằm. Bữa nào nghỉ gõ thì đỡ rát hơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố khởi phát: ngồi máy tính lâu, ăn khuya, nằm sớm sau ăn"
+    },
+    {
+     "id": "nuot_nghen",
+     "noi_dung": "Khoảng 2 tháng nay ăn xôi, thịt nạc, bánh mì hay bị nghẹn lại ở giữa ngực, phải uống nước cho trôi, càng ngày càng hay bị. Gần đây chuyển qua ăn cháo, ăn đồ mềm. Uống nước thì vẫn trôi.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'ăn uống được không' thì chỉ nói 'ăn được, ăn chậm thôi'. Chỉ kể khi bác sĩ hỏi cụ thể nuốt có nghẹn, vướng không, ăn đồ cứng, khô ra sao, hoặc hỏi bà Nhàn thấy ông ăn uống có gì lạ.",
+     "k": 1,
+     "y": "Dấu báo động: nuốt nghẹn thức ăn đặc, tiến triển"
+    },
+    {
+     "id": "sut_can",
+     "noi_dung": "Sụt ký thiệt: 4 tháng trước cân ở phòng khám tiểu đường là 64 ký (còn ghi trong sổ), nay chừng 57 ký. Quần rộng, phải đục thêm lỗ dây lưng. Tôi nghĩ tại chích insulin.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu báo động: sụt cân không chủ ý"
+    },
+    {
+     "id": "bao_dong_khac",
+     "noi_dung": "Nuốt không đau. Không nôn ói, không ói ra máu, đi cầu phân vàng, không đen. Không sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tìm xuất huyết, nuốt đau, nôn"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Anh ruột tôi mất năm ngoái vì ung thư thực quản, lúc đầu cũng chỉ kêu nghẹn. Tôi không dám nghĩ tới, cũng không muốn bà ấy lo.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'nhà có ai bị bệnh gì không' thì chỉ kể má bị tiểu đường. Chỉ kể khi bác sĩ hỏi cụ thể anh chị em, ung thư, bệnh thực quản – dạ dày, hoặc hỏi bác sợ nhất điều gì.",
+     "k": 1,
+     "y": "Tiền sử gia đình ung thư thực quản"
+    },
+    {
+     "id": "insulin",
+     "noi_dung": "Tiểu đường chừng 10 năm, huyết áp 8 năm. Bốn tháng trước đường cao nên bác sĩ cho chích insulin trộn 30/70: sáng 18 đơn vị, chiều 12 đơn vị, chích trước ăn. Thuốc huyết áp là losartan 50 mg mỗi sáng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng: insulin"
+    },
+    {
+     "id": "nghi_insulin",
+     "noi_dung": "Tôi nghi thuốc chích nó ăn mòn bao tử, làm tôi ốm nhom. Từ chích vô thì sụt ký, ngực thì rát. Ba tuần nay tôi tự bớt mũi chiều còn 6 đơn vị, có bữa bỏ luôn.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi bác nghĩ vì sao mình bị vậy, bác lo gì về thuốc đang dùng, hoặc hỏi có chích đủ, đúng liều như toa không. Hỏi 'đang dùng thuốc gì' thì chỉ kể tên thuốc.",
+     "k": 1,
+     "y": "Lý do đến khám thật: nghi tác dụng phụ của insulin; tự bớt liều"
+    },
+    {
+     "id": "aspirin",
+     "noi_dung": "Hơn một tháng nay (chừng 5 tuần) tôi mua aspirin 81 uống mỗi ngày một viên, vì coi trên điện thoại người ta nói tiểu đường, huyết áp phải uống để khỏi nhồi máu. Không bác sĩ nào kê. Bà ấy không biết.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi có tự mua thuốc gì uống thêm không, có uống thuốc phòng tim, aspirin, thuốc giảm đau không. Hỏi 'đang dùng thuốc gì' thì chỉ kể insulin và thuốc huyết áp.",
+     "k": 1,
+     "y": "Thuốc tự mua: aspirin"
+    },
+    {
+     "id": "thuoc_da_day",
+     "noi_dung": "Có mua thuốc dạ dày dạng gói uống, đỡ được chừng nửa tiếng. Một tháng nay có xin con gái một hai viên omeprazol, uống bữa đực bữa cái.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Đã tự dùng thuốc kháng acid, PPI ngắt quãng (cần báo nơi nội soi)"
+    },
+    {
+     "id": "thuoc_la",
+     "noi_dung": "Hút thuốc lào hơn 30 năm, bỏ 5 năm nay. Rượu thì không uống được, uống là mặt đỏ, nên không uống.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố nguy cơ tim mạch và thực quản"
+    },
+    {
+     "id": "ha_duong",
+     "noi_dung": "Không bị run, đói cồn cào hay vã mồ hôi. Nhà có máy thử đường con mua mà ba tuần nay ít đo.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Hạ đường huyết, theo dõi đường huyết"
+    },
+    {
+     "id": "noi_soi_chua",
+     "noi_dung": "Chưa soi dạ dày lần nào. Nghe nói soi đau lắm nên sợ.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Chưa từng nội soi"
+    },
+    {
+     "id": "di_lai",
+     "noi_dung": "Thằng con trai rảnh, tuần này chở tôi lên bệnh viện tỉnh được. Có thẻ bảo hiểm y tế.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khả năng đi nội soi tuyến tỉnh"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, vẻ lo lắng, tay run nhẹ. Niêm mạc hơi nhạt. Cân 57 kg, cao 162 cm, BMI 21,7; dây lưng có lỗ mới đục. Không vàng da, không phù.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không sờ thấy hạch thượng đòn, hạch cổ. Tuyến giáp không to. Niêm mạc mắt hơi nhạt.",
+     "k": 1
+    },
+    "quan_sat_nuot": {
+     "a": "Uống ngụm nước trôi tốt, không sặc, giọng không ướt. Nhai kỹ một miếng bánh quy nhỏ, khi nuốt thì khựng lại, chỉ tay vào giữa xương ức, phải uống nước mới trôi.",
+     "k": 1
+    },
+    "tim": {
+     "a": "T1, T2 rõ, đều, không âm thổi, không tiếng ngựa phi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 88 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Hai phổi thông khí đều, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn tức nhẹ thượng vị, không phản ứng thành bụng, không sờ thấy khối, gan lách không to.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Không có máu, phân trong lòng trực tràng màu vàng nâu, không đen; không sờ thấy u.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc họng hơi đỏ, không có giả mạc trắng (không thấy tưa miệng).",
+     "k": 0
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay, mạch mu chân bắt rõ, đều hai bên.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân không đau.",
+     "k": 0
+    },
+    "ha_hai_tay": {
+     "a": "Tay phải 146/88 mmHg, tay trái 144/86 mmHg.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 146/88 mmHg, mạch 88; đứng 1 và 3 phút 138/86 mmHg, mạch 94; không chóng mặt.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 88 l/p, trục trung gian, không ST chênh, không đổi sóng T, không sóng Q bệnh lý.",
+     "n": "Người cao tuổi đái tháo đường, đau vùng thượng vị – sau xương ức: ghi ECG trong 10 phút (ESC 2023, mục 3.2, Hình 5); đau thượng vị, khó thở có thể là triệu chứng thay cho đau ngực (ESC 2023, mục 3.1.1)."
+    },
+    "trop": {
+     "v": "e",
+     "r": "hs-TnT 4 ng/L (lấy khoảng 10 giờ sau cơn đêm qua).",
+     "n": "Dưới ngưỡng loại trừ 5 ng/L của xét nghiệm Elecsys (QĐ 2187/2019, Hình 3); cách loại trừ bằng một mẫu rất thấp chỉ dùng khi đau đã trên 3 giờ (ESC 2023, Hình 6)."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Thiếu máu hồng cầu nhỏ nhược sắc: Hb 112 g/L, MCV 76 fL.",
+     "ab": 1,
+     "bang": {
+      "wbc": 7.4,
+      "neu_pct": 62,
+      "neu": 4.59,
+      "lym_pct": 28,
+      "lym": 2.07,
+      "mono_pct": 7,
+      "mono": 0.52,
+      "eos_pct": 2.5,
+      "eos": 0.19,
+      "baso_pct": 0.5,
+      "baso": 0.04,
+      "rbc": 4.55,
+      "hgb": 112,
+      "hct": 0.346,
+      "mcv": 76,
+      "mch": 24.6,
+      "mchc": 324,
+      "rdw": 16.2,
+      "plt": 398
+     },
+     "n": "Xét nghiệm then chốt: nam giới Hb dưới 130 g/L là thiếu máu (định nghĩa WHO, dẫn trong BSG 2021)."
+    },
+    "ferritin_sat": {
+     "v": "u",
+     "r": "Ferritin 9 µg/L · Sắt huyết thanh 6 µmol/L · Độ bão hòa transferrin 9%.",
+     "ab": 1,
+     "n": "Ferritin dưới 15 µg/L là hết sắt dự trữ (BSG 2021, KC 4 và phần bàn luận)."
+    },
+    "glu_mm": {
+     "v": "e",
+     "r": "14,2 mmol/L.",
+     "ab": 1,
+     "n": "Bệnh nhân insulin tự bớt liều: phải biết đường huyết ngay."
+    },
+    "ketone_mm": {
+     "v": "u",
+     "r": "0,3 mmol/L.",
+     "n": "Bỏ liều insulin mà đường huyết trên 11,1 mmol/L thì nên đo ceton (ADA 2026, mục 6)."
+    },
+    "glu": {
+     "v": "a",
+     "r": "14,0 mmol/L (đã ăn cháo sáng, không phải đường huyết đói).",
+     "ab": 1
+    },
+    "hba1c": {
+     "v": "u",
+     "r": "9,4%.",
+     "ab": 1,
+     "n": "Kiểm soát đường huyết kém; ở người lớn tuổi mắc lâu, mục tiêu có thể 7,5–8% (QĐ 5481/2020, mục tiêu điều trị)."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 6,8 mmol/L · Creatinin 88 µmol/L · eGFR 83 mL/ph/1,73 m² (CKD-EPI 2021)."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 138 · K 4,2 · Cl 101 mmol/L."
+    },
+    "liver": {
+     "v": "a",
+     "r": "AST 24 U/L · ALT 21 U/L."
+    },
+    "lipid": {
+     "v": "a",
+     "r": "Cholesterol toàn phần 4,5 · LDL-C 2,5 · HDL-C 1,2 · Triglycerid 1,5 mmol/L."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Glucose 3+, ceton âm tính, protein âm tính, bạch cầu và nitrit âm tính."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Gan, mật, tụy, thận không thấy bất thường.",
+     "n": "Siêu âm bụng không đánh giá được lòng thực quản."
+    },
+    "noi_soi": {
+     "v": "e",
+     "r": "(Phòng khám không có nội soi – làm ở bệnh viện đa khoa tỉnh.)",
+     "n": "Xét nghiệm quyết định của ca: gọi được là đúng hướng, cách làm là chuyển tuyến."
+    },
+    "noi_soi_dt": {
+     "v": "u",
+     "r": "(Phòng khám không có nội soi – làm cùng đợt ở bệnh viện tỉnh.)",
+     "n": "Thiếu máu thiếu sắt mới ở nam: soi dạ dày và đại tràng là thăm dò đầu tay (BSG 2021, KC 11)."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "(Phòng khám không có X-quang.)",
+     "n": "Không cần cho bệnh cảnh này."
+    },
+    "ct_bung": {
+     "v": "n",
+     "r": "(Phòng khám không có CT.)",
+     "n": "Không thay được nội soi để tìm tổn thương niêm mạc thực quản."
+    },
+    "cea": {
+     "v": "n",
+     "r": "Không làm.",
+     "n": "Dấu ấn ung thư không dùng để loại trừ hay chẩn đoán ung thư thực quản; chẩn đoán bằng nội soi, sinh thiết (ESMO 2022)."
+    },
+    "hp_ubt": {
+     "v": "n",
+     "r": "Không làm lúc này.",
+     "n": "Test H. pylori khi nội soi; bệnh nhân vừa dùng omeprazol ngắt quãng và sẽ được soi."
+    },
+    "ecg_gang_suc": {
+     "v": "n",
+     "r": "Không làm.",
+     "n": "Không giải quyết được nuốt nghẹn, thiếu máu; đau không liên quan gắng sức."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Trào ngược dạ dày thực quản (GERD) có dấu hiệu báo động (nuốt nghẹn, sụt cân, thiếu máu thiếu sắt) – nghi biến chứng viêm thực quản nặng, hẹp thực quản; cần nội soi sớm để xác định và loại trừ loét, ung thư",
+     "ok": 1,
+     "n": "Nóng rát, ợ chua nhiều năm, tăng khi nằm và sau ăn. Dấu báo động làm đổi hướng: nội soi sớm, không điều trị thử rồi chờ (ACG 2022, KC 6; VNAGE 2026, KC 3)."
+    },
+    {
+     "t": "Bệnh mạch vành / hội chứng mạch vành cấp",
+     "n": "Đau không liên quan gắng sức; ECG không đổi, hs-TnT 4 ng/L. Khả năng lâm sàng mạch vành tắc nghẽn thấp, khoảng 12% (ESC 2024, Hình 4: nam 60–69, điểm triệu chứng 0–1, 2–3 yếu tố nguy cơ). Không loại trừ vĩnh viễn: theo dõi, đánh giá lại nếu đau khi gắng sức."
+    },
+    {
+     "t": "Loét thực quản (do trào ngược hoặc do viên thuốc)",
+     "n": "Chỉ nội soi mới xác định được; có aspirin tự mua và thiếu máu nên phải nghĩ tới (VNAGE 2026: loét, hẹp, chảy máu là biến chứng của GERD)."
+    },
+    {
+     "t": "Ung thư thực quản / tâm vị",
+     "n": "Nuốt nghẹn tiến triển, sụt cân, 67 tuổi, từng hút thuốc lào, anh ruột ung thư thực quản: phải loại trừ bằng nội soi và sinh thiết (ESMO 2022)."
+    },
+    {
+     "t": "GERD không biến chứng, điều trị ngoại trú bằng PPI",
+     "n": "Không giải thích được nuốt nghẹn, sụt cân, thiếu máu; đây là bẫy của ca."
+    },
+    {
+     "t": "Co thắt tâm vị (achalasia)",
+     "n": "Co thắt tâm vị thường nghẹn cả đặc lẫn lỏng (ACG 2020); ông chỉ nghẹn đồ đặc, nghĩ tới hẹp cơ học nhiều hơn. Nội soi trước."
+    },
+    {
+     "t": "Viêm thực quản do nấm Candida",
+     "n": "Không nuốt đau, miệng không có giả mạc; vẫn để nơi nội soi xem (đường huyết cao). Đây là nhận định lâm sàng, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Rối loạn lo âu / cơn hoảng sợ",
+     "n": "Lo nhiều là thật nhưng không giải thích nuốt nghẹn, thiếu máu; chỉ nghĩ tới sau khi loại trừ bệnh thực thể."
+    },
+    {
+     "t": "Tác dụng phụ của insulin gây đau rát và sụt cân",
+     "n": "Insulin thường làm tăng cân, không làm sụt cân (ADA 2026, mục 9); sụt cân do nghẹn ăn ít và đường huyết cao khi bỏ liều."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển tuyến đến bệnh viện đa khoa tỉnh (khoa tiêu hóa) nội soi thực quản – dạ dày – tá tràng kèm sinh thiết sớm, càng sớm càng tốt trong vòng 2 tuần",
+     "v": "c",
+     "n": "Nuốt nghẹn, sụt cân, thiếu máu ở người có triệu chứng trào ngược: nội soi sớm nhất có thể (ACG 2022, KC 6 và mục Endoscopy); VNAGE 2026 KC 3; khó tiêu có dấu báo động nội soi bất kể tuổi (VNAGE 2024). Mốc 2 tuần cho nuốt nghẹn: NICE NG12 và QS124 (nguồn bổ sung tự tìm). Chẩn đoán ung thư dựa vào sinh thiết (ESMO 2022)."
+    },
+    {
+     "t": "Ghi đề nghị soi đại tràng cùng đợt để tìm nguồn mất sắt",
+     "v": "c",
+     "n": "Nam giới thiếu máu thiếu sắt mới phát hiện: soi dạ dày và đại tràng là thăm dò đầu tay (BSG 2021, KC 11); nên làm khẩn khi không có nguyên nhân rõ (BSG 2021, phần mở đầu)."
+    },
+    {
+     "t": "Lập phiếu chuyển cơ sở đầy đủ: nuốt nghẹn và mốc thời gian, cân 64→57 kg, công thức máu, ferritin, ECG, hs-TnT, đường huyết, ceton, liều insulin thực tiêm, aspirin và ngày ngưng, PPI đã dùng, tiền sử gia đình",
+     "v": "c",
+     "n": "Chuyển bảo hiểm y tế theo yêu cầu chuyên môn dùng Phiếu chuyển cơ sở (mẫu Phụ lục VI), giá trị 10 ngày làm việc (TT 01/2025/TT-BYT, Điều 12). Nơi soi cần biết PPI đã dùng vì PPI làm lành tổn thương, có thể che mất viêm thực quản (ACG 2022, mục Endoscopy)."
+    },
+    {
+     "t": "Ngưng aspirin 81 mg tự mua",
+     "v": "c",
+     "n": "Aspirin phòng ngừa tiên phát: tăng xuất huyết tiêu hóa; đang thiếu máu, cao tuổi là tăng nguy cơ chảy máu (ADA 2026, mục 10, KC 10.36 và bàn luận); người cao tuổi không nên khởi dùng, cân nhắc ngưng (AGS Beers 2023). QĐ 5481/2020 mục 7.1 cho cân nhắc ở ĐTĐ nguy cơ tim mạch cao, nhưng trường hợp này đang thiếu máu chưa rõ nguồn nên không dùng."
+    },
+    {
+     "t": "Trong lúc chờ soi: omeprazol 20 mg uống 30–60 phút trước ăn sáng và ghi ngày bắt đầu, hoặc chưa dùng PPI nếu soi được trong vài ngày",
+     "v": "c",
+     "n": "Liều chuẩn 20 mg 1 lần/ngày (VNAGE 2024, Bảng 4); uống trước ăn 30–60 phút (ACG 2022, KC 8). Soi khi đang dùng PPI có thể sót viêm thực quản (ACG 2022, mục Endoscopy; VNAGE 2026) nhưng không hoãn soi để chờ ngưng thuốc khi có dấu báo động. Dùng PPI cầu nối trong tình huống này không có khuyến cáo rõ trong tài liệu đã tải – nhận định của tác giả ca."
+    },
+    {
+     "t": "Tiêm insulin lại đúng liều đã kê (sáng 18, chiều 12 đơn vị), không tự bớt hay bỏ; đo đường huyết mao mạch trước 3 bữa ăn; dặn xử trí hạ đường huyết",
+     "v": "c",
+     "n": "Insulin cần khi đường huyết cao kèm sụt cân (ADA 2026, mục 9); đo 3 lần/ngày trước bữa ăn khi tiêm 2–3 mũi (QĐ 5481/2020). Hạ dưới 3,9 mmol/L: uống 15–20 g glucose pha nước, đo lại sau 15 phút (QĐ 5481/2020; ADA 2026 mục 6) – QĐ 5904/2019 ghi 10–15 g."
+    },
+    {
+     "t": "Dặn ngày đi soi phải nhịn ăn: hỏi nơi soi và bác sĩ đái tháo đường về mũi insulin sáng đó, mang theo đường glucose",
+     "v": "c",
+     "n": "Insulin hỗn hợp tiêm trước bữa ăn (QĐ 5481/2020). Liều cụ thể ngày nhịn ăn để nội soi không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Trấn an có cấu trúc: nói rõ hôm nay chưa thấy dấu hiệu tim cấp, vì sao phải soi thực quản, insulin không phải thủ phạm; cho ông hỏi lại và nhờ bà Nhàn cùng nghe",
+     "v": "c",
+     "n": "Người sợ quá mức dễ bỏ đi soi hoặc tự đổi thuốc; nói đúng mức, không hứa 'không sao'. Đây là kỹ năng giao tiếp, không cần nguồn."
+    },
+    {
+     "t": "Dặn dấu hiệu phải đi cấp cứu: đau ngực kéo dài trên 15 phút hoặc tái lại trong 1 giờ, nôn ra máu, đi phân đen, ngất, nghẹn không nuốt được cả nước miếng",
+     "v": "c",
+     "n": "Đau ngực trên 15 phút hoặc tái trong 1 giờ là dấu báo động (ESC 2023, mục 3.1.1); xuất huyết tiêu hóa trên cần nội soi trong 24 giờ (ESGE 2026). Nghẹn hoàn toàn: lời dặn an toàn, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Lối sống ngay: ăn cách giờ nằm ít nhất 2–3 giờ, bỏ ăn khuya, ngồi thẳng sau ăn, không thắt lưng chặt, gõ máy tính từng quãng ngắn, kê cao đầu giường khoảng 20 cm; ăn mềm, nhai kỹ",
+     "v": "c",
+     "n": "Tránh ăn trong 2–3 giờ trước ngủ, kê cao đầu giường (ACG 2022, KC lối sống 2 và 5); ngồi thẳng khi ăn và sau ăn (ACG 2022, bàn luận); kê đầu giường 20 cm, mặc chật liên quan triệu chứng (VNAGE 2026). Không khuyên giảm cân vì ông đang sụt cân. Ăn mềm, ngắt quãng khi gõ máy: lời khuyên thực hành, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Alginat sau ăn và trước khi ngủ để đỡ triệu chứng trong lúc chờ",
+     "v": "a",
+     "n": "VNAGE 2026 KC 14 dùng alginat cho GERD nhẹ–vừa, có thể phối hợp PPI; liều cụ thể không có trong tài liệu đã tải, theo tờ thuốc. Không thay cho nội soi."
+    },
+    {
+     "t": "Bắt đầu sắt uống ngay trong lúc chờ soi",
+     "v": "a",
+     "n": "Không nên hoãn bù sắt trong lúc chờ thăm dò, trừ khi sắp soi đại tràng (BSG 2021, KC 17). Nhắc: sắt làm phân sẫm màu, dễ nhầm phân đen."
+    },
+    {
+     "t": "Hẹn gọi lại hoặc tái khám ngay sau khi có kết quả soi (xem đường huyết, ferritin, kế hoạch PPI)",
+     "v": "a",
+     "n": "Viêm thực quản LA C/D phải duy trì PPI lâu dài (ACG 2022, bàn luận điều trị duy trì); soi lại sau 6–8 tuần khi LA C/D (VNAGE 2026)."
+    },
+    {
+     "t": "Kê PPI 8 tuần rồi hẹn khám lại, chưa cần nội soi",
+     "v": "w",
+     "n": "Điều trị thử PPI chỉ dành cho người không có dấu báo động; có nuốt nghẹn, sụt cân, thiếu máu thì nội soi trước (ACG 2022, KC 6; VNAGE 2026, KC 3)."
+    },
+    {
+     "t": "Làm dấu ấn ung thư, siêu âm tổng quát 'cho yên tâm' thay vì nội soi",
+     "v": "w",
+     "n": "Không loại trừ được tổn thương thực quản; chẩn đoán bằng nội soi, sinh thiết (ESMO 2022)."
+    },
+    {
+     "t": "Chuyển cấp cứu bằng xe cấp cứu ngay",
+     "v": "w",
+     "n": "Huyết động ổn, không nôn máu hay phân đen, ECG và hs-TnT bình thường: cần chuyển sớm chứ không phải cấp cứu."
+    },
+    {
+     "t": "Chờ ngưng PPI 2–4 tuần rồi mới hẹn nội soi",
+     "v": "w",
+     "n": "Khuyến cáo ngưng PPI 2–4 tuần trước soi nhằm tăng khả năng xác định GERD chưa được chứng minh (Lyon Consensus 2.0, Gut 2023); ông có dấu báo động nên phải soi càng sớm càng tốt (ACG 2022, mục Endoscopy)."
+    },
+    {
+     "t": "Đổi insulin sang thuốc viên hoặc ngưng insulin vì nghi insulin gây bệnh",
+     "v": "h",
+     "n": "Đang sụt cân, đường huyết cao: insulin cần được duy trì (ADA 2026, mục 9); người điều trị insulin tích cực không nên ngưng insulin nền kể cả khi không ăn (ADA 2026, mục 6, khủng hoảng tăng đường huyết). Ông dùng insulin trộn nên càng phải dặn cụ thể, không để tự ngưng."
+    },
+    {
+     "t": "Kê tiếp aspirin phòng nhồi máu cơ tim cho yên tâm",
+     "v": "h",
+     "n": "Đang thiếu máu thiếu sắt, chưa rõ nguồn: aspirin làm tăng chảy máu tiêu hóa (ADA 2026, mục 10; AGS Beers 2023)."
+    },
+    {
+     "t": "Cho thuốc an thần benzodiazepin (diazepam) rồi cho về",
+     "v": "h",
+     "n": "Người cao tuổi nên tránh benzodiazepin (AGS Beers 2023); che mất vấn đề thật."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Bệnh chính: trào ngược dạ dày thực quản (GERD) lâu năm, 3 tháng nay triệu chứng đêm nhiều; nghi có biến chứng (viêm thực quản nặng, hẹp) – chưa được xác định cho đến khi nội soi.",
+     "Dấu hiệu báo động: nuốt nghẹn thức ăn đặc 2 tháng, tăng dần; sụt 7 kg trong 4 tháng (10,9%); thiếu máu thiếu sắt (Hb 112 g/L, MCV 76 fL, ferritin 9 µg/L). Ngưỡng báo động sụt trên 10% (VNAGE 2024); ferritin dưới 15 µg/L (BSG 2021). Thêm: 67 tuổi, anh ruột ung thư thực quản.",
+     "Tim mạch: chưa thấy hội chứng mạch vành cấp (ECG, hs-TnT 4 ng/L – QĐ 2187/2019, Hình 3); khả năng mạch vành tắc nghẽn thấp khoảng 12% (ESC 2024, Hình 4).",
+     "Bệnh kèm: đái tháo đường típ 2 dùng insulin trộn, đường huyết 14,2 mmol/L, HbA1c 9,4%, ceton 0,3 mmol/L (không toan ceton); tự bớt, bỏ liều 3 tuần. Tăng huyết áp 146/88 mmHg.",
+     "Thuốc: aspirin 81 mg tự mua để phòng nhồi máu (phòng ngừa tiên phát) trong khi đang thiếu máu – phải ngưng (ADA 2026, KC 10.36; AGS Beers 2023).",
+     "Tâm lý – xã hội: sợ tim, giấu nỗi sợ ung thư vì anh ruột; tin insulin 'ăn mòn bao tử'; con trai chở đi được, có bảo hiểm y tế."
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh trước: đặc điểm rát (lên cổ, ợ chua, sau ăn, khi nằm) gợi ý trào ngược; hỏi liên quan gắng sức, lan, vã mồ hôi để tách khỏi đau tim. Nhưng cảm giác bỏng rát, đau thượng vị cũng có thể là biểu hiện của hội chứng vành cấp (ESC 2023, mục 3.1.1), mà ông lại có đái tháo đường, tăng huyết áp: ghi ECG, thử hs-troponin trước rồi mới yên tâm nói tới thực quản.",
+     "Sau đó chủ động hỏi dấu báo động từng cái một: nuốt nghẹn (đồ đặc hay cả nước, tiến triển không), sụt cân (số ký, mốc cân cũ trong sổ), nôn máu, phân đen, nuốt đau, tiền sử gia đình (ACG 2022, KC 6; VNAGE 2026, KC 3; VNAGE 2024). Người bệnh sợ thường không tự kể: 'ăn được, ăn chậm thôi'.",
+     "Khám: nhìn niêm mạc, cân và so với sổ cũ, sờ hạch thượng đòn, nhìn ông nuốt nước rồi một miếng nhỏ thức ăn đặc (có nước để sẵn); nghe tim phổi để đối chiếu nguyên nhân tim. Trực tràng không có máu không loại trừ mất máu rỉ rả.",
+     "Cận lâm sàng có tại chỗ: ECG, hs-TnT (tim); công thức máu và sắt (biến chuyện 'rát ngực' thành bệnh cảnh phải nội soi); đường huyết và ceton (insulin bỏ dở). X-quang không có nhưng cũng không thay được nội soi.",
+     "Chốt chẩn đoán: GERD là giả thuyết đích, nhưng có dấu báo động nên chỉ được ghi 'GERD nghi biến chứng, cần nội soi'; GERD xác định khi soi thấy viêm thực quản LA B–D, Barrett có sinh thiết hoặc hẹp (VNAGE 2026, KC 6; Lyon Consensus 2.0, Gut 2023). Loét thực quản và ung thư chưa loại được trước khi soi.",
+     "Bẫy: ECG, troponin bình thường làm thở phào rồi dừng ở 'trào ngược, uống thuốc rồi tái khám', hoặc đổ cho lo âu, hoặc đi theo giả thuyết của người bệnh là insulin. Cả ba bỏ sót nghẹn – sụt cân – thiếu máu."
+    ],
+    "phan_tich_xu_tri": [
+     "Đáp án: chuyển tuyến nội soi sớm. Lý do: dấu báo động là chỉ định nội soi ngay khi có thể, không chờ điều trị thử (ACG 2022, KC 6 và mục Endoscopy; VNAGE 2026, KC 3). Phòng khám không có nội soi.",
+     "Mức khẩn: sớm trong vài ngày, không quá 2 tuần (NICE NG12/QS124 – nguồn bổ sung tự tìm). Không phải cấp cứu vì không chảy máu, huyết động ổn; nội soi trong 24 giờ dành cho xuất huyết tiêu hóa trên (ESGE 2026).",
+     "Việc làm trước khi chuyển: ngưng aspirin; quyết định PPI và ghi ngày dùng; chỉnh lại insulin (không để bỏ mũi), đo đường huyết; phiếu chuyển đủ dữ kiện (TT 01/2025/TT-BYT, Điều 12); nói với người bệnh đúng mức nguy cơ.",
+     "Không được bỏ qua đường huyết và liều insulin thực tiêm: người đang nghi thuốc dễ bỏ hẳn insulin, nhất là khi phải nhịn ăn đi soi; dặn liều, cách theo dõi và xử trí hạ đường huyết ngay (ADA 2026, mục 6 và 9; QĐ 5481/2020).",
+     "Sau soi: PPI liều chuẩn đủ 8 tuần nếu có viêm thực quản (VNAGE 2026, KC 13); LA C/D soi lại sau 6–8 tuần và dùng PPI lâu dài (VNAGE 2026; ACG 2022)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Omeprazol",
+      "ham_luong": "viên 20 mg",
+      "lieu": "1 viên/lần, 1 lần/ngày",
+      "duong": "uống",
+      "thoi_diem": "30–60 phút trước ăn sáng",
+      "so_ngay": "đến ngày nội soi (ghi ngày uống viên đầu); sau đó theo kết quả soi",
+      "ghi_chu": "Liều chuẩn: VNAGE 2024 Bảng 4; giờ uống: ACG 2022 KC 8. Có thể chưa dùng nếu soi trong vài ngày để khỏi che tổn thương (ACG 2022, mục Endoscopy). Giờ uống khác: QĐ 361/2014 (phụ lục thuốc chống viêm không steroid, mục 3.3) ghi uống buổi tối trước khi ngủ khi dự phòng loét do thuốc – cũng không sai."
+     },
+     {
+      "thuoc": "Aspirin",
+      "ham_luong": "81 mg",
+      "lieu": "NGỪNG",
+      "duong": "uống",
+      "thoi_diem": "từ hôm nay",
+      "so_ngay": "ngưng hẳn cho đến khi bác sĩ xem lại chỉ định",
+      "ghi_chu": "Thiếu máu thiếu sắt, cao tuổi: nguy cơ chảy máu hơn lợi ích phòng ngừa tiên phát (ADA 2026 KC 10.36; AGS Beers 2023)."
+     },
+     {
+      "thuoc": "Insulin hỗn hợp 30/70",
+      "ham_luong": "theo bút/lọ đang dùng",
+      "lieu": "sáng 18 đơn vị, chiều 12 đơn vị",
+      "duong": "tiêm dưới da",
+      "thoi_diem": "trước bữa ăn sáng và bữa ăn chiều",
+      "so_ngay": "liên tục",
+      "ghi_chu": "Giữ nguyên đơn đang dùng, tiêm đủ lại (QĐ 5481/2020: insulin hỗn hợp tiêm trước bữa ăn). Hạ đường huyết không rõ nguyên nhân: giảm 2–4 đơn vị hoặc 10–20% (QĐ 5481/2020)."
+     },
+     {
+      "thuoc": "Losartan",
+      "ham_luong": "50 mg",
+      "lieu": "1 viên/lần, 1 lần/ngày",
+      "duong": "uống",
+      "thoi_diem": "buổi sáng",
+      "so_ngay": "liên tục",
+      "ghi_chu": "Giữ nguyên thuốc đang dùng; chỉnh huyết áp ở lần khám đái tháo đường – tăng huyết áp."
+     }
+    ],
+    "dan_do": [
+     "Đi soi dạ dày – thực quản ở bệnh viện tỉnh trong tuần này, không quá 2 tuần, dù đã đỡ rát: thuốc làm đỡ rát không làm hết nguyên nhân nghẹn (mốc 2 tuần: NICE NG12 – nguồn bổ sung tự tìm).",
+     "Mang theo phiếu chuyển (dùng được 10 ngày làm việc – TT 01/2025/TT-BYT, Điều 12), thẻ bảo hiểm, sổ tiểu đường, bút insulin, đường glucose.",
+     "Ngưng aspirin. Không tự mua thuốc giảm đau, thuốc 'phòng tim'; có gì hỏi bác sĩ trước.",
+     "Tiêm đủ sáng 18, chiều 12 đơn vị; đo đường huyết trước 3 bữa (QĐ 5481/2020). Run, vã mồ hôi, đói cồn cào hay đo dưới 3,9 mmol/L: uống 15–20 g đường glucose, đo lại sau 15 phút (QĐ 5481/2020).",
+     "Không ăn trong 2–3 giờ trước khi nằm (ACG 2022), bỏ chè cháo khuya, ngồi thẳng, nới dây lưng, kê cao đầu giường chừng 20 cm (VNAGE 2026). Nghẹn thì ăn mềm, miếng nhỏ, nhai kỹ.",
+     "Đi cấp cứu ngay nếu đau ngực trên 15 phút hoặc tái lại trong 1 giờ (ESC 2023), nôn ra máu, phân đen, ngất, hoặc nghẹn không nuốt được cả nước miếng.",
+     "Sau soi quay lại để chỉnh đường huyết, huyết áp, sắt và rà mỡ máu, chỉ định statin (QĐ 5481/2020, phần kiểm soát lipid máu)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ba ngày sau con trai chở ông lên bệnh viện đa khoa tỉnh. Nội soi: viêm thực quản trào ngược độ LA C, hẹp dạng vòng nhẹ ngay trên đường Z, ống soi còn qua được; không có loét sâu, không thấy u; sinh thiết lành tính, không có nấm. Hang vị vài vết trợt nhỏ, test urease âm tính (đang dùng PPI nên hẹn thử lại sau). Soi đại tràng không có u. Chẩn đoán xác định GERD có biến chứng (LA C, hẹp). Ông dùng PPI 8 tuần, soi lại thấy niêm mạc lành, sau đó duy trì PPI; bù sắt; chỉnh insulin cùng bác sĩ đái tháo đường. Sau 8 tuần ông hết nghẹn, cân lên 60 kg, đường huyết trước ăn cải thiện. Nhờ chuyển kịp thời, tổn thương được xử trí trước khi hẹp khít.",
+ "nhieu": [
+  "Sợ nhồi máu cơ tim và cơn rát dữ đêm qua kéo sự chú ý về tim: cần loại trừ thật (ECG, hs-TnT) rồi đi tiếp, không dừng ở đó.",
+  "Ngồi gõ gia phả tới khuya, ăn khuya rồi nằm là yếu tố làm rát, nhưng không giải thích được nghẹn đồ đặc.",
+  "Khởi insulin trùng thời điểm bắt đầu sụt cân làm ông nghi thuốc; insulin thường làm tăng cân, sụt cân do ăn ít vì nghẹn và đường huyết cao khi bỏ liều.",
+  "Đường huyết cao giải thích một phần sụt cân nhưng không giải thích nghẹn và thiếu máu thiếu sắt."
+ ],
+ "bai_hoc_bien": [
+  "Đáp án là chuyển tuyến: ECG và troponin bình thường không phải là điểm dừng; triệu chứng trào ngược cũ mà thêm nghẹn, sụt cân, thiếu máu là đổi hướng sang nội soi.",
+  "Người sợ hãi quá mức: trả lời câu hỏi tim bằng kết quả cụ thể trước, rồi mới hỏi tiếp; dấu báo động phải hỏi từng câu, cụ thể bằng món ăn.",
+  "Bệnh nhân đến vì nghi thuốc gây hại: hỏi cách dùng thực tế (liều đã tự bớt), không chỉ hỏi tên thuốc.",
+  "Người đái tháo đường có thể tự mua aspirin 'phòng tim': hỏi thẳng, vì đang thiếu máu thì phải ngưng.",
+  "Thiếu X-quang không cản chẩn đoán; thiếu nội soi mới là lý do chuyển. Chuyển đúng là kèm việc phải làm trước: thuốc, đường huyết, phiếu chuyển, dấu hiệu cấp cứu."
+ ],
+ "diem_nho": [
+  "GERD có nuốt nghẹn, nuốt đau, nôn kéo dài, sụt cân, xuất huyết tiêu hóa hoặc thiếu máu: nội soi ngay khi có thể (ACG 2022 KC 6; VNAGE 2026 KC 3).",
+  "Đau thượng vị – sau xương ức ở người đái tháo đường cao tuổi: ECG trong 10 phút, hs-troponin (ESC 2023).",
+  "Thiếu máu thiếu sắt mới ở nam: soi dạ dày và đại tràng (BSG 2021 KC 11); bù sắt không cần chờ soi xong (KC 17).",
+  "PPI có thể làm lành viêm thực quản, khiến nội soi âm tính giả: ghi rõ ngày dùng cho nơi soi (ACG 2022).",
+  "Aspirin phòng ngừa tiên phát ở người cao tuổi: cân nhắc rất kỹ, thường không nên (ADA 2026 KC 10.36; AGS Beers 2023)."
+ ],
+ "nguon": [
+  "VNAGE 2026 – đồng thuận GERD – TL-0177 – KC 3, 6, 12, 13, 14; mục biến chứng, lối sống, nội soi lại",
+  "ACG 2022 – GERD – TL-0212 – KC 6, 8, KC lối sống 2 và 5; mục Endoscopy; bàn luận lối sống, PPI duy trì",
+  "Lyon Consensus 2.0 – TL-0206 – tiêu chuẩn nội soi xác định GERD, ngưng PPI trước soi khi chưa xác định",
+  "VNAGE 2024 – khó tiêu chức năng – TL-0178 – dấu báo động, Bảng 4 (liều PPI chuẩn)",
+  "ESC 2023 – hội chứng vành cấp – TL-0069 – mục 3.1.1, 3.2, Hình 5, Hình 6",
+  "ESC 2024 – hội chứng vành mạn – TL-0304 – Hình 4 (RF-CL)",
+  "BYT QĐ 2187/2019 – hội chứng mạch vành cấp – TL-0033 – Hình 3 (ngưỡng hs-cTn)",
+  "BSG 2021 – thiếu máu thiếu sắt – TL-0219 – KC 4, 11, 17; định nghĩa thiếu máu",
+  "ESMO 2022 – ung thư thực quản – TL-0216 – mục chẩn đoán",
+  "ACG 2020 – co thắt tâm vị – TL-0224 – biểu hiện lâm sàng",
+  "ESGE 2026 – xuất huyết tiêu hóa trên không do vỡ tĩnh mạch – TL-0189 – thời điểm nội soi",
+  "ADA 2026 – Standards of Care in Diabetes – TL-0296 – mục 6, 9, 10 (KC 10.36)",
+  "BYT QĐ 5481/2020 – đái tháo đường típ 2 – TL-0031 – mục tiêu, insulin hỗn hợp, theo dõi đường huyết, hạ đường huyết, mục 7 (aspirin), lipid",
+  "BYT QĐ 5904/2019 – bệnh không lây nhiễm tại trạm y tế xã – TL-0284 – xử trí hạ đường huyết",
+  "AGS Beers 2023 – TL-0022 – aspirin phòng ngừa tiên phát, benzodiazepin",
+  "BYT QĐ 361/2014 – bệnh cơ xương khớp – TL-0286 – Phụ lục NSAID mục 3.3 (giờ uống omeprazol)",
+  "TT 01/2025/TT-BYT – TL-0003 – Điều 12",
+  "Nguồn bổ sung tự tìm: NICE NG12 (nội soi khẩn trong 2 tuần khi nuốt nghẹn) https://www.nice.org.uk/guidance/ng12/chapter/recommendations-organised-by-symptom-and-findings-of-primary-care-investigations",
+  "Nguồn bổ sung tự tìm: NICE QS124, tiêu chuẩn chất lượng 2 https://www.nice.org.uk/guidance/qs124/chapter/Quality-statement-2-Urgent-direct-access-endoscopy-for-oesophageal-or-stomach-cancer"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 02/01/2027. Tài liệu đã đọc: TL-0177, TL-0212, TL-0206, TL-0178, TL-0069, TL-0304, TL-0033, TL-0219, TL-0216, TL-0224, TL-0189, TL-0296 (mục 6, 9, 10), TL-0031, TL-0284, TL-0022, TL-0003, TL-0286; NICE NG12/QS124 (web).",
+  "Chỗ không có trong tài liệu đã tải: dùng PPI cầu nối khi đã có dấu báo động và đang chờ soi; liều insulin trộn vào ngày nhịn ăn để nội soi; lời dặn khi nghẹn hoàn toàn; ăn mềm – nhai kỹ và nghỉ giữa quãng ngồi máy tính; đánh giá Candida; liều alginat.",
+  "Mâu thuẫn đã theo sổ: giờ uống PPI (trước ăn sáng, theo ACG 2022), lượng glucose khi hạ đường huyết (15–20 g; QĐ 5904 ghi 10–15 g), aspirin phòng ngừa tiên phát ở ĐTĐ (QĐ 5481 cho cân nhắc; ở ca này thiếu máu nên không dùng)."
+ ]
+}
