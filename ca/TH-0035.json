@@ -1,0 +1,920 @@
+{
+ "ma_ca": "TH-0035",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TH_kho_tieu_chuc_nang",
+ "so_cai": {
+  "chuyen_khoa": "Tiêu hóa - gan mật",
+  "chan_doan_dich": "Khó tiêu chức năng",
+  "chan_doan_phai_loai_tru": [
+   "Loét dạ dày-tá tràng",
+   "Ung thư dạ dày"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Đòi kháng sinh",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Nông dân đã nghỉ hưu",
+  "yeu_to_khoi_phat": "Sau ăn thức ăn đường phố",
+  "thuoc_dang_dung": "Corticoid tự mua",
+  "ly_do_that_su_den_kham": "Sợ nhồi máu cơ tim"
+ },
+ "benh_nhan": {
+  "ten": "Mai Văn Tước",
+  "tuoi": 68,
+  "gioi": "Nam",
+  "nghe": "Nông dân đã nghỉ hưu",
+  "can_nang": 57,
+  "chieu_cao": 162,
+  "xung_ho": "Bác sĩ gọi ông là 'bác'. Ông xưng 'tui', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Dân miền Tây, nói thẳng, hay cười xòa cho qua chuyện mình lo. Tin trụ sinh trị được đủ thứ. Đã giao ruộng cho con, còn làm vườn, nuôi gà.",
+  "kieu_nhieu": "Đòi kháng sinh: câu nào cũng vòng về 'cho tui ít trụ sinh'; nghe giải thích thì ậm ừ rồi hỏi lại. Chỉ dịu khi được giải đáp đúng điều mình sợ.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#b98058",
+   "toc": "#9a9690",
+   "kieuToc": "ngan",
+   "ao": "#6b5b45",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Đầy bụng, ăn mau no, nặng hơn mấy ngày nay",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Ngoài giờ, kỹ thuật viên đã về: không làm được xét nghiệm máu (kể cả troponin), soi phân, test H. pylori, X-quang, siêu âm; phòng khám không có nội soi. Vẫn làm được: điện tim 12 chuyển đạo, đường huyết mao mạch, que thử nước tiểu, đo huyết áp, SpO₂. Xét nghiệm và nội soi hẹn làm ở bệnh viện huyện ngày làm việc."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · tối Chủ nhật (ngoài giờ)",
+   "tiep_don": "Điều dưỡng Linh: 19 giờ 40 tối Chủ nhật, bác Mai Văn Tước, 68 tuổi, đi một mình, than đầy bụng ăn không vô mấy bữa nay. Kỹ thuật viên xét nghiệm, X-quang, siêu âm đã về. Đã đo sinh hiệu.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bác Tước nằm viện vì đầy bụng nhiều tháng trong khi sinh hiệu ổn, điện tim bình thường, không có dấu báo động. Nằm viện tốn tiền, người nhà phải chạy lên chăm, mà việc bác cần vẫn là ngưng dexamethason và nội soi ngoại trú kèm test urease (VNAGE 2024 KC 1, KC 3). Bác càng tin mình bệnh nặng, đau tim.",
+    "chuyen_tuyen": "Bác Tước bị chuyển lên tỉnh ngay trong đêm, tốn xe cộ, ngồi chờ, trong khi không có dấu hiệu cấp cứu. Khó tiêu chưa thăm dò làm nội soi ngoại trú ở bệnh viện huyện được; chuyển chuyên khoa dành cho lúc chẩn đoán còn nghi ngờ, triệu chứng nặng hoặc kháng trị (BSG 2022). Nếu vội chuyển mà chưa hỏi ra dexamethason, bác vẫn uống tiếp mỗi ngày."
+   },
+   "loi_mo": "Bác sĩ coi giùm tui, mấy bữa nay cái bụng ách ách, ăn vô mấy muỗng là đầy ứ tới cổ. Bữa đi chợ đêm ăn hàng về là nó hành. Bác sĩ cho tui ít trụ sinh đi, chắc trúng thực nhiễm trùng rồi.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "138/84",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đầy bụng sau ăn, ăn mau no (nửa chén cơm đã ngán), nặng hơn 6 ngày nay sau bữa ăn hàng ở chợ đêm: hủ tiếu gõ, gỏi cuốn, bò nướng lá lốt.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Khó chịu sau ăn; đợt nặng sau thức ăn đường phố"
+    },
+    {
+     "id": "thoi_gian",
+     "noi_dung": "Thật ra khoảng 8 tháng nay đã vậy: mỗi tuần chừng 4 ngày ăn vô là đầy, mau no, lâu lâu nóng rát chỗ trên rốn sau ăn, hay ợ hơi. Bữa chợ đêm chỉ làm nặng thêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đủ thời gian và tần suất của thể khó chịu sau ăn"
+    },
+    {
+     "id": "tieu_hoa",
+     "noi_dung": "Không sốt, không tiêu chảy, không ói, đi cầu phân vàng. Vợ con ăn chung bữa đó không ai bị gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ít nghĩ viêm dạ dày–ruột nhiễm khuẩn"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Không sụt cân, không nuốt nghẹn hay nuốt đau, không ói kéo dài, không đi cầu phân đen. Trong nhà không ai bị ung thư đường tiêu hóa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu báo động"
+    },
+    {
+     "id": "dexa",
+     "noi_dung": "Đào mương 12 ngày trước bị đau lưng, ra tiệm thuốc ngoài chợ mua vỉ ghi 'Dexamethason 0,5 mg', uống sáng 2 viên, chiều 2 viên, hôm nay vẫn còn uống.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'đang uống thuốc gì' chỉ kể thuốc huyết áp. Kể khi bác sĩ hỏi thuốc tự mua ở tiệm, thuốc giảm đau, đau lưng đã uống gì, hoặc hỏi thẳng corticoid, 'thuốc đề xa'.",
+     "k": 1,
+     "y": "Corticoid tự mua, dùng ngắn ngày"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Trước đợt này chưa uống đợt thuốc 'đề xa' nào. Không uống thuốc giảm đau loại khác, aspirin, thuốc nam; cả tháng nay chưa uống trụ sinh, chưa uống thuốc bao tử.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không NSAID, không kháng sinh, không PPI"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Tăng huyết áp 7 năm, uống losartan 50 mg mỗi sáng. Không tiểu đường, chưa thử mỡ máu, chưa từng nội soi, chưa từng loét dạ dày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh nền, chưa từng thăm dò"
+    },
+    {
+     "id": "loi_song",
+     "noi_dung": "Hút thuốc rê từ hồi trai, chừng 5 điếu mỗi ngày; tuần vài bữa lai rai 1–2 ly rượu đế; sáng nào cũng cà phê; ăn cay quen miệng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố làm nặng khó tiêu và nguy cơ mạch vành"
+    },
+    {
+     "id": "tim",
+     "noi_dung": "Làm vườn, xách nước không đau ngực, không hụt hơi. Cái khó chịu chỉ đi theo bữa ăn, không lan tay hay hàm, không vã mồ hôi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có đau thắt ngực gắng sức"
+    },
+    {
+     "id": "dau_lung",
+     "noi_dung": "Đau hai bên thắt lưng lúc cúi, giờ bớt nhiều. Không lan xuống chân, không tê yếu, không sốt.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "noi_soi_y",
+     "noi_dung": "Nội soi thì tui ngán, nghe nói ói dữ lắm. Mà bác sĩ nói cần thì tui đi, bữa nào con chở lên bệnh viện huyện.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "lo_tim",
+     "noi_dung": "Anh ruột mất năm ngoái vì nhồi máu cơ tim, lúc 66 tuổi. Mấy bữa trước đó ảnh than đầy bụng, tưởng trúng thực, tự mua trụ sinh uống. Tui sợ mình y vậy, uống trụ sinh cho chắc.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Khi bác sĩ hỏi bác lo nhất điều gì, trong nhà có ai bệnh tim, hoặc vì sao bác muốn uống trụ sinh.",
+     "k": 1,
+     "y": "Lý do thật: sợ nhồi máu cơ tim"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt. Niêm mạc hồng, không vàng mắt, không phù, không hạch thượng đòn trái. Không mặt tròn đỏ, không rạn da, không teo cơ. 57 kg, 162 cm (BMI 21,7).",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn tức nhẹ vùng thượng vị, không phản ứng thành bụng, không sờ thấy khối, gan lách không to, dấu Murphy âm tính.",
+     "k": 1
+    },
+    "tim": {
+     "a": "T1, T2 đều rõ, không âm thổi, không tiếng ngựa phi; tần số 76 l/p.",
+     "k": 1,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, thở đều.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "ha_tu_the": {
+     "a": "Nằm 138/84 mmHg, mạch 76; đứng 136/82 mmHg, mạch 80: không tụt huyết áp tư thế.",
+     "k": 0
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch tứ chi đều, rõ hai bên; không âm thổi động mạch cảnh.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Ấn tức nhẹ cơ cạnh sống thắt lưng hai bên, cúi ngửa được, Lasègue âm tính.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 76 l/p, trục trung gian, không ST chênh, không sóng T bất thường, không sóng Q bệnh lý.",
+     "n": "Làm được ngay tại chỗ. Khó chịu thượng vị có thể là triệu chứng tương đương đau ngực (ESC 2023 ACS mục 3.1); điện tim 12 chuyển đạo thuộc đánh giá ban đầu (ESC 2024 CCS)."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "6,6 mmol/L (sau bữa tối khoảng 1 giờ).",
+     "n": "Đang uống glucocorticoid: tầm soát tăng đường huyết bằng đường huyết sau ăn hoặc bất kỳ, không dựa vào đường đói (ADA 2026 mục 2)."
+    },
+    "trop": {
+     "v": "n",
+     "r": "Không làm được tối nay.",
+     "n": "Không nghi hội chứng vành cấp: khó chịu theo bữa ăn nhiều tháng, không đau kéo dài hay tái diễn, điện tim bình thường. Nếu nghi thì chuyển cấp cứu làm troponin (ESC 2024 CCS)."
+    },
+    "noi_soi": {
+     "v": "e",
+     "r": "Phòng khám không có nội soi; hẹn làm ở bệnh viện huyện ngày làm việc.",
+     "n": "Nam ≥ 40 tuổi khó tiêu phải nội soi trước khi gọi là khó tiêu chức năng (VNAGE 2024 KC 1); ≥ 60 tuổi: ACG-CAG 2017 St1."
+    },
+    "hp_ubt": {
+     "v": "n",
+     "r": "Không làm được tối nay.",
+     "n": "Người cần nội soi thì tìm H. pylori bằng test urease lúc soi (VNAGE 2023 HP St3, St4)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Không làm được tối nay; gộp vào đợt xét nghiệm ở bệnh viện huyện.",
+     "thay_the": "toan_than",
+     "n": "Cần trong bộ xét nghiệm khó tiêu (VNAGE 2024 KC 4); tối nay đánh giá thiếu máu bằng niêm mạc."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Không làm được tối nay; làm ở bệnh viện huyện.",
+     "n": "VNAGE 2024 KC 4."
+    },
+    "glu": {
+     "v": "a",
+     "r": "Không làm được tối nay; làm ở bệnh viện huyện.",
+     "n": "VNAGE 2024 KC 4."
+    },
+    "liver": {
+     "v": "a",
+     "r": "Không làm được tối nay; làm ở bệnh viện huyện.",
+     "n": "VNAGE 2024 KC 4."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "Không làm được tối nay; làm ở bệnh viện huyện.",
+     "n": "VNAGE 2024 KC 4."
+    },
+    "lipid": {
+     "v": "a",
+     "r": "Không làm được tối nay; làm ở bệnh viện huyện.",
+     "n": "Bổ sung yếu tố nguy cơ mạch vành (ESC 2024 CCS)."
+    },
+    "soi_phan": {
+     "v": "a",
+     "r": "Không làm được tối nay; làm ở bệnh viện huyện.",
+     "n": "Tìm ký sinh trùng (VNAGE 2024 KC 4)."
+    },
+    "abdus": {
+     "v": "u",
+     "r": "Không làm được tối nay; làm cùng ngày nội soi.",
+     "thay_the": "bung",
+     "n": "VNAGE 2024 KC 4; ACG-CAG 2017: > 60 tuổi khó tiêu mới, kết hợp nội soi với hình ảnh đánh giá tụy."
+    },
+    "ecg_gang_suc": {
+     "v": "n",
+     "r": "Không có chỉ định.",
+     "n": "Khả năng mạch vành tắc nghẽn thấp, không có triệu chứng gắng sức (ESC 2024 CCS)."
+    },
+    "ct_mach_vanh": {
+     "v": "n",
+     "r": "Không có chỉ định.",
+     "n": "Khả năng thấp (> 5–15%) thì lợi ích làm thêm test không chắc, chỉ cân nhắc khi triệu chứng gây hạn chế (ESC 2024 CCS)."
+    },
+    "cortisol_sang": {
+     "v": "n",
+     "r": "Không có chỉ định.",
+     "n": "Dùng glucocorticoid < 3–4 tuần: ngưng không cần xét nghiệm trục (ESE/ES 2024 R2.1)."
+    },
+    "ct_bung": {
+     "v": "n",
+     "r": "Không có chỉ định.",
+     "n": "Không có dấu hiệu gợi ý bệnh tụy–mật cần CT; siêu âm bụng trước."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Khó tiêu chưa thăm dò (nghĩ nhiều khó tiêu chức năng thể khó chịu sau ăn) ở nam 68 tuổi, đợt nặng sau bữa ăn đường phố, đang tự dùng dexamethason; chưa nội soi nên chưa kết luận chức năng; chưa thấy dấu hiệu bệnh mạch vành",
+     "ok": true,
+     "n": "8 tháng đầy sau ăn, mau no khoảng 4 ngày/tuần hợp tiêu chuẩn PDS, nhưng chỉ xác nhận khi đã loại trừ bệnh thực thể (Rome V 2026); nam ≥ 40 tuổi phải nội soi (VNAGE 2024 KC 1)."
+    },
+    {
+     "t": "Loét dạ dày–tá tràng",
+     "n": "Phải loại trừ bằng nội soi: có lúc nóng rát thượng vị, đang uống corticoid (QĐ 361/2014 coi loét dạ dày–tá tràng là chống chỉ định tương đối của corticoid)."
+    },
+    {
+     "t": "Ung thư dạ dày",
+     "n": "Phải loại trừ bằng nội soi: nam 68 tuổi, Việt Nam; không có dấu báo động cũng chưa đủ để bỏ qua (VNAGE 2024 KC 1; Asian 2026 St3)."
+    },
+    {
+     "t": "Bệnh mạch vành / hội chứng vành cấp biểu hiện ở thượng vị",
+     "n": "Nam lớn tuổi, hút thuốc, tăng huyết áp. Không gắng sức, không đau kéo dài, điện tim bình thường: khả năng thấp (ESC 2024 CCS; ESC 2023 ACS)."
+    },
+    {
+     "t": "Viêm dạ dày–ruột nhiễm khuẩn do thức ăn đường phố",
+     "n": "Không sốt, không tiêu chảy, không ói, người ăn chung không bệnh; triệu chứng đã có 8 tháng. Không có chỉ định kháng sinh."
+    },
+    {
+     "t": "Bệnh đường mật – tụy",
+     "n": "Không đau quặn hạ sườn phải, không vàng mắt, Murphy âm; vẫn cần siêu âm (VNAGE 2024 KC 4)."
+    },
+    {
+     "t": "Viêm dạ dày do H. pylori",
+     "n": "Chưa biết tình trạng nhiễm; chỉ gọi khi có test dương."
+    },
+    {
+     "t": "Bệnh trào ngược dạ dày–thực quản",
+     "n": "Không ợ nóng, ợ trớ nổi bật; triệu chứng chính là đầy và mau no."
+    },
+    {
+     "t": "Khó tiêu hoàn toàn do thuốc (corticoid)",
+     "n": "Glucocorticoid nằm trong nhóm thuốc gây khó tiêu (VNAGE 2024 Bảng 3) và phải ngưng, nhưng triệu chứng đã có từ 8 tháng, trước đợt thuốc 12 ngày."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi cụ thể thuốc tự mua (giảm đau, corticoid, aspirin, kháng sinh, thuốc nam), số ngày, đợt trước",
+     "v": "c",
+     "n": "Phải phát hiện và ngưng thuốc gây khó tiêu trước khi thăm dò (Rome V 2026; VNAGE 2024 Bảng 3)."
+    },
+    {
+     "t": "Ngưng dexamethason từ tối nay, không cần giảm liều; giải thích tác hại và dặn dấu thiếu hormon thượng thận",
+     "v": "c",
+     "n": "Dùng < 3–4 tuần: ngưng được ở mọi liều (ESE/ES 2024 R2.1). Mệt nhiều, buồn nôn, đau cơ khớp, choáng khi đứng thì khám ngay (ESE/ES 2024 Bảng 5). Dùng lâu mới nguy hiểm khi ngưng ngang. Tăng huyết áp, loét dạ dày là chống chỉ định tương đối của corticoid (QĐ 361/2014, phần corticoid tại chỗ)."
+    },
+    {
+     "t": "Loại trừ tim đúng cách: điện tim, hỏi triệu chứng gắng sức, ước tính khả năng mạch vành, giải thích kết quả, dặn đau ngực trên 15 phút hoặc tái diễn trong 1 giờ thì đi cấp cứu",
+     "v": "c",
+     "n": "RF-CL: nam 60–69, điểm triệu chứng 0, 2 yếu tố nguy cơ (hút thuốc, tăng huyết áp) = 12%, mức thấp (ESC 2024 CCS Hình 4). Dấu cảnh báo: ESC 2023 ACS."
+    },
+    {
+     "t": "Không kê kháng sinh, không diệt H. pylori khi chưa có test dương; giải thích: 'Bác không sốt, không tiêu chảy, bụng đầy mấy tháng rồi nên không phải trúng thực; trụ sinh không trị được, còn làm xét nghiệm vi khuẩn bao tử sai'",
+     "v": "c",
+     "n": "Kháng sinh tự nó gây khó tiêu (VNAGE 2024 Bảng 3); phải nghỉ kháng sinh 4 tuần trước test H. pylori (VNAGE 2023 HP St6); chỉ xét nghiệm khi định diệt (St1)."
+    },
+    {
+     "t": "Hẹn đi nội soi dạ dày–tá tràng kèm test urease ở bệnh viện huyện trong khoảng 2 tuần, cùng siêu âm bụng, xét nghiệm máu, soi phân; viết giấy hẹn/giới thiệu",
+     "v": "c",
+     "n": "VNAGE 2024 KC 1, KC 3, KC 4; VNAGE 2023 HP St3, St4; ACG-CAG 2017 St1. BSG 2022: soi khẩn khi > 40 tuổi ở vùng nguy cơ ung thư dạ dày cao. Mốc 2 tuần là lựa chọn của ca."
+    },
+    {
+     "t": "Giảm triệu chứng trong lúc chờ soi bằng thuốc điều hòa vận động: itopride 50 mg × 3 lần/ngày",
+     "v": "c",
+     "n": "Thể khó chịu sau ăn: thuốc điều hòa vận động là lựa chọn đầu (VNAGE 2024 KC 10, Bảng 5). Asian 2026 St26: itopride có lợi ở pha 2b nhưng không lặp lại ở pha 3. Không làm sai test urease."
+    },
+    {
+     "t": "Thêm PPI liều chuẩn (omeprazol 20 mg mỗi sáng) SAU khi đã nội soi lấy mẫu urease",
+     "v": "a",
+     "n": "VNAGE 2024 KC 7, Bảng 4. Không uống PPI trong 2 tuần trước test (VNAGE 2023 HP St6). Thời gian: Rome V 4–8 tuần; VNAGE 2024 8 tuần; Asian 2026 12 tuần. AGS Beers 2023: tránh quá 8 tuần ở người cao tuổi nếu không có lý do."
+    },
+    {
+     "t": "Đau lưng: giữ sinh hoạt, vận động bình thường, cúi khiêng đúng tư thế; paracetamol 500 mg khi đau để hỗ trợ, tổng dưới 3 g/ngày; không NSAID, không corticoid",
+     "v": "c",
+     "n": "Duy trì hoạt động (NICE NG59 KC 1.2.1); phòng tái phát bằng tư thế (QĐ 361/2014). NICE NG59 KC 1.2.26 không dùng paracetamol đơn độc, QĐ 361/2014 vẫn dùng: paracetamol chỉ là hỗ trợ. Người cao tuổi, tăng huyết áp: < 3 g/ngày, tránh NSAID (QĐ 361/2014)."
+    },
+    {
+     "t": "Dặn ăn uống: bữa nhỏ, ít béo, bớt cay, cà phê, rượu; tạm tránh hàng quán khi còn triệu chứng; bỏ thuốc lá",
+     "v": "c",
+     "n": "Rome V 2026 (bữa nhỏ, tránh béo); VNAGE 2024 KC 13; Asian 2026 St21; ESC 2024 CCS mục 4.1.2.1 (tư vấn cai thuốc)."
+    },
+    {
+     "t": "Dặn dấu báo động phải khám ngay và hẹn mang kết quả nội soi trở lại; đánh giá đáp ứng sau 8 tuần",
+     "v": "c",
+     "n": "Phân đen, ói ra máu, nuốt nghẹn, ói kéo dài, sụt cân (VNAGE 2024 KC 2); đánh giá sau 8 tuần (VNAGE 2024 KC 11)."
+    },
+    {
+     "t": "Kê kháng sinh 'cho yên tâm'",
+     "v": "w",
+     "n": "Không có chỉ định; làm chậm chẩn đoán H. pylori (VNAGE 2023 HP St6)."
+    },
+    {
+     "t": "Cho phác đồ diệt H. pylori theo kinh nghiệm",
+     "v": "w",
+     "n": "Chỉ diệt khi đã chứng minh nhiễm (Asian 2026 St22; VNAGE 2024 KC 6)."
+    },
+    {
+     "t": "Cho uống PPI ngay tối nay rồi vài ngày sau đi soi",
+     "v": "w",
+     "n": "Test urease dễ âm giả; cần nghỉ PPI 2 tuần trước test (VNAGE 2023 HP St6)."
+    },
+    {
+     "t": "Kết luận khó tiêu chức năng, điều trị dài, không hẹn nội soi",
+     "v": "w",
+     "n": "Nam ≥ 40 tuổi phải soi trước (VNAGE 2024 KC 1)."
+    },
+    {
+     "t": "Cho tiếp tục dexamethason vì đỡ đau lưng",
+     "v": "w",
+     "n": "Corticoid tự mua, không có chỉ định; gây khó tiêu (VNAGE 2024 Bảng 3); dùng quá 3–4 tuần sẽ phải giảm liều dần, nguy cơ suy thượng thận (ESE/ES 2024)."
+    },
+    {
+     "t": "Kê NSAID (diclofenac, meloxicam…) cho đau lưng",
+     "v": "h",
+     "n": "NSAID kèm corticoid tăng nguy cơ xuất huyết tiêu hóa trên (JSGE 2026 CQ-15); người cao tuổi tăng huyết áp tránh NSAID (QĐ 361/2014; AGS Beers 2023)."
+    },
+    {
+     "t": "Cho aspirin 'ngừa tim' vì bác sợ nhồi máu",
+     "v": "h",
+     "n": "AGS Beers 2023: không khởi đầu aspirin dự phòng nguyên phát ở người cao tuổi; đang khó tiêu, chưa soi."
+    },
+    {
+     "t": "Chuyển cấp cứu hoặc cho nhập viện ngay",
+     "v": "w",
+     "n": "Sinh hiệu ổn, điện tim bình thường, không dấu báo động, không đau kiểu vành cấp."
+    },
+    {
+     "t": "Kê amitriptylin ngay từ đầu",
+     "v": "w",
+     "n": "Là thuốc bậc hai (VNAGE 2024 KC 11; BSG 2022); AGS Beers 2023: tránh ở người cao tuổi."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Hội chứng: khó tiêu CHƯA thăm dò; nghĩ nhiều khó tiêu chức năng thể khó chịu sau ăn (đầy sau ăn, mau no khoảng 8 tháng).",
+     "Yếu tố làm nặng: bữa ăn đường phố; dexamethason tự mua 12 ngày; thuốc lá, rượu, cà phê, cay.",
+     "Còn phải loại trừ bằng nội soi: loét dạ dày–tá tràng, ung thư dạ dày; tìm H. pylori.",
+     "Tim: khả năng bệnh mạch vành thấp (RF-CL 12%), điện tim bình thường.",
+     "Kèm: tăng huyết áp; đau lưng cơ học sau đào đất."
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: than phiền và thời gian → dấu báo động → thuốc tự mua → triệu chứng tim khi gắng sức → điều người bệnh lo. Khám: toàn thân (thiếu máu, hạch, dạng Cushing), bụng, tim phổi. Cận lâm sàng tại chỗ: điện tim, đường huyết mao mạch.",
+     "Hỏi 'bệnh bao lâu' mới ra 8 tháng: bữa chợ đêm chỉ là đợt nặng lên (tiêu chuẩn thời gian: Rome V 2026).",
+     "Rome V 2026: đầy sau ăn hoặc mau no ≥ 2 ngày/tuần, đủ trong 3 tháng, khởi phát ≥ 6 tháng. Chữ 'chức năng' chỉ chắc khi đã loại trừ bệnh thực thể.",
+     "Tuổi 68: VNAGE 2024 (≥ 40) và ACG-CAG 2017 (≥ 60) đều yêu cầu nội soi. Rome V không bắt buộc khi không có báo động hay yếu tố nguy cơ; ông có yếu tố nguy cơ (tuổi; Việt Nam thuộc vùng ung thư dạ dày trung bình–cao theo VNAGE 2024) nên soi. Đồng thuận Maastricht VI (2022) cũng dành nội soi cho người khởi phát triệu chứng sau 50 (45–55) tuổi, có báo động hoặc thất bại điều trị.",
+     "Đòi trụ sinh là vỏ ngoài; lõi là sợ chết vì tim như anh ruột. Chỉ từ chối thuốc mà không giải quyết nỗi sợ thì bác dễ tự đi mua."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về, hẹn soi sớm: không có dấu hiệu cấp cứu, không cần nằm viện.",
+     "Buổi tối không có kỹ thuật viên: điện tim, đường huyết mao mạch, khám kỹ vẫn làm được; xét nghiệm, siêu âm, nội soi hẹn ở huyện.",
+     "PPI để sau nội soi vì làm sai test urease; trong lúc chờ dùng itopride cho thể khó chịu sau ăn.",
+     "Dexamethason mới 12 ngày: ngưng ngay, không giảm liều; vẫn dặn dấu thiếu hormon vì người bệnh cần biết khi nào quay lại. Nếu đã dùng quá 3–4 tuần thì không được ngưng ngang (ESE/ES 2024).",
+     "Amitriptylin: VNAGE 2024, BSG 2022, ACG-CAG 2017 xếp bậc hai; AGS Beers 2023 khuyên tránh ở người cao tuổi. Lượt đầu chưa dùng."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Dexamethason (tự mua) – NGƯNG",
+      "ham_luong": "0,5 mg",
+      "lieu": "0 (ngưng hẳn)",
+      "duong": "—",
+      "thoi_diem": "Từ tối nay",
+      "so_ngay": "—",
+      "ghi_chu": "Dùng 12 ngày, < 3–4 tuần: không cần giảm liều (ESE/ES 2024 R2.1)."
+     },
+     {
+      "thuoc": "Itopride",
+      "ham_luong": "50 mg",
+      "lieu": "1 viên × 3 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Chia theo ba bữa; giờ uống so với bữa ăn không có trong tài liệu đã tải",
+      "so_ngay": "Đến khi tái khám với kết quả soi; đánh giá ở mốc 8 tuần",
+      "ghi_chu": "VNAGE 2024 KC 10, KC 11, Bảng 5."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên mỗi lần khi đau; tổng dưới 3 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau lưng",
+      "so_ngay": "Khi cần, vài ngày",
+      "ghi_chu": "QĐ 361/2014: người cao tuổi, tăng huyết áp < 3 g/ngày."
+     },
+     {
+      "thuoc": "Losartan",
+      "ham_luong": "50 mg",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "Thuốc đang dùng, giữ nguyên."
+     }
+    ],
+    "dan_do": [
+     "Bỏ vỉ dexamethason; đau lưng hay bệnh gì cũng không tự mua thuốc 'đề xa', thuốc giảm đau, trụ sinh.",
+     "Mệt lả, buồn nôn, đau nhức cơ khớp, choáng khi đứng dậy sau khi ngưng thuốc: đi khám ngay, mang theo vỉ thuốc.",
+     "Đau ngực hoặc đau thượng vị trên 15 phút, tái đi tái lại trong 1 giờ, vã mồ hôi, khó thở: gọi cấp cứu 115, không chờ, không uống trụ sinh (ESC 2023 ACS).",
+     "Phân đen, ói ra máu, nuốt nghẹn, ói liên tục, sụt cân: đi bệnh viện ngay.",
+     "Trong khoảng 2 tuần (mốc của ca) đi nội soi ở bệnh viện huyện; nói rõ thuốc đang uống; chưa uống thuốc bao tử loại PPI và trụ sinh trước khi soi (VNAGE 2023 HP St6).",
+     "Ăn bữa nhỏ, bớt mỡ, cay, cà phê, rượu; bỏ thuốc rê."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 9 tuần (tối thứ Sáu, ngoài giờ)",
+   "tiep_don": "Điều dưỡng Linh: bác Mai Văn Tước tái khám sau 9 tuần, con trai chở tới lúc 19 giờ, cầm theo xấp giấy ở bệnh viện huyện. Bác nói thuốc uống đủ mà bụng không đỡ. Phòng khám đã hết giờ xét nghiệm, siêu âm.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Bác Tước chỉ được đổi thuốc hoặc tăng liều rồi về, trong khi đã điều trị đủ 8 tuần mà không đỡ: cần đánh giá lại và tính bước tiếp theo, gồm thuốc bậc hai và can thiệp tâm lý (VNAGE 2024 KC 11, KC 12; BSG 2022). Nỗi sợ tim và mất ngủ không ai theo. Con dâu đã xúi mua trụ sinh, bác dễ tự mua uống hoặc lại tìm thuốc 'ăn ngon ngủ được' ngoài chợ.",
+    "cap_cuu": "Bác bị đẩy đi cấp cứu trong đêm dù sinh hiệu ổn, không đau ngực kéo dài hay tái diễn, điện tim không đổi (ESC 2023 ACS). Tốn tiền, cả nhà hốt hoảng, bác càng tin tim mình sắp ngừng. Khoa cấp cứu không phải nơi giải quyết khó tiêu kháng trị; bác vẫn phải đi phòng khám Tiêu hóa sau đó."
+   },
+   "loi_mo": "Bác sĩ ơi, tui uống đủ hai thứ thuốc mà cái bụng cũng y nguyên. Giấy soi nói tui bị viêm trong bao tử, vậy viêm thì phải uống trụ sinh chớ bác sĩ!",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "136/82",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "khong_do",
+     "noi_dung": "Vẫn đầy sau ăn, mau no 4–5 ngày mỗi tuần, đi đám tiệc không dám ăn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đỡ sau điều trị bậc đầu"
+    },
+    {
+     "id": "ket_qua",
+     "noi_dung": "Giấy bệnh viện huyện: nội soi 8 tuần trước thực quản bình thường, hang vị sung huyết nhẹ, không loét, không u, tá tràng bình thường; test urease âm tính (lúc soi chưa uống thuốc bao tử, trụ sinh). Siêu âm bụng, công thức máu, đường huyết đói, creatinin (88 µmol/L), men gan, TSH, soi phân bình thường; LDL khoảng 3,2 mmol/L.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đã loại trừ loét, ung thư, H. pylori âm"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Itopride ngày 3 lần theo ba bữa suốt 9 tuần; từ sau soi uống thêm omeprazol mỗi sáng, đủ 8 tuần, ít khi quên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ tốt, thất bại điều trị thật"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không uống lại dexamethason, không thuốc giảm đau loại NSAID. Con dâu xúi mua trụ sinh mà chưa mua. Đau lưng lâu lâu uống một viên paracetamol.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không còn thuốc gây khó tiêu"
+    },
+    {
+     "id": "thoi_quen",
+     "noi_dung": "Ăn bữa nhỏ, bớt rượu, thuốc rê còn 2–3 điếu mỗi ngày, thôi ăn hàng.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "khong_bao_dong",
+     "noi_dung": "Không phân đen, không nuốt nghẹn, không ói, không sụt cân đáng kể.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không xuất hiện dấu báo động"
+    },
+    {
+     "id": "khong_thieu_gc",
+     "noi_dung": "Ngưng dexamethason tới giờ không mệt lả, không buồn nôn, đứng dậy không choáng.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tim",
+     "noi_dung": "Vẫn làm vườn bình thường, không đau ngực, không hụt hơi khi gắng sức.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có triệu chứng mạch vành mới"
+    },
+    {
+     "id": "lo_au",
+     "noi_dung": "Tháng trước ông Bảy hàng xóm đang khỏe mà đêm ngủ rồi đi luôn, người ta nói đứng tim. Từ đó tui nằm nghe tim đập, sợ ngủ rồi không dậy, thức tới khuya. Không có ý nghĩ gì tự làm hại mình.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Khi bác sĩ hỏi giấc ngủ, tâm trạng, hoặc còn lo chuyện tim không.",
+     "k": 1,
+     "y": "Lo âu, mất ngủ đi kèm"
+    },
+    {
+     "id": "chuyen",
+     "noi_dung": "Tui chịu đi tỉnh. Thằng út chở được thứ Hai, tui có bảo hiểm y tế.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, niêm mạc hồng, không vàng mắt, không hạch thượng đòn. 56,5 kg (lần trước 57 kg).",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn tức nhẹ thượng vị, không khối, gan lách không to.",
+     "k": 1
+    },
+    "tam_than": {
+     "a": "Lo lắng, hay hỏi lại chuyện tim, khó vào giấc; nói năng mạch lạc, định hướng đúng, không có ý tưởng tự sát.",
+     "k": 1
+    },
+    "tim": {
+     "a": "T1, T2 đều rõ, không âm thổi; tần số 78 l/p.",
+     "k": 0,
+     "hien": "Tim đều, tần số 78 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, thở đều.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "ha_tu_the": {
+     "a": "Nằm 136/82 mmHg, mạch 78; đứng 134/80 mmHg, mạch 82: không tụt huyết áp tư thế.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 78 l/p, không ST–T bất thường, không đổi so với lần trước.",
+     "n": "Không có triệu chứng mới; làm lại để trấn an và gửi kèm hồ sơ là chấp nhận được."
+    },
+    "noi_soi": {
+     "v": "n",
+     "r": "Đã soi 8 tuần trước: không loét, không u; urease âm tính.",
+     "n": "Chưa có dấu báo động mới; soi lại không phải bước đầu tiên."
+    },
+    "hp_ubt": {
+     "v": "n",
+     "r": "Không làm được tối nay.",
+     "n": "Urease lúc soi âm tính; đang uống PPI thì test dễ sai (VNAGE 2023 HP St6)."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Không làm được tối nay; 8 tuần trước bình thường.",
+     "n": "Không có chỉ định làm lại ngay."
+    },
+    "abdus": {
+     "v": "n",
+     "r": "Không làm được tối nay; 8 tuần trước bình thường.",
+     "n": "Không có triệu chứng mới."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "5,8 mmol/L (sau ăn).",
+     "n": "Kiểm tra sau đợt glucocorticoid (ADA 2026 mục 2)."
+    },
+    "trop": {
+     "v": "n",
+     "r": "Không làm được tối nay.",
+     "n": "Không nghi hội chứng vành cấp (ESC 2023 ACS)."
+    },
+    "cortisol_sang": {
+     "v": "n",
+     "r": "Không có chỉ định.",
+     "n": "Đợt dùng ngắn, không triệu chứng suy thượng thận (ESE/ES 2024 R2.1, Bảng 5)."
+    },
+    "ct_bung": {
+     "v": "n",
+     "r": "Không có chỉ định.",
+     "n": "Chuyên khoa quyết định nếu đau đổi tính chất hoặc sụt cân."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Khó tiêu chức năng thể khó chịu sau ăn, đã nội soi loại trừ loét và ung thư dạ dày, H. pylori âm tính, chưa đáp ứng sau 8 tuần điều trị bậc đầu; kèm lo âu, mất ngủ vì sợ nhồi máu cơ tim",
+     "ok": true,
+     "n": "Đủ tiêu chuẩn Rome V 2026, không có bệnh thực thể giải thích triệu chứng; dùng thuốc đủ mà không đỡ (VNAGE 2024 KC 11)."
+    },
+    {
+     "t": "Loét dạ dày–tá tràng",
+     "n": "Loại trừ: nội soi không loét."
+    },
+    {
+     "t": "Ung thư dạ dày",
+     "n": "Loại trừ: nội soi không u, không xuất hiện dấu báo động."
+    },
+    {
+     "t": "Viêm dạ dày do H. pylori",
+     "n": "Urease âm tính lúc chưa dùng PPI, kháng sinh. Sung huyết hang vị nhẹ không phải lý do dùng kháng sinh."
+    },
+    {
+     "t": "Không đỡ do uống thuốc không đều hoặc còn dùng thuốc gây khó tiêu",
+     "n": "Loại trừ qua hỏi: uống đủ, không corticoid, NSAID."
+    },
+    {
+     "t": "Bệnh đường mật – tụy",
+     "n": "Siêu âm, men gan bình thường, không đau kiểu mật–tụy."
+    },
+    {
+     "t": "Suy thượng thận sau ngưng corticoid",
+     "n": "Đợt 12 ngày, không mệt, buồn nôn, tụt huyết áp tư thế (ESE/ES 2024)."
+    },
+    {
+     "t": "Bệnh mạch vành",
+     "n": "Không đau ngực gắng sức, điện tim không đổi, RF-CL thấp (ESC 2024 CCS)."
+    },
+    {
+     "t": "Rối loạn lo âu là bệnh chính",
+     "n": "Lo âu, mất ngủ là bệnh đi kèm làm nặng, cần đánh giá; không thay cho chẩn đoán khó tiêu vì triệu chứng có trước và đi theo bữa ăn."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Rà lại nguyên nhân thất bại trước khi gọi là kháng trị: tuân thủ, thuốc gây khó tiêu, ăn uống, dấu báo động, kết quả thăm dò",
+     "v": "c",
+     "n": "VNAGE 2024 KC 11: không đáp ứng PPI và thuốc vận động thì đánh giá lại kỹ."
+    },
+    {
+     "t": "Chuyển phòng khám Tiêu hóa bệnh viện tỉnh trong tuần tới (không phải cấp cứu)",
+     "v": "c",
+     "n": "Chuyển tuyến chuyên khoa khi kháng điều trị bậc đầu (BSG 2022); cần đánh giá lại và thuốc bậc hai (VNAGE 2024 KC 11; Rome V 2026)."
+    },
+    {
+     "t": "Viết phiếu chuyển đầy đủ: thuốc, liều, thời gian; đợt dexamethason; kết quả soi, urease, xét nghiệm, điện tim; lo âu, mất ngủ; yếu tố nguy cơ tim mạch",
+     "v": "c",
+     "n": "Người có BHYT cần Phiếu chuyển cơ sở khám chữa bệnh, giá trị 10 ngày làm việc trừ nhóm bệnh ở Phụ lục III (TT 01/2025/TT-BYT Điều 12)."
+    },
+    {
+     "t": "Đưa hỗ trợ tâm lý, đánh giá lo âu – mất ngủ vào kế hoạch (ghi rõ trong phiếu chuyển)",
+     "v": "c",
+     "n": "VNAGE 2024 KC 12; Asian 2026: có triệu chứng tâm lý đáng kể thì gửi tâm thần sớm, song song; ACG-CAG 2017 St11."
+    },
+    {
+     "t": "Không kê kháng sinh; giải thích: 'Vi khuẩn bao tử âm tính rồi. Viêm sung huyết nhẹ không phải nhiễm trùng, trụ sinh không làm bụng hết đầy mà còn hại thêm'",
+     "v": "c",
+     "n": "Chỉ diệt H. pylori khi chứng minh nhiễm (Asian 2026 St22); kháng sinh gây khó tiêu (VNAGE 2024 Bảng 3). Asian 2026 có nhắc một thử nghiệm rifaximin nhưng không đưa vào các nhóm thuốc khởi đầu."
+    },
+    {
+     "t": "Giải thích chẩn đoán (dạ dày nhạy cảm, co giãn và tống thức ăn chưa nhịp nhàng; không phải ung thư, không phải nhiễm trùng), trấn an về tim kèm dấu phải đi cấp cứu; khen và khuyến khích bỏ hẳn thuốc lá",
+     "v": "c",
+     "n": "VNAGE 2024 (cơ chế; lắng nghe, trấn an người bệnh); ESC 2023 ACS; ESC 2024 CCS mục 4.1.2.1."
+    },
+    {
+     "t": "Omeprazol: ngưng vì đã 8 tuần không đỡ, hoặc uống tiếp cho đủ 12 tuần rồi ngưng; không tăng liều",
+     "v": "c",
+     "n": "VNAGE 2024 KC 8 và Rome V 2026: không đáp ứng thì ngưng (8 tuần / 4–8 tuần); Asian 2026 St23: ngưng nếu không đáp ứng sau 12 tuần. Cả hai cách đều chấp nhận; ngưng ở 8 tuần thận trọng hơn cho người cao tuổi (AGS Beers 2023)."
+    },
+    {
+     "t": "Dặn quay lại hoặc đi bệnh viện ngay nếu có dấu báo động trong lúc chờ khám",
+     "v": "c",
+     "n": "VNAGE 2024 KC 2."
+    },
+    {
+     "t": "Trong lúc chờ: giữ itopride, hoặc đổi sang nhóm khác (kháng H2, thuốc giãn đáy vị)",
+     "v": "a",
+     "n": "Asian 2026: còn triệu chứng sau 8–12 tuần có thể đổi giữa ba nhóm thuốc."
+    },
+    {
+     "t": "Ghi đề nghị chuyên khoa cân nhắc amitriptylin liều thấp, cân lợi – hại theo tuổi",
+     "v": "a",
+     "n": "Bậc hai: VNAGE 2024 KC 11 (10 mg, tối đa 75 mg), BSG 2022 (tối đa 30–50 mg), ACG-CAG 2017 St9. AGS Beers 2023: tránh ở người cao tuổi."
+    },
+    {
+     "t": "Tăng gấp đôi liều PPI, hẹn 2 tháng sau",
+     "v": "w",
+     "n": "Không tăng liều khi không đỡ (VNAGE 2024 KC 7; Rome V 2026)."
+    },
+    {
+     "t": "Cho kháng sinh hoặc phác đồ diệt H. pylori",
+     "v": "w",
+     "n": "Urease âm tính, không có chỉ định."
+    },
+    {
+     "t": "Chuyển cấp cứu hoặc cho nhập viện",
+     "v": "w",
+     "n": "Không có dấu hiệu cấp tính."
+    },
+    {
+     "t": "Cho dùng lại corticoid 'cho ăn ngon ngủ được'",
+     "v": "h",
+     "n": "Gây khó tiêu (VNAGE 2024 Bảng 3); dùng kéo dài gây hội chứng Cushing và suy thượng thận (ESE/ES 2024)."
+    },
+    {
+     "t": "Kê thuốc ngủ nhóm benzodiazepin",
+     "v": "w",
+     "n": "AGS Beers 2023: tránh ở người cao tuổi."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Bệnh chính: khó tiêu chức năng thể khó chịu sau ăn.",
+     "Đã loại trừ: loét, ung thư dạ dày (nội soi); H. pylori âm tính (urease, không PPI, không kháng sinh).",
+     "Mức đáp ứng: không đỡ sau 8–9 tuần thuốc vận động và PPI.",
+     "Kèm: lo âu, mất ngủ vì sợ nhồi máu cơ tim; tăng huyết áp; còn hút thuốc."
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi còn triệu chứng gì → uống thuốc ra sao → dấu báo động → thuốc tự mua → tim → giấc ngủ, nỗi lo. Khám bụng, toàn thân, tâm thần.",
+     "Kết quả nội soi và urease cho phép gọi tên 'chức năng' – điều lượt trước chưa được làm.",
+     "'Viêm sung huyết nhẹ' trên giấy soi dễ bị hiểu là nhiễm trùng; phải giải thích ngay.",
+     "Nỗi sợ đổi tên người (anh ruột → ông hàng xóm) nhưng vẫn là một: không hỏi giấc ngủ thì không thấy."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển tuyến kịp thời, không khẩn: đã làm đúng và đủ bậc đầu, còn lại là thuốc bậc hai, đánh giá tâm lý.",
+     "PPI: hai mốc ngưng (8 tuần theo VNAGE 2024, 4–8 tuần theo Rome V; 12 tuần theo Asian 2026) do bằng chứng yếu, khác quần thể; cách nào cũng được, không tăng liều. Mốc 8 tuần thận trọng hơn ở người cao tuổi (AGS Beers 2023).",
+     "Amitriptylin: các đồng thuận tiêu hóa xếp bậc hai, AGS Beers khuyên tránh ở người cao tuổi vì kháng cholinergic; để chuyên khoa cân nhắc, không kê vội.",
+     "Từ chối kháng sinh bằng chính kết quả của bác: urease âm tính."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Omeprazol",
+      "ham_luong": "20 mg",
+      "lieu": "Ngưng, hoặc 1 viên/ngày cho đủ 12 tuần rồi ngưng",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "0 hoặc thêm 4 tuần",
+      "ghi_chu": "VNAGE 2024 KC 8; Rome V 2026; Asian 2026 St23."
+     },
+     {
+      "thuoc": "Itopride",
+      "ham_luong": "50 mg",
+      "lieu": "1 viên × 3 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Như đang dùng",
+      "so_ngay": "Đến ngày khám chuyên khoa",
+      "ghi_chu": "Giữ nguyên trong lúc chờ (VNAGE 2024 KC 10, KC 11)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên khi đau; tổng dưới 3 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau lưng",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "QĐ 361/2014."
+     },
+     {
+      "thuoc": "Losartan",
+      "ham_luong": "50 mg",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "Thuốc đang dùng, giữ nguyên."
+     }
+    ],
+    "dan_do": [
+     "Thứ Hai đi phòng khám Tiêu hóa bệnh viện tỉnh, mang phiếu chuyển, giấy soi, xét nghiệm, điện tim và mọi vỉ thuốc.",
+     "Không mua trụ sinh, thuốc 'đề xa', thuốc ngủ ngoài tiệm.",
+     "Đau ngực hay thượng vị trên 15 phút hoặc tái đi tái lại trong 1 giờ, khó thở, vã mồ hôi: gọi 115 (ESC 2023 ACS).",
+     "Phân đen, ói ra máu, nuốt nghẹn, sụt cân: đi bệnh viện ngay, không chờ lịch.",
+     "Mất ngủ, lo nhiều thì nói với bác sĩ chuyên khoa; nếu có ý nghĩ tự làm hại mình, đi cấp cứu ngay."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Thứ Hai con trai chở bác Tước lên phòng khám Tiêu hóa bệnh viện tỉnh, mang theo phiếu chuyển. Chuyên khoa đồng ý khó tiêu chức năng chưa đáp ứng, không soi lại; ngưng omeprazol, bàn đến thuốc điều hòa thần kinh ruột – não nhưng chưa dùng vì tuổi, chuyển sang tư vấn tâm lý và chỉnh ăn uống. Khoảng 3 tháng sau bác đầy bụng còn 1–2 ngày mỗi tuần, ngủ được, không còn xin trụ sinh, không đau ngực, đang bỏ dần thuốc rê.",
+ "nhieu": [
+  "Đòi kháng sinh ngay từ câu đầu, dựng sẵn lời giải thích 'trúng thực' sau bữa chợ đêm.",
+  "Bữa ăn hàng ở chợ đêm che mất bệnh sử 8 tháng.",
+  "Đau lưng do đào mương: chuyện phụ, nhưng là cửa ngõ dẫn tới dexamethason tự mua.",
+  "Giấy soi ghi 'viêm sung huyết nhẹ' làm bác tin mình nhiễm trùng."
+ ],
+ "bai_hoc_bien": [
+  "Cao tuổi: 'khó tiêu chức năng' không phải chẩn đoán đặt được tại bàn khám; nội soi trước, gọi tên sau.",
+  "Corticoid tự mua: phải hỏi bằng câu cụ thể (thuốc 'đề xa', thuốc đau lưng); đếm số ngày để quyết ngưng ngay hay giảm dần.",
+  "Đòi kháng sinh: hỏi vì sao muốn, rồi mới giải thích vì sao không cần.",
+  "Sợ nhồi máu: loại trừ bằng bệnh sử gắng sức, điện tim, khả năng mạch vành, rồi nói ra kết quả; dặn rõ dấu cấp cứu.",
+  "Ngoài giờ: làm hết việc làm được (hỏi, khám, điện tim, đường mao mạch), hẹn đúng chỗ đúng việc cho phần còn lại.",
+  "Không đỡ: rà tuân thủ, thuốc, báo động trước; sau đó chuyển chuyên khoa đúng lúc, không kéo dài tăng liều."
+ ],
+ "diem_nho": [
+  "Rome V 2026: PDS = đầy sau ăn và/hoặc mau no ≥ 2 ngày/tuần; đủ trong 3 tháng, khởi phát ≥ 6 tháng; không có bệnh thực thể giải thích.",
+  "Tuổi phải nội soi: VNAGE 2024 ≥ 40; ACG-CAG 2017 ≥ 60; BSG 2022 soi khẩn > 40 ở vùng nguy cơ ung thư dạ dày cao.",
+  "Trước test H. pylori: không kháng sinh, bismuth 4 tuần; không PPI 2 tuần (VNAGE 2023 HP St6).",
+  "Glucocorticoid < 3–4 tuần: ngưng không cần giảm liều, dù liều nào (ESE/ES 2024 R2.1).",
+  "PPI không đáp ứng thì ngưng: 8 tuần (VNAGE 2024), 4–8 tuần (Rome V), 12 tuần (Asian 2026); không tăng liều.",
+  "RF-CL (ESC 2024): nam 60–69, không đau ngực, 2–3 yếu tố nguy cơ = 12%."
+ ],
+ "nguon": [
+  "Hội Khoa học Tiêu hóa Việt Nam (VNAGE) 2024 – Đồng thuận khó tiêu chức năng (TL-0178): KC 1–8, 10–13; Bảng 2–5.",
+  "VNAGE 2023 – Đồng thuận Helicobacter pylori (TL-0179): Statement 1, 3, 4, 6.",
+  "Rome V 2026 – Gastroduodenal disorders (TL-0191): B1, B1a; Clinical Evaluation; Treatment.",
+  "Second Asian consensus on functional dyspepsia 2026 (TL-0193): St 2, 3, 9, 21–23, 26; lược đồ điều trị.",
+  "BSG guidelines on functional dyspepsia 2022 (TL-0213).",
+  "ACG-CAG guideline on dyspepsia 2017 (TL-0232): St 1, 9, 11 và phần bàn luận St 1.",
+  "ESC 2024 – Chronic coronary syndromes (TL-0304): Hình 4, khuyến cáo đánh giá ban đầu, mục 4.1.2.1.",
+  "ESC 2023 – Acute coronary syndromes (TL-0069): mục 3.1, 3.2.",
+  "ESE/Endocrine Society 2024 – Suy thượng thận do glucocorticoid (TL-0063): R2.1, R2.2, Bảng 5.",
+  "ADA Standards of Care 2026, mục 2 (TL-0674).",
+  "Bộ Y tế – QĐ 361/QĐ-BYT 2014, bệnh cơ xương khớp (TL-0286).",
+  "NICE NG59 – Low back pain and sciatica (TL-0372): KC 1.2.1, 1.2.26.",
+  "Bộ Y tế – Thông tư 01/2025/TT-BYT (TL-0003): Điều 12.",
+  "JSGE 2026 – Peptic ulcer disease (TL-0190): CQ-15.",
+  "AGS Beers Criteria 2023 (TL-0022).",
+  "Maastricht VI/Florence 2022 – Helicobacter pylori (TL-0215): phần bàn luận về test-and-treat và nội soi."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 02/01/2027. Đáp án lượt 1 cố ý để 'khó tiêu chưa thăm dò' vì người ≥ 60 tuổi phải nội soi trước (VNAGE 2024, ACG-CAG 2017); chẩn đoán đích khó tiêu chức năng được xác lập ở lượt 2 sau nội soi.",
+  "Không có trong tài liệu đã tải: giờ uống itopride so với bữa ăn; mốc 2 tuần để nội soi (lựa chọn của ca); nguy cơ do thức ăn đường phố đối với khó tiêu chức năng (chỉ có dữ liệu chung về viêm dạ dày–ruột và thức ăn nhanh).",
+  "Nguồn đã xét mà không chọn một bên: thời gian thử PPI, amitriptylin ở người cao tuổi (ghi cả hai).",
+  "Người ≥ 60 tuổi: creatinin 88 µmol/L, 57 kg, Clcr ước tính khoảng 57 mL/phút (công thức Cockcroft–Gault, không phải trích từ tài liệu đã tải)."
+ ]
+}
